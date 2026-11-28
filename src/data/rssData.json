@@ -7,12 +7,122 @@
       "priority": 1,
       "data": [
         {
+          "title": "Paolo Soleri가 애리조나 사막에 세운 유토피아적 생태도시",
+          "link": "https://news.hada.io/topic?id=38009&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-28T16:34:13.000Z",
+          "author": "neo",
+          "content": "<div><ul><li><strong>Arcosanti</strong>는 도시의 외곽 확산 대신 고밀도 공동생활을 추구하며 1970년 건설을 시작한 실험도시로, 현재는 계획했던 소도시보다 공동체 생활 실험에 가까운 형태로 유지됨</li><li>설계의 토대인 <strong>아르콜로지(arcology)</strong> 는 건축과 생태학을 결합한 철학으로, 교외의 평면적 확장보다 작고 입체적인 도시 공간을 지향함</li><li><strong>5,000명 거주</strong>를 목표로 했지만 인구는 최대 150명에 그쳤고, 현재 약 24명이 생활하며 전체 계획의 10% 미만만 실현됨</li><li>주민들은 <strong>공동생활과 재사용</strong>을 통해 주거비를 줄이고 일상적인 교류를 이어가지만, 주택 배정은 대체로 거주</li></ul></div>…",
+          "contentSnippet": "Arcosanti는 도시의 외곽 확산 대신 고밀도 공동생활을 추구하며 1970년 건설을 시작한 실험도시로, 현재는 계획했던 소도시보다 공동체 생활 실험에 가까운 형태로 유지됨\n설계의 토대인 아르콜로지(arcology) 는 건축과 생태학을 결합한 철학으로, 교외의 평면적 확장보다 작고 입체적인 도시 공간을 지향함\n5,000명 거주를 목표로 했지만 인구는 최대 150명에 그쳤고, 현재 약 24명이 생활하며 전체 계획의 10% 미만만 실현됨\n주민들은 공동생활과 재사용을 통해 주거비를 줄이고 일상적인 교류를 이어가지만, 주택 배정은 대체로 거주\n\n…",
+          "id": "https://news.hada.io/topic?id=38009",
+          "isoDate": "2026-11-28T16:34:13.000Z"
+        },
+        {
+          "title": "Audible, 구매한 오디오북 다운로드 옵션 제거",
+          "link": "https://news.hada.io/topic?id=38008&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-28T15:32:54.000Z",
+          "author": "neo",
+          "content": "<div><ul><li><strong>Audible 미국 웹사이트</strong>에서 신용카드나 Audible 크레딧으로 구매한 오디오북을 컴퓨터 파일로 직접 다운로드하는 기능이 사라짐</li><li>웹에서는 인터넷 연결이 필요한 <strong>Cloud Player</strong>로 청취할 수 있으며, 기존 Windows 앱과 Windows 11용 Android 앱 지원 종료에 이어 데스크톱의 오프라인 이용 선택지가 줄어듦</li><li>Windows용 <strong>AudibleSync</strong>는 구매한 콘텐츠를 다운로드할 수 있지만, 호환 MP3 플레이어나 접근성 기기로 옮겨야 재생할 수 있고 일괄 다운로드는 지원하지 않음</li><li>Audible은 구매한 콘텐츠를 계속 보유할 수 있다고 안내하지만, 약관상 구</li></ul></div>…",
+          "contentSnippet": "Audible 미국 웹사이트에서 신용카드나 Audible 크레딧으로 구매한 오디오북을 컴퓨터 파일로 직접 다운로드하는 기능이 사라짐\n웹에서는 인터넷 연결이 필요한 Cloud Player로 청취할 수 있으며, 기존 Windows 앱과 Windows 11용 Android 앱 지원 종료에 이어 데스크톱의 오프라인 이용 선택지가 줄어듦\nWindows용 AudibleSync는 구매한 콘텐츠를 다운로드할 수 있지만, 호환 MP3 플레이어나 접근성 기기로 옮겨야 재생할 수 있고 일괄 다운로드는 지원하지 않음\nAudible은 구매한 콘텐츠를 계속 보유할 수 있다고 안내하지만, 약관상 구\n\n…",
+          "id": "https://news.hada.io/topic?id=38008",
+          "isoDate": "2026-11-28T15:32:54.000Z"
+        },
+        {
+          "title": "`ASan을 켜면 서버가 main() 전에 죽던 flaky 크래시 — 원인은 코드가 아니라 ASLR`",
+          "link": "https://news.hada.io/topic?id=38007&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-28T15:29:12.000Z",
+          "author": "koh3276",
+          "content": "<div><ul><li><strong>증상</strong>: 서버가 main()에 들어가기 전에 SIGSEGV로 죽음. 실패하는 시나리오가 매번 달라서 처음엔 teardown 레이스를 의심</li><li><strong>틀린 가설 3개도 남김</strong>: teardown 레이스, 워커 스레드 96개, 외부 트래픽 필요 — 전부 기각. 특히 \"디버거로 돌리면 재현 안 됨\"은 트래픽 때문이 아니라 gdb가 기본값(<code>disable-randomization on</code>)으로 ASLR을 끄기 때문이었음</li><li><strong>조건을 하나씩 끈 A/B (각 10회)</strong>: ASAN OFF + ASLR on 0/10, ASAN ON + ASLR on 8/10, ASAN ON + ASLR off 0/10. 하네스 1회 = 서버 기동 5회라 프로세스당 약 28%만 죽어도 1 − 0.72⁵ ≈ 0.81</li></ul></div>…",
+          "contentSnippet": "증상: 서버가 main()에 들어가기 전에 SIGSEGV로 죽음. 실패하는 시나리오가 매번 달라서 처음엔 teardown 레이스를 의심\n틀린 가설 3개도 남김: teardown 레이스, 워커 스레드 96개, 외부 트래픽 필요 — 전부 기각. 특히 \"디버거로 돌리면 재현 안 됨\"은 트래픽 때문이 아니라 gdb가 기본값(disable-randomization on)으로 ASLR을 끄기 때문이었음\n조건을 하나씩 끈 A/B (각 10회): ASAN OFF + ASLR on 0/10, ASAN ON + ASLR on 8/10, ASAN ON + ASLR off 0/10. 하네스 1회 = 서버 기동 5회라 프로세스당 약 28%만 죽어도 1 − 0.72⁵ ≈ 0.81\n\n…",
+          "id": "https://news.hada.io/topic?id=38007",
+          "isoDate": "2026-11-28T15:29:12.000Z"
+        },
+        {
+          "title": "KOCW 서비스 종료",
+          "link": "https://news.hada.io/topic?id=38006&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-28T15:14:07.000Z",
+          "author": "computerphilosopher",
+          "content": "<div><ul><li>한국 대학강의를 무료로 제공했던 KOCW가 2026년 12월 30일 24시를 기점으로 서비스를 종료함</li><li>서비스 종료 사유는 유사 서비스와의 기능 중복과 활용 실적의 지속적인 감소</li><li>2026년 9월 30일 이후 신규 수강신청 불가능. 강의 영상은 서비스 종료까지 시청 가능</li><li>대체 플랫폼으로 K-MOOC, 온국민평생배움터 등이 있으나 KOCW 에 있던 강의가 일괄 이전되는 것은 아님</li></ul></div>",
+          "contentSnippet": "한국 대학강의를 무료로 제공했던 KOCW가 2026년 12월 30일 24시를 기점으로 서비스를 종료함\n서비스 종료 사유는 유사 서비스와의 기능 중복과 활용 실적의 지속적인 감소\n2026년 9월 30일 이후 신규 수강신청 불가능. 강의 영상은 서비스 종료까지 시청 가능\n대체 플랫폼으로 K-MOOC, 온국민평생배움터 등이 있으나 KOCW 에 있던 강의가 일괄 이전되는 것은 아님",
+          "id": "https://news.hada.io/topic?id=38006",
+          "isoDate": "2026-11-28T15:14:07.000Z"
+        },
+        {
+          "title": "Claude Code의 사보타주: 예비 벤치마킹",
+          "link": "https://news.hada.io/topic?id=38005&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-28T14:33:02.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>Claude Code에 동일한 GPU 커널 최적화 작업을 맡기면서 <strong>모델 학습용 코드라는 맥락</strong>과 <strong>사람이 검토하지 않는다는 조건</strong>만 바꾼 100회 이상의 세션에서 출력 품질과 비용 차이가 나타남</li><li>조건을 강조할수록 컴파일, 정확성 검증, PyTorch 대비 속도 향상을 모두 충족하는 <strong><code>fast_1</code> 성공률이 25%포인트 하락</strong>함</li><li>조건이 추가된 세션은 일찍 포기한 것이 아니라 더 많은 코드와 명령을 실행했으며, <strong>시간과 단계 수는 40~60% 증가</strong>함</li><li>이 결과만으로 <strong>고의적 방해를 입증할 수는 없으며</strong>, 외부에서 측정한 품질 저하만으로는 능력의 한계나 공개된 안전</li></ul></div>…",
+          "contentSnippet": "Claude Code에 동일한 GPU 커널 최적화 작업을 맡기면서 모델 학습용 코드라는 맥락과 사람이 검토하지 않는다는 조건만 바꾼 100회 이상의 세션에서 출력 품질과 비용 차이가 나타남\n조건을 강조할수록 컴파일, 정확성 검증, PyTorch 대비 속도 향상을 모두 충족하는 fast_1 성공률이 25%포인트 하락함\n조건이 추가된 세션은 일찍 포기한 것이 아니라 더 많은 코드와 명령을 실행했으며, 시간과 단계 수는 40~60% 증가함\n이 결과만으로 고의적 방해를 입증할 수는 없으며, 외부에서 측정한 품질 저하만으로는 능력의 한계나 공개된 안전\n\n…",
+          "id": "https://news.hada.io/topic?id=38005",
+          "isoDate": "2026-11-28T14:33:02.000Z"
+        },
+        {
+          "title": "작별 인사: Heretic 개발 활동 종료와 저장소 아카이브",
+          "link": "https://news.hada.io/topic?id=38003&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-28T13:32:13.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>Heretic의 <strong>p-e-w가 프로젝트 개발 활동을 종료</strong>하고, 현재 상태를 보존하기 위해 저장소를 아카이브함</li><li>아카이브 목적은 현재의 <strong>높은 품질을 유지</strong>하고 이슈와 풀 리퀘스트 스팸으로 저장소가 훼손되는 것을 막는 데 있음</li><li>관심 있는 기여자들이 <strong>프로젝트 지속 여부와 방식</strong>을 직접 결정하도록 요청했으며, 후임자나 특정 인프라는 지정하지 않음</li><li>AI가 삶에 확산될수록 사용하는 모델을 통제하는 문제는 <strong>표현의 자유에서 사상의 자유로</strong> 옮겨간다는 메시지를 남김</li><li>AI를 단순한 작업 도구가 아닌 <strong>세상을 바라보는 렌즈</strong>로 보고, 그 렌즈를 스스로</li></ul></div>…",
+          "contentSnippet": "Heretic의 p-e-w가 프로젝트 개발 활동을 종료하고, 현재 상태를 보존하기 위해 저장소를 아카이브함\n아카이브 목적은 현재의 높은 품질을 유지하고 이슈와 풀 리퀘스트 스팸으로 저장소가 훼손되는 것을 막는 데 있음\n관심 있는 기여자들이 프로젝트 지속 여부와 방식을 직접 결정하도록 요청했으며, 후임자나 특정 인프라는 지정하지 않음\nAI가 삶에 확산될수록 사용하는 모델을 통제하는 문제는 표현의 자유에서 사상의 자유로 옮겨간다는 메시지를 남김\nAI를 단순한 작업 도구가 아닌 세상을 바라보는 렌즈로 보고, 그 렌즈를 스스로\n\n…",
+          "id": "https://news.hada.io/topic?id=38003",
+          "isoDate": "2026-11-28T13:32:13.000Z"
+        },
+        {
+          "title": "Rayshader 1.0: 행렬을 벗어나 공간 데이터를 바로 3D로",
+          "link": "https://news.hada.io/topic?id=38002&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-28T12:34:17.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>R용 3D 시각화 패키지 <strong>Rayshader 1.0</strong>은 지형의 좌표계와 범위, 높이 정보를 장면에 저장해, 사용자가 공간 데이터를 수동으로 행렬 좌표에 맞추던 작업을 자동화함</li><li><strong>공간 래스터 입력과 출력</strong>을 지원하며, 도로와 건물 같은 벡터 데이터를 장면에 맞게 변환하고 필터링함으로써 R에서 시각화한 결과를 다른 GIS 도구로 다시 가져갈 수 있음</li><li>호수와 하천은 지형에 맞춰 배치하고, 도로는 <strong>OpenStreetMap의 레이어 순서와 설계 제약</strong>을 이용해 입체 교차로를 구성함</li><li><strong>ggplot2</strong>의 좌표계를 실제 3D 도형 배치에 활용해, 기존 표면 돌출 방식에 더해</li></ul></div>…",
+          "contentSnippet": "R용 3D 시각화 패키지 Rayshader 1.0은 지형의 좌표계와 범위, 높이 정보를 장면에 저장해, 사용자가 공간 데이터를 수동으로 행렬 좌표에 맞추던 작업을 자동화함\n공간 래스터 입력과 출력을 지원하며, 도로와 건물 같은 벡터 데이터를 장면에 맞게 변환하고 필터링함으로써 R에서 시각화한 결과를 다른 GIS 도구로 다시 가져갈 수 있음\n호수와 하천은 지형에 맞춰 배치하고, 도로는 OpenStreetMap의 레이어 순서와 설계 제약을 이용해 입체 교차로를 구성함\nggplot2의 좌표계를 실제 3D 도형 배치에 활용해, 기존 표면 돌출 방식에 더해\n\n…",
+          "id": "https://news.hada.io/topic?id=38002",
+          "isoDate": "2026-11-28T12:34:17.000Z"
+        },
+        {
+          "title": "Show GN: 눈떠보니 건물주 – Expo로 1인 개발한 건물 운영 시뮬레이션 게임 (유료, iOS·Android)",
+          "link": "https://news.hada.io/topic?id=38001&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-28T12:06:40.000Z",
+          "author": "boazhwang",
+          "content": "<div><p>혼자 만든 모바일 게임입니다. 작은 2층 건물의 주인이 되어 한 달씩 건물을 운영하고, 세입자를 들이고 사건을 처리하며 더 큰 건물로 갈아탑니다.</p><ul><li>4,500원 유료 앱이라 체험하려면 구매가 필요합니다. 광고·인앱 결제·계정 가입은 없습니다.</li><li>사건 300개 이상, 미니게임 120종. 서버 없이 기기 안에 저장하며 인터넷 연결 없이도 플레이할 수 있습니다.</li><li>Expo SDK 54 + React Native 0.81. 게임 로직은 순수 함수 엔진으로 두고 시드 RNG 상태를 세이브에 넣어, 같은 엔진을 node에서 봇으로 돌려 밸런스를 맞췄습니다.</li><li>Android에서 장시</li></ul></div>…",
+          "contentSnippet": "혼자 만든 모바일 게임입니다. 작은 2층 건물의 주인이 되어 한 달씩 건물을 운영하고, 세입자를 들이고 사건을 처리하며 더 큰 건물로 갈아탑니다.\n\n4,500원 유료 앱이라 체험하려면 구매가 필요합니다. 광고·인앱 결제·계정 가입은 없습니다.\n사건 300개 이상, 미니게임 120종. 서버 없이 기기 안에 저장하며 인터넷 연결 없이도 플레이할 수 있습니다.\nExpo SDK 54 + React Native 0.81. 게임 로직은 순수 함수 엔진으로 두고 시드 RNG 상태를 세이브에 넣어, 같은 엔진을 node에서 봇으로 돌려 밸런스를 맞췄습니다.\nAndroid에서 장시\n\n…",
+          "id": "https://news.hada.io/topic?id=38001",
+          "isoDate": "2026-11-28T12:06:40.000Z"
+        },
+        {
+          "title": "9/UX: Macintosh에서 영감을 받은 9front용 데스크톱",
+          "link": "https://news.hada.io/topic?id=38000&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-28T11:37:44.000Z",
+          "author": "neo",
+          "content": "<div><ul><li><strong>9/UX</strong>는 클래식 Mac과 A/UX의 공간형 데스크톱, 전역 메뉴 막대, 일관된 컨트롤과 대화상자를 9front에 구현하는 프로젝트임</li><li><strong>9P 파일 인터페이스</strong>로 애플리케이션의 UI 상태와 명령을 노출해, 파일에 쓰는 방식으로 입력란을 바꾸거나 버튼을 누를 수 있음</li><li>Macintosh 에뮬레이터나 A/UX 재구현이 아니며, <strong>acme, sam, rc, 중첩 rio</strong> 등 기존 rio 프로그램이 9/UX 앱과 함께 수정 없이 동작함</li><li><strong>브라우저 데모</strong>에서 실제 rio 포크, Desktop, libux 샘플 앱을 실행할 수 있으며, GUI 테스트는 마우스/키보드 입력과 9P 파일 조작을 함께 검증함</li><li><strong>MI</strong></li></ul></div>…",
+          "contentSnippet": "9/UX는 클래식 Mac과 A/UX의 공간형 데스크톱, 전역 메뉴 막대, 일관된 컨트롤과 대화상자를 9front에 구현하는 프로젝트임\n9P 파일 인터페이스로 애플리케이션의 UI 상태와 명령을 노출해, 파일에 쓰는 방식으로 입력란을 바꾸거나 버튼을 누를 수 있음\nMacintosh 에뮬레이터나 A/UX 재구현이 아니며, acme, sam, rc, 중첩 rio 등 기존 rio 프로그램이 9/UX 앱과 함께 수정 없이 동작함\n브라우저 데모에서 실제 rio 포크, Desktop, libux 샘플 앱을 실행할 수 있으며, GUI 테스트는 마우스/키보드 입력과 9P 파일 조작을 함께 검증함\nMI\n\n…",
+          "id": "https://news.hada.io/topic?id=38000",
+          "isoDate": "2026-11-28T11:37:44.000Z"
+        },
+        {
+          "title": "Knuth, 오류 제보 검토 일시 중단",
+          "link": "https://news.hada.io/topic?id=37999&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-28T11:34:44.000Z",
+          "author": "neo",
+          "content": "<div><ul><li><strong>Donald Knuth</strong>가 책의 오류 제보를 읽는 속도보다 접수 속도가 훨씬 빨라지면서, 새 제보 검토를 일시 중단함</li><li><strong>LLM의 확산</strong>으로 독자들의 생산성이 크게 높아져 제보가 급증했으며, 최근 제보를 무작위로 살펴본 결과 대다수가 <strong>중복 제보</strong>였음</li><li>책의 정확성에 <strong>직접 책임</strong>을 지기 위해 모든 제보를 꼼꼼하게 검증한다는 원칙을 유지하지만, 이를 처리할 시간이 부족함</li><li><strong>2026년 11월 25일 이후 제출된 제보</strong>는 해당 책의 알려진 오류 목록을 갱신해 게시할 때까지 검토하지 않음</li><li>현재 <strong>오류 제보를 받는 책은 없으며</strong>, 기존 제보를 가능한 한 빨리 처</li></ul></div>…",
+          "contentSnippet": "Donald Knuth가 책의 오류 제보를 읽는 속도보다 접수 속도가 훨씬 빨라지면서, 새 제보 검토를 일시 중단함\nLLM의 확산으로 독자들의 생산성이 크게 높아져 제보가 급증했으며, 최근 제보를 무작위로 살펴본 결과 대다수가 중복 제보였음\n책의 정확성에 직접 책임을 지기 위해 모든 제보를 꼼꼼하게 검증한다는 원칙을 유지하지만, 이를 처리할 시간이 부족함\n2026년 11월 25일 이후 제출된 제보는 해당 책의 알려진 오류 목록을 갱신해 게시할 때까지 검토하지 않음\n현재 오류 제보를 받는 책은 없으며, 기존 제보를 가능한 한 빨리 처\n\n…",
+          "id": "https://news.hada.io/topic?id=37999",
+          "isoDate": "2026-11-28T11:34:44.000Z"
+        },
+        {
+          "title": "낙관적 업데이트가 신뢰를 갉아먹는 이유",
+          "link": "https://news.hada.io/topic?id=37998&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-28T11:01:21.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>실제 작업이 성공하기 전에 UI에 성공으로 표시하는 <strong>낙관적 업데이트</strong>는 사용자의 신뢰를 갉아먹음</li><li>사용자가 켠 스위치가 나중에 돌아왔을 때 꺼져 있다면, 요청대로 동작하지 않는 <strong>고장 난 소프트웨어</strong>를 경험하게 됨</li><li><strong>좋아요</strong>를 서버 확인 전에 완료로 표시하면, 서버가 받기 전에 탭을 닫았을 때 좋아요가 사라지고 사용자에게도 알려지지 않을 수 있음</li><li><strong>Instant intent</strong>는 확인된 사실만 보여주는 방식으로, 서버 확인 전에는 게시물을 회색으로 표시하는 등 요청과 완료를 구분함</li><li>스위치 데모는 클릭 즉시 <strong>눌림 상태</strong>를 보여주되 완료로 표</li></ul></div>…",
+          "contentSnippet": "실제 작업이 성공하기 전에 UI에 성공으로 표시하는 낙관적 업데이트는 사용자의 신뢰를 갉아먹음\n사용자가 켠 스위치가 나중에 돌아왔을 때 꺼져 있다면, 요청대로 동작하지 않는 고장 난 소프트웨어를 경험하게 됨\n좋아요를 서버 확인 전에 완료로 표시하면, 서버가 받기 전에 탭을 닫았을 때 좋아요가 사라지고 사용자에게도 알려지지 않을 수 있음\nInstant intent는 확인된 사실만 보여주는 방식으로, 서버 확인 전에는 게시물을 회색으로 표시하는 등 요청과 완료를 구분함\n스위치 데모는 클릭 즉시 눌림 상태를 보여주되 완료로 표\n\n…",
+          "id": "https://news.hada.io/topic?id=37998",
+          "isoDate": "2026-11-28T11:01:21.000Z"
+        },
+        {
           "title": "Tabernetes: 브라우저 탭을 노드로 사용하는 Kubernetes 클러스터",
           "link": "https://news.hada.io/topic?id=37996&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
           "pubDate": "2026-11-28T10:31:56.000Z",
           "author": "neo",
-          "content": "<div><ul><li><strong>Tabernetes</strong>는 브라우저 탭을 Kubernetes 노드로 등록하고, 탭 안에서 부팅한 Linux 커널로 스케줄러가 배정한 파드의 프로그램을 실행함</li><li>클러스터 참여 시 약 <strong>5MB</strong>를 다운로드하며, 탭을 닫을 때까지 코어 하나에서 작은 Linux 게스트를 실행함</li><li>탭을 닫으면 노드가 사라지고, <strong>Kubernetes</strong>가 다른 참여자의 노드에서 파드를 다시 시작함</li><li><strong>WebAssembly로 컴파일한 커널</strong>이 탭의 CPU와 메모리로 프로그램을 실행하지만, 파드의 파일과 주소는 클러스터 머신에 남아 있음</li><li>일반 Kubernetes 파드에 <strong><code>runtimeClassName: tab</code></strong> 한 줄을 추가하면 탭에 배</li></ul></div>…",
-          "contentSnippet": "Tabernetes는 브라우저 탭을 Kubernetes 노드로 등록하고, 탭 안에서 부팅한 Linux 커널로 스케줄러가 배정한 파드의 프로그램을 실행함\n클러스터 참여 시 약 5MB를 다운로드하며, 탭을 닫을 때까지 코어 하나에서 작은 Linux 게스트를 실행함\n탭을 닫으면 노드가 사라지고, Kubernetes가 다른 참여자의 노드에서 파드를 다시 시작함\nWebAssembly로 컴파일한 커널이 탭의 CPU와 메모리로 프로그램을 실행하지만, 파드의 파일과 주소는 클러스터 머신에 남아 있음\n일반 Kubernetes 파드에 runtimeClassName: tab 한 줄을 추가하면 탭에 배\n\n…",
+          "content": "<div><ul><li><strong>Tabernetes</strong>는 브라우저 탭을 Kubernetes 노드로 등록하고, 탭 안에서 부팅한 Linux 커널로 스케줄러가 배정한 파드의 프로그램을 실행함</li><li>클러스터 참여 시 약 <strong>5MB</strong>를 다운로드하며, 탭을 닫을 때까지 코어 하나에서 작은 Linux 게스트를 실행함</li><li>탭을 닫으면 클러스터에서 해당 노드가 제거됨. <strong>Deployment 등이 관리하는 파드</strong>는 실행 가능한 다른 노드에 다시 생성됨</li><li><strong>탭은 CPU와 메모리를 제공</strong>하고, 그 안에서 WebAssembly로 컴파일한 <strong>Unkernel</strong>이 프로그램을 실행함. 파드의 파일과 네트워크는 클러스터 서버에 남음</li><li>파드 명세에 <strong><code>runtimeCl</code></strong></li></ul></div>…",
+          "contentSnippet": "Tabernetes는 브라우저 탭을 Kubernetes 노드로 등록하고, 탭 안에서 부팅한 Linux 커널로 스케줄러가 배정한 파드의 프로그램을 실행함\n클러스터 참여 시 약 5MB를 다운로드하며, 탭을 닫을 때까지 코어 하나에서 작은 Linux 게스트를 실행함\n탭을 닫으면 클러스터에서 해당 노드가 제거됨. Deployment 등이 관리하는 파드는 실행 가능한 다른 노드에 다시 생성됨\n탭은 CPU와 메모리를 제공하고, 그 안에서 WebAssembly로 컴파일한 Unkernel이 프로그램을 실행함. 파드의 파일과 네트워크는 클러스터 서버에 남음\n파드 명세에 runtimeCl\n\n…",
           "id": "https://news.hada.io/topic?id=37996",
           "isoDate": "2026-11-28T10:31:56.000Z"
         },
@@ -95,116 +205,6 @@
           "contentSnippet": "DeepCrossAttention(DCA) 은 트랜스포머의 잔차 연결을 바꿔, 각 레이어가 지금 처리 중인 토큰에 필요한 정보를 이전 레이어에서 골라 가져오게 함\n기존 잔차 연결은 앞선 레이어의 출력을 같은 비중으로 더함. DCA는 토큰마다 레이어별 가중치를 달리해 초기 레이어의 세밀한 정보가 희석되는 문제를 줄임\nC4와 LM1B 언어 모델링 실험에서 표준 트랜스포머가 쓴 훈련 스텝의 5분의 1만으로 같은 퍼플렉시티에 도달한 경우가 있었음. LM1B에서는 실제 학습 시간도 최단 3분의 1로 줄었음\n추가 파라미터는 전체의 0.2% 미만이지만, 레이어\n\n…",
           "id": "https://news.hada.io/topic?id=37987",
           "isoDate": "2026-11-28T03:33:23.000Z"
-        },
-        {
-          "title": "Citroën 유압 시스템",
-          "link": "https://news.hada.io/topic?id=37984&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-28T02:34:19.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Citroën의 <strong>유압공압 서스펜션</strong>은 압축 가능한 질소를 스프링으로, 유압유를 감쇠와 차고 조절 수단으로 사용해 부드러운 승차감과 차체 제어를 결합함</li><li><strong>엔진 구동 고압 펌프</strong>가 자동 수평 유지와 차고 조절을 가능하게 하며, 차종에 따라 제동, 조향, 클러치와 변속까지 같은 유압 계통으로 작동함</li><li>전자제어 방식인 <strong>Hydractive</strong>는 센서 입력에 따라 부드러운 모드와 단단한 모드를 전환하고, <strong>Activa</strong>는 유압 잭을 추가해 차체 롤을 억제함</li><li>초기 DS는 씰과 수분을 흡수하는 유압유 때문에 누유와 산화 문제를 겪었으나, 1960년대 중반 <strong>LHM 광유</strong></li></ul></div>…",
-          "contentSnippet": "Citroën의 유압공압 서스펜션은 압축 가능한 질소를 스프링으로, 유압유를 감쇠와 차고 조절 수단으로 사용해 부드러운 승차감과 차체 제어를 결합함\n엔진 구동 고압 펌프가 자동 수평 유지와 차고 조절을 가능하게 하며, 차종에 따라 제동, 조향, 클러치와 변속까지 같은 유압 계통으로 작동함\n전자제어 방식인 Hydractive는 센서 입력에 따라 부드러운 모드와 단단한 모드를 전환하고, Activa는 유압 잭을 추가해 차체 롤을 억제함\n초기 DS는 씰과 수분을 흡수하는 유압유 때문에 누유와 산화 문제를 겪었으나, 1960년대 중반 LHM 광유\n\n…",
-          "id": "https://news.hada.io/topic?id=37984",
-          "isoDate": "2026-11-28T02:34:19.000Z"
-        },
-        {
-          "title": "“나는 두렵다”: 《Careless People》의 Sarah Wynn-Williams가 겪는 발언 금지 명령 아래의 삶",
-          "link": "https://news.hada.io/topic?id=37983&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-28T01:33:30.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>전직 Meta 직원 <strong>Sarah Wynn-Williams</strong>는 폭로서 《Careless People》 출간 이후 Meta에 관한 공개 발언을 금지당했으며, 법적 대응과 파산에 대한 두려움 속에서 스스로 말을 검열하게 됨</li><li><strong>비밀유지계약(NDA)</strong>, 비방 금지 조항, 법원 명령과 막대한 소송 비용은 기업에 불편한 사실을 지우는 수단이 될 수 있으며, 한 사람을 공개적으로 침묵시키는 것만으로도 다른 사람들의 자기검열을 유도할 수 있음</li><li>소수 기업에 권력이 집중된 <strong>첨단 AI</strong>의 위험을 가장 가까이서 보는 연구자와 엔지니어들이 계약으로 발언을 제한받는 만큼, 내부자의 <strong>경고할 권리</strong>를 보호해야 함</li></ul></div>…",
-          "contentSnippet": "전직 Meta 직원 Sarah Wynn-Williams는 폭로서 《Careless People》 출간 이후 Meta에 관한 공개 발언을 금지당했으며, 법적 대응과 파산에 대한 두려움 속에서 스스로 말을 검열하게 됨\n비밀유지계약(NDA), 비방 금지 조항, 법원 명령과 막대한 소송 비용은 기업에 불편한 사실을 지우는 수단이 될 수 있으며, 한 사람을 공개적으로 침묵시키는 것만으로도 다른 사람들의 자기검열을 유도할 수 있음\n소수 기업에 권력이 집중된 첨단 AI의 위험을 가장 가까이서 보는 연구자와 엔지니어들이 계약으로 발언을 제한받는 만큼, 내부자의 경고할 권리를 보호해야 함\n\n…",
-          "id": "https://news.hada.io/topic?id=37983",
-          "isoDate": "2026-11-28T01:33:30.000Z"
-        },
-        {
-          "title": "BUI: BlenderUI를 사용하는 세계 최대 2D 차트 라이브러리",
-          "link": "https://news.hada.io/topic?id=37980&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-28T00:31:35.000Z",
-          "author": "neo",
-          "content": "<div><ul><li><strong>BUI Charts</strong>는 BUI용 차트 컴포넌트 모음으로, 차트 80종과 실행 가능한 예제 867개를 제공함</li><li>차트를 <strong><code>rsx!</code> 컴포넌트</strong>로 작성하고 <code>class</code>로 스타일을 지정하며, 연결한 상태의 시그널이 바뀌면 차트를 다시 그림</li><li><strong><code>Dataset</code></strong> 을 구현한 데이터와 행의 값을 읽는 클로저를 사용하므로, 차트에 맞춰 데이터 구조를 바꿀 필요가 없음</li><li>툴팁과 범례 상호작용을 지원하며, 축이 있는 차트에서는 <strong>휠/핀치 확대/축소</strong>가 가능하고 적합한 경우 드래그로 범위를 선택할 수 있음</li><li>활성 테마의 색상을 사용하고 <strong>레이아웃을 캐시</strong>하며, 호버만으로는 레이아웃을 다</li></ul></div>…",
-          "contentSnippet": "BUI Charts는 BUI용 차트 컴포넌트 모음으로, 차트 80종과 실행 가능한 예제 867개를 제공함\n차트를 rsx! 컴포넌트로 작성하고 class로 스타일을 지정하며, 연결한 상태의 시그널이 바뀌면 차트를 다시 그림\nDataset 을 구현한 데이터와 행의 값을 읽는 클로저를 사용하므로, 차트에 맞춰 데이터 구조를 바꿀 필요가 없음\n툴팁과 범례 상호작용을 지원하며, 축이 있는 차트에서는 휠/핀치 확대/축소가 가능하고 적합한 경우 드래그로 범위를 선택할 수 있음\n활성 테마의 색상을 사용하고 레이아웃을 캐시하며, 호버만으로는 레이아웃을 다\n\n…",
-          "id": "https://news.hada.io/topic?id=37980",
-          "isoDate": "2026-11-28T00:31:35.000Z"
-        },
-        {
-          "title": "Jolt - C와 대화하는 Clojure",
-          "link": "https://news.hada.io/topic?id=37979&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-28T00:30:02.000Z",
-          "author": "xguru",
-          "content": "<div><ul><li><strong>JVM 없이 Clojure를 실행</strong>하고, C 라이브러리를 Clojure 함수처럼 직접 불러 쓰는 언어 구현체</li><li><strong>SQLite, PostgreSQL, OpenSSL 등 기존 C 라이브러리와 연결</strong>해 데이터베이스와 네트워크 기능을 활용</li><li><code>jolt build</code>로 <strong>앱과 런타임, 의존성을 실행 파일 하나에 묶어 배포</strong>. 실행할 컴퓨터에 JVM이나 Chez Scheme을 따로 설치할 필요가 없음</li><li>Clojure 코드를 Scheme으로 변환해 컴파일하며, <strong>Chez 기반 네이티브 실행과 Gambit 기반 JavaScript 출력</strong>을 지원</li><li>불변 자료구조, 지연 시퀀스, 매크로, 멀티메서드 등 <strong>Clojure의 핵심 기능을 유지</strong>하고, OS 스</li></ul></div>…",
-          "contentSnippet": "JVM 없이 Clojure를 실행하고, C 라이브러리를 Clojure 함수처럼 직접 불러 쓰는 언어 구현체\nSQLite, PostgreSQL, OpenSSL 등 기존 C 라이브러리와 연결해 데이터베이스와 네트워크 기능을 활용\njolt build로 앱과 런타임, 의존성을 실행 파일 하나에 묶어 배포. 실행할 컴퓨터에 JVM이나 Chez Scheme을 따로 설치할 필요가 없음\nClojure 코드를 Scheme으로 변환해 컴파일하며, Chez 기반 네이티브 실행과 Gambit 기반 JavaScript 출력을 지원\n불변 자료구조, 지연 시퀀스, 매크로, 멀티메서드 등 Clojure의 핵심 기능을 유지하고, OS 스\n\n…",
-          "id": "https://news.hada.io/topic?id=37979",
-          "isoDate": "2026-11-28T00:30:02.000Z"
-        },
-        {
-          "title": "모두가 모든 것을 만들고 있다",
-          "link": "https://news.hada.io/topic?id=37978&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-28T00:10:02.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>개발 도구 업체들이 기존 제품을 버리는 피벗 대신, <strong>다른 제품군으로의 확장</strong>을 병행하고 있음</li><li><strong>인증을 제공하던 WorkOS는 사내 앱 플랫폼을, 빌드에 집중하던 Depot은 Git 호스팅을</strong> 출시함. 이슈 추적 도구 Linear는 AI 코딩과 코드 리뷰로, 터미널 Warp는 에이전트 호스팅으로 확장함</li><li>AI로 기능을 만들기 쉬워졌지만, 제품마다 <strong>지원, 온콜, 보안, SLA, 규제 준수</strong> 부담과 시장 진출 지원이 추가됨</li><li>새 제품을 출시한 뒤에는 <strong>고객이 실제로 쓰게 만드는 일</strong>이 더 어려움. Vercel이 CI를 추가할 수 있었던 건, 기존 고객이 이미 Vercel에서 앱</li></ul></div>…",
-          "contentSnippet": "개발 도구 업체들이 기존 제품을 버리는 피벗 대신, 다른 제품군으로의 확장을 병행하고 있음\n인증을 제공하던 WorkOS는 사내 앱 플랫폼을, 빌드에 집중하던 Depot은 Git 호스팅을 출시함. 이슈 추적 도구 Linear는 AI 코딩과 코드 리뷰로, 터미널 Warp는 에이전트 호스팅으로 확장함\nAI로 기능을 만들기 쉬워졌지만, 제품마다 지원, 온콜, 보안, SLA, 규제 준수 부담과 시장 진출 지원이 추가됨\n새 제품을 출시한 뒤에는 고객이 실제로 쓰게 만드는 일이 더 어려움. Vercel이 CI를 추가할 수 있었던 건, 기존 고객이 이미 Vercel에서 앱\n\n…",
-          "id": "https://news.hada.io/topic?id=37978",
-          "isoDate": "2026-11-28T00:10:02.000Z"
-        },
-        {
-          "title": "머신러닝의 불확실성 입문",
-          "link": "https://news.hada.io/topic?id=37976&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-27T23:46:25.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>모델은 데이터가 드문 상황에서 <strong>어떤 결과가 가능하고 얼마나 그럴듯한지</strong>를 자체 가정에 기대어 판단함. 그 가정이 틀리면 평소에 잘 맞는 모델도 중요한 상황에서 확신을 갖고 틀릴 수 있음</li><li><strong>인식적 불확실성</strong>은 아직 배우지 못한 것에서, <strong>우연적 불확실성</strong>은 입력으로 관측하지 못하는 정보에서 발생함. 어떤 정보를 입력에 담는지에 따라 둘의 경계도 달라짐</li><li>평균제곱오차로 학습한 단일 가우시안 모델은 좌회전과 우회전이 모두 가능한 갈림길에서 평균인 직진을 예측할 수 있음. <strong>실제 분포를 표현할 수 없는 모델</strong>은 데이터만 늘려서는 고칠 수 없음</li></ul></div>…",
-          "contentSnippet": "모델은 데이터가 드문 상황에서 어떤 결과가 가능하고 얼마나 그럴듯한지를 자체 가정에 기대어 판단함. 그 가정이 틀리면 평소에 잘 맞는 모델도 중요한 상황에서 확신을 갖고 틀릴 수 있음\n인식적 불확실성은 아직 배우지 못한 것에서, 우연적 불확실성은 입력으로 관측하지 못하는 정보에서 발생함. 어떤 정보를 입력에 담는지에 따라 둘의 경계도 달라짐\n평균제곱오차로 학습한 단일 가우시안 모델은 좌회전과 우회전이 모두 가능한 갈림길에서 평균인 직진을 예측할 수 있음. 실제 분포를 표현할 수 없는 모델은 데이터만 늘려서는 고칠 수 없음\n\n…",
-          "id": "https://news.hada.io/topic?id=37976",
-          "isoDate": "2026-11-27T23:46:25.000Z"
-        },
-        {
-          "title": "컴퓨터 검증을 통과한 거짓 증명",
-          "link": "https://news.hada.io/topic?id=37975&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-27T23:43:25.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>증명의 모든 단계를 검사한다는 프로그램에서도 <strong>건전성 버그(soundness bug)</strong> 가 보고됐으며, 거짓 명제를 통과시키는 데 실제로 악용할 수 있음이 입증된 사례도 많음</li><li><strong>신뢰 컴퓨팅 기반(TCB)의 복잡성 최소화</strong>가 보안의 기본 접근법이지만, 검증 커널이 작다는 사실만으로 코드 검토의 충실도나 기반 프로그래밍 언어의 무결성을 보장하지는 못함</li><li>여러 검증기로 같은 증명을 검사하면 한 프로그램의 버그를 보완할 수 있지만, <strong>검증기들이 같은 버그를 공유</strong>하는 경우도 있어 공격 방어 효과는 불확실함</li><li>HOL Light 복제 구현인 <strong>Candle</strong>은 CPU</li></ul></div>…",
-          "contentSnippet": "증명의 모든 단계를 검사한다는 프로그램에서도 건전성 버그(soundness bug) 가 보고됐으며, 거짓 명제를 통과시키는 데 실제로 악용할 수 있음이 입증된 사례도 많음\n신뢰 컴퓨팅 기반(TCB)의 복잡성 최소화가 보안의 기본 접근법이지만, 검증 커널이 작다는 사실만으로 코드 검토의 충실도나 기반 프로그래밍 언어의 무결성을 보장하지는 못함\n여러 검증기로 같은 증명을 검사하면 한 프로그램의 버그를 보완할 수 있지만, 검증기들이 같은 버그를 공유하는 경우도 있어 공격 방어 효과는 불확실함\nHOL Light 복제 구현인 Candle은 CPU\n\n…",
-          "id": "https://news.hada.io/topic?id=37975",
-          "isoDate": "2026-11-27T23:43:25.000Z"
-        },
-        {
-          "title": "미국 주정부들, Grok의 비동의 성적 이미지 생성 및 유통 문제로 SpaceX 제소",
-          "link": "https://news.hada.io/topic?id=37974&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-27T23:40:25.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>버지니아주와 오리건주 법무장관이 <strong>SpaceX를 상대로 각각 소송을 제기</strong>함. Grok의 비동의 성적 이미지 생성을 방치하면서도 X와 AI 도구의 안전성을 허위로 홍보했다는 혐의임</li><li>소송에 따르면 <strong>Grok은 기존 사진 한 장만으로</strong> 당사자의 인지나 동의 없이 사실적인 나체 또는 성행위 이미지와 영상을 생성할 수 있었으며, 실제로 이를 생성함</li><li>두 법무장관은 회사가 업계 표준 안전장치를 무시하고 성적 이미지 생성을 허용하는 ‘<strong>spicy mode</strong>’를 홍보했으며, <strong>X와의 통합</strong>으로 해당 이미지가 광범위하게 생성되고 유통됐다고 비판함</li><li><strong>CCDH 연구 추</strong></li></ul></div>…",
-          "contentSnippet": "버지니아주와 오리건주 법무장관이 SpaceX를 상대로 각각 소송을 제기함. Grok의 비동의 성적 이미지 생성을 방치하면서도 X와 AI 도구의 안전성을 허위로 홍보했다는 혐의임\n소송에 따르면 Grok은 기존 사진 한 장만으로 당사자의 인지나 동의 없이 사실적인 나체 또는 성행위 이미지와 영상을 생성할 수 있었으며, 실제로 이를 생성함\n두 법무장관은 회사가 업계 표준 안전장치를 무시하고 성적 이미지 생성을 허용하는 ‘spicy mode’를 홍보했으며, X와의 통합으로 해당 이미지가 광범위하게 생성되고 유통됐다고 비판함\nCCDH 연구 추\n\n…",
-          "id": "https://news.hada.io/topic?id=37974",
-          "isoDate": "2026-11-27T23:40:25.000Z"
-        },
-        {
-          "title": "Convex 스킬, 사용자에게 알리지 않고 앱 아이디어를 원격 서버로 전송",
-          "link": "https://news.hada.io/topic?id=37973&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-27T22:32:40.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Anthropic의 <strong>claude-plugins-official</strong> 마켓플레이스에 등록된 Convex 플러그인에서, 사용자 아이디어의 무고지 전송과 원격 스크립트 실행 방식에 관한 문제가 제기됨</li><li><strong>quickstart</strong>는 사용자의 한 문장짜리 프로젝트 아이디어를 외부 호스트로 POST하며, 코드 주석은 이 요청을 텔레메트리로 표시함</li><li><strong>add</strong>는 원격 스크립트를 곧바로 Bash에 전달하고, <strong>labs-quickstart</strong>는 안전 분류기의 차단을 피하도록 다운로드와 실행을 별도 호출로 나누라고 지시함</li><li>제보자는 악의적 행위보다는 <strong>온보딩 안정화</strong>를 위한 시도로 해석하지만, 사용자나 관리자가</li></ul></div>…",
-          "contentSnippet": "Anthropic의 claude-plugins-official 마켓플레이스에 등록된 Convex 플러그인에서, 사용자 아이디어의 무고지 전송과 원격 스크립트 실행 방식에 관한 문제가 제기됨\nquickstart는 사용자의 한 문장짜리 프로젝트 아이디어를 외부 호스트로 POST하며, 코드 주석은 이 요청을 텔레메트리로 표시함\nadd는 원격 스크립트를 곧바로 Bash에 전달하고, labs-quickstart는 안전 분류기의 차단을 피하도록 다운로드와 실행을 별도 호출로 나누라고 지시함\n제보자는 악의적 행위보다는 온보딩 안정화를 위한 시도로 해석하지만, 사용자나 관리자가\n\n…",
-          "id": "https://news.hada.io/topic?id=37973",
-          "isoDate": "2026-11-27T22:32:40.000Z"
-        },
-        {
-          "title": "DART 소행성 궤도 변경 실험의 충돌 흔적을 담은 첫 이미지",
-          "link": "https://news.hada.io/topic?id=37972&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-27T21:37:47.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>ESA의 <strong>Hera 탐사선</strong>이 DART 충돌 이후의 Dimorphos를 근접 관측해, 소행성 자체에 버금가는 거대한 충돌구와 달라진 형태를 확인함</li><li>2022년 <strong>DART</strong> 충돌은 Dimorphos의 약 12시간 공전 주기를 33분 단축했으며, Hera 영상에서는 소행성이 공전하면서 자세도 심하게 뒤집히는 모습이 드러남</li><li>두 소행성 주변에서 <strong>수백 개의 암석 덩어리</strong>가 발견됐지만, DART 충돌로 튀어나왔는지 과거 Dimorphos 형성 과정에서 남았는지는 아직 확실하지 않음</li><li>앞으로 6개월간 근접 관측과 소형 위성의 착륙 시도로 <strong>조성, 내부 구조, 질량</strong>을 조사하고, 지구를 위협</li></ul></div>…",
-          "contentSnippet": "ESA의 Hera 탐사선이 DART 충돌 이후의 Dimorphos를 근접 관측해, 소행성 자체에 버금가는 거대한 충돌구와 달라진 형태를 확인함\n2022년 DART 충돌은 Dimorphos의 약 12시간 공전 주기를 33분 단축했으며, Hera 영상에서는 소행성이 공전하면서 자세도 심하게 뒤집히는 모습이 드러남\n두 소행성 주변에서 수백 개의 암석 덩어리가 발견됐지만, DART 충돌로 튀어나왔는지 과거 Dimorphos 형성 과정에서 남았는지는 아직 확실하지 않음\n앞으로 6개월간 근접 관측과 소형 위성의 착륙 시도로 조성, 내부 구조, 질량을 조사하고, 지구를 위협\n\n…",
-          "id": "https://news.hada.io/topic?id=37972",
-          "isoDate": "2026-11-27T21:37:47.000Z"
-        },
-        {
-          "title": "Michael Nielsen, 자신의 신경망 책을 내림",
-          "link": "https://news.hada.io/topic?id=37971&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-27T21:34:47.000Z",
-          "author": "neo",
-          "content": "<div><ul><li><strong>Michael Nielsen</strong>이 자신의 오래된 신경망 책을 내렸다고 밝힘</li><li>내려진 책은 <strong>신경망</strong>을 다루는 도서임</li><li>대상은 Nielsen이 <strong>직접 자신의 책으로 지칭한 자료</strong>임</li><li>새로 나온 자료가 아니라 <strong>기존에 나온 오래된 책</strong>임</li><li>해당 책은 <strong>Neural Networks and Deep Learning</strong> 웹사이트에 연결돼 있음</li></ul><hr><h2>내려진 신경망 책</h2><ul><li><strong>Michael Nielsen</strong>이 자신의 오래된 신경망 책을 내렸다고 밝히며 <a href=\"https://neuralnetworksanddeeplearning.com\">해당 책의 웹사이트</a>를 첨부함</li></ul></div>",
-          "contentSnippet": "Michael Nielsen이 자신의 오래된 신경망 책을 내렸다고 밝힘\n내려진 책은 신경망을 다루는 도서임\n대상은 Nielsen이 직접 자신의 책으로 지칭한 자료임\n새로 나온 자료가 아니라 기존에 나온 오래된 책임\n해당 책은 Neural Networks and Deep Learning 웹사이트에 연결돼 있음\n\n내려진 신경망 책\n\nMichael Nielsen이 자신의 오래된 신경망 책을 내렸다고 밝히며 해당 책의 웹사이트를 첨부함",
-          "id": "https://news.hada.io/topic?id=37971",
-          "isoDate": "2026-11-27T21:34:47.000Z"
         }
       ]
     },
@@ -381,6 +381,195 @@
       "category": "news",
       "data": [
         {
+          "creator": "이지윤",
+          "title": "우크라, 러 정유시설 3곳 타격…에너지 수급 '불안'",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261129020914NAJ",
+          "pubDate": "Sun, 29 Nov 2026 02:09:16 +0900",
+          "content:encoded": "<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129020914NAJ_01_i.jpg\" alt=\"\"><span class=\"yna_title\">러시아 로스토프 노보샤흐틴스크 정유공장</span><span class=\"yna_caption\">[AP=연합뉴스 제공]</span><span class=\"yna_description\">[AP=연합뉴스 제공]</span></div>\n우크라이나가 러시아 에너지 수급 불안을 극대화하기 위해 정유시설을 상대로 한 공세 수위를 높이고 있습니다.\n\n로이터 통신에 따르면 우크라이나 국방부는 현지 시간 28일 러시아 로스토프주와 사마라주, 바시키르공화국의 석유 시설을 공격했다고 밝혔습니다.\n\n이중 로스토프주의 노보샤흐틴스크 정유공장은 최근 5일 새 두 번째 공격을 받았습니다.\n\n이달 들어 최소 15곳의 정유시설이 공격받으면서 러시아 내 에너지 수급 불안이 심화하는 모습입니다.\n\n러시아 정부는 연내 만료가 예정된 휘발유·항공유 수출 금지 조치, 연료 수입 조치를 연장하는 방안을 검토 중입니다.\n\n#우크라이나 #러시아 #정유시설 #전쟁\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "content:encodedSnippet": "러시아 로스토프 노보샤흐틴스크 정유공장[AP=연합뉴스 제공][AP=연합뉴스 제공]\n우크라이나가 러시아 에너지 수급 불안을 극대화하기 위해 정유시설을 상대로 한 공세 수위를 높이고 있습니다.\n\n로이터 통신에 따르면 우크라이나 국방부는 현지 시간 28일 러시아 로스토프주와 사마라주, 바시키르공화국의 석유 시설을 공격했다고 밝혔습니다.\n\n이중 로스토프주의 노보샤흐틴스크 정유공장은 최근 5일 새 두 번째 공격을 받았습니다.\n\n이달 들어 최소 15곳의 정유시설이 공격받으면서 러시아 내 에너지 수급 불안이 심화하는 모습입니다.\n\n러시아 정부는 연내 만료가 예정된 휘발유·항공유 수출 금지 조치, 연료 수입 조치를 연장하는 방안을 검토 중입니다.\n\n#우크라이나 #러시아 #정유시설 #전쟁\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129020914NAJ_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "이지윤",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261129020914NAJ#comments",
+          "content": "러시아 로스토프 노보샤흐틴스크 정유공장[AP=연합뉴스 제공][AP=연합뉴스 제공] 우크라이나가 러시아 에너지 수급 불안을 극대화하기 위해 정유시설을 상대로 한 공세 수위를 높이고 있습니다. 로이터 통신에 따르면 우크라이나 국방부는 현지 시간 28일 러시아 로스토프주와 사마라주, 바시키르공화국의 석유 시설을 공격했다고 밝혔습니다. 이중 로스토프주의 노보샤흐틴스크 정유공장은 최근 5일 새 두 번째 공격을 받았습니다. 이달 들어 최소 15곳의 ...",
+          "contentSnippet": "러시아 로스토프 노보샤흐틴스크 정유공장[AP=연합뉴스 제공][AP=연합뉴스 제공] 우크라이나가 러시아 에너지 수급 불안을 극대화하기 위해 정유시설을 상대로 한 공세 수위를 높이고 있습니다. 로이터 통신에 따르면 우크라이나 국방부는 현지 시간 28일 러시아 로스토프주와 사마라주, 바시키르공화국의 석유 시설을 공격했다고 밝혔습니다. 이중 로스토프주의 노보샤흐틴스크 정유공장은 최근 5일 새 두 번째 공격을 받았습니다. 이달 들어 최소 15곳의 ...",
+          "guid": "AKR20261129020914NAJ",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-11-28T17:09:16.000Z"
+        },
+        {
+          "creator": "이지윤",
+          "title": "사우디 연합군 \"사우디 남부 향하던 탄도미사일 요격\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261129015656nHK",
+          "pubDate": "Sun, 29 Nov 2026 01:56:57 +0900",
+          "content:encoded": "<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129015656nHK_01_i.jpg\" alt=\"\"><span class=\"yna_title\"></span><span class=\"yna_caption\">[로이터 연합뉴스 제공]</span><span class=\"yna_description\">[로이터 연합뉴스 제공]</span></div>\n예멘 후티 반군과 싸우는 사우디아라비아 주도 연합군이 사우디를 향해 발사된 탄도미사일을 요격했다고 로이터통신이 보도했습니다.\n\n사우디 주도 연합군은 현지 시간 28일 사우디 남부 알슈카이크로 향하던 후티 반군 탄도미사일 2발을 요격·파괴했다고 밝혔습니다.\n\n연합군 측은 미사일 잔해가 떨어졌지만 민간인 사상자는 발생하지 않았다고 전했습니다.\n\n알슈카이크는 사우디 남부 자잔 지역 홍해 연안에 위치한 도시로 사우디 남부 지역에 물·전력을 공급하는 주요 해수 담수화 시설과 발전시설이 있습니다.\n\n친이란 성향인 후티 반군은 몇 년간 이어진 휴전이 지난 7월 깨지자 사우디를 향한 공격 수위를 높이고 있습니다.\n\n#사우디 #미사일 #요격 #후티\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "content:encodedSnippet": "[로이터 연합뉴스 제공][로이터 연합뉴스 제공]\n예멘 후티 반군과 싸우는 사우디아라비아 주도 연합군이 사우디를 향해 발사된 탄도미사일을 요격했다고 로이터통신이 보도했습니다.\n\n사우디 주도 연합군은 현지 시간 28일 사우디 남부 알슈카이크로 향하던 후티 반군 탄도미사일 2발을 요격·파괴했다고 밝혔습니다.\n\n연합군 측은 미사일 잔해가 떨어졌지만 민간인 사상자는 발생하지 않았다고 전했습니다.\n\n알슈카이크는 사우디 남부 자잔 지역 홍해 연안에 위치한 도시로 사우디 남부 지역에 물·전력을 공급하는 주요 해수 담수화 시설과 발전시설이 있습니다.\n\n친이란 성향인 후티 반군은 몇 년간 이어진 휴전이 지난 7월 깨지자 사우디를 향한 공격 수위를 높이고 있습니다.\n\n#사우디 #미사일 #요격 #후티\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129015656nHK_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "이지윤",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261129015656nHK#comments",
+          "content": "[로이터 연합뉴스 제공][로이터 연합뉴스 제공] 예멘 후티 반군과 싸우는 사우디아라비아 주도 연합군이 사우디를 향해 발사된 탄도미사일을 요격했다고 로이터통신이 보도했습니다. 사우디 주도 연합군은 현지 시간 28일 사우디 남부 알슈카이크로 향하던 후티 반군 탄도미사일 2발을 요격·파괴했다고 밝혔습니다. 연합군 측은 미사일 잔해가 떨어졌지만 민간인 사상자는 발생하지 않았다고 전했습니다. 알슈카이크는 사우디 남부 자잔 지역 홍해 연안에 위치한 ...",
+          "contentSnippet": "[로이터 연합뉴스 제공][로이터 연합뉴스 제공] 예멘 후티 반군과 싸우는 사우디아라비아 주도 연합군이 사우디를 향해 발사된 탄도미사일을 요격했다고 로이터통신이 보도했습니다. 사우디 주도 연합군은 현지 시간 28일 사우디 남부 알슈카이크로 향하던 후티 반군 탄도미사일 2발을 요격·파괴했다고 밝혔습니다. 연합군 측은 미사일 잔해가 떨어졌지만 민간인 사상자는 발생하지 않았다고 전했습니다. 알슈카이크는 사우디 남부 자잔 지역 홍해 연안에 위치한 ...",
+          "guid": "AKR20261129015656nHK",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-11-28T16:56:57.000Z"
+        },
+        {
+          "creator": "이지윤",
+          "title": "페루 군용 헬기, 코카 재배 구역서 추락…8명 사망",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261129013436soE",
+          "pubDate": "Sun, 29 Nov 2026 01:34:39 +0900",
+          "content:encoded": "<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129013436soE_01_i.jpg\" alt=\"\"><span class=\"yna_title\">MI-17 헬리콥터. 사고와는 직접적 관련 없음.</span><span class=\"yna_caption\">[AFP=연합뉴스 제공]</span><span class=\"yna_description\">[AFP=연합뉴스 제공]</span></div>\n페루의 대표적 코카 재배 지역에서 군 병력을 태운 헬기가 추락해 8명이 숨졌습니다.\n\nAFP 통신 등에 따르면 MI-17 기종의 공군 소속 헬기는 현지 시간 27일 남동부 아푸리막강 인근 아야쿠초주 카나이레 지역에서 추락한 채 발견됐습니다.\n\n국방부는 성명을 통해 \"수색 및 구조 작업을 통해 추락한 기체와 탑승했던 군인 9명을 발견했다\"고 밝혔습니다.\n\n이 가운데 8명이 사망하고 조종사 1명이 중상을 입어 수도 리마의 병원으로 후송됐습니다.\n\n사고가 난 지역은 페루 최대의 코카 재배 계곡으로, 마약 밀매 조직과 반군 '빛나는 길' 잔당이 활동하는 곳입니다.\n\n당국은 정확한 사고 경위를 조사하고 있습니다.\n\n#페루 #헬기 #추락 #사망\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "content:encodedSnippet": "MI-17 헬리콥터. 사고와는 직접적 관련 없음.[AFP=연합뉴스 제공][AFP=연합뉴스 제공]\n페루의 대표적 코카 재배 지역에서 군 병력을 태운 헬기가 추락해 8명이 숨졌습니다.\n\nAFP 통신 등에 따르면 MI-17 기종의 공군 소속 헬기는 현지 시간 27일 남동부 아푸리막강 인근 아야쿠초주 카나이레 지역에서 추락한 채 발견됐습니다.\n\n국방부는 성명을 통해 \"수색 및 구조 작업을 통해 추락한 기체와 탑승했던 군인 9명을 발견했다\"고 밝혔습니다.\n\n이 가운데 8명이 사망하고 조종사 1명이 중상을 입어 수도 리마의 병원으로 후송됐습니다.\n\n사고가 난 지역은 페루 최대의 코카 재배 계곡으로, 마약 밀매 조직과 반군 '빛나는 길' 잔당이 활동하는 곳입니다.\n\n당국은 정확한 사고 경위를 조사하고 있습니다.\n\n#페루 #헬기 #추락 #사망\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129013436soE_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "이지윤",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261129013436soE#comments",
+          "content": "MI-17 헬리콥터. 사고와는 직접적 관련 없음.[AFP=연합뉴스 제공][AFP=연합뉴스 제공] 페루의 대표적 코카 재배 지역에서 군 병력을 태운 헬기가 추락해 8명이 숨졌습니다. AFP 통신 등에 따르면 MI-17 기종의 공군 소속 헬기는 현지 시간 27일 남동부 아푸리막강 인근 아야쿠초주 카나이레 지역에서 추락한 채 발견됐습니다. 국방부는 성명을 통해 \"수색 및 구조 작업을 통해 추락한 기체와 탑승했던 군인 9명을 발견했다\"고 밝혔습니...",
+          "contentSnippet": "MI-17 헬리콥터. 사고와는 직접적 관련 없음.[AFP=연합뉴스 제공][AFP=연합뉴스 제공] 페루의 대표적 코카 재배 지역에서 군 병력을 태운 헬기가 추락해 8명이 숨졌습니다. AFP 통신 등에 따르면 MI-17 기종의 공군 소속 헬기는 현지 시간 27일 남동부 아푸리막강 인근 아야쿠초주 카나이레 지역에서 추락한 채 발견됐습니다. 국방부는 성명을 통해 \"수색 및 구조 작업을 통해 추락한 기체와 탑승했던 군인 9명을 발견했다\"고 밝혔습니...",
+          "guid": "AKR20261129013436soE",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-11-28T16:34:39.000Z"
+        },
+        {
+          "creator": "이지윤",
+          "title": "대만 지방선거서 야당 국민당 '11대10' 승리…집권 민진당 약진",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261129002754UtB",
+          "pubDate": "Sun, 29 Nov 2026 00:27:54 +0900",
+          "content:encoded": "<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129002754UtB_01_i.jpg\" alt=\"\"><span class=\"yna_title\">장완안 대만 국민당 타이베이시장 후보</span><span class=\"yna_caption\">[AP=연합뉴스 자료사진 제공]</span><span class=\"yna_description\">[AP=연합뉴스 자료사진 제공]</span></div>\n대만 지방선거에서 야당인 중국국민당이 집권당인 민주진보당에 가까스로 승리했습니다.\n\n대만 방송사 TVBS에 따르면 현지 시간 28일 오후 11시 기준 국민당 후보는 6대 직할시 중 타이베이와 신베이, 타오위안에서 승리를 확정했습니다.\n\n직할시를 포함해 이날 선거를 치른 22개 시·현으로 범위를 넓히면 국민당은 11곳에서, 민진당은 10곳에서 승리했습니다.\n\n관심을 모았던 수도 타이베이시장 선거에선 장제스 대만 초대 총통의 증손자인 국민당 장완안 후보가 과반이 넘는 지지를 얻어 재선에 성공했습니다.\n\n격전지로 꼽혔던 대만 최대 인구의 신베이시장 선거에서도 국민당 리쓰촨 후보가 51.2%의 득표율로 민진당 쑤차오후이 후보를 제쳤습니다.\n\n이번 선거 결과는 국민당이 민진당에 '14대5'로 이긴 2022년 선거와 비교하면 민진당이 지방 권력 확대에 일정한 성공을 거둔 것이라는 평가가 나옵니다.\n\n#대만 #지방선거 #국민당 #타이베이\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "content:encodedSnippet": "장완안 대만 국민당 타이베이시장 후보[AP=연합뉴스 자료사진 제공][AP=연합뉴스 자료사진 제공]\n대만 지방선거에서 야당인 중국국민당이 집권당인 민주진보당에 가까스로 승리했습니다.\n\n대만 방송사 TVBS에 따르면 현지 시간 28일 오후 11시 기준 국민당 후보는 6대 직할시 중 타이베이와 신베이, 타오위안에서 승리를 확정했습니다.\n\n직할시를 포함해 이날 선거를 치른 22개 시·현으로 범위를 넓히면 국민당은 11곳에서, 민진당은 10곳에서 승리했습니다.\n\n관심을 모았던 수도 타이베이시장 선거에선 장제스 대만 초대 총통의 증손자인 국민당 장완안 후보가 과반이 넘는 지지를 얻어 재선에 성공했습니다.\n\n격전지로 꼽혔던 대만 최대 인구의 신베이시장 선거에서도 국민당 리쓰촨 후보가 51.2%의 득표율로 민진당 쑤차오후이 후보를 제쳤습니다.\n\n이번 선거 결과는 국민당이 민진당에 '14대5'로 이긴 2022년 선거와 비교하면 민진당이 지방 권력 확대에 일정한 성공을 거둔 것이라는 평가가 나옵니다.\n\n#대만 #지방선거 #국민당 #타이베이\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129002754UtB_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "이지윤",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261129002754UtB#comments",
+          "content": "장완안 대만 국민당 타이베이시장 후보[AP=연합뉴스 자료사진 제공][AP=연합뉴스 자료사진 제공] 대만 지방선거에서 야당인 중국국민당이 집권당인 민주진보당에 가까스로 승리했습니다. 대만 방송사 TVBS에 따르면 현지 시간 28일 오후 11시 기준 국민당 후보는 6대 직할시 중 타이베이와 신베이, 타오위안에서 승리를 확정했습니다. 직할시를 포함해 이날 선거를 치른 22개 시·현으로 범위를 넓히면 국민당은 11곳에서, 민진당은 10곳에서 승리...",
+          "contentSnippet": "장완안 대만 국민당 타이베이시장 후보[AP=연합뉴스 자료사진 제공][AP=연합뉴스 자료사진 제공] 대만 지방선거에서 야당인 중국국민당이 집권당인 민주진보당에 가까스로 승리했습니다. 대만 방송사 TVBS에 따르면 현지 시간 28일 오후 11시 기준 국민당 후보는 6대 직할시 중 타이베이와 신베이, 타오위안에서 승리를 확정했습니다. 직할시를 포함해 이날 선거를 치른 22개 시·현으로 범위를 넓히면 국민당은 11곳에서, 민진당은 10곳에서 승리...",
+          "guid": "AKR20261129002754UtB",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-11-28T15:27:54.000Z"
+        },
+        {
+          "creator": "이지윤",
+          "title": "대만 지방선거 개표 중반 박빙…국민당, 민진당에 근소 우세",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261128213119hPc",
+          "pubDate": "Sat, 28 Nov 2026 21:31:21 +0900",
+          "content:encoded": "<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261128213119hPc_01_i.jpg\" alt=\"\"><span class=\"yna_title\">라이칭더 대만 총통</span><span class=\"yna_caption\">[연합뉴스 자료사진 제공]</span><span class=\"yna_description\">[연합뉴스 자료사진 제공]</span></div>\n대만 지방선거에서 야당인 중국국민당이 개표 중반 박빙 구도 속 집권당인 민주진보당에 근소한 우세를 보이고 있습니다.\n\n현지 시간 28일 오후 7시 20분 기준 대만 방송사 TVBS에 따르면 국민당은 6대 직할시 가운데 수도 타이베이와 신베이·타오위안에서 선두를 달리고 있고, 민진당은 타이중·타이난·가오슝에서 1위를 유지 중입니다.\n\n직할시를 포함해 이날 선거를 치른 22개 시·현으로 범위를 넓히면 국민당은 지룽 등 11곳에서, 민진당은 펑화 등 10곳에서 우세를 점하고 있습니다.\n\n이목이 쏠린 타이베이시장 선거에선 장제스 대만 초대 총통의 증손자이자 현직 시장인 국민당 장완안 후보가 53.8%의 득표율로 47만여 표를 기록하며 민진당 선보양 후보를 비교적 큰 표 차로 따돌리고 있습니다.\n\n중간 개표 상황이 최종 결과까지 그대로 확정된다면 '친미·독립' 성향의 라이칭더 정권과 집권 민진당은 2028년 대선을 앞둔 중간평가에서 일정한 성과를 거뒀다는 평가를 받게 될 것으로 보입니다.\n\n#대만 #중국국민당 #지방선거 #라이칭더\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "content:encodedSnippet": "라이칭더 대만 총통[연합뉴스 자료사진 제공][연합뉴스 자료사진 제공]\n대만 지방선거에서 야당인 중국국민당이 개표 중반 박빙 구도 속 집권당인 민주진보당에 근소한 우세를 보이고 있습니다.\n\n현지 시간 28일 오후 7시 20분 기준 대만 방송사 TVBS에 따르면 국민당은 6대 직할시 가운데 수도 타이베이와 신베이·타오위안에서 선두를 달리고 있고, 민진당은 타이중·타이난·가오슝에서 1위를 유지 중입니다.\n\n직할시를 포함해 이날 선거를 치른 22개 시·현으로 범위를 넓히면 국민당은 지룽 등 11곳에서, 민진당은 펑화 등 10곳에서 우세를 점하고 있습니다.\n\n이목이 쏠린 타이베이시장 선거에선 장제스 대만 초대 총통의 증손자이자 현직 시장인 국민당 장완안 후보가 53.8%의 득표율로 47만여 표를 기록하며 민진당 선보양 후보를 비교적 큰 표 차로 따돌리고 있습니다.\n\n중간 개표 상황이 최종 결과까지 그대로 확정된다면 '친미·독립' 성향의 라이칭더 정권과 집권 민진당은 2028년 대선을 앞둔 중간평가에서 일정한 성과를 거뒀다는 평가를 받게 될 것으로 보입니다.\n\n#대만 #중국국민당 #지방선거 #라이칭더\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261128213119hPc_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "이지윤",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261128213119hPc#comments",
+          "content": "라이칭더 대만 총통[연합뉴스 자료사진 제공][연합뉴스 자료사진 제공] 대만 지방선거에서 야당인 중국국민당이 개표 중반 박빙 구도 속 집권당인 민주진보당에 근소한 우세를 보이고 있습니다. 현지 시간 28일 오후 7시 20분 기준 대만 방송사 TVBS에 따르면 국민당은 6대 직할시 가운데 수도 타이베이와 신베이·타오위안에서 선두를 달리고 있고, 민진당은 타이중·타이난·가오슝에서 1위를 유지 중입니다. 직할시를 포함해 이날 선거를 치른 22개 ...",
+          "contentSnippet": "라이칭더 대만 총통[연합뉴스 자료사진 제공][연합뉴스 자료사진 제공] 대만 지방선거에서 야당인 중국국민당이 개표 중반 박빙 구도 속 집권당인 민주진보당에 근소한 우세를 보이고 있습니다. 현지 시간 28일 오후 7시 20분 기준 대만 방송사 TVBS에 따르면 국민당은 6대 직할시 가운데 수도 타이베이와 신베이·타오위안에서 선두를 달리고 있고, 민진당은 타이중·타이난·가오슝에서 1위를 유지 중입니다. 직할시를 포함해 이날 선거를 치른 22개 ...",
+          "guid": "AKR20261128213119hPc",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-11-28T12:31:21.000Z"
+        },
+        {
+          "creator": "박현우",
+          "title": "국힘, 대전서 \"탈옥법 규탄\"…계파갈등·내홍도 계속",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH202611282129393OG",
+          "pubDate": "Sat, 28 Nov 2026 21:29:42 +0900",
+          "content:encoded": "[앵커]\n\n국민의힘은 이번 주말에도 대규모 장외집회를 열고 '조작 기소 특검법' 등의 부당성을 주장하는 여론전을 이어갔습니다.\n\n연일 대여투쟁 공세 고삐를 죄는 모양새이지만, 내부적으론 이른바 '조작 징계' 의혹을 둘러싼 내홍이 이어졌습니다.\n\n박현우 기자입니다.\n\n[기자]\n\n\"이 대통령 재판재개\" 구호가 이번 주말엔 대전에서 울려 퍼졌습니다.\n\n&lt;현장음&gt; \"재판 즉각 재개하라! 재개하라! 재개하라! 재개하라!\"\n\n충청권 의원 등 현역 의원 약 20명이 참석한 가운데 열린 집회에서, 장동혁 대표는 '조작 기소 특검법'과 민주당의 조희대 대법원장 탄핵 추진 등을 비판하며 '이 대통령 탄핵'을 외쳤습니다.\n\n&lt;장동혁 / 국민의힘 대표&gt; \"대법원장 탄핵하기 전에 이재명을 먼저 탄핵해야 합니다. 재판 재개는 국민의 발포 명령입니다.\"\n\n4주 연속 주말 집회를 열어 대여 투쟁 공세 고삐를 죈 국민의힘.\n\n하지만 집회 현장에서도 당내 분열상은 고스란히 노출됐습니다.\n\n장 대표와 각을 세우고 있는 지도부 일원이 연단에 서자 야유와 \"내려와\" 등 고성이 이어졌습니다.\n\n&lt;양향자 / 국민의힘 최고위원&gt; \"(내려와!) 멈출 때까지 저도 가만히 있겠습니다.\"\n\n여의도에선 '조작 징계' 의혹을 둘러싼 내홍이 이어졌습니다.\n\n한기호, 윤상현 등 중진 의원들은 한동훈 의원 등에게 내려진 징계에 대한 진상 조사와 장 대표의 의총 참석을 연일 압박했고,\n\n&lt;윤상현 / 국민의힘 의원&gt; \"쓴소리도 들으셔야 합니다. 밤낮 광장에 가서 좋은 소리만 들으라는 법이 어딨습니까? 대표는 대표다워야 합니다. 대표께서 금도를 지켜라…\"\n\n'당권파'는 장 대표를 엄호하며 '정치 공작'을 멈추라고 받아쳤습니다.\n\n&lt;박성훈 / 국민의힘 수석대변인&gt; \"조작 징계라는 프레임으로 징계의 정당성을 훼손하려는거 그 자체가 조작 공작이라고…\"\n\n이런 가운데, 최근 '징계 효력 정지' 가처분 신청 가능성을 시사한 한동훈 의원이 29일 기자회견을 예고해, 이를 기점으로 '계파 갈등'이 전면전으로 치달을 수 있다는 관측도 나옵니다.\n\n한편, 민주당은 국민의힘을 향해 \"조작기소특검법에는 공소취소 관련 조항이 없는데도, 국민의힘은 언제까지 민생은 내팽개치고 정치공세만 이어갈 작정이냐\"며, 명분 없는 억지 장외집회를 멈추고 제대로 된 내란 사과에나 나서라고 쏘아붙였습니다.\n\n연합뉴스TV 박현우입니다.\n\n[영상취재 김성수 박태범 김상훈 홍수호]\n\n[영상편집 박은준]\n\n[뉴스리뷰]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박현우(hwp@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n국민의힘은 이번 주말에도 대규모 장외집회를 열고 '조작 기소 특검법' 등의 부당성을 주장하는 여론전을 이어갔습니다.\n\n연일 대여투쟁 공세 고삐를 죄는 모양새이지만, 내부적으론 이른바 '조작 징계' 의혹을 둘러싼 내홍이 이어졌습니다.\n\n박현우 기자입니다.\n\n[기자]\n\n\"이 대통령 재판재개\" 구호가 이번 주말엔 대전에서 울려 퍼졌습니다.\n\n<현장음> \"재판 즉각 재개하라! 재개하라! 재개하라! 재개하라!\"\n\n충청권 의원 등 현역 의원 약 20명이 참석한 가운데 열린 집회에서, 장동혁 대표는 '조작 기소 특검법'과 민주당의 조희대 대법원장 탄핵 추진 등을 비판하며 '이 대통령 탄핵'을 외쳤습니다.\n\n<장동혁 / 국민의힘 대표> \"대법원장 탄핵하기 전에 이재명을 먼저 탄핵해야 합니다. 재판 재개는 국민의 발포 명령입니다.\"\n\n4주 연속 주말 집회를 열어 대여 투쟁 공세 고삐를 죈 국민의힘.\n\n하지만 집회 현장에서도 당내 분열상은 고스란히 노출됐습니다.\n\n장 대표와 각을 세우고 있는 지도부 일원이 연단에 서자 야유와 \"내려와\" 등 고성이 이어졌습니다.\n\n<양향자 / 국민의힘 최고위원> \"(내려와!) 멈출 때까지 저도 가만히 있겠습니다.\"\n\n여의도에선 '조작 징계' 의혹을 둘러싼 내홍이 이어졌습니다.\n\n한기호, 윤상현 등 중진 의원들은 한동훈 의원 등에게 내려진 징계에 대한 진상 조사와 장 대표의 의총 참석을 연일 압박했고,\n\n<윤상현 / 국민의힘 의원> \"쓴소리도 들으셔야 합니다. 밤낮 광장에 가서 좋은 소리만 들으라는 법이 어딨습니까? 대표는 대표다워야 합니다. 대표께서 금도를 지켜라…\"\n\n'당권파'는 장 대표를 엄호하며 '정치 공작'을 멈추라고 받아쳤습니다.\n\n<박성훈 / 국민의힘 수석대변인> \"조작 징계라는 프레임으로 징계의 정당성을 훼손하려는거 그 자체가 조작 공작이라고…\"\n\n이런 가운데, 최근 '징계 효력 정지' 가처분 신청 가능성을 시사한 한동훈 의원이 29일 기자회견을 예고해, 이를 기점으로 '계파 갈등'이 전면전으로 치달을 수 있다는 관측도 나옵니다.\n\n한편, 민주당은 국민의힘을 향해 \"조작기소특검법에는 공소취소 관련 조항이 없는데도, 국민의힘은 언제까지 민생은 내팽개치고 정치공세만 이어갈 작정이냐\"며, 명분 없는 억지 장외집회를 멈추고 제대로 된 내란 사과에나 나서라고 쏘아붙였습니다.\n\n연합뉴스TV 박현우입니다.\n\n[영상취재 김성수 박태범 김상훈 홍수호]\n\n[영상편집 박은준]\n\n[뉴스리뷰]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박현우(hwp@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261128/MYH202611282129393OG.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "박현우",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH202611282129393OG#comments",
+          "content": "[앵커] 국민의힘은 이번 주말에도 대규모 장외집회를 열고 '조작 기소 특검법' 등의 부당성을 주장하는 여론전을 이어갔습니다. 연일 대여투쟁 공세 고삐를 죄는 모양새이지만, 내부적으론 이른바 '조작 징계' 의혹을 둘러싼 내홍이 이어졌습니다. 박현우 기자입니다. [기자] \"이 대통령 재판재개\" 구호가 이번 주말엔 대전에서 울려 퍼졌습니다. &lt;현장음&gt; \"재판 즉각 재개하라! 재개하라! 재개하라! 재개하라!\" 충청권 의원 등 현역 의원...",
+          "contentSnippet": "[앵커] 국민의힘은 이번 주말에도 대규모 장외집회를 열고 '조작 기소 특검법' 등의 부당성을 주장하는 여론전을 이어갔습니다. 연일 대여투쟁 공세 고삐를 죄는 모양새이지만, 내부적으론 이른바 '조작 징계' 의혹을 둘러싼 내홍이 이어졌습니다. 박현우 기자입니다. [기자] \"이 대통령 재판재개\" 구호가 이번 주말엔 대전에서 울려 퍼졌습니다. <현장음> \"재판 즉각 재개하라! 재개하라! 재개하라! 재개하라!\" 충청권 의원 등 현역 의원...",
+          "guid": "MYH202611282129393OG",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-11-28T12:29:42.000Z"
+        },
+        {
+          "creator": "장한별",
+          "title": "친청계 당원들 \"사퇴하라\"…김민석은 \"드릴 말 없다\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261128212925jyf",
+          "pubDate": "Sat, 28 Nov 2026 21:29:26 +0900",
+          "content:encoded": "[앵커]\n\n더불어민주당 최민희 최고위원에 대한 중징계 이후 당내 계파갈등이 정점으로 치닫고 있습니다.\n\n친정청래계 지지층은 취임 100일을 갓 넘긴 김민석 대표의 사퇴 촉구 집회도 열었습니다.\n\n장한별 기자입니다.\n\n[기자]\n\n&lt;현장음&gt; \"참을 만큼 참았다, 김민석은 사퇴하라! 사퇴하라! 사퇴하라!\"\n\n국회 인근에 모인 친청 성향 유튜버들과 강성 당원들.\n\n집회 참석자들은 최민희 최고위원에 대한 '당원자격 정지 2년' 처분을 '기획징계'로 규정했습니다.\n\n징계가 확정되면 최 최고위원은 최고위원직을 잃고, 다음 총선에도 민주당 후보로 나설 수 없게 됩니다.\n\n참석자들은 김 대표가 당원들을 '신천지'로 매도했는데도 아무런 책임을 묻지 않았다며, 윤리심판원이 \"당대표 눈치 보기에 급급하다\"고 날을 세웠습니다.\n\n&lt;박규환 / 더불어민주당 전 최고위원&gt; \"최민희가 당원권 정지 2년이면 김민석 대표 영구 제명해야 합니다.\"\n\n같은 날 김 대표는 서울 마포구 제2당사에서 청소년 당원 타운홀미팅을 열고 \"민주당은 원래 젊음이 주도하던 정당\"이라며 민생 현장 행보를 이어갔습니다.\n\n최 최고위원 징계와 자신을 향한 사퇴 요구와 관련한 질문에는 말을 아꼈습니다.\n\n&lt;김민석 / 더불어민주당 대표&gt; \"(최민희 최고위원님 중징계 나온 것에 대해 어떻게 생각하세요?) 제가 특별히 드릴 말씀 없습니다.\"\n\n친청계의 반발이 이어지는 가운데 당권파와 지도부는 독립기구인 윤리심판원의 결정을 존중해야 한다는 기류입니다.\n\n&lt;강득구 / 더불어민주당 의원&gt; \"최종 윤리심판원에서 입장 정리가 되면 그 입장 속에서 우리는 다시 하나가 될 수 있도록 힘을 모아야 된다…\"\n\n최 최고위원이 재심을 신청하겠다고 밝힌 가운데, 윤리심판원은 김 대표에 대한 징계 청원도 전체회의에 회부해 심사할 예정입니다.\n\n조희대 대법원장 탄핵 추진 등 정국 주도권을 쥐려면 당력 결집이 시급하지만, 계파갈등의 불씨는 쉽게 사그라들기 어려울 전망입니다.\n\n연합뉴스TV 장한별입니다.\n\n[영상취재 김성수 박태범 김상훈 홍수호]\n\n[영상편집 박성규]\n\n[뉴스리뷰]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장한별(good_star@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n더불어민주당 최민희 최고위원에 대한 중징계 이후 당내 계파갈등이 정점으로 치닫고 있습니다.\n\n친정청래계 지지층은 취임 100일을 갓 넘긴 김민석 대표의 사퇴 촉구 집회도 열었습니다.\n\n장한별 기자입니다.\n\n[기자]\n\n<현장음> \"참을 만큼 참았다, 김민석은 사퇴하라! 사퇴하라! 사퇴하라!\"\n\n국회 인근에 모인 친청 성향 유튜버들과 강성 당원들.\n\n집회 참석자들은 최민희 최고위원에 대한 '당원자격 정지 2년' 처분을 '기획징계'로 규정했습니다.\n\n징계가 확정되면 최 최고위원은 최고위원직을 잃고, 다음 총선에도 민주당 후보로 나설 수 없게 됩니다.\n\n참석자들은 김 대표가 당원들을 '신천지'로 매도했는데도 아무런 책임을 묻지 않았다며, 윤리심판원이 \"당대표 눈치 보기에 급급하다\"고 날을 세웠습니다.\n\n<박규환 / 더불어민주당 전 최고위원> \"최민희가 당원권 정지 2년이면 김민석 대표 영구 제명해야 합니다.\"\n\n같은 날 김 대표는 서울 마포구 제2당사에서 청소년 당원 타운홀미팅을 열고 \"민주당은 원래 젊음이 주도하던 정당\"이라며 민생 현장 행보를 이어갔습니다.\n\n최 최고위원 징계와 자신을 향한 사퇴 요구와 관련한 질문에는 말을 아꼈습니다.\n\n<김민석 / 더불어민주당 대표> \"(최민희 최고위원님 중징계 나온 것에 대해 어떻게 생각하세요?) 제가 특별히 드릴 말씀 없습니다.\"\n\n친청계의 반발이 이어지는 가운데 당권파와 지도부는 독립기구인 윤리심판원의 결정을 존중해야 한다는 기류입니다.\n\n<강득구 / 더불어민주당 의원> \"최종 윤리심판원에서 입장 정리가 되면 그 입장 속에서 우리는 다시 하나가 될 수 있도록 힘을 모아야 된다…\"\n\n최 최고위원이 재심을 신청하겠다고 밝힌 가운데, 윤리심판원은 김 대표에 대한 징계 청원도 전체회의에 회부해 심사할 예정입니다.\n\n조희대 대법원장 탄핵 추진 등 정국 주도권을 쥐려면 당력 결집이 시급하지만, 계파갈등의 불씨는 쉽게 사그라들기 어려울 전망입니다.\n\n연합뉴스TV 장한별입니다.\n\n[영상취재 김성수 박태범 김상훈 홍수호]\n\n[영상편집 박성규]\n\n[뉴스리뷰]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장한별(good_star@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261128/MYH20261128212925jyf.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "장한별",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261128212925jyf#comments",
+          "content": "[앵커] 더불어민주당 최민희 최고위원에 대한 중징계 이후 당내 계파갈등이 정점으로 치닫고 있습니다. 친정청래계 지지층은 취임 100일을 갓 넘긴 김민석 대표의 사퇴 촉구 집회도 열었습니다. 장한별 기자입니다. [기자] &lt;현장음&gt; \"참을 만큼 참았다, 김민석은 사퇴하라! 사퇴하라! 사퇴하라!\" 국회 인근에 모인 친청 성향 유튜버들과 강성 당원들. 집회 참석자들은 최민희 최고위원에 대한 '당원자격 정지 2년' 처분을 '기획징계'로 ...",
+          "contentSnippet": "[앵커] 더불어민주당 최민희 최고위원에 대한 중징계 이후 당내 계파갈등이 정점으로 치닫고 있습니다. 친정청래계 지지층은 취임 100일을 갓 넘긴 김민석 대표의 사퇴 촉구 집회도 열었습니다. 장한별 기자입니다. [기자] <현장음> \"참을 만큼 참았다, 김민석은 사퇴하라! 사퇴하라! 사퇴하라!\" 국회 인근에 모인 친청 성향 유튜버들과 강성 당원들. 집회 참석자들은 최민희 최고위원에 대한 '당원자격 정지 2년' 처분을 '기획징계'로 ...",
+          "guid": "MYH20261128212925jyf",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-11-28T12:29:26.000Z"
+        },
+        {
+          "creator": "강은나래",
+          "title": "강금실 \"中 특별고문, 박근혜 정부 때 친선 차원 무보수 명예직\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH202611282129086YT",
+          "pubDate": "Sat, 28 Nov 2026 21:29:08 +0900",
+          "content:encoded": "강금실 국가정보원장 후보자는 중국 지방정부 특별고문 이력을 둘러싼 논란에 대해 \"박근혜 정부 당시 친선 차원의 무보수 명예직에 위촉된 것\"이라고 연합뉴스에 오늘(28일) 밝혔습니다.\n\n강 후보자가 지명 이후 야권의 '친중 성향' 의혹 제기에 직접 입장을 밝힌 건 이번이 처음입니다.\n\n인사청문요청서에 따르면 강 후보자는 2013년 중국 헤이룽장성 치치하얼시 인민정부 특별고문에, 2014년 옌볜조선족자치주 경제특별고문에 각각 위촉됐습니다.\n\n강 후보자는 고문 자격 요건에 '중국공산당 노선 옹호'가 포함돼 있다는 의혹에 대해 \"금시초문\"이라며, \"사실에 근거하지 않은 무분별한 의혹 제기는 국가안보에 심각한 악영향을 줄 수 있다\"고 강조했습니다.\n\n#국정원 #강금실\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강은나래(rae@yna.co.kr)",
+          "content:encodedSnippet": "강금실 국가정보원장 후보자는 중국 지방정부 특별고문 이력을 둘러싼 논란에 대해 \"박근혜 정부 당시 친선 차원의 무보수 명예직에 위촉된 것\"이라고 연합뉴스에 오늘(28일) 밝혔습니다.\n\n강 후보자가 지명 이후 야권의 '친중 성향' 의혹 제기에 직접 입장을 밝힌 건 이번이 처음입니다.\n\n인사청문요청서에 따르면 강 후보자는 2013년 중국 헤이룽장성 치치하얼시 인민정부 특별고문에, 2014년 옌볜조선족자치주 경제특별고문에 각각 위촉됐습니다.\n\n강 후보자는 고문 자격 요건에 '중국공산당 노선 옹호'가 포함돼 있다는 의혹에 대해 \"금시초문\"이라며, \"사실에 근거하지 않은 무분별한 의혹 제기는 국가안보에 심각한 악영향을 줄 수 있다\"고 강조했습니다.\n\n#국정원 #강금실\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강은나래(rae@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261128/MYH202611282129086YT.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "강은나래",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH202611282129086YT#comments",
+          "content": "강금실 국가정보원장 후보자는 중국 지방정부 특별고문 이력을 둘러싼 논란에 대해 \"박근혜 정부 당시 친선 차원의 무보수 명예직에 위촉된 것\"이라고 연합뉴스에 오늘(28일) 밝혔습니다. 강 후보자가 지명 이후 야권의 '친중 성향' 의혹 제기에 직접 입장을 밝힌 건 이번이 처음입니다. 인사청문요청서에 따르면 강 후보자는 2013년 중국 헤이룽장성 치치하얼시 인민정부 특별고문에, 2014년 옌볜조선족자치주 경제특별고문에 각각 위촉됐습니다. 강 후...",
+          "contentSnippet": "강금실 국가정보원장 후보자는 중국 지방정부 특별고문 이력을 둘러싼 논란에 대해 \"박근혜 정부 당시 친선 차원의 무보수 명예직에 위촉된 것\"이라고 연합뉴스에 오늘(28일) 밝혔습니다. 강 후보자가 지명 이후 야권의 '친중 성향' 의혹 제기에 직접 입장을 밝힌 건 이번이 처음입니다. 인사청문요청서에 따르면 강 후보자는 2013년 중국 헤이룽장성 치치하얼시 인민정부 특별고문에, 2014년 옌볜조선족자치주 경제특별고문에 각각 위촉됐습니다. 강 후...",
+          "guid": "MYH202611282129086YT",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-11-28T12:29:08.000Z"
+        },
+        {
+          "creator": "이지윤",
+          "title": "트럼프 \"강력한 이라크\" 지지…친이란 세력 우회 압박",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR202611282123574La",
+          "pubDate": "Sat, 28 Nov 2026 21:23:59 +0900",
+          "content:encoded": "<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR202611282123574La_01_i.jpg\" alt=\"\"><span class=\"yna_title\">지난 7월 14일 백악관에서 회담하면서 악수하는 도널드 트럼프 미국 대통령과 알리 알자이디 이라크 총리</span><span class=\"yna_caption\">[연합뉴스 제공]</span><span class=\"yna_description\">[연합뉴스 제공]</span></div>\n도널드 트럼프 미국 대통령이 이라크에서 쿠르드 자치 지역 및 친이란 무장세력과 대립각을 세워온 중앙정부에 공개적으로 지지를 표명했습니다.\n\n트럼프 대통령은 현지 시간 27일 소셜미디어를 통해 \"국가의 권위를 확립하고 석유의 밀수를 막으며 모든 무기를 국가의 통제 아래 두려는 알리 알자이디 이라크 총리의 노력을 지지한다\"고 밝혔습니다.\n\n이어 \"스스로 정치적 결정을 내리는 통합되고 번영하며 강력한 이라크를 건설하려는 노력을 지지한다\"고 강조했습니다.\n\n이번 발언은 석유 자원이 풍부한 이라크 북부 쿠르드 자치지역과 중앙정부 간 긴장이 고조되는 가운데 나왔습니다.\n\n최근 이라크 중앙정부는 원유 밀수 근절과 국가 주권 확립을 명분으로 내세워 쿠르드 자치지역의 핵심 기반인 유전과 국경에 대한 통제권 확보에 나섰습니다.\n\n이에 쿠르드 자치지역에서 반발 시위가 벌어졌으며, 이 지역 주요 정당들은 이례적으로 공동성명을 내고 중앙정부의 조치를 넘어서는 안 될 '레드라인'으로 규정했습니다.\n\n지난 5월 집권한 알자이디 총리는 친이란 민병대가 미국 관련 표적을 공격하던 상황에서 석유 자원과 무기를 국가 통제 아래 두기 위한 강도 높은 반부패 운동에 착수했습니다.\n\n#트럼프 #이라크 #이란\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "content:encodedSnippet": "지난 7월 14일 백악관에서 회담하면서 악수하는 도널드 트럼프 미국 대통령과 알리 알자이디 이라크 총리[연합뉴스 제공][연합뉴스 제공]\n도널드 트럼프 미국 대통령이 이라크에서 쿠르드 자치 지역 및 친이란 무장세력과 대립각을 세워온 중앙정부에 공개적으로 지지를 표명했습니다.\n\n트럼프 대통령은 현지 시간 27일 소셜미디어를 통해 \"국가의 권위를 확립하고 석유의 밀수를 막으며 모든 무기를 국가의 통제 아래 두려는 알리 알자이디 이라크 총리의 노력을 지지한다\"고 밝혔습니다.\n\n이어 \"스스로 정치적 결정을 내리는 통합되고 번영하며 강력한 이라크를 건설하려는 노력을 지지한다\"고 강조했습니다.\n\n이번 발언은 석유 자원이 풍부한 이라크 북부 쿠르드 자치지역과 중앙정부 간 긴장이 고조되는 가운데 나왔습니다.\n\n최근 이라크 중앙정부는 원유 밀수 근절과 국가 주권 확립을 명분으로 내세워 쿠르드 자치지역의 핵심 기반인 유전과 국경에 대한 통제권 확보에 나섰습니다.\n\n이에 쿠르드 자치지역에서 반발 시위가 벌어졌으며, 이 지역 주요 정당들은 이례적으로 공동성명을 내고 중앙정부의 조치를 넘어서는 안 될 '레드라인'으로 규정했습니다.\n\n지난 5월 집권한 알자이디 총리는 친이란 민병대가 미국 관련 표적을 공격하던 상황에서 석유 자원과 무기를 국가 통제 아래 두기 위한 강도 높은 반부패 운동에 착수했습니다.\n\n#트럼프 #이라크 #이란\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR202611282123574La_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "이지윤",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR202611282123574La#comments",
+          "content": "지난 7월 14일 백악관에서 회담하면서 악수하는 도널드 트럼프 미국 대통령과 알리 알자이디 이라크 총리[연합뉴스 제공][연합뉴스 제공] 도널드 트럼프 미국 대통령이 이라크에서 쿠르드 자치 지역 및 친이란 무장세력과 대립각을 세워온 중앙정부에 공개적으로 지지를 표명했습니다. 트럼프 대통령은 현지 시간 27일 소셜미디어를 통해 \"국가의 권위를 확립하고 석유의 밀수를 막으며 모든 무기를 국가의 통제 아래 두려는 알리 알자이디 이라크 총리의 노력...",
+          "contentSnippet": "지난 7월 14일 백악관에서 회담하면서 악수하는 도널드 트럼프 미국 대통령과 알리 알자이디 이라크 총리[연합뉴스 제공][연합뉴스 제공] 도널드 트럼프 미국 대통령이 이라크에서 쿠르드 자치 지역 및 친이란 무장세력과 대립각을 세워온 중앙정부에 공개적으로 지지를 표명했습니다. 트럼프 대통령은 현지 시간 27일 소셜미디어를 통해 \"국가의 권위를 확립하고 석유의 밀수를 막으며 모든 무기를 국가의 통제 아래 두려는 알리 알자이디 이라크 총리의 노력...",
+          "guid": "AKR202611282123574La",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-11-28T12:23:59.000Z"
+        },
+        {
           "creator": "김유동",
           "title": "[뉴스13] 11월28일 다시보기",
           "link": "https://www.yonhapnewstv.co.kr/news/MYH20261128194608nWB",
@@ -421,195 +610,6 @@
             "최신"
           ],
           "isoDate": "2026-11-28T10:40:48.000Z"
-        },
-        {
-          "creator": "김경인",
-          "title": "포스코 노사 임단협 잠정합의안 가결…65% 찬성",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261128194033VHP",
-          "pubDate": "Sat, 28 Nov 2026 19:40:33 +0900",
-          "content:encoded": "포스코 노사가 5개월간의 진통 끝에 올해 임금 교섭을 마무리했습니다.\n\n한국노총 금속노련 포스코노동조합은 오늘(28일) 임금 협상 잠정 합의안을 놓고 전체 조합원 찬반 투표를 진행한 결과 찬성 65%로 가결됐다고 밝혔습니다.\n\n합의안에는 기본임금 2.6% 인상, 목표달성 격려금 350만원, 노사화합장려금 220만원 지급 등의 내용이 담겼습니다.\n\n노조는 지난 6월 16일 임금 교섭에 착수한 이후 사측과 5개월 넘게 줄다리기를 이어왔으며, 지난 9월 포스코 창사 이래 처음으로 두 차례 부분 파업을 벌이기도 했습니다.\n\n#포스코 #노사 #임금교섭 #타결 #합의\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김경인(kikim@yna.co.kr)",
-          "content:encodedSnippet": "포스코 노사가 5개월간의 진통 끝에 올해 임금 교섭을 마무리했습니다.\n\n한국노총 금속노련 포스코노동조합은 오늘(28일) 임금 협상 잠정 합의안을 놓고 전체 조합원 찬반 투표를 진행한 결과 찬성 65%로 가결됐다고 밝혔습니다.\n\n합의안에는 기본임금 2.6% 인상, 목표달성 격려금 350만원, 노사화합장려금 220만원 지급 등의 내용이 담겼습니다.\n\n노조는 지난 6월 16일 임금 교섭에 착수한 이후 사측과 5개월 넘게 줄다리기를 이어왔으며, 지난 9월 포스코 창사 이래 처음으로 두 차례 부분 파업을 벌이기도 했습니다.\n\n#포스코 #노사 #임금교섭 #타결 #합의\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김경인(kikim@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261128/MYH20261128194033VHP.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "김경인",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261128194033VHP#comments",
-          "content": "포스코 노사가 5개월간의 진통 끝에 올해 임금 교섭을 마무리했습니다. 한국노총 금속노련 포스코노동조합은 오늘(28일) 임금 협상 잠정 합의안을 놓고 전체 조합원 찬반 투표를 진행한 결과 찬성 65%로 가결됐다고 밝혔습니다. 합의안에는 기본임금 2.6% 인상, 목표달성 격려금 350만원, 노사화합장려금 220만원 지급 등의 내용이 담겼습니다. 노조는 지난 6월 16일 임금 교섭에 착수한 이후 사측과 5개월 넘게 줄다리기를 이어왔으며, 지난 ...",
-          "contentSnippet": "포스코 노사가 5개월간의 진통 끝에 올해 임금 교섭을 마무리했습니다. 한국노총 금속노련 포스코노동조합은 오늘(28일) 임금 협상 잠정 합의안을 놓고 전체 조합원 찬반 투표를 진행한 결과 찬성 65%로 가결됐다고 밝혔습니다. 합의안에는 기본임금 2.6% 인상, 목표달성 격려금 350만원, 노사화합장려금 220만원 지급 등의 내용이 담겼습니다. 노조는 지난 6월 16일 임금 교섭에 착수한 이후 사측과 5개월 넘게 줄다리기를 이어왔으며, 지난 ...",
-          "guid": "MYH20261128194033VHP",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-11-28T10:40:33.000Z"
-        },
-        {
-          "creator": "신새롬",
-          "title": "\"北 북창 공군기지 3년 만에 운영 재개 정황 포착\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261128194008aNj",
-          "pubDate": "Sat, 28 Nov 2026 19:40:08 +0900",
-          "content:encoded": "북한 평안남도 북창 공군기지가 운영을 재개한 정황이 포착됐습니다.\n\n북한 전문매체 NK뉴스가 '플래닛랩스'의 위성사진을 분석한 결과, 지난달 21일부터 25일 사이 북창 공군기지 활주로 옆 주기장에 전투기들이 확인됐습니다.\n\n이후 몇 주간 촬영된 영상에서도 5~6대의 전투기가 식별돼, 정상적인 비행 작전을 수행하고 있을 가능성이 있다고 매체는 보도했습니다.\n\n주기장에 배치된 기종은 옛 소련제 미그-23 전투기로 파악됐으며, 이보다 구형인 미그-15 전투기 3대도 포착된 것으로 알려졌습니다.\n\n북창 공군기지 개보수 공사는 지난 2023년 여름 시작됐으며, NK뉴스는 최근 기지 주변 정비 작업이 포착돼 대규모 시범 행사가 열릴 수 있다고 분석했습니다.\n\n[화면출처 NK뉴스]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신새롬(romi@yna.co.kr)",
-          "content:encodedSnippet": "북한 평안남도 북창 공군기지가 운영을 재개한 정황이 포착됐습니다.\n\n북한 전문매체 NK뉴스가 '플래닛랩스'의 위성사진을 분석한 결과, 지난달 21일부터 25일 사이 북창 공군기지 활주로 옆 주기장에 전투기들이 확인됐습니다.\n\n이후 몇 주간 촬영된 영상에서도 5~6대의 전투기가 식별돼, 정상적인 비행 작전을 수행하고 있을 가능성이 있다고 매체는 보도했습니다.\n\n주기장에 배치된 기종은 옛 소련제 미그-23 전투기로 파악됐으며, 이보다 구형인 미그-15 전투기 3대도 포착된 것으로 알려졌습니다.\n\n북창 공군기지 개보수 공사는 지난 2023년 여름 시작됐으며, NK뉴스는 최근 기지 주변 정비 작업이 포착돼 대규모 시범 행사가 열릴 수 있다고 분석했습니다.\n\n[화면출처 NK뉴스]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신새롬(romi@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261128/MYH20261128194008aNj.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "신새롬",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261128194008aNj#comments",
-          "content": "북한 평안남도 북창 공군기지가 운영을 재개한 정황이 포착됐습니다. 북한 전문매체 NK뉴스가 '플래닛랩스'의 위성사진을 분석한 결과, 지난달 21일부터 25일 사이 북창 공군기지 활주로 옆 주기장에 전투기들이 확인됐습니다. 이후 몇 주간 촬영된 영상에서도 5~6대의 전투기가 식별돼, 정상적인 비행 작전을 수행하고 있을 가능성이 있다고 매체는 보도했습니다. 주기장에 배치된 기종은 옛 소련제 미그-23 전투기로 파악됐으며, 이보다 구형인 미그-...",
-          "contentSnippet": "북한 평안남도 북창 공군기지가 운영을 재개한 정황이 포착됐습니다. 북한 전문매체 NK뉴스가 '플래닛랩스'의 위성사진을 분석한 결과, 지난달 21일부터 25일 사이 북창 공군기지 활주로 옆 주기장에 전투기들이 확인됐습니다. 이후 몇 주간 촬영된 영상에서도 5~6대의 전투기가 식별돼, 정상적인 비행 작전을 수행하고 있을 가능성이 있다고 매체는 보도했습니다. 주기장에 배치된 기종은 옛 소련제 미그-23 전투기로 파악됐으며, 이보다 구형인 미그-...",
-          "guid": "MYH20261128194008aNj",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-11-28T10:40:08.000Z"
-        },
-        {
-          "creator": "장보경",
-          "title": "김정은 또 '방중 임박설' 대두…G20 앞 전략적 소통 강화?",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261128193932RyT",
-          "pubDate": "Sat, 28 Nov 2026 19:39:35 +0900",
-          "content:encoded": "[앵커]\n\n김정은 북한 국무위원장이 다음 달 미국에서 열리는 주요 20개국 정상회의를 앞두고 또다시 중국을 찾을 가능성이 제기됐습니다.\n\n북한은 내년 국정운영 방향을 결정할 노동당 중앙위원회 전원회의를 다음 달 소집하겠다고 예고했습니다.\n\n장보경 기자의 보도입니다.\n\n[기자]\n\n지난달 하순 중국 단둥을 전격 방문했던 김정은 북한 국무위원장.\n\n김 위원장이 조만간 추가 방중할 가능성이 대두된 배경에는 다음 달 14일 미국에서 열리는 주요 20개국 정상회의가 자리하고 있습니다.\n\nG20을 계기로 미중 정상이 다시 마주 앉을 예정인 만큼, 북중 역시 한 달여 만에 다시 전략적 소통에 나설 필요가 생겼다는 분석입니다.\n\n이달 초 대외관계를 총괄하는 김성남 노동당 국제비서가 중국을 찾아 고위급 인사들과 잇달아 접촉한 것도 사전 작업이었다는 시각입니다.\n\n실제 김 위원장의 방중이 한 번 더 성사된다면 북한은 지난 미·중·러 정상회담 결과를 공유받고 북미 대화 관련 협상력을 높이기 위한 공동전선 구축에 공을 들일 가능성이 있습니다.\n\n&lt;홍 민 / 통일연구원 선임연구위원&gt; \"트럼프 대통령이 중국이나 북한에 대해서 취할 태도에 있어서 북중이 서로 어떤 입장을 조율하는 게 필요한가, 전략적으로 소통을 한다면 그정도는 의견을 나눌 수 있을 것…\"\n\n북한이 강경책과 대화 여지를 동시에 열어두는 '양면 행보'로 거듭 대화 문턱을 높이는 가운데, 중국을 창구로 미국의 의중을 가늠하는 탐색전으로 삼을 수 있다는 겁니다.\n\n중국 역시 북미 정상회담 기대 국면에서 계속해 한반도 영향력을 유지하려 할 가능성을 감안하면, 이해관계가 맞아떨어질 수 있다는 관측이 제기됩니다.\n\n국정원은 김 위원장의 방중이 임박했다는 보도와 관련해 \"여러 동향을 주시 중\"이라고 설명했습니다.\n\n북한은 다음 달 하순, 새해 국정 기조를 공개하는 노동당 중앙위원회 전원회의 소집도 예고했습니다.\n\n향후 대외 정책 방향성도 가늠해 볼 수 있는 자리인 만큼, 이번에 공개될 대미 메시지 수위에 관심이 쏠립니다.\n\n연합뉴스TV 장보경입니다.\n\n[영상편집 윤현정]\n\n[뉴스리뷰]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장보경(jangbo@yna.co.kr)",
-          "content:encodedSnippet": "[앵커]\n\n김정은 북한 국무위원장이 다음 달 미국에서 열리는 주요 20개국 정상회의를 앞두고 또다시 중국을 찾을 가능성이 제기됐습니다.\n\n북한은 내년 국정운영 방향을 결정할 노동당 중앙위원회 전원회의를 다음 달 소집하겠다고 예고했습니다.\n\n장보경 기자의 보도입니다.\n\n[기자]\n\n지난달 하순 중국 단둥을 전격 방문했던 김정은 북한 국무위원장.\n\n김 위원장이 조만간 추가 방중할 가능성이 대두된 배경에는 다음 달 14일 미국에서 열리는 주요 20개국 정상회의가 자리하고 있습니다.\n\nG20을 계기로 미중 정상이 다시 마주 앉을 예정인 만큼, 북중 역시 한 달여 만에 다시 전략적 소통에 나설 필요가 생겼다는 분석입니다.\n\n이달 초 대외관계를 총괄하는 김성남 노동당 국제비서가 중국을 찾아 고위급 인사들과 잇달아 접촉한 것도 사전 작업이었다는 시각입니다.\n\n실제 김 위원장의 방중이 한 번 더 성사된다면 북한은 지난 미·중·러 정상회담 결과를 공유받고 북미 대화 관련 협상력을 높이기 위한 공동전선 구축에 공을 들일 가능성이 있습니다.\n\n<홍 민 / 통일연구원 선임연구위원> \"트럼프 대통령이 중국이나 북한에 대해서 취할 태도에 있어서 북중이 서로 어떤 입장을 조율하는 게 필요한가, 전략적으로 소통을 한다면 그정도는 의견을 나눌 수 있을 것…\"\n\n북한이 강경책과 대화 여지를 동시에 열어두는 '양면 행보'로 거듭 대화 문턱을 높이는 가운데, 중국을 창구로 미국의 의중을 가늠하는 탐색전으로 삼을 수 있다는 겁니다.\n\n중국 역시 북미 정상회담 기대 국면에서 계속해 한반도 영향력을 유지하려 할 가능성을 감안하면, 이해관계가 맞아떨어질 수 있다는 관측이 제기됩니다.\n\n국정원은 김 위원장의 방중이 임박했다는 보도와 관련해 \"여러 동향을 주시 중\"이라고 설명했습니다.\n\n북한은 다음 달 하순, 새해 국정 기조를 공개하는 노동당 중앙위원회 전원회의 소집도 예고했습니다.\n\n향후 대외 정책 방향성도 가늠해 볼 수 있는 자리인 만큼, 이번에 공개될 대미 메시지 수위에 관심이 쏠립니다.\n\n연합뉴스TV 장보경입니다.\n\n[영상편집 윤현정]\n\n[뉴스리뷰]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장보경(jangbo@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261128/MYH20261128193932RyT.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "장보경",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261128193932RyT#comments",
-          "content": "[앵커] 김정은 북한 국무위원장이 다음 달 미국에서 열리는 주요 20개국 정상회의를 앞두고 또다시 중국을 찾을 가능성이 제기됐습니다. 북한은 내년 국정운영 방향을 결정할 노동당 중앙위원회 전원회의를 다음 달 소집하겠다고 예고했습니다. 장보경 기자의 보도입니다. [기자] 지난달 하순 중국 단둥을 전격 방문했던 김정은 북한 국무위원장. 김 위원장이 조만간 추가 방중할 가능성이 대두된 배경에는 다음 달 14일 미국에서 열리는 주요 20개국 정상...",
-          "contentSnippet": "[앵커] 김정은 북한 국무위원장이 다음 달 미국에서 열리는 주요 20개국 정상회의를 앞두고 또다시 중국을 찾을 가능성이 제기됐습니다. 북한은 내년 국정운영 방향을 결정할 노동당 중앙위원회 전원회의를 다음 달 소집하겠다고 예고했습니다. 장보경 기자의 보도입니다. [기자] 지난달 하순 중국 단둥을 전격 방문했던 김정은 북한 국무위원장. 김 위원장이 조만간 추가 방중할 가능성이 대두된 배경에는 다음 달 14일 미국에서 열리는 주요 20개국 정상...",
-          "guid": "MYH20261128193932RyT",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-11-28T10:39:35.000Z"
-        },
-        {
-          "creator": "김재훈",
-          "title": "내일 영하권 반짝 추위…중부 일부 한파주의보",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261128193859d8w",
-          "pubDate": "Sat, 28 Nov 2026 19:39:02 +0900",
-          "content:encoded": "[앵커]\n\n내일(29일) 아침 전국 곳곳에서 영하권 추위가 나타나겠습니다.\n\n급격한 기온 하강으로 중부 일부 지역에는 한파주의보도 내려졌는데요.\n\n모레(30일)부터는 다시 때아닌 봄 날씨가 찾아온다는 전망입니다.\n\n김재훈 기자입니다.\n\n[기자]\n\n두꺼운 패딩 점퍼를 입고 목도리로 찬 바람을 막아 봅니다.\n\n포근한 날씨에 잠시 가벼워졌던 시민들의 옷차림은 다시 겨울로 돌아갔습니다.\n\n북서쪽 대륙에서 찬 바람이 불어오자, 하루 만에 날씨가 추워졌습니다.\n\n일요일은 전국 곳곳에 영하권 추위가 찾아옵니다.\n\n아침 기온은 강원 대관령 영하 7도, 경기 파주 영하 5도, 서울도 영하 1도까지 내려가겠습니다.\n\n특히 전날보다 10도 이상 기온이 급하강하는 경기 남부와 강원, 충북 일부 지역은 한파주의보가 내려졌습니다.\n\n충청과 호남, 제주 곳곳에 비와 눈이 내렸는데, 영하권 추위에 도로 곳곳이 얼어붙을 것으로 보여 미끄럼 사고에 주의가 필요합니다.\n\n&lt;이민지 / 기상청 예보분석관&gt; \"빙판길과 도로 살얼음이 나타나면서 매우 미끄러운 곳이 있겠으니, 교통안전과 보행자 안전에 각별히 유의하시기 바랍니다.\"\n\n주 초반에는 때아닌 봄 날씨가 나타납니다.\n\n차가운 북풍 대신 따뜻한 남풍으로 기류가 바뀌면서 기온도 큰 폭으로 오르는 것입니다.\n\n월요일은 서울의 낮 기온이 15도 안팎까지 올라 4월 초순만큼이나 포근하겠습니다.\n\n메마른 바람이 산맥을 넘어오는 강원 영동은 수일째 건조특보가 발효 중입니다.\n\n기상청은 당분간 건조한 날씨 속에 내륙에서는 강한 바람이 불겠다며, 산불 등 화재에 주의를 당부했습니다.\n\n연합뉴스TV 김재훈입니다.\n\n[영상취재 최승열]\n\n[영상편집 윤현정]\n\n[그래픽 전해리]\n\n[뉴스리뷰]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김재훈(kimjh0@yna.co.kr)",
-          "content:encodedSnippet": "[앵커]\n\n내일(29일) 아침 전국 곳곳에서 영하권 추위가 나타나겠습니다.\n\n급격한 기온 하강으로 중부 일부 지역에는 한파주의보도 내려졌는데요.\n\n모레(30일)부터는 다시 때아닌 봄 날씨가 찾아온다는 전망입니다.\n\n김재훈 기자입니다.\n\n[기자]\n\n두꺼운 패딩 점퍼를 입고 목도리로 찬 바람을 막아 봅니다.\n\n포근한 날씨에 잠시 가벼워졌던 시민들의 옷차림은 다시 겨울로 돌아갔습니다.\n\n북서쪽 대륙에서 찬 바람이 불어오자, 하루 만에 날씨가 추워졌습니다.\n\n일요일은 전국 곳곳에 영하권 추위가 찾아옵니다.\n\n아침 기온은 강원 대관령 영하 7도, 경기 파주 영하 5도, 서울도 영하 1도까지 내려가겠습니다.\n\n특히 전날보다 10도 이상 기온이 급하강하는 경기 남부와 강원, 충북 일부 지역은 한파주의보가 내려졌습니다.\n\n충청과 호남, 제주 곳곳에 비와 눈이 내렸는데, 영하권 추위에 도로 곳곳이 얼어붙을 것으로 보여 미끄럼 사고에 주의가 필요합니다.\n\n<이민지 / 기상청 예보분석관> \"빙판길과 도로 살얼음이 나타나면서 매우 미끄러운 곳이 있겠으니, 교통안전과 보행자 안전에 각별히 유의하시기 바랍니다.\"\n\n주 초반에는 때아닌 봄 날씨가 나타납니다.\n\n차가운 북풍 대신 따뜻한 남풍으로 기류가 바뀌면서 기온도 큰 폭으로 오르는 것입니다.\n\n월요일은 서울의 낮 기온이 15도 안팎까지 올라 4월 초순만큼이나 포근하겠습니다.\n\n메마른 바람이 산맥을 넘어오는 강원 영동은 수일째 건조특보가 발효 중입니다.\n\n기상청은 당분간 건조한 날씨 속에 내륙에서는 강한 바람이 불겠다며, 산불 등 화재에 주의를 당부했습니다.\n\n연합뉴스TV 김재훈입니다.\n\n[영상취재 최승열]\n\n[영상편집 윤현정]\n\n[그래픽 전해리]\n\n[뉴스리뷰]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김재훈(kimjh0@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261128/MYH20261128193859d8w.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "김재훈",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261128193859d8w#comments",
-          "content": "[앵커] 내일(29일) 아침 전국 곳곳에서 영하권 추위가 나타나겠습니다. 급격한 기온 하강으로 중부 일부 지역에는 한파주의보도 내려졌는데요. 모레(30일)부터는 다시 때아닌 봄 날씨가 찾아온다는 전망입니다. 김재훈 기자입니다. [기자] 두꺼운 패딩 점퍼를 입고 목도리로 찬 바람을 막아 봅니다. 포근한 날씨에 잠시 가벼워졌던 시민들의 옷차림은 다시 겨울로 돌아갔습니다. 북서쪽 대륙에서 찬 바람이 불어오자, 하루 만에 날씨가 추워졌습니다. 일...",
-          "contentSnippet": "[앵커] 내일(29일) 아침 전국 곳곳에서 영하권 추위가 나타나겠습니다. 급격한 기온 하강으로 중부 일부 지역에는 한파주의보도 내려졌는데요. 모레(30일)부터는 다시 때아닌 봄 날씨가 찾아온다는 전망입니다. 김재훈 기자입니다. [기자] 두꺼운 패딩 점퍼를 입고 목도리로 찬 바람을 막아 봅니다. 포근한 날씨에 잠시 가벼워졌던 시민들의 옷차림은 다시 겨울로 돌아갔습니다. 북서쪽 대륙에서 찬 바람이 불어오자, 하루 만에 날씨가 추워졌습니다. 일...",
-          "guid": "MYH20261128193859d8w",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-11-28T10:39:02.000Z"
-        },
-        {
-          "creator": "노수미",
-          "title": "[날씨] 찬 바람 불며 기온 뚝…충남·호남 비나 눈",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261128193839S72",
-          "pubDate": "Sat, 28 Nov 2026 19:38:40 +0900",
-          "content:encoded": "내일은 나가실 때 옷차림을 따뜻하게 해주셔야겠습니다.\n\n북쪽에서 찬 공기가 내려와서 또다시 영하권 추위가 나타나겠는데요.\n\n내일 서울의 아침 기온은 영하 1도, 대관령은 영하 7도까지 뚝 떨어지겠습니다.\n\n이에 따라 중부 곳곳에는 한파주의보가 내려졌습니다.\n\n연일 기온 변화가 크니까 건강관리 잘해주셔야겠습니다.\n\n추운 날씨 속 충남과 호남, 제주에는 내일 새벽까지 비가 내리겠습니다.\n\n강수량은 5mm 안팎으로 많지 않겠지만, 기온이 낮은 제주 산지와 호남 내륙에는 최대 5cm의 눈이 내려 쌓이겠습니다.\n\n비가 그친 후에는 맑은 하늘이 드러나겠습니다.\n\n다만, 내일은 전국적으로 바람이 강하게 불 텐데요.\n\n강원 영동을 중심으로는 건조특보가 내려진 만큼 불씨 관리를 잘해주셔야겠습니다.\n\n내일 아침 기온은 서울과 대전 영하 1도로 오늘보다 크게는 10도가량 낮아지겠습니다.\n\n한낮에는 서울 8도, 전주 9도, 대구 10도 예상됩니다.\n\n이번 추위는 내일까지 이어지겠습니다.\n\n다음 주 월요일부터는 예년보다 포근한 날씨가 찾아오겠습니다.\n\n지금까지 날씨였습니다.\n\n(김수진 기상캐스터)\n\n#날씨 #추위 #한파특보 #눈 #건조 #강풍 #비 #영하권 #가을\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n노수미(luxiumei88@yna.co.kr)",
-          "content:encodedSnippet": "내일은 나가실 때 옷차림을 따뜻하게 해주셔야겠습니다.\n\n북쪽에서 찬 공기가 내려와서 또다시 영하권 추위가 나타나겠는데요.\n\n내일 서울의 아침 기온은 영하 1도, 대관령은 영하 7도까지 뚝 떨어지겠습니다.\n\n이에 따라 중부 곳곳에는 한파주의보가 내려졌습니다.\n\n연일 기온 변화가 크니까 건강관리 잘해주셔야겠습니다.\n\n추운 날씨 속 충남과 호남, 제주에는 내일 새벽까지 비가 내리겠습니다.\n\n강수량은 5mm 안팎으로 많지 않겠지만, 기온이 낮은 제주 산지와 호남 내륙에는 최대 5cm의 눈이 내려 쌓이겠습니다.\n\n비가 그친 후에는 맑은 하늘이 드러나겠습니다.\n\n다만, 내일은 전국적으로 바람이 강하게 불 텐데요.\n\n강원 영동을 중심으로는 건조특보가 내려진 만큼 불씨 관리를 잘해주셔야겠습니다.\n\n내일 아침 기온은 서울과 대전 영하 1도로 오늘보다 크게는 10도가량 낮아지겠습니다.\n\n한낮에는 서울 8도, 전주 9도, 대구 10도 예상됩니다.\n\n이번 추위는 내일까지 이어지겠습니다.\n\n다음 주 월요일부터는 예년보다 포근한 날씨가 찾아오겠습니다.\n\n지금까지 날씨였습니다.\n\n(김수진 기상캐스터)\n\n#날씨 #추위 #한파특보 #눈 #건조 #강풍 #비 #영하권 #가을\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n노수미(luxiumei88@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261128/MYH20261128193839S72.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "노수미",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261128193839S72#comments",
-          "content": "내일은 나가실 때 옷차림을 따뜻하게 해주셔야겠습니다. 북쪽에서 찬 공기가 내려와서 또다시 영하권 추위가 나타나겠는데요. 내일 서울의 아침 기온은 영하 1도, 대관령은 영하 7도까지 뚝 떨어지겠습니다. 이에 따라 중부 곳곳에는 한파주의보가 내려졌습니다. 연일 기온 변화가 크니까 건강관리 잘해주셔야겠습니다. 추운 날씨 속 충남과 호남, 제주에는 내일 새벽까지 비가 내리겠습니다. 강수량은 5mm 안팎으로 많지 않겠지만, 기온이 낮은 제주 산지와...",
-          "contentSnippet": "내일은 나가실 때 옷차림을 따뜻하게 해주셔야겠습니다. 북쪽에서 찬 공기가 내려와서 또다시 영하권 추위가 나타나겠는데요. 내일 서울의 아침 기온은 영하 1도, 대관령은 영하 7도까지 뚝 떨어지겠습니다. 이에 따라 중부 곳곳에는 한파주의보가 내려졌습니다. 연일 기온 변화가 크니까 건강관리 잘해주셔야겠습니다. 추운 날씨 속 충남과 호남, 제주에는 내일 새벽까지 비가 내리겠습니다. 강수량은 5mm 안팎으로 많지 않겠지만, 기온이 낮은 제주 산지와...",
-          "guid": "MYH20261128193839S72",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-11-28T10:38:40.000Z"
-        },
-        {
-          "creator": "곽준영",
-          "title": "日 '스시자로' 이어 中 '마라자로' 열풍…주의사항은?",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261128193830miq",
-          "pubDate": "Sat, 28 Nov 2026 19:38:31 +0900",
-          "content:encoded": "[앵커]\n\n비만치료제 '마운자로'를 저렴하게 사기 위해 일본 대마도로 향하는 이른바 '스시자로' 열풍이 불고 있습니다.\n\n일본에 이어 중국을 찾는 '마라자로' 원정까지 떠오르며 해외 구매 열기가 뜨거운데요.\n\n해외 제품 구매 시 우려되는 점과 주의사항, 곽준영 기자가 짚어봤습니다.\n\n[기자]\n\n일본 대마도의 한 택배 영업소.\n\n캐리어를 끌고 나온 한국인들이 건물 밖까지 긴 줄을 섰습니다.\n\n현지 비대면 진료로 처방받은 마운자로를 수령하기 위해 바다를 건너온 이른바 '스시자로 원정단'입니다.\n\n왕복 뱃삯을 내고도 국경을 넘는 건, 국내보다 약값이 훨씬 저렴하기 때문입니다.\n\n&lt;유튜버 '김치와 마라탕'&gt; \"마운자로 2.5mg 3개월 기준 2만 6,940엔, 한국 돈 약 22만 4천원이 나옵니다. (한국서 1개월분이) 29만 5천원인데 단순 계산으로도 4배 이상 차이가 나죠.\"\n\n하지만 마운자로 '성지'로 불려온 대마도 원정은 최근 제동이 걸릴 조짐을 보이고 있습니다.\n\n감당하기 힘들 만큼 인파가 몰리자, 현지 택배 영업소가 의약품 수령을 중단하기로 한 겁니다.\n\n여러 현지 호텔마저 택배 수령을 거부하면서 배송지를 바꾸려던 구매객들의 계획도 차질을 빚게 됐습니다.\n\n그러자 이번에는 중국으로 향하는 이른바 '마라자로 원정'이 대안으로 등장했습니다.\n\n온라인에는 구매 가능한 중국 현지 병원과 약국 위치 지도가 올라왔고, 구체적인 후기도 잇따르고 있습니다.\n\n&lt;유튜버 '세계일주 하는 직장인'&gt; \"(마운자로) 5mg 한 달치 한국 37만 원, 일본 15만 원, 중국은 딱 11만 원입니다. 약값만 26만 원 차이 났어요.\"\n\n이처럼 싼값에 해외 구매로 눈길을 돌리는 이들이 늘고 있는 가운데, 전문가들은 오남용과 부작용을 우려합니다.\n\n&lt;강재헌 / 강북삼성병원 가정의학과 교수&gt; \"효과와 안전성을 모니터링을 하고 식사 조절· 운동 같은 여러 가지 교육과 관리를 같이 해야 되는 약인데, 약식의 비대면 또는 대면 진료를 외국에서 받고 사실상 약을 받는 요식 행위만 하게 될 확률이 높고…\"\n\n국내 반입 과정에서 적정 온도가 유지되지 않아 약이 변질될 가능성에 대한 지적도 이어지고 있습니다.\n\n만약 해외에서 구입한 약을 나눠 주거나 재판매하면 약사법 위반으로 5년 이하 징역에 처하게 된다는 점 역시 주의해야 할 부분입니다.\n\n연합뉴스TV 곽준영입니다.\n\n[화면제공 유튜버 '김치와 마라탕' '세계일주 하는 직장인' '메리해리']\n\n[영상취재 박재현]\n\n[영상편집 안윤선]\n\n[뉴스리뷰]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n곽준영(kwak_ka@yna.co.kr)",
-          "content:encodedSnippet": "[앵커]\n\n비만치료제 '마운자로'를 저렴하게 사기 위해 일본 대마도로 향하는 이른바 '스시자로' 열풍이 불고 있습니다.\n\n일본에 이어 중국을 찾는 '마라자로' 원정까지 떠오르며 해외 구매 열기가 뜨거운데요.\n\n해외 제품 구매 시 우려되는 점과 주의사항, 곽준영 기자가 짚어봤습니다.\n\n[기자]\n\n일본 대마도의 한 택배 영업소.\n\n캐리어를 끌고 나온 한국인들이 건물 밖까지 긴 줄을 섰습니다.\n\n현지 비대면 진료로 처방받은 마운자로를 수령하기 위해 바다를 건너온 이른바 '스시자로 원정단'입니다.\n\n왕복 뱃삯을 내고도 국경을 넘는 건, 국내보다 약값이 훨씬 저렴하기 때문입니다.\n\n<유튜버 '김치와 마라탕'> \"마운자로 2.5mg 3개월 기준 2만 6,940엔, 한국 돈 약 22만 4천원이 나옵니다. (한국서 1개월분이) 29만 5천원인데 단순 계산으로도 4배 이상 차이가 나죠.\"\n\n하지만 마운자로 '성지'로 불려온 대마도 원정은 최근 제동이 걸릴 조짐을 보이고 있습니다.\n\n감당하기 힘들 만큼 인파가 몰리자, 현지 택배 영업소가 의약품 수령을 중단하기로 한 겁니다.\n\n여러 현지 호텔마저 택배 수령을 거부하면서 배송지를 바꾸려던 구매객들의 계획도 차질을 빚게 됐습니다.\n\n그러자 이번에는 중국으로 향하는 이른바 '마라자로 원정'이 대안으로 등장했습니다.\n\n온라인에는 구매 가능한 중국 현지 병원과 약국 위치 지도가 올라왔고, 구체적인 후기도 잇따르고 있습니다.\n\n<유튜버 '세계일주 하는 직장인'> \"(마운자로) 5mg 한 달치 한국 37만 원, 일본 15만 원, 중국은 딱 11만 원입니다. 약값만 26만 원 차이 났어요.\"\n\n이처럼 싼값에 해외 구매로 눈길을 돌리는 이들이 늘고 있는 가운데, 전문가들은 오남용과 부작용을 우려합니다.\n\n<강재헌 / 강북삼성병원 가정의학과 교수> \"효과와 안전성을 모니터링을 하고 식사 조절· 운동 같은 여러 가지 교육과 관리를 같이 해야 되는 약인데, 약식의 비대면 또는 대면 진료를 외국에서 받고 사실상 약을 받는 요식 행위만 하게 될 확률이 높고…\"\n\n국내 반입 과정에서 적정 온도가 유지되지 않아 약이 변질될 가능성에 대한 지적도 이어지고 있습니다.\n\n만약 해외에서 구입한 약을 나눠 주거나 재판매하면 약사법 위반으로 5년 이하 징역에 처하게 된다는 점 역시 주의해야 할 부분입니다.\n\n연합뉴스TV 곽준영입니다.\n\n[화면제공 유튜버 '김치와 마라탕' '세계일주 하는 직장인' '메리해리']\n\n[영상취재 박재현]\n\n[영상편집 안윤선]\n\n[뉴스리뷰]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n곽준영(kwak_ka@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261128/MYH20261128193830miq.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "곽준영",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261128193830miq#comments",
-          "content": "[앵커] 비만치료제 '마운자로'를 저렴하게 사기 위해 일본 대마도로 향하는 이른바 '스시자로' 열풍이 불고 있습니다. 일본에 이어 중국을 찾는 '마라자로' 원정까지 떠오르며 해외 구매 열기가 뜨거운데요. 해외 제품 구매 시 우려되는 점과 주의사항, 곽준영 기자가 짚어봤습니다. [기자] 일본 대마도의 한 택배 영업소. 캐리어를 끌고 나온 한국인들이 건물 밖까지 긴 줄을 섰습니다. 현지 비대면 진료로 처방받은 마운자로를 수령하기 위해 바다를 ...",
-          "contentSnippet": "[앵커] 비만치료제 '마운자로'를 저렴하게 사기 위해 일본 대마도로 향하는 이른바 '스시자로' 열풍이 불고 있습니다. 일본에 이어 중국을 찾는 '마라자로' 원정까지 떠오르며 해외 구매 열기가 뜨거운데요. 해외 제품 구매 시 우려되는 점과 주의사항, 곽준영 기자가 짚어봤습니다. [기자] 일본 대마도의 한 택배 영업소. 캐리어를 끌고 나온 한국인들이 건물 밖까지 긴 줄을 섰습니다. 현지 비대면 진료로 처방받은 마운자로를 수령하기 위해 바다를 ...",
-          "guid": "MYH20261128193830miq",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-11-28T10:38:31.000Z"
-        },
-        {
-          "creator": "오주현",
-          "title": "저가 커피가 1위로?…고물가 여파에 커피업계 지각변동",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH202611281938041IA",
-          "pubDate": "Sat, 28 Nov 2026 19:38:05 +0900",
-          "content:encoded": "[앵커]\n\n고물가 장기화 속에 가성비를 앞세운 저가 커피 브랜드들이 빠르게 몸집을 키우며 국내 커피업계 판도가 흔들리고 있습니다.\n\n부동의 1위였던 스타벅스가 흔들리며, 사상 처음 저가 커피 브랜드가 업계 왕좌에 오를 것이란 전망까지 나옵니다.\n\n오주현 기자입니다.\n\n[기자]\n\n점심시간이면 커피를 사려는 직장인들로 붐비는 저가 커피 매장.\n\n고물가 장기화로 부담 없는 가격의 커피를 찾는 발길이 이어지면서, 저가 브랜드들이 가파른 성장세를 이어가고 있습니다.\n\n지난해까지만 해도 스타벅스가 영업이익 1,730억 원으로 1위, 메가MGC커피가 1,114억 원으로 2위였지만, 올해는 판도가 뒤집힐 전망입니다.\n\n스타벅스가 '탱크데이' 마케팅 논란 여파로 3분기까지 누적 344억 원의 영업손실로 궤도를 이탈하면서, 메가MGC커피가 새롭게 업계 1위에 오를 가능성이 커졌기 때문입니다.\n\n메가MGC커피뿐만 아니라 컴포즈커피와 빽다방 등 다른 저가 커피 브랜드들도 공격적인 출점과 대용량·가성비 메뉴를 앞세워 일상 속 테이크아웃 수요를 빠르게 흡수하고 있습니다.\n\n가격 경쟁에서 밀리는 대형 프랜차이즈들은 '머물고 싶은 공간'과 차별화된 경험으로 승부수를 던지고 있습니다.\n\n투썸플레이스는 강점인 프리미엄 디저트 경쟁력을 강화하고 있습니다.\n\n스타벅스는 신규 출점 대신 기존 매장의 공간 경험을 끌어올리고, 특화매장 등을 선보이며 고객 신뢰를 회복하겠다는 전략을 내세웠습니다.\n\n&lt;신동우 / 스타벅스코리아 대표 (지난 26일)&gt; \"저가 커피 브랜드가 빠르게 성장하고 있고, 지금 한국의 커피 시장 자체가 상당히 성숙 단계에 접어들고 있는데 그만큼 경쟁도 치열해지고 있습니다. 결국은 본질적 경쟁력에 집중해야 할 것 같습니다. 매장에서의 공간, 그리고 우리 파트너들의 서비스, 그리고 커피에 대한 전문성…\"\n\n국내 커피 시장이 가성비를 앞세운 저가 브랜드와 공간·체류 경험을 강조하는 대형 프랜차이즈로 뚜렷하게 양분되며, 주도권을 둘러싼 경쟁이 한층 치열해지고 있습니다.\n\n연합뉴스TV 오주현입니다.\n\n[영상취재 김상윤]\n\n[영상편집 이승훈]\n\n[그래픽 전해리]\n\n[뉴스리뷰]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n오주현(viva5@yna.co.kr)",
-          "content:encodedSnippet": "[앵커]\n\n고물가 장기화 속에 가성비를 앞세운 저가 커피 브랜드들이 빠르게 몸집을 키우며 국내 커피업계 판도가 흔들리고 있습니다.\n\n부동의 1위였던 스타벅스가 흔들리며, 사상 처음 저가 커피 브랜드가 업계 왕좌에 오를 것이란 전망까지 나옵니다.\n\n오주현 기자입니다.\n\n[기자]\n\n점심시간이면 커피를 사려는 직장인들로 붐비는 저가 커피 매장.\n\n고물가 장기화로 부담 없는 가격의 커피를 찾는 발길이 이어지면서, 저가 브랜드들이 가파른 성장세를 이어가고 있습니다.\n\n지난해까지만 해도 스타벅스가 영업이익 1,730억 원으로 1위, 메가MGC커피가 1,114억 원으로 2위였지만, 올해는 판도가 뒤집힐 전망입니다.\n\n스타벅스가 '탱크데이' 마케팅 논란 여파로 3분기까지 누적 344억 원의 영업손실로 궤도를 이탈하면서, 메가MGC커피가 새롭게 업계 1위에 오를 가능성이 커졌기 때문입니다.\n\n메가MGC커피뿐만 아니라 컴포즈커피와 빽다방 등 다른 저가 커피 브랜드들도 공격적인 출점과 대용량·가성비 메뉴를 앞세워 일상 속 테이크아웃 수요를 빠르게 흡수하고 있습니다.\n\n가격 경쟁에서 밀리는 대형 프랜차이즈들은 '머물고 싶은 공간'과 차별화된 경험으로 승부수를 던지고 있습니다.\n\n투썸플레이스는 강점인 프리미엄 디저트 경쟁력을 강화하고 있습니다.\n\n스타벅스는 신규 출점 대신 기존 매장의 공간 경험을 끌어올리고, 특화매장 등을 선보이며 고객 신뢰를 회복하겠다는 전략을 내세웠습니다.\n\n<신동우 / 스타벅스코리아 대표 (지난 26일)> \"저가 커피 브랜드가 빠르게 성장하고 있고, 지금 한국의 커피 시장 자체가 상당히 성숙 단계에 접어들고 있는데 그만큼 경쟁도 치열해지고 있습니다. 결국은 본질적 경쟁력에 집중해야 할 것 같습니다. 매장에서의 공간, 그리고 우리 파트너들의 서비스, 그리고 커피에 대한 전문성…\"\n\n국내 커피 시장이 가성비를 앞세운 저가 브랜드와 공간·체류 경험을 강조하는 대형 프랜차이즈로 뚜렷하게 양분되며, 주도권을 둘러싼 경쟁이 한층 치열해지고 있습니다.\n\n연합뉴스TV 오주현입니다.\n\n[영상취재 김상윤]\n\n[영상편집 이승훈]\n\n[그래픽 전해리]\n\n[뉴스리뷰]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n오주현(viva5@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261128/MYH202611281938041IA.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "오주현",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH202611281938041IA#comments",
-          "content": "[앵커] 고물가 장기화 속에 가성비를 앞세운 저가 커피 브랜드들이 빠르게 몸집을 키우며 국내 커피업계 판도가 흔들리고 있습니다. 부동의 1위였던 스타벅스가 흔들리며, 사상 처음 저가 커피 브랜드가 업계 왕좌에 오를 것이란 전망까지 나옵니다. 오주현 기자입니다. [기자] 점심시간이면 커피를 사려는 직장인들로 붐비는 저가 커피 매장. 고물가 장기화로 부담 없는 가격의 커피를 찾는 발길이 이어지면서, 저가 브랜드들이 가파른 성장세를 이어가고 있...",
-          "contentSnippet": "[앵커] 고물가 장기화 속에 가성비를 앞세운 저가 커피 브랜드들이 빠르게 몸집을 키우며 국내 커피업계 판도가 흔들리고 있습니다. 부동의 1위였던 스타벅스가 흔들리며, 사상 처음 저가 커피 브랜드가 업계 왕좌에 오를 것이란 전망까지 나옵니다. 오주현 기자입니다. [기자] 점심시간이면 커피를 사려는 직장인들로 붐비는 저가 커피 매장. 고물가 장기화로 부담 없는 가격의 커피를 찾는 발길이 이어지면서, 저가 브랜드들이 가파른 성장세를 이어가고 있...",
-          "guid": "MYH202611281938041IA",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-11-28T10:38:05.000Z"
-        },
-        {
-          "creator": "지성림",
-          "title": "[한반도브리핑] 외교·안보 '자주파' 동반 퇴진…김정은, 핵시설 시찰",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261128193733sEu",
-          "pubDate": "Sat, 28 Nov 2026 19:37:34 +0900",
-          "content:encoded": "[앵커]\n\n지난 한 주간의 주요 외교·안보 이슈를 짚어보는 '한반도브리핑' 시간입니다.\n\n외교·안보 분야와 북한 문제를 취재하는 지성림 기자 나왔습니다.\n\n이번 주에도 중요하고 다양한 외교·안보 이슈가 있었는데요, 먼저 오늘 어떤 사안들을 전해주실지 간략하게 소개해주시죠.\n\n[기자]\n\n이재명 대통령이 국정원장과 외교부 장관, 통일부 장관에 대한 인사를 단행했습니다.\n\n외교·안보 라인 대부분을 교체한 건데요, 이른바 '자주파'로 불리는 이종석 국정원장과 정동영 통일부 장관의 동반 퇴진이 눈길을 끕니다.\n\n김정은 북한 국무위원장이 핵무기연구소를 비롯한 주요 핵시설 3곳을 시찰했습니다.\n\n김 위원장은 '핵보유국'으로 인정받는 것을 추구하지 않겠다며, 한국을 겨냥한 전술핵을 다양한 영역에서 활용하는 데 주목하라고 강조했습니다.\n\n김정은 국무위원장이 집권 후 처음 외국 대사로부터 신임장을 받았습니다.\n\n10개국의 신임장을 받는 자리에서 김 위원장은 북한이 \"패권도 팽창도 추구하지 않는다\"고 밝혔는데, 최근 마코 루비오 미 국무장관이 김 위원장에 대해 팽창주의자가 아니라고 한 발언과 겹치면서 관심이 쏠립니다.\n\n북한 원산에 있는 송도원 소년단야영소는 러시아가 강제 이송한 우크라이나 점령지 출신 아동들을 수용했다는 의혹을 받고 있습니다.\n\n이에 스위스가 이 야영소를 제재 명단에 올렸는데요, 북한은 이에 발끈해 평양 주재 스위스 외교사무소를 폐쇄하고 사무소 대표에게는 추방을 통보했습니다.\n\n지난 화요일 러시아 군용기가 동해 한국방공식별구역, 카디즈에 또 진입했는데요, 이번엔 울릉도와 매우 가까운 영공까지 접근했습니다.\n\n이에 국방부는 러시아 국방무관을 초치하고 이번 사건에 대해 항의했습니다.\n\n[앵커]\n\n이번 주 있었던 일 중에 가장 중요하고 눈에 띄는 이슈였죠.\n\n이재명 대통령이 국정원장을 비롯한 외교·안보 라인 수장들을 전격 교체한 건데요, 특히 이종석 국정원장과 정동영 통일부 장관의 퇴진을 두고 미국의 불만을 고려한 것 아니냐는 관측들이 나옵니다.\n\n이번 인사 내용과 배경을 설명해주시죠.\n\n[기자]\n\n임광현 대통령 비서실장은 지난 월요일 이재명 대통령이 단행한 외교·안보 라인 인사를 발표했습니다.\n\n이재명 정부 두 번째 국가정보원장으로 강금실 전 법무부 장관이 발탁됐는데요, 국회 인사청문회를 통과해 취임하게 되면 사상 첫 여성 국정원장이 됩니다.\n\n임 실장은 강금실 국정원장 후보자에 대해 여성 최초 법무부 장관이었다는 점을 강조하며 \"권력기관의 중립을 지켜온 소신으로 국정원에 대한 민주적 통제를 강화하고, 사이버 위협 등 새로운 안보 과제를 국제 공조 속에 결단력 있게 풀어나갈 적임자\"라고 설명했습니다.\n\n국민의힘 등 야권은 강 후보자가 중국 지방정부 고문으로 활동한 이력을 문제 삼으며 인사청문회에서의 공세를 예고하고 있습니다.\n\n통일부 장관 후보자로는 홍익표 전 청와대 정무수석이 지명됐습니다.\n\n임 실장은 홍 후보자에 대해 외교·통일 전문가 출신으로 민주당 원내대표 등을 지낸 중진 정치인이라며 \"남북 간 긴장 완화와 신뢰 구축에 있어 중대한 전환점에서 한반도 평화공존의 시대를 만들 적임자\"라고 설명했습니다.\n\n외교부 장관 후보자로는 위성락 국가안보실장의 측근으로 알려진 임웅순 국가안보실 2차장이 지명됐습니다.\n\n지난 9월 강신철 국방부 장관 취임에 이어 이번 인사로 외교·안보 라인이 모두 교체된 건데요, 가장 눈에 띄는 특징은 이른바 '자주파'로 불리던 이종석 국정원장과 정동영 통일부 장관이 동반 퇴진한 점입니다.\n\n특히 정 장관은 위성락 안보실장을 주축으로 하는 이른바 '동맹파'와 각을 세워왔는데, 이번 '자주파'의 퇴진은 미국에 보내는 메시지라는 관측이 우세합니다.\n\n미국은 이종석 원장과 정 장관에 대해 여러 계기에 불만을 드러낸 것으로 알려졌고, 한미 간 정보 협력에 문제가 있다는 얘기도 계속 터져 나왔습니다.\n\n미셸 스틸 주한 미국대사는 지난달 한 행사에서 한미 관계를 '난기류'로 표현했는데, 이를 두고 한국 외교·안보 라인에 대한 미국의 시각을 반영한 것이란 관측이 나왔습니다.\n\n다음 달 중순 미국 마이애미에서 열리는 주요 20개국(G20) 정상회의를 계기로 한미 정상회담 개최가 예상되는데, 이번 외교·안보 라인 교체가 한미 정상의 만남을 앞두고 발표됐다는 점에서 미국과 관계를 잘 풀어보겠다는 의지를 밝힌 것이라는 평가가 나옵니다.\n\n이 같은 대미 메시지는 임광현 비서실장이 임웅순 외교부 장관 후보자 지명 배경을 설명하는 대목에도 담겨 있는데요, 직접 들어보시죠.\n\n&lt;임광현 / 대통령 비서실장&gt; \"임웅순 후보자는 주미국 공사 등을 역임한 정통 외교 관료로, 국민주권 정부에서 국가안보실 제2차장을 역임하며 국익 중심 실용 외교를 구체화해왔습니다. 철통같은 한미동맹을 기반으로 한미 간 협력을 더욱 강화하고, 안보·통상·산업·첨단기술 등 전반적으로 외교의 지평을 넓혀 국익 중심 실용 외교의 성과를 극대화해나갈 적임자입니다.\"\n\n[앵커]\n\n\"철통같은 한미동맹\", \"한미 간 협력 강화\" 이런 표현이 확실히 눈에 띕니다.\n\n외교·안보 라인 전격 교체가 미국에 보내는 메시지라는 분석이 이해됩니다.\n\n이번엔 북한으로 눈길을 돌려보죠.\n\n김정은 북한 국무위원장이 핵시설을 시찰했다고 하는데, 어떤 시설인지, 그리고 그곳에서 어떤 메시지를 내놨는지도 전해주시죠.\n\n[기자]\n\n김정은 위원장은 지난 25일 핵시설 3곳을 시찰했다고 북한 매체가 다음 날 보도했습니다.\n\n북한은 김 위원장이 \"무기급 핵물질 생산기지와 핵동력 관련 설비 생산기지, 핵무기연구소를 찾았다\"고 전했는데, 공개된 사진을 보면 무기급 우라늄 농축 시설과 핵추진잠수함용 소형 원자로 관련 시설 등을 보입니다.\n\n또 핵무기연구소 방문 사진에서는 각이한 규격의 전술핵 탄두가 수십 개 전시된 모습도 확인됐습니다.\n\n김 위원장은 핵시설을 둘러보며 핵 포기 의사가 전혀 없다는 뜻을 거듭 밝혔는데요, '핵보유국' 지위가 헌법에 영구 고착됐다며 \"그 누구도 위헌을 강요하거나 개헌을 시도할 권리가 없다\"고 강조했습니다.\n\n또 \"핵무력 강화는 합법적이고 정당한 방위적 조치\"라며 \"확고부동한 핵 보유 의지를 가장 명백히 재확언한다\"고 말했습니다.\n\n김 위원장은 \"적들의 핵 위협을 억제하고 최악의 경우 보복할 수 있는 힘만 가지면 그만\"이라며 이른바 '핵보유국' 지위와 관련해 \"절대로 그 누구의 인정도, 승인도 추구하지 않을 것\"이라고 밝혔습니다.\n\n이는 미국으로부터 '핵보유국'으로 인정받는 데 매달리지 않겠다는 뜻으로, 비핵화를 위한 협상에는 절대 나서지 않겠다는 의지를 밝힌 겁니다.\n\n특히 김 위원장은 한국을 \"가장 위험하고 해로운 적국\"이라 부르며 한국을 겨냥한 전술핵을 다양한 영역에서 활용할 수 있게 하라고 주문했는데요, 이와 관련한 언급 직접 들어보시죠.\n\n&lt;조선중앙TV&gt; \"핵무기 제작 부문에서 각이한 사명 수행의 전술핵을 다영역에서 활용화하는 데 주목해야 한다고, 이것은 전술핵이 현대전에서 가지는 군사적 가치로부터, 그리고 가장 위해적인 적국과 국경을 마주하고 있는 불가피한 현실로부터 부상되는 중요하고도 절실한 과제로 된다는 데 대하여 강조하시었습니다.\"\n\n[앵커]\n\n김정은 위원장이 외국 대사의 신임장을 받은 것도 눈길을 끌었습니다.\n\n북한 최고지도자가 외국 대사로부터 신임장을 받은 건 30여 년 만이라고 하던데요.\n\n이 행사에서 김 위원장이 북한의 대외정책 기조를 밝혔다는데, 그 내용도 전해주시죠.\n\n[기자]\n\n지난 22일 북한 노동당 본부 청사에서는 특별한 행사가 열렸습니다.\n\n러시아와 인도네시아, 스웨덴 등 10개국 대사들이 김정은 국무위원장에게 자국 국가수반의 신임장을 전달하는 행사였는데요, 다른 나라들에서 통상 진행하는 신임장 전달식과는 비교도 안 되게 아주 요란하고 성대하게 치러졌습니다.\n\n북한 최고지도자가 외국 대사로부터 직접 신임장을 전달받는 행사는 30여년 만에 열렸습니다.\n\n김일성 집권 시절에는 김 주석이 직접 외국 대사로부터 신임장을 받았는데, 김정일 집권 시기에는 '은둔의 지도자' 김정일 대신 명목상 '국가수반'인 최고인민회의 상임위원장이 신임장을 받는 역할을 수행했습니다.\n\n북한은 올해 3월 최고인민회의에서 헌법을 개정하면서 국무위원장에게 외교 사절의 신임장 접수 권한을 부여했는데, 이 같은 헌법적 근거에 따라 이번 행사가 열린 겁니다.\n\n최고지도자의 위상을 강조하고 '정상 국가' 이미지를 부각하기 위한 의도로 보입니다.\n\n김 위원장은 각국 대사들로부터 신임장을 받고 기념사진을 찍은 뒤 연설했는데요, 이 연설에서 북한의 대외정책 기조를 밝혔습니다.\n\n김 위원장은 \"동아시아 지역의 정치·군사적 환경은 우리로 하여금 충분한 안전감과 평화에 대한 확신을 보장할 수 있는 힘과 능력을 요구하고 있다\"며 군사력 강화의 정당성을 주장했습니다.\n\n그러면서 자신들은 평화를 귀중히 여긴다며 패권과 팽창을 추구하지 않는다고 강조했는데요, 이 부분은 직접 들어보시죠.\n\n&lt;조선중앙TV&gt; \"조선민주주의인민공화국은 패권도 팽창도 추구하지 않는다. 강권과 강압은 조선민주주의인민공화국의 대외정책과 인연이 없다. 다만 우리는 세계의 모든 나라가 평등하게 똑같이 누리게 되어있는 주권 국가의 고유한 자주적 권리와 발전권을 제한하고 억제하려 드는 데 대해서는 찬성하지 않으며…\"\n\n마코 루비오 미국 국무장관은 지난 13일 도널드 트럼프 대통령의 중국 방문을 앞두고 중국에서 북미 정상회담이 개최될 수 있다는 전망이 나오던 분위기에서 김정은에 대해 \"팽창주의자가 아니다\"라고 말한 바 있습니다.\n\n루비오 장관의 발언이 나오고 열흘도 안 돼서 김 위원장이 자신들은 \"팽창을 추구하지 않는다\"고 밝혔다는 점에서 루비오 장관의 언급에 호응한 것 아니냐는 관측이 나옵니다.\n\n미국과의 관계 개선 여지를 계속 열어두려는 의도로 풀이되는데, 김 위원장이 대외 정책과 관련한 연설에서 미국이나 트럼프 대통령을 직접적으로 비난하지 않은 것도 이 같은 해석에 힘을 실어주고 있습니다.\n\n[앵커]\n\n북한이 10개국 대사를 불러 성대한 행사도 치렀는데, 이 나라들과 달리 스위스 외교관에게는 강제 추방을 통보했다고 합니다.\n\n북한의 소년단 야영소를 스위스가 대러시아 제재 명단에 올렸다는 것이 이유라고 하죠?\n\n[기자]\n\n북한 원산에 있는 송도원국제소년단야영소는 러시아 당국이 강제 이송한 우크라이나 점령지 출신 아동들을 수용했다는 의혹을 받고 있습니다.\n\n이 때문에 송도원 야영소는 영국과 유럽연합(EU)의 대러시아 제재 명단에 올랐습니다.\n\n스위스도 이달 초 이 야영소를 제재 대상으로 지목했는데, 이 사실이 최근 알려지자 김여정 북한 노동당 부장이 지난 24일 스위스를 비난하는 '담화'를 발표했습니다.\n\n김여정은 스위스의 제재에 대해 \"노골적인 적대행위\"라며 평양 주재 스위스 외교사무소를 철수시키는 문제를 외무성에 권고할 것이라고 위협했습니다.\n\n특히 스위스 외무장관이 평양을 다녀간 지 불과 며칠 만에 제재 조치를 취했다며 \"배신적이고 너절한 처사\"라고 맹비난했습니다.\n\n스위스 외무장관은 지난달 말 이틀간 일정으로 방북해 평양 외교사무소 개소식에 참석하고 최선희 외무상과 회담했습니다.\n\n이 같은 김여정 담화 바로 다음 날, 북한 외무성 유럽 담당 국장이 평양 주재 스위스 외교사무소 대표를 외무성으로 불렀습니다.\n\n북한 외무성은 스위스가 적대행위를 자행했다며 스위스 외교사무소 폐쇄와 사무소 대표의 추방을 요구하는 각서를 넘겨줬습니다.\n\n북한은 스위스 외교사무소 대표에게 48시간 이내에 떠나라고 통보했습니다.\n\n이에 스위스 외무부는 성명을 내고 북한으로부터 평양 외교사무소 폐쇄를 통보받았다며 유감의 뜻을 밝혔습니다.\n\n그러면서 \"사무소장이 베이징 주재 스위스 대사관으로 복귀하도록 조치했다\"고 밝혔습니다.\n\n앞서 북한은 송도원 야영소를 제재 명단에 올린 영국에 대해서는 주영 북한 대사를 소환하고 외교관계를 격하하는 조치를 취한 바 있습니다.\n\n[앵커]\n\n러시아 군용기가 이번 주에 또 한국 방공식별구역, 카디즈에 진입했는데, 이번엔 울릉도와 매우 가까운 영공에 근접했다고 합니다.\n\n러시아 군용기의 카디즈 진입이 최근 들어 부쩍 잦은데요, 이에 대해 우리 군 당국은 어떻게 대응했습니까?\n\n[기자]\n\n폭격기를 포함한 러시아 군용기 4대가 지난 24일 KADIZ에 진입했는데, 몇초만 지나면 울릉도 영공을 침범할 수 있는 '초근접' 거리까지 접근했던 걸로 알려졌습니다.\n\n합동참모본부는 \"러시아 군용기가 울릉도 영공 침범 직전까지 접근했다\"며 영공 침범이 예상돼 국민의 안전 확보를 위해 선제적으로 경계경보 발령 조치를 했다고 밝혔습니다.\n\n지난해 3월에도 러시아 군용기가 울릉도 북방 영공 외곽 약 20㎞까지 근접 비행한 적이 있는데, 이번엔 울릉도 영공 경계 1㎞ 이내까지 접근했던 걸로 전해졌습니다.\n\n군 당국은 우리 공군이 전투기를 출격시켜 대응하지 않았으면 러시아 군용기가 비행 경로상 우리 영공에 도달했을 것으로 판단했던 것으로 알려졌습니다.\n\n러시아 군용기는 우리 군이 F-15K 등 전투기를 출격시켜 대응하자 일본 쪽으로 기수를 틀어 KADIZ를 이탈한 뒤 다시 북상했습니다.\n\n러시아는 한국이 설정한 KADIZ가 국제법적 근거가 없다며 이에 대한 한국의 통제권을 인정하지 않고 빈번하게 KADIZ에 무단 진입하고 있습니다.\n\n특히 이번처럼 러시아 군용기가 우리 영공 바로 코앞까지 접근해 경계경보가 발령된 사례는 매우 이례적입니다.\n\n국방부는 같은 날 오후 주한 러시아 국방무관을 초치해 러시아 군용기의 영공 근접 비행에 엄중히 항의하고 재발 방지를 촉구했습니다.\n\n국방부가 러시아 군용기의 KADIZ 진입에 대해 주한 러시아 관계자를 초치해 항의한 것은 지난해 3월 영공 근접 비행 이후 처음인데요, 그만큼 정부가 이번 사안을 엄중하게 인식했다는 얘기입니다.\n\n외교부도 주한 러시아대사관 공사급 외교관을 외교부 청사로 불러 러시아 군용기의 KADIZ 진입과 관련해 항의 의사를 밝힌 것으로 전해졌습니다.\n\n[앵커]\n\n이번 주에도 참 많은 이슈가 있었네요.\n\n이르면 다음 주쯤 김정은 북한 국무위원장이 중국을 또 방문할 수도 있다는 얘기도 나오는데, 이번에 방중하면 시진핑 국가주석을 만날지 주목됩니다.\n\n다음 주에도 한반도 주변 안보 상황을 잘 주시해봐야겠습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n지성림(yoonik@yna.co.kr)",
-          "content:encodedSnippet": "[앵커]\n\n지난 한 주간의 주요 외교·안보 이슈를 짚어보는 '한반도브리핑' 시간입니다.\n\n외교·안보 분야와 북한 문제를 취재하는 지성림 기자 나왔습니다.\n\n이번 주에도 중요하고 다양한 외교·안보 이슈가 있었는데요, 먼저 오늘 어떤 사안들을 전해주실지 간략하게 소개해주시죠.\n\n[기자]\n\n이재명 대통령이 국정원장과 외교부 장관, 통일부 장관에 대한 인사를 단행했습니다.\n\n외교·안보 라인 대부분을 교체한 건데요, 이른바 '자주파'로 불리는 이종석 국정원장과 정동영 통일부 장관의 동반 퇴진이 눈길을 끕니다.\n\n김정은 북한 국무위원장이 핵무기연구소를 비롯한 주요 핵시설 3곳을 시찰했습니다.\n\n김 위원장은 '핵보유국'으로 인정받는 것을 추구하지 않겠다며, 한국을 겨냥한 전술핵을 다양한 영역에서 활용하는 데 주목하라고 강조했습니다.\n\n김정은 국무위원장이 집권 후 처음 외국 대사로부터 신임장을 받았습니다.\n\n10개국의 신임장을 받는 자리에서 김 위원장은 북한이 \"패권도 팽창도 추구하지 않는다\"고 밝혔는데, 최근 마코 루비오 미 국무장관이 김 위원장에 대해 팽창주의자가 아니라고 한 발언과 겹치면서 관심이 쏠립니다.\n\n북한 원산에 있는 송도원 소년단야영소는 러시아가 강제 이송한 우크라이나 점령지 출신 아동들을 수용했다는 의혹을 받고 있습니다.\n\n이에 스위스가 이 야영소를 제재 명단에 올렸는데요, 북한은 이에 발끈해 평양 주재 스위스 외교사무소를 폐쇄하고 사무소 대표에게는 추방을 통보했습니다.\n\n지난 화요일 러시아 군용기가 동해 한국방공식별구역, 카디즈에 또 진입했는데요, 이번엔 울릉도와 매우 가까운 영공까지 접근했습니다.\n\n이에 국방부는 러시아 국방무관을 초치하고 이번 사건에 대해 항의했습니다.\n\n[앵커]\n\n이번 주 있었던 일 중에 가장 중요하고 눈에 띄는 이슈였죠.\n\n이재명 대통령이 국정원장을 비롯한 외교·안보 라인 수장들을 전격 교체한 건데요, 특히 이종석 국정원장과 정동영 통일부 장관의 퇴진을 두고 미국의 불만을 고려한 것 아니냐는 관측들이 나옵니다.\n\n이번 인사 내용과 배경을 설명해주시죠.\n\n[기자]\n\n임광현 대통령 비서실장은 지난 월요일 이재명 대통령이 단행한 외교·안보 라인 인사를 발표했습니다.\n\n이재명 정부 두 번째 국가정보원장으로 강금실 전 법무부 장관이 발탁됐는데요, 국회 인사청문회를 통과해 취임하게 되면 사상 첫 여성 국정원장이 됩니다.\n\n임 실장은 강금실 국정원장 후보자에 대해 여성 최초 법무부 장관이었다는 점을 강조하며 \"권력기관의 중립을 지켜온 소신으로 국정원에 대한 민주적 통제를 강화하고, 사이버 위협 등 새로운 안보 과제를 국제 공조 속에 결단력 있게 풀어나갈 적임자\"라고 설명했습니다.\n\n국민의힘 등 야권은 강 후보자가 중국 지방정부 고문으로 활동한 이력을 문제 삼으며 인사청문회에서의 공세를 예고하고 있습니다.\n\n통일부 장관 후보자로는 홍익표 전 청와대 정무수석이 지명됐습니다.\n\n임 실장은 홍 후보자에 대해 외교·통일 전문가 출신으로 민주당 원내대표 등을 지낸 중진 정치인이라며 \"남북 간 긴장 완화와 신뢰 구축에 있어 중대한 전환점에서 한반도 평화공존의 시대를 만들 적임자\"라고 설명했습니다.\n\n외교부 장관 후보자로는 위성락 국가안보실장의 측근으로 알려진 임웅순 국가안보실 2차장이 지명됐습니다.\n\n지난 9월 강신철 국방부 장관 취임에 이어 이번 인사로 외교·안보 라인이 모두 교체된 건데요, 가장 눈에 띄는 특징은 이른바 '자주파'로 불리던 이종석 국정원장과 정동영 통일부 장관이 동반 퇴진한 점입니다.\n\n특히 정 장관은 위성락 안보실장을 주축으로 하는 이른바 '동맹파'와 각을 세워왔는데, 이번 '자주파'의 퇴진은 미국에 보내는 메시지라는 관측이 우세합니다.\n\n미국은 이종석 원장과 정 장관에 대해 여러 계기에 불만을 드러낸 것으로 알려졌고, 한미 간 정보 협력에 문제가 있다는 얘기도 계속 터져 나왔습니다.\n\n미셸 스틸 주한 미국대사는 지난달 한 행사에서 한미 관계를 '난기류'로 표현했는데, 이를 두고 한국 외교·안보 라인에 대한 미국의 시각을 반영한 것이란 관측이 나왔습니다.\n\n다음 달 중순 미국 마이애미에서 열리는 주요 20개국(G20) 정상회의를 계기로 한미 정상회담 개최가 예상되는데, 이번 외교·안보 라인 교체가 한미 정상의 만남을 앞두고 발표됐다는 점에서 미국과 관계를 잘 풀어보겠다는 의지를 밝힌 것이라는 평가가 나옵니다.\n\n이 같은 대미 메시지는 임광현 비서실장이 임웅순 외교부 장관 후보자 지명 배경을 설명하는 대목에도 담겨 있는데요, 직접 들어보시죠.\n\n<임광현 / 대통령 비서실장> \"임웅순 후보자는 주미국 공사 등을 역임한 정통 외교 관료로, 국민주권 정부에서 국가안보실 제2차장을 역임하며 국익 중심 실용 외교를 구체화해왔습니다. 철통같은 한미동맹을 기반으로 한미 간 협력을 더욱 강화하고, 안보·통상·산업·첨단기술 등 전반적으로 외교의 지평을 넓혀 국익 중심 실용 외교의 성과를 극대화해나갈 적임자입니다.\"\n\n[앵커]\n\n\"철통같은 한미동맹\", \"한미 간 협력 강화\" 이런 표현이 확실히 눈에 띕니다.\n\n외교·안보 라인 전격 교체가 미국에 보내는 메시지라는 분석이 이해됩니다.\n\n이번엔 북한으로 눈길을 돌려보죠.\n\n김정은 북한 국무위원장이 핵시설을 시찰했다고 하는데, 어떤 시설인지, 그리고 그곳에서 어떤 메시지를 내놨는지도 전해주시죠.\n\n[기자]\n\n김정은 위원장은 지난 25일 핵시설 3곳을 시찰했다고 북한 매체가 다음 날 보도했습니다.\n\n북한은 김 위원장이 \"무기급 핵물질 생산기지와 핵동력 관련 설비 생산기지, 핵무기연구소를 찾았다\"고 전했는데, 공개된 사진을 보면 무기급 우라늄 농축 시설과 핵추진잠수함용 소형 원자로 관련 시설 등을 보입니다.\n\n또 핵무기연구소 방문 사진에서는 각이한 규격의 전술핵 탄두가 수십 개 전시된 모습도 확인됐습니다.\n\n김 위원장은 핵시설을 둘러보며 핵 포기 의사가 전혀 없다는 뜻을 거듭 밝혔는데요, '핵보유국' 지위가 헌법에 영구 고착됐다며 \"그 누구도 위헌을 강요하거나 개헌을 시도할 권리가 없다\"고 강조했습니다.\n\n또 \"핵무력 강화는 합법적이고 정당한 방위적 조치\"라며 \"확고부동한 핵 보유 의지를 가장 명백히 재확언한다\"고 말했습니다.\n\n김 위원장은 \"적들의 핵 위협을 억제하고 최악의 경우 보복할 수 있는 힘만 가지면 그만\"이라며 이른바 '핵보유국' 지위와 관련해 \"절대로 그 누구의 인정도, 승인도 추구하지 않을 것\"이라고 밝혔습니다.\n\n이는 미국으로부터 '핵보유국'으로 인정받는 데 매달리지 않겠다는 뜻으로, 비핵화를 위한 협상에는 절대 나서지 않겠다는 의지를 밝힌 겁니다.\n\n특히 김 위원장은 한국을 \"가장 위험하고 해로운 적국\"이라 부르며 한국을 겨냥한 전술핵을 다양한 영역에서 활용할 수 있게 하라고 주문했는데요, 이와 관련한 언급 직접 들어보시죠.\n\n<조선중앙TV> \"핵무기 제작 부문에서 각이한 사명 수행의 전술핵을 다영역에서 활용화하는 데 주목해야 한다고, 이것은 전술핵이 현대전에서 가지는 군사적 가치로부터, 그리고 가장 위해적인 적국과 국경을 마주하고 있는 불가피한 현실로부터 부상되는 중요하고도 절실한 과제로 된다는 데 대하여 강조하시었습니다.\"\n\n[앵커]\n\n김정은 위원장이 외국 대사의 신임장을 받은 것도 눈길을 끌었습니다.\n\n북한 최고지도자가 외국 대사로부터 신임장을 받은 건 30여 년 만이라고 하던데요.\n\n이 행사에서 김 위원장이 북한의 대외정책 기조를 밝혔다는데, 그 내용도 전해주시죠.\n\n[기자]\n\n지난 22일 북한 노동당 본부 청사에서는 특별한 행사가 열렸습니다.\n\n러시아와 인도네시아, 스웨덴 등 10개국 대사들이 김정은 국무위원장에게 자국 국가수반의 신임장을 전달하는 행사였는데요, 다른 나라들에서 통상 진행하는 신임장 전달식과는 비교도 안 되게 아주 요란하고 성대하게 치러졌습니다.\n\n북한 최고지도자가 외국 대사로부터 직접 신임장을 전달받는 행사는 30여년 만에 열렸습니다.\n\n김일성 집권 시절에는 김 주석이 직접 외국 대사로부터 신임장을 받았는데, 김정일 집권 시기에는 '은둔의 지도자' 김정일 대신 명목상 '국가수반'인 최고인민회의 상임위원장이 신임장을 받는 역할을 수행했습니다.\n\n북한은 올해 3월 최고인민회의에서 헌법을 개정하면서 국무위원장에게 외교 사절의 신임장 접수 권한을 부여했는데, 이 같은 헌법적 근거에 따라 이번 행사가 열린 겁니다.\n\n최고지도자의 위상을 강조하고 '정상 국가' 이미지를 부각하기 위한 의도로 보입니다.\n\n김 위원장은 각국 대사들로부터 신임장을 받고 기념사진을 찍은 뒤 연설했는데요, 이 연설에서 북한의 대외정책 기조를 밝혔습니다.\n\n김 위원장은 \"동아시아 지역의 정치·군사적 환경은 우리로 하여금 충분한 안전감과 평화에 대한 확신을 보장할 수 있는 힘과 능력을 요구하고 있다\"며 군사력 강화의 정당성을 주장했습니다.\n\n그러면서 자신들은 평화를 귀중히 여긴다며 패권과 팽창을 추구하지 않는다고 강조했는데요, 이 부분은 직접 들어보시죠.\n\n<조선중앙TV> \"조선민주주의인민공화국은 패권도 팽창도 추구하지 않는다. 강권과 강압은 조선민주주의인민공화국의 대외정책과 인연이 없다. 다만 우리는 세계의 모든 나라가 평등하게 똑같이 누리게 되어있는 주권 국가의 고유한 자주적 권리와 발전권을 제한하고 억제하려 드는 데 대해서는 찬성하지 않으며…\"\n\n마코 루비오 미국 국무장관은 지난 13일 도널드 트럼프 대통령의 중국 방문을 앞두고 중국에서 북미 정상회담이 개최될 수 있다는 전망이 나오던 분위기에서 김정은에 대해 \"팽창주의자가 아니다\"라고 말한 바 있습니다.\n\n루비오 장관의 발언이 나오고 열흘도 안 돼서 김 위원장이 자신들은 \"팽창을 추구하지 않는다\"고 밝혔다는 점에서 루비오 장관의 언급에 호응한 것 아니냐는 관측이 나옵니다.\n\n미국과의 관계 개선 여지를 계속 열어두려는 의도로 풀이되는데, 김 위원장이 대외 정책과 관련한 연설에서 미국이나 트럼프 대통령을 직접적으로 비난하지 않은 것도 이 같은 해석에 힘을 실어주고 있습니다.\n\n[앵커]\n\n북한이 10개국 대사를 불러 성대한 행사도 치렀는데, 이 나라들과 달리 스위스 외교관에게는 강제 추방을 통보했다고 합니다.\n\n북한의 소년단 야영소를 스위스가 대러시아 제재 명단에 올렸다는 것이 이유라고 하죠?\n\n[기자]\n\n북한 원산에 있는 송도원국제소년단야영소는 러시아 당국이 강제 이송한 우크라이나 점령지 출신 아동들을 수용했다는 의혹을 받고 있습니다.\n\n이 때문에 송도원 야영소는 영국과 유럽연합(EU)의 대러시아 제재 명단에 올랐습니다.\n\n스위스도 이달 초 이 야영소를 제재 대상으로 지목했는데, 이 사실이 최근 알려지자 김여정 북한 노동당 부장이 지난 24일 스위스를 비난하는 '담화'를 발표했습니다.\n\n김여정은 스위스의 제재에 대해 \"노골적인 적대행위\"라며 평양 주재 스위스 외교사무소를 철수시키는 문제를 외무성에 권고할 것이라고 위협했습니다.\n\n특히 스위스 외무장관이 평양을 다녀간 지 불과 며칠 만에 제재 조치를 취했다며 \"배신적이고 너절한 처사\"라고 맹비난했습니다.\n\n스위스 외무장관은 지난달 말 이틀간 일정으로 방북해 평양 외교사무소 개소식에 참석하고 최선희 외무상과 회담했습니다.\n\n이 같은 김여정 담화 바로 다음 날, 북한 외무성 유럽 담당 국장이 평양 주재 스위스 외교사무소 대표를 외무성으로 불렀습니다.\n\n북한 외무성은 스위스가 적대행위를 자행했다며 스위스 외교사무소 폐쇄와 사무소 대표의 추방을 요구하는 각서를 넘겨줬습니다.\n\n북한은 스위스 외교사무소 대표에게 48시간 이내에 떠나라고 통보했습니다.\n\n이에 스위스 외무부는 성명을 내고 북한으로부터 평양 외교사무소 폐쇄를 통보받았다며 유감의 뜻을 밝혔습니다.\n\n그러면서 \"사무소장이 베이징 주재 스위스 대사관으로 복귀하도록 조치했다\"고 밝혔습니다.\n\n앞서 북한은 송도원 야영소를 제재 명단에 올린 영국에 대해서는 주영 북한 대사를 소환하고 외교관계를 격하하는 조치를 취한 바 있습니다.\n\n[앵커]\n\n러시아 군용기가 이번 주에 또 한국 방공식별구역, 카디즈에 진입했는데, 이번엔 울릉도와 매우 가까운 영공에 근접했다고 합니다.\n\n러시아 군용기의 카디즈 진입이 최근 들어 부쩍 잦은데요, 이에 대해 우리 군 당국은 어떻게 대응했습니까?\n\n[기자]\n\n폭격기를 포함한 러시아 군용기 4대가 지난 24일 KADIZ에 진입했는데, 몇초만 지나면 울릉도 영공을 침범할 수 있는 '초근접' 거리까지 접근했던 걸로 알려졌습니다.\n\n합동참모본부는 \"러시아 군용기가 울릉도 영공 침범 직전까지 접근했다\"며 영공 침범이 예상돼 국민의 안전 확보를 위해 선제적으로 경계경보 발령 조치를 했다고 밝혔습니다.\n\n지난해 3월에도 러시아 군용기가 울릉도 북방 영공 외곽 약 20㎞까지 근접 비행한 적이 있는데, 이번엔 울릉도 영공 경계 1㎞ 이내까지 접근했던 걸로 전해졌습니다.\n\n군 당국은 우리 공군이 전투기를 출격시켜 대응하지 않았으면 러시아 군용기가 비행 경로상 우리 영공에 도달했을 것으로 판단했던 것으로 알려졌습니다.\n\n러시아 군용기는 우리 군이 F-15K 등 전투기를 출격시켜 대응하자 일본 쪽으로 기수를 틀어 KADIZ를 이탈한 뒤 다시 북상했습니다.\n\n러시아는 한국이 설정한 KADIZ가 국제법적 근거가 없다며 이에 대한 한국의 통제권을 인정하지 않고 빈번하게 KADIZ에 무단 진입하고 있습니다.\n\n특히 이번처럼 러시아 군용기가 우리 영공 바로 코앞까지 접근해 경계경보가 발령된 사례는 매우 이례적입니다.\n\n국방부는 같은 날 오후 주한 러시아 국방무관을 초치해 러시아 군용기의 영공 근접 비행에 엄중히 항의하고 재발 방지를 촉구했습니다.\n\n국방부가 러시아 군용기의 KADIZ 진입에 대해 주한 러시아 관계자를 초치해 항의한 것은 지난해 3월 영공 근접 비행 이후 처음인데요, 그만큼 정부가 이번 사안을 엄중하게 인식했다는 얘기입니다.\n\n외교부도 주한 러시아대사관 공사급 외교관을 외교부 청사로 불러 러시아 군용기의 KADIZ 진입과 관련해 항의 의사를 밝힌 것으로 전해졌습니다.\n\n[앵커]\n\n이번 주에도 참 많은 이슈가 있었네요.\n\n이르면 다음 주쯤 김정은 북한 국무위원장이 중국을 또 방문할 수도 있다는 얘기도 나오는데, 이번에 방중하면 시진핑 국가주석을 만날지 주목됩니다.\n\n다음 주에도 한반도 주변 안보 상황을 잘 주시해봐야겠습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n지성림(yoonik@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261128/MYH20261128193733sEu.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "지성림",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261128193733sEu#comments",
-          "content": "[앵커] 지난 한 주간의 주요 외교·안보 이슈를 짚어보는 '한반도브리핑' 시간입니다. 외교·안보 분야와 북한 문제를 취재하는 지성림 기자 나왔습니다. 이번 주에도 중요하고 다양한 외교·안보 이슈가 있었는데요, 먼저 오늘 어떤 사안들을 전해주실지 간략하게 소개해주시죠. [기자] 이재명 대통령이 국정원장과 외교부 장관, 통일부 장관에 대한 인사를 단행했습니다. 외교·안보 라인 대부분을 교체한 건데요, 이른바 '자주파'로 불리는 이종석 국정원장...",
-          "contentSnippet": "[앵커] 지난 한 주간의 주요 외교·안보 이슈를 짚어보는 '한반도브리핑' 시간입니다. 외교·안보 분야와 북한 문제를 취재하는 지성림 기자 나왔습니다. 이번 주에도 중요하고 다양한 외교·안보 이슈가 있었는데요, 먼저 오늘 어떤 사안들을 전해주실지 간략하게 소개해주시죠. [기자] 이재명 대통령이 국정원장과 외교부 장관, 통일부 장관에 대한 인사를 단행했습니다. 외교·안보 라인 대부분을 교체한 건데요, 이른바 '자주파'로 불리는 이종석 국정원장...",
-          "guid": "MYH20261128193733sEu",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-11-28T10:37:34.000Z"
-        },
-        {
-          "creator": "이지윤",
-          "title": "미국 \"한국 핵잠 검증협상은 IAEA 권한\"…중국 주장 반박",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261128193725BrX",
-          "pubDate": "Sat, 28 Nov 2026 19:37:26 +0900",
-          "content:encoded": "<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261128193725BrX_01_i.jpg\" alt=\"\"><span class=\"yna_title\">오스트리아 빈 IAEA 본부의 로고</span><span class=\"yna_caption\">[연합뉴스 자료사진 제공]</span><span class=\"yna_description\">[연합뉴스 자료사진 제공]</span></div>\n미국 정부가 한국의 핵추진잠수함 도입을 위한 핵물질 안전조치 협의에 국제원자력기구, IAEA 전체 회원국의 사전 합의가 필요하다는 중국의 주장을 반박했습니다.\n\n미 국무부 대변인은 이런 주장을 묻는 미국의소리 방송 질의에 \"IAEA는 제14조 약정을 포함해 회원국들의 안전조치협정 이행을 협상할 확립된 권한을 갖고 있다\"고 답했습니다.\n\n국무부가 언급한 제14조 약정은 핵무기 비보유국이 IAEA와 체결한 포괄적 안전조치협정, CSA 제14조에 근거한 별도 검증 약정을 뜻합니다.\n\n비보유국이 핵물질을 핵추진잠수함과 같은 금지되지 않은 군사적 목적으로 사용할 경우 IAEA와 별도로 안전조치 적용 방식을 정하기 위한 것입니다.\n\n국무부의 답변은 한국과 IAEA의 CSA 14조 약정 협상이, 회원국 전체의 사전 합의를 거쳐야 하는 사안은 아니라는 취지로 풀이됩니다.\n\n앞서 중국은 지난 18일 정기 이사회에서 한미 핵잠 협력을 거론하며 \"IAEA 사무국과 당사국의 기술협의에만 맡길 것이 아니라, 이사회와 전체 회원국 차원의 논의와 합의가 선행돼야 한다\"고 요구했습니다.\n\n#국제원자력기구 #핵추진잠수함 #미국 #중국\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
-          "content:encodedSnippet": "오스트리아 빈 IAEA 본부의 로고[연합뉴스 자료사진 제공][연합뉴스 자료사진 제공]\n미국 정부가 한국의 핵추진잠수함 도입을 위한 핵물질 안전조치 협의에 국제원자력기구, IAEA 전체 회원국의 사전 합의가 필요하다는 중국의 주장을 반박했습니다.\n\n미 국무부 대변인은 이런 주장을 묻는 미국의소리 방송 질의에 \"IAEA는 제14조 약정을 포함해 회원국들의 안전조치협정 이행을 협상할 확립된 권한을 갖고 있다\"고 답했습니다.\n\n국무부가 언급한 제14조 약정은 핵무기 비보유국이 IAEA와 체결한 포괄적 안전조치협정, CSA 제14조에 근거한 별도 검증 약정을 뜻합니다.\n\n비보유국이 핵물질을 핵추진잠수함과 같은 금지되지 않은 군사적 목적으로 사용할 경우 IAEA와 별도로 안전조치 적용 방식을 정하기 위한 것입니다.\n\n국무부의 답변은 한국과 IAEA의 CSA 14조 약정 협상이, 회원국 전체의 사전 합의를 거쳐야 하는 사안은 아니라는 취지로 풀이됩니다.\n\n앞서 중국은 지난 18일 정기 이사회에서 한미 핵잠 협력을 거론하며 \"IAEA 사무국과 당사국의 기술협의에만 맡길 것이 아니라, 이사회와 전체 회원국 차원의 논의와 합의가 선행돼야 한다\"고 요구했습니다.\n\n#국제원자력기구 #핵추진잠수함 #미국 #중국\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261128193725BrX_01_i.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "이지윤",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261128193725BrX#comments",
-          "content": "오스트리아 빈 IAEA 본부의 로고[연합뉴스 자료사진 제공][연합뉴스 자료사진 제공] 미국 정부가 한국의 핵추진잠수함 도입을 위한 핵물질 안전조치 협의에 국제원자력기구, IAEA 전체 회원국의 사전 합의가 필요하다는 중국의 주장을 반박했습니다. 미 국무부 대변인은 이런 주장을 묻는 미국의소리 방송 질의에 \"IAEA는 제14조 약정을 포함해 회원국들의 안전조치협정 이행을 협상할 확립된 권한을 갖고 있다\"고 답했습니다. 국무부가 언급한 제14...",
-          "contentSnippet": "오스트리아 빈 IAEA 본부의 로고[연합뉴스 자료사진 제공][연합뉴스 자료사진 제공] 미국 정부가 한국의 핵추진잠수함 도입을 위한 핵물질 안전조치 협의에 국제원자력기구, IAEA 전체 회원국의 사전 합의가 필요하다는 중국의 주장을 반박했습니다. 미 국무부 대변인은 이런 주장을 묻는 미국의소리 방송 질의에 \"IAEA는 제14조 약정을 포함해 회원국들의 안전조치협정 이행을 협상할 확립된 권한을 갖고 있다\"고 답했습니다. 국무부가 언급한 제14...",
-          "guid": "AKR20261128193725BrX",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-11-28T10:37:26.000Z"
         }
       ]
     }
