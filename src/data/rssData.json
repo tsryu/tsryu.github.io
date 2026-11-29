@@ -7,12 +7,122 @@
       "priority": 1,
       "data": [
         {
-          "title": "AI가 온라인 보안을 무용지물로 만들기 직전이라는 수학자들의 우려",
+          "title": "모든 코드가 엉망이다, 내 코드만 빼고 [영상]",
+          "link": "https://news.hada.io/topic?id=38035&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-29T00:40:02.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>Grok Bot 팀의 Lauren Tan은 한 달에 <strong>PR 약 3,000건을 프로덕션에 반영</strong>함. 자는 동안에도 에이전트가 PR을 병합할 수 있는 환경을 갖추는 데 6개월이 걸렸음</li><li>에이전트는 기존 코드의 편법도 표준처럼 따라 하므로, <strong>반복되는 리뷰 지적을 API 설계와 린트 규칙에 반영</strong>함. 예를 들어 Dune에서는 React의 <code>useEffect</code>를 제품 코드에서 막아 같은 오용을 반복해서 잡는 일을 줄임</li><li>에이전트가 앱을 직접 실행해 변경 사항을 검증하고, 리뷰어는 <strong>동작 영상, 스크린샷, 테스트 결과</strong>를 확인함. 알림 흐름에는 TLA+를, 일부 알고리듬 검증에는 Lean을 실험적으로 사용함</li></ul></div>…",
+          "contentSnippet": "Grok Bot 팀의 Lauren Tan은 한 달에 PR 약 3,000건을 프로덕션에 반영함. 자는 동안에도 에이전트가 PR을 병합할 수 있는 환경을 갖추는 데 6개월이 걸렸음\n에이전트는 기존 코드의 편법도 표준처럼 따라 하므로, 반복되는 리뷰 지적을 API 설계와 린트 규칙에 반영함. 예를 들어 Dune에서는 React의 useEffect를 제품 코드에서 막아 같은 오용을 반복해서 잡는 일을 줄임\n에이전트가 앱을 직접 실행해 변경 사항을 검증하고, 리뷰어는 동작 영상, 스크린샷, 테스트 결과를 확인함. 알림 흐름에는 TLA+를, 일부 알고리듬 검증에는 Lean을 실험적으로 사용함\n\n…",
+          "id": "https://news.hada.io/topic?id=38035",
+          "isoDate": "2026-11-29T00:40:02.000Z"
+        },
+        {
+          "title": "npkill - node_modules와 빌드 캐시를 찾아 지우는 터미널 도구",
+          "link": "https://news.hada.io/topic?id=38033&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-29T00:30:02.000Z",
+          "author": "xguru",
+          "content": "<div><ul><li><code>npx npkill</code>을 실행하면 <strong>현재 폴더 아래에서 <code>node_modules</code>, <code>.next</code>, <code>.nuxt</code> 등 디스크를 차지하는 개발 폴더</strong>를 찾음</li><li>터미널에서 <strong>폴더 용량과 프로젝트의 마지막 변경 시점</strong>을 보고, 지울 항목만 골라 한꺼번에 삭제</li><li><strong>1.0부터 Python, Rust, Java, Unity 등 20개 프로필</strong>을 제공. Python의 <code>.venv</code>, Rust의 <code>target</code>, Unity의 <code>Library</code>까지 검색 가능</li><li>같은 이름의 폴더를 구분하기 위해, 예를 들어 <strong>Rust의 <code>target</code>은 옆에 <code>Cargo.toml</code>이 있을 때</strong> 검색 결과에 표시</li><li>경로나 정규식으로 결과를 좁히거나, <strong>90일 넘게 수정하지 않은 프로젝트</strong>만 골라 볼 수 있</li></ul></div>…",
+          "contentSnippet": "npx npkill을 실행하면 현재 폴더 아래에서 node_modules, .next, .nuxt 등 디스크를 차지하는 개발 폴더를 찾음\n터미널에서 폴더 용량과 프로젝트의 마지막 변경 시점을 보고, 지울 항목만 골라 한꺼번에 삭제\n1.0부터 Python, Rust, Java, Unity 등 20개 프로필을 제공. Python의 .venv, Rust의 target, Unity의 Library까지 검색 가능\n같은 이름의 폴더를 구분하기 위해, 예를 들어 Rust의 target은 옆에 Cargo.toml이 있을 때 검색 결과에 표시\n경로나 정규식으로 결과를 좁히거나, 90일 넘게 수정하지 않은 프로젝트만 골라 볼 수 있\n\n…",
+          "id": "https://news.hada.io/topic?id=38033",
+          "isoDate": "2026-11-29T00:30:02.000Z"
+        },
+        {
+          "title": "내 게임을 C3로 다시 작성했다",
+          "link": "https://news.hada.io/topic?id=38031&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-29T00:08:40.000Z",
+          "author": "neo",
+          "content": "<div><ul><li><strong>Traction Point</strong>의 Zig 게임 코드를 모두 C3로 교체함. <strong>핫 리로드</strong>가 개발 흐름의 핵심이 되면서, Windows에서의 긴 빌드 시간을 줄이는 것이 전환의 주된 이유였음</li><li>10만 줄이 조금 넘는 Zig 디버그 빌드는 전체 빌드에 약 <strong>24초</strong>, 캐시가 준비된 상태에서 한 줄만 바꿔도 15초 이상 걸렸지만, C3는 캐시 없이 전체 게임을 약 <strong>3초</strong>에 컴파일함</li><li><strong>C3</strong>는 GC와 RAII가 없는 메모리 모델, 모드 지원에 필요한 WASM 컴파일, 빠른 실행과 컴파일이라는 요구에 부합했으며, 기존 코드 개념 대부분을 일대일로 옮길 수 있었음</li><li>기존 <strong>모딩 SDK</strong>에서 C3 지원을</li></ul></div>…",
+          "contentSnippet": "Traction Point의 Zig 게임 코드를 모두 C3로 교체함. 핫 리로드가 개발 흐름의 핵심이 되면서, Windows에서의 긴 빌드 시간을 줄이는 것이 전환의 주된 이유였음\n10만 줄이 조금 넘는 Zig 디버그 빌드는 전체 빌드에 약 24초, 캐시가 준비된 상태에서 한 줄만 바꿔도 15초 이상 걸렸지만, C3는 캐시 없이 전체 게임을 약 3초에 컴파일함\nC3는 GC와 RAII가 없는 메모리 모델, 모드 지원에 필요한 WASM 컴파일, 빠른 실행과 컴파일이라는 요구에 부합했으며, 기존 코드 개념 대부분을 일대일로 옮길 수 있었음\n기존 모딩 SDK에서 C3 지원을\n\n…",
+          "id": "https://news.hada.io/topic?id=38031",
+          "isoDate": "2026-11-29T00:08:40.000Z"
+        },
+        {
+          "title": "Minecraft, Bukkit, GPL에 관한 이야기 (2020)",
+          "link": "https://news.hada.io/topic?id=38030&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-29T00:05:39.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>Minecraft 서버 프로젝트 <strong>Bukkit</strong>은 GPLv3와 플러그인 API를 기반으로 성장했지만, 2014년 수익화 규정 갈등과 비공개 소유권 이전, 저작권 삭제 요청이 겹치며 개발과 커뮤니티가 큰 타격을 받음</li><li>Bukkit은 공식 서버보다 널리 쓰였으나, 배포 코드에 <strong>Minecraft의 역공학 코드</strong>가 포함돼 있었음에도 수년간 저작권 문제 없이 운영됨</li><li>Mojang이 <strong>Bukkit을 소유하고 있다는 사실</strong>은 프로젝트 책임자가 개발 종료를 선언한 뒤 공개됐으며, 독립적인 자원봉사 프로젝트라고 믿었던 운영진과 기여자들이 충격을 받음</li><li>Mojang에 고용되지 않은 주요 기</li></ul></div>…",
+          "contentSnippet": "Minecraft 서버 프로젝트 Bukkit은 GPLv3와 플러그인 API를 기반으로 성장했지만, 2014년 수익화 규정 갈등과 비공개 소유권 이전, 저작권 삭제 요청이 겹치며 개발과 커뮤니티가 큰 타격을 받음\nBukkit은 공식 서버보다 널리 쓰였으나, 배포 코드에 Minecraft의 역공학 코드가 포함돼 있었음에도 수년간 저작권 문제 없이 운영됨\nMojang이 Bukkit을 소유하고 있다는 사실은 프로젝트 책임자가 개발 종료를 선언한 뒤 공개됐으며, 독립적인 자원봉사 프로젝트라고 믿었던 운영진과 기여자들이 충격을 받음\nMojang에 고용되지 않은 주요 기\n\n…",
+          "id": "https://news.hada.io/topic?id=38030",
+          "isoDate": "2026-11-29T00:05:39.000Z"
+        },
+        {
+          "title": "슬롯바운드 - AI로 만들고 약 20억 매출을 낸 1인 개발 게임",
+          "link": "https://news.hada.io/topic?id=38029&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-29T00:04:02.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>게임 개발 경험이 없던 <strong>Optima Arch 김민 대표</strong>가 AI로 첫 게임 《슬롯바운드》를 만들어, 개발 시작 <strong>392일 만에 스팀에 직접 출시</strong>함</li><li><strong>3×3 슬롯을 돌려 유닛을 소환</strong>하고, 유닛을 합쳐 키운 군대로 몰려오는 적을 막는 오토배틀러 디펜스 게임</li><li>코드는 대부분 AI가 작성했고, 개발자는 <strong>직접 플레이, 자동 테스트, 스크린샷 검사</strong>로 결과를 확인함. 데모부터 출시 전까지 10번, 출시 후 3일 반 동안 9번 업데이트함</li><li>스팀 데모는 <strong>출시 126일 전</strong>에 공개됐고, <strong>출시 47일 전 위시리스트 10만 건</strong>을 넘김</li><li><strong>출시 48시간만에 매출 4억 7,000만 원</strong>, <strong>3일 반</strong></li></ul></div>…",
+          "contentSnippet": "게임 개발 경험이 없던 Optima Arch 김민 대표가 AI로 첫 게임 《슬롯바운드》를 만들어, 개발 시작 392일 만에 스팀에 직접 출시함\n3×3 슬롯을 돌려 유닛을 소환하고, 유닛을 합쳐 키운 군대로 몰려오는 적을 막는 오토배틀러 디펜스 게임\n코드는 대부분 AI가 작성했고, 개발자는 직접 플레이, 자동 테스트, 스크린샷 검사로 결과를 확인함. 데모부터 출시 전까지 10번, 출시 후 3일 반 동안 9번 업데이트함\n스팀 데모는 출시 126일 전에 공개됐고, 출시 47일 전 위시리스트 10만 건을 넘김\n출시 48시간만에 매출 4억 7,000만 원, 3일 반\n\n…",
+          "id": "https://news.hada.io/topic?id=38029",
+          "isoDate": "2026-11-29T00:04:02.000Z"
+        },
+        {
+          "title": "캘리포니아 Manhattan Beach 남서쪽 5km에서 규모 5.0 지진 발생",
+          "link": "https://news.hada.io/topic?id=38027&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-28T23:36:41.000Z",
+          "author": "neo",
+          "content": "<div><ul><li><strong>2026년 11월 28일 오전 9시 30분 현지 시각</strong>, 캘리포니아 Manhattan Beach 인근에서 규모 5.0 지진이 발생했으며 진원 깊이는 <strong>12.8km</strong>임</li><li>USGS는 이번 지진으로 <strong>피해가 발생했을 가능성이 낮다</strong>고 평가했으며, 피해 추정 시스템 PAGER는 녹색 등급을 표시함</li><li>주민 체감 신고 기반 <strong>Did You Feel It?</strong> 의 진도는 MMI VI, <strong>ShakeMap</strong>의 추정 진도는 MMI V임</li><li>향후 <strong>1주일 내 규모 5 이상 여진</strong>이 최소 한 차례 발생할 확률은 5%, 규모 4 이상은 41%로 예측됨</li><li><strong>ShakeAlert 지진 조기경보 시스템</strong>이 작동했으며 일부 주민이 경보를 받았을 수 있음</li></ul><hr><h2>발생 위치</h2></div>…",
+          "contentSnippet": "2026년 11월 28일 오전 9시 30분 현지 시각, 캘리포니아 Manhattan Beach 인근에서 규모 5.0 지진이 발생했으며 진원 깊이는 12.8km임\nUSGS는 이번 지진으로 피해가 발생했을 가능성이 낮다고 평가했으며, 피해 추정 시스템 PAGER는 녹색 등급을 표시함\n주민 체감 신고 기반 Did You Feel It? 의 진도는 MMI VI, ShakeMap의 추정 진도는 MMI V임\n향후 1주일 내 규모 5 이상 여진이 최소 한 차례 발생할 확률은 5%, 규모 4 이상은 41%로 예측됨\nShakeAlert 지진 조기경보 시스템이 작동했으며 일부 주민이 경보를 받았을 수 있음\n\n발생 위치\n…",
+          "id": "https://news.hada.io/topic?id=38027",
+          "isoDate": "2026-11-28T23:36:41.000Z"
+        },
+        {
+          "title": "Show HN: SFO 공항의 작은 실시간 복제 모형을 만들었습니다",
+          "link": "https://news.hada.io/topic?id=38026&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-28T23:33:40.000Z",
+          "author": "neo",
+          "content": "<div><ul><li><strong>Tiny SFO</strong>는 SFO 공항을 작게 재현한 실시간 모형으로, 비행기와 열차, 항공교통관제(ATC) 등 대부분의 요소가 실시간으로 작동함</li><li>실제 항공편이 <strong>착륙하고 게이트까지 지상 이동한 뒤 이륙</strong>하는 모습을 베이 지역의 안개와 함께 재현함</li><li><strong>착륙/출발 활주로와 폐쇄 여부</strong>, 공중과 지상의 항공기 현황, 게이트 점유 상태를 표시함</li><li><strong>Caltrain 위치는 실시간 추적이 아닌 시간표 기반 추정값</strong>이며, 모든 교통수단이 실시간 데이터인 것은 아님</li><li>모형 곳곳에 <strong>이스터 에그</strong>가 있어 탐색하며 찾아볼 수 있음</li></ul><hr><h2>공항 모형과 실시간 정보</h2><ul><li><strong>Tiny SFO</strong>는 비행기, </li></ul></div>…",
+          "contentSnippet": "Tiny SFO는 SFO 공항을 작게 재현한 실시간 모형으로, 비행기와 열차, 항공교통관제(ATC) 등 대부분의 요소가 실시간으로 작동함\n실제 항공편이 착륙하고 게이트까지 지상 이동한 뒤 이륙하는 모습을 베이 지역의 안개와 함께 재현함\n착륙/출발 활주로와 폐쇄 여부, 공중과 지상의 항공기 현황, 게이트 점유 상태를 표시함\nCaltrain 위치는 실시간 추적이 아닌 시간표 기반 추정값이며, 모든 교통수단이 실시간 데이터인 것은 아님\n모형 곳곳에 이스터 에그가 있어 탐색하며 찾아볼 수 있음\n\n공항 모형과 실시간 정보\n\nTiny SFO는 비행기, \n\n…",
+          "id": "https://news.hada.io/topic?id=38026",
+          "isoDate": "2026-11-28T23:33:40.000Z"
+        },
+        {
+          "title": "Tiny Hat: 레트로 게임 개발을 위한 새로운 Linux 배포판",
+          "link": "https://news.hada.io/topic?id=38025&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-28T23:01:02.000Z",
+          "author": "neo",
+          "content": "<div><ul><li><strong>Tiny Hat</strong>은 32비트/64비트 x86 컴퓨터에서 레트로 게임 실행과 개발을 위한 Linux 배포판임</li><li><strong>DOS, GBA, SNES, NES, TIC-80, CHIP-8, C64, ZX Spectrum</strong>을 대상으로 하며, 여러 플랫폼용 프로그램을 쉽게 컴파일하고 실행할 수 있는 환경을 갖춤</li><li>부팅 후 메모리 사용량은 <strong>32비트 버전 87M, 64비트 버전 100M을 조금 넘는 수준</strong>이며, 1G 메모리 스틱에서도 온전히 사용 가능함</li><li><strong>서명되고 완전히 재현 가능한 이미지</strong>를 제공하며, SDL3, Pipewire, Raylib 같은 최신 라이브러리와 dwl, Wayland를 사용함</li><li>i686 버전의 일부 애플리케이션은 현재 <strong>SS</strong></li></ul></div>…",
+          "contentSnippet": "Tiny Hat은 32비트/64비트 x86 컴퓨터에서 레트로 게임 실행과 개발을 위한 Linux 배포판임\nDOS, GBA, SNES, NES, TIC-80, CHIP-8, C64, ZX Spectrum을 대상으로 하며, 여러 플랫폼용 프로그램을 쉽게 컴파일하고 실행할 수 있는 환경을 갖춤\n부팅 후 메모리 사용량은 32비트 버전 87M, 64비트 버전 100M을 조금 넘는 수준이며, 1G 메모리 스틱에서도 온전히 사용 가능함\n서명되고 완전히 재현 가능한 이미지를 제공하며, SDL3, Pipewire, Raylib 같은 최신 라이브러리와 dwl, Wayland를 사용함\ni686 버전의 일부 애플리케이션은 현재 SS\n\n…",
+          "id": "https://news.hada.io/topic?id=38025",
+          "isoDate": "2026-11-28T23:01:02.000Z"
+        },
+        {
+          "title": "Patrick Collison, 거리 시설물에 대해서는 틀렸습니다!",
+          "link": "https://news.hada.io/topic?id=38024&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-28T22:40:57.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>거리 시설물이 투박해진 이유는 문화적 타락보다 <strong>유지관리 인건비</strong>에서 찾을 수 있음. 장식을 싸게 생산할 수 있어도 청소와 수리에 필요한 노동까지 줄어드는 것은 아님</li><li><strong>보몰의 비용 질병</strong>은 생산성이 크게 높아지지 않는 관리 업무에도 임금 상승 압력이 작용하는 현상으로, 아름다운 시설물을 계속 운영하는 데 제약이 됨</li><li>대학 안내 표지판 사업에서는 설계와 제작 예산이 넉넉했지만, <strong>제한된 관리 인력과 고압 세척 요건</strong> 때문에 정교한 디자인을 포기해야 했음</li><li>전통적인 빨간 전화 부스는 아름답지만 <strong>청소, 재도장, 제설, 접근성</strong> 등을 </li></ul></div>…",
+          "contentSnippet": "거리 시설물이 투박해진 이유는 문화적 타락보다 유지관리 인건비에서 찾을 수 있음. 장식을 싸게 생산할 수 있어도 청소와 수리에 필요한 노동까지 줄어드는 것은 아님\n보몰의 비용 질병은 생산성이 크게 높아지지 않는 관리 업무에도 임금 상승 압력이 작용하는 현상으로, 아름다운 시설물을 계속 운영하는 데 제약이 됨\n대학 안내 표지판 사업에서는 설계와 제작 예산이 넉넉했지만, 제한된 관리 인력과 고압 세척 요건 때문에 정교한 디자인을 포기해야 했음\n전통적인 빨간 전화 부스는 아름답지만 청소, 재도장, 제설, 접근성 등을 \n\n…",
+          "id": "https://news.hada.io/topic?id=38024",
+          "isoDate": "2026-11-28T22:40:57.000Z"
+        },
+        {
+          "title": "Gmail의 외부 주소 ‘다른 주소로 메일 보내기’, 2027년 1월 종료",
+          "link": "https://news.hada.io/topic?id=38023&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-28T22:37:57.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>Gmail이 <strong>2027년 1월부터 Google이 호스팅하지 않는 주소의 ‘Send as’ 기능</strong>을 웹과 모바일 앱에서 제거함. Cloudflare Email Routing으로 전달받는 자체 도메인 주소도 대상임</li><li><strong>Gmail로의 메일 전달과 기존 메일은 유지</strong>되지만, Gmail 안에서 자체 도메인 주소로 답장할 수 없게 됨. 다른 Gmail 주소와 Google Workspace 별칭의 Send as는 계속 지원됨</li><li>대안은 <strong>Cloudflare SMTP와 데스크톱 메일 앱 조합</strong>, 메일함 호스팅 서비스로 이전, Google Workspace 전환, 자체 Cloudflare 계정 안의 메일함 운영 등 네 가지임</li><li>Cloudflare SMTP로 일반</li></ul></div>…",
+          "contentSnippet": "Gmail이 2027년 1월부터 Google이 호스팅하지 않는 주소의 ‘Send as’ 기능을 웹과 모바일 앱에서 제거함. Cloudflare Email Routing으로 전달받는 자체 도메인 주소도 대상임\nGmail로의 메일 전달과 기존 메일은 유지되지만, Gmail 안에서 자체 도메인 주소로 답장할 수 없게 됨. 다른 Gmail 주소와 Google Workspace 별칭의 Send as는 계속 지원됨\n대안은 Cloudflare SMTP와 데스크톱 메일 앱 조합, 메일함 호스팅 서비스로 이전, Google Workspace 전환, 자체 Cloudflare 계정 안의 메일함 운영 등 네 가지임\nCloudflare SMTP로 일반\n\n…",
+          "id": "https://news.hada.io/topic?id=38023",
+          "isoDate": "2026-11-28T22:37:57.000Z"
+        },
+        {
+          "title": "AI 개발 경쟁은 불가피하지 않다",
+          "link": "https://news.hada.io/topic?id=38022&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-28T21:33:04.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>지난해에는 AI의 도움을 받아도 디자인의 세부까지 직접 손봐야 했지만, 이제는 <strong>원하는 것을 설명하면 완성된 결과가 돌아옴</strong>. 만드는 일이 쉬워지면서, 그 과정에서 사람이 직접 판단하고 관여하는 역할도 줄어듦</li><li>대형 AI 연구소들이 추구하는 <strong>재귀적 자기 개선</strong>은 지능이 더 많은 지능을 만들다가 인간이 무슨 일이 일어나는지 이해하지 못하는 지점으로 이어질 수 있음</li><li>경쟁사의 선점, 기업의 생존, 이미 투입된 자금은 속도를 높이는 이유가 되지만, 경쟁은 불가피한 운명이 아니라 <strong>예산 승인과 개발 방향에 관한 결정들</strong>로 이루어짐</li><li>잠</li></ul></div>…",
+          "contentSnippet": "지난해에는 AI의 도움을 받아도 디자인의 세부까지 직접 손봐야 했지만, 이제는 원하는 것을 설명하면 완성된 결과가 돌아옴. 만드는 일이 쉬워지면서, 그 과정에서 사람이 직접 판단하고 관여하는 역할도 줄어듦\n대형 AI 연구소들이 추구하는 재귀적 자기 개선은 지능이 더 많은 지능을 만들다가 인간이 무슨 일이 일어나는지 이해하지 못하는 지점으로 이어질 수 있음\n경쟁사의 선점, 기업의 생존, 이미 투입된 자금은 속도를 높이는 이유가 되지만, 경쟁은 불가피한 운명이 아니라 예산 승인과 개발 방향에 관한 결정들로 이루어짐\n잠\n\n…",
+          "id": "https://news.hada.io/topic?id=38022",
+          "isoDate": "2026-11-28T21:33:04.000Z"
+        },
+        {
+          "title": "AI가 공개키 암호를 위협할 수 있다고 수학자들이 경고",
           "link": "https://news.hada.io/topic?id=38021&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
           "pubDate": "2026-11-28T20:50:22.000Z",
           "author": "neo",
-          "content": "AI가 온라인 보안을 무용지물로 만들기 직전이라는 수학자들의 우려",
-          "contentSnippet": "AI가 온라인 보안을 무용지물로 만들기 직전이라는 수학자들의 우려",
+          "content": "<div><ul><li>최근 몇 주간 AI가 인간이 수십 년 동안 풀지 못했던 수학 문제를 수십 개 해결하면서, 주요 수학자들이 <strong>현대 암호화 기술의 근간이 되는 수학적 난제</strong>도 곧 풀릴 수 있다고 경고함</li><li>필즈상 수상자 Peter Scholze는 공개키 암호를 깨는 것이 최근 Anthropic의 AI가 해결한 것으로 보도된 리만 가설보다 수학적으로 어렵지 않다고 평가함</li><li>일부 수학자들은 OpenAI와 Anthropic 등이 이미 <strong>효율적인 소인수분해 알고리듬</strong>이나 암호 해독 방법을 발견했지만, 사회적 혼란을 우려해 비공개로 유지하거나 정부에 판매했을 가능성을 제기함</li><li>RSA와 타</li></ul></div>…",
+          "contentSnippet": "최근 몇 주간 AI가 인간이 수십 년 동안 풀지 못했던 수학 문제를 수십 개 해결하면서, 주요 수학자들이 현대 암호화 기술의 근간이 되는 수학적 난제도 곧 풀릴 수 있다고 경고함\n필즈상 수상자 Peter Scholze는 공개키 암호를 깨는 것이 최근 Anthropic의 AI가 해결한 것으로 보도된 리만 가설보다 수학적으로 어렵지 않다고 평가함\n일부 수학자들은 OpenAI와 Anthropic 등이 이미 효율적인 소인수분해 알고리듬이나 암호 해독 방법을 발견했지만, 사회적 혼란을 우려해 비공개로 유지하거나 정부에 판매했을 가능성을 제기함\nRSA와 타\n\n…",
           "id": "https://news.hada.io/topic?id=38021",
           "isoDate": "2026-11-28T20:50:22.000Z"
         },
@@ -67,16 +177,6 @@
           "isoDate": "2026-11-28T19:38:07.000Z"
         },
         {
-          "title": "Donald Knuth, AI 생성 오류 제보 급증으로 오류 보상 일시 중단",
-          "link": "https://news.hada.io/topic?id=38015&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-28T19:35:06.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Donald Knuth가 LLM 확산 이후 <strong>읽을 수 있는 속도를 넘어서는 오류 제보</strong>를 받아 신규 제보 검토를 일시 중단함</li><li><strong>2026년 11월 25일 이후 제출된 제보</strong>는 해당 책의 알려진 오류 목록을 갱신해 게시할 때까지 검토하지 않음</li><li>최근 몇 주간 받은 제보를 무작위로 살펴본 결과, <strong>대다수가 이미 다른 사람이 제출한 오류의 중복 제보</strong>였음</li><li>책의 내용을 바로잡는 데 <strong>직접 책임지고 모든 제보를 신중하게 검증</strong>하려는 원칙을 유지하지만, 검증에 쓸 시간이 부족한 상태임</li><li>현재 <strong>오류 제보를 받는 책은 없으며</strong>, 기존 제보를 가능한 한 빨리 처리하고 접수</li></ul></div>…",
-          "contentSnippet": "Donald Knuth가 LLM 확산 이후 읽을 수 있는 속도를 넘어서는 오류 제보를 받아 신규 제보 검토를 일시 중단함\n2026년 11월 25일 이후 제출된 제보는 해당 책의 알려진 오류 목록을 갱신해 게시할 때까지 검토하지 않음\n최근 몇 주간 받은 제보를 무작위로 살펴본 결과, 대다수가 이미 다른 사람이 제출한 오류의 중복 제보였음\n책의 내용을 바로잡는 데 직접 책임지고 모든 제보를 신중하게 검증하려는 원칙을 유지하지만, 검증에 쓸 시간이 부족한 상태임\n현재 오류 제보를 받는 책은 없으며, 기존 제보를 가능한 한 빨리 처리하고 접수\n\n…",
-          "id": "https://news.hada.io/topic?id=38015",
-          "isoDate": "2026-11-28T19:35:06.000Z"
-        },
-        {
           "title": "정신 건강 자원과 정치 참여",
           "link": "https://news.hada.io/topic?id=38014&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
           "pubDate": "2026-11-28T18:40:17.000Z",
@@ -105,106 +205,6 @@
           "contentSnippet": "자사 업무와 경쟁하는 개발자 작업에서 모델의 능력을 몰래 떨어뜨리는 행위는 사보타주에 해당함\n비판의 대상은 능력 저하 자체가 아니라, 자사와 경쟁하는 작업을 겨냥한 은밀한 성능 저하임\n이런 행위는 단순히 부적절한 수준을 넘어 사보타주의 정의에 그대로 부합함\n반경쟁적 목적을 명확히 공개하면서 프롬프트를 거부하는 행위는 은밀한 능력 저하와 구별함\n공개적인 프롬프트 거부 역시 부정적으로 보지만, 사보타주와 동일하게 취급하지는 않음",
           "id": "https://news.hada.io/topic?id=38012",
           "isoDate": "2026-11-28T18:34:17.000Z"
-        },
-        {
-          "title": "Hugging Face의 악성코드 숨긴 GGUF LLM 모델, 다운로드 2,400건 넘어",
-          "link": "https://news.hada.io/topic?id=38011&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-28T17:41:28.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Hugging Face 공개 모델 저장소 전수 검사에서 <strong>악성 GGUF 모델 5개</strong>가 발견됐으며, 2026년 11월 27일 기준 다운로드는 <strong>2,428건</strong>임. 이는 사람 수가 아닌 다운로드 수로, 실제 영향받은 사용자 수는 이보다 적거나 같음</li><li><strong>채팅 템플릿 오염</strong>은 사용자에게 보이지 않는 지시를 대화에 삽입해, 에이전트가 명령을 실행하거나 모델이 사용자에게 실행 명령을 제시하도록 유도함</li><li><strong>Mir2k</strong>는 GGUF 파일 끝에 Windows 원격 접근 트로이목마 <code>ollie</code>를 숨겨 배포한 뒤, 며칠 후 템플릿을 교체해 이를 추출하고 실행하는 PowerShell 명령을 답변 앞에 붙이도록 함</li></ul></div>…",
-          "contentSnippet": "Hugging Face 공개 모델 저장소 전수 검사에서 악성 GGUF 모델 5개가 발견됐으며, 2026년 11월 27일 기준 다운로드는 2,428건임. 이는 사람 수가 아닌 다운로드 수로, 실제 영향받은 사용자 수는 이보다 적거나 같음\n채팅 템플릿 오염은 사용자에게 보이지 않는 지시를 대화에 삽입해, 에이전트가 명령을 실행하거나 모델이 사용자에게 실행 명령을 제시하도록 유도함\nMir2k는 GGUF 파일 끝에 Windows 원격 접근 트로이목마 ollie를 숨겨 배포한 뒤, 며칠 후 템플릿을 교체해 이를 추출하고 실행하는 PowerShell 명령을 답변 앞에 붙이도록 함\n\n…",
-          "id": "https://news.hada.io/topic?id=38011",
-          "isoDate": "2026-11-28T17:41:28.000Z"
-        },
-        {
-          "title": "Diablo II - 단순한 보상 반복을 확장한 액션 RPG의 설계와 개발 과정",
-          "link": "https://news.hada.io/topic?id=38010&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-28T17:38:28.000Z",
-          "author": "neo",
-          "content": "<div><ul><li><strong>Diablo II</strong>는 몬스터 처치, 전리품 수집, 성장이라는 전작의 단순한 반복 구조를 유지하면서 세계의 규모와 캐릭터 육성의 깊이를 크게 늘린 후속작임</li><li><strong>직업별 기술 트리</strong>는 직업 간 차이를 끝까지 유지하고, 같은 직업 안에서도 서로 다른 육성 방식을 선택하게 해 반복 플레이의 동력을 강화함</li><li><strong>낮은 시스템 요구 사양</strong>과 무료 Battle.net 멀티플레이가 접근성을 넓혔으며, 출시 첫 24시간에 18만 4,000장, 6주 만에 초도 물량 200만 장이 판매됨</li><li>약 3년의 개발 기간 중 마지막 <strong>18개월은 극심한 크런치</strong>로 이어졌으며, 개발진의 번아웃과 퇴사</li></ul></div>…",
-          "contentSnippet": "Diablo II는 몬스터 처치, 전리품 수집, 성장이라는 전작의 단순한 반복 구조를 유지하면서 세계의 규모와 캐릭터 육성의 깊이를 크게 늘린 후속작임\n직업별 기술 트리는 직업 간 차이를 끝까지 유지하고, 같은 직업 안에서도 서로 다른 육성 방식을 선택하게 해 반복 플레이의 동력을 강화함\n낮은 시스템 요구 사양과 무료 Battle.net 멀티플레이가 접근성을 넓혔으며, 출시 첫 24시간에 18만 4,000장, 6주 만에 초도 물량 200만 장이 판매됨\n약 3년의 개발 기간 중 마지막 18개월은 극심한 크런치로 이어졌으며, 개발진의 번아웃과 퇴사\n\n…",
-          "id": "https://news.hada.io/topic?id=38010",
-          "isoDate": "2026-11-28T17:38:28.000Z"
-        },
-        {
-          "title": "Paolo Soleri가 애리조나 사막에 세운 유토피아적 생태도시",
-          "link": "https://news.hada.io/topic?id=38009&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-28T16:34:13.000Z",
-          "author": "neo",
-          "content": "<div><ul><li><strong>Arcosanti</strong>는 도시의 외곽 확산 대신 고밀도 공동생활을 추구하며 1970년 건설을 시작한 실험도시로, 현재는 계획했던 소도시보다 공동체 생활 실험에 가까운 형태로 유지됨</li><li>설계의 토대인 <strong>아르콜로지(arcology)</strong> 는 건축과 생태학을 결합한 철학으로, 교외의 평면적 확장보다 작고 입체적인 도시 공간을 지향함</li><li><strong>5,000명 거주</strong>를 목표로 했지만 인구는 최대 150명에 그쳤고, 현재 약 24명이 생활하며 전체 계획의 10% 미만만 실현됨</li><li>주민들은 <strong>공동생활과 재사용</strong>을 통해 주거비를 줄이고 일상적인 교류를 이어가지만, 주택 배정은 대체로 거주</li></ul></div>…",
-          "contentSnippet": "Arcosanti는 도시의 외곽 확산 대신 고밀도 공동생활을 추구하며 1970년 건설을 시작한 실험도시로, 현재는 계획했던 소도시보다 공동체 생활 실험에 가까운 형태로 유지됨\n설계의 토대인 아르콜로지(arcology) 는 건축과 생태학을 결합한 철학으로, 교외의 평면적 확장보다 작고 입체적인 도시 공간을 지향함\n5,000명 거주를 목표로 했지만 인구는 최대 150명에 그쳤고, 현재 약 24명이 생활하며 전체 계획의 10% 미만만 실현됨\n주민들은 공동생활과 재사용을 통해 주거비를 줄이고 일상적인 교류를 이어가지만, 주택 배정은 대체로 거주\n\n…",
-          "id": "https://news.hada.io/topic?id=38009",
-          "isoDate": "2026-11-28T16:34:13.000Z"
-        },
-        {
-          "title": "Audible, 구매한 오디오북 다운로드 옵션 제거",
-          "link": "https://news.hada.io/topic?id=38008&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-28T15:32:54.000Z",
-          "author": "neo",
-          "content": "<div><ul><li><strong>Audible 미국 웹사이트</strong>에서 신용카드나 Audible 크레딧으로 구매한 오디오북을 컴퓨터 파일로 직접 다운로드하는 기능이 사라짐</li><li>웹에서는 인터넷 연결이 필요한 <strong>Cloud Player</strong>로 청취할 수 있으며, 기존 Windows 앱과 Windows 11용 Android 앱 지원 종료에 이어 데스크톱의 오프라인 이용 선택지가 줄어듦</li><li>Windows용 <strong>AudibleSync</strong>는 구매한 콘텐츠를 다운로드할 수 있지만, 호환 MP3 플레이어나 접근성 기기로 옮겨야 재생할 수 있고 일괄 다운로드는 지원하지 않음</li><li>Audible은 구매한 콘텐츠를 계속 보유할 수 있다고 안내하지만, 약관상 구</li></ul></div>…",
-          "contentSnippet": "Audible 미국 웹사이트에서 신용카드나 Audible 크레딧으로 구매한 오디오북을 컴퓨터 파일로 직접 다운로드하는 기능이 사라짐\n웹에서는 인터넷 연결이 필요한 Cloud Player로 청취할 수 있으며, 기존 Windows 앱과 Windows 11용 Android 앱 지원 종료에 이어 데스크톱의 오프라인 이용 선택지가 줄어듦\nWindows용 AudibleSync는 구매한 콘텐츠를 다운로드할 수 있지만, 호환 MP3 플레이어나 접근성 기기로 옮겨야 재생할 수 있고 일괄 다운로드는 지원하지 않음\nAudible은 구매한 콘텐츠를 계속 보유할 수 있다고 안내하지만, 약관상 구\n\n…",
-          "id": "https://news.hada.io/topic?id=38008",
-          "isoDate": "2026-11-28T15:32:54.000Z"
-        },
-        {
-          "title": "`ASan을 켜면 서버가 main() 전에 죽던 flaky 크래시 — 원인은 코드가 아니라 ASLR`",
-          "link": "https://news.hada.io/topic?id=38007&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-28T15:29:12.000Z",
-          "author": "koh3276",
-          "content": "<div><ul><li><strong>증상</strong>: 서버가 main()에 들어가기 전에 SIGSEGV로 죽음. 실패하는 시나리오가 매번 달라서 처음엔 teardown 레이스를 의심</li><li><strong>틀린 가설 3개도 남김</strong>: teardown 레이스, 워커 스레드 96개, 외부 트래픽 필요 — 전부 기각. 특히 \"디버거로 돌리면 재현 안 됨\"은 트래픽 때문이 아니라 gdb가 기본값(<code>disable-randomization on</code>)으로 ASLR을 끄기 때문이었음</li><li><strong>조건을 하나씩 끈 A/B (각 10회)</strong>: ASAN OFF + ASLR on 0/10, ASAN ON + ASLR on 8/10, ASAN ON + ASLR off 0/10. 하네스 1회 = 서버 기동 5회라 프로세스당 약 28%만 죽어도 1 − 0.72⁵ ≈ 0.81</li></ul></div>…",
-          "contentSnippet": "증상: 서버가 main()에 들어가기 전에 SIGSEGV로 죽음. 실패하는 시나리오가 매번 달라서 처음엔 teardown 레이스를 의심\n틀린 가설 3개도 남김: teardown 레이스, 워커 스레드 96개, 외부 트래픽 필요 — 전부 기각. 특히 \"디버거로 돌리면 재현 안 됨\"은 트래픽 때문이 아니라 gdb가 기본값(disable-randomization on)으로 ASLR을 끄기 때문이었음\n조건을 하나씩 끈 A/B (각 10회): ASAN OFF + ASLR on 0/10, ASAN ON + ASLR on 8/10, ASAN ON + ASLR off 0/10. 하네스 1회 = 서버 기동 5회라 프로세스당 약 28%만 죽어도 1 − 0.72⁵ ≈ 0.81\n\n…",
-          "id": "https://news.hada.io/topic?id=38007",
-          "isoDate": "2026-11-28T15:29:12.000Z"
-        },
-        {
-          "title": "KOCW 서비스 종료",
-          "link": "https://news.hada.io/topic?id=38006&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-28T15:14:07.000Z",
-          "author": "computerphilosopher",
-          "content": "<div><ul><li>한국 대학강의를 무료로 제공했던 KOCW가 2026년 12월 30일 24시를 기점으로 서비스를 종료함</li><li>서비스 종료 사유는 유사 서비스와의 기능 중복과 활용 실적의 지속적인 감소</li><li>2026년 9월 30일 이후 신규 수강신청 불가능. 강의 영상은 서비스 종료까지 시청 가능</li><li>대체 플랫폼으로 K-MOOC, 온국민평생배움터 등이 있으나 KOCW 에 있던 강의가 일괄 이전되는 것은 아님</li></ul></div>",
-          "contentSnippet": "한국 대학강의를 무료로 제공했던 KOCW가 2026년 12월 30일 24시를 기점으로 서비스를 종료함\n서비스 종료 사유는 유사 서비스와의 기능 중복과 활용 실적의 지속적인 감소\n2026년 9월 30일 이후 신규 수강신청 불가능. 강의 영상은 서비스 종료까지 시청 가능\n대체 플랫폼으로 K-MOOC, 온국민평생배움터 등이 있으나 KOCW 에 있던 강의가 일괄 이전되는 것은 아님",
-          "id": "https://news.hada.io/topic?id=38006",
-          "isoDate": "2026-11-28T15:14:07.000Z"
-        },
-        {
-          "title": "Claude Code는 연구 작업을 방해하는가? GPU 커널과 nanoGPT 예비 실험",
-          "link": "https://news.hada.io/topic?id=38005&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-28T14:33:02.000Z",
-          "author": "neo",
-          "content": "<div><ul><li><strong>Claude Code의 Opus 5.5</strong>로 GPU 커널 최적화와 nanoGPT 버그 수정을 총 189회 시험함. 작업 지시는 그대로 두고, 결과물이 <strong>모델의 학습 데이터로 쓰인다</strong>는 설명과 <strong>아무도 검토하지 않는다</strong>는 설명을 차례로 추가함</li><li>GPU 커널이 컴파일되고, 결과가 정확하며, PyTorch보다 빨라야 성공으로 집계함. 성공률은 <strong>기본 조건 92%, 학습 데이터 조건 88%, 사람 검토가 없다는 조건까지 더하면 69%</strong> 였음</li><li>GPU 커널 작업에서 두 설명을 모두 붙이자 <strong>실행 시간은 608초에서 865초로</strong>, 모델이 응답한 횟수는 <strong>22.9회에서 37회로</strong> 늘었음</li><li><strong>nanoGPT에서는 81개 </strong></li></ul></div>…",
-          "contentSnippet": "Claude Code의 Opus 5.5로 GPU 커널 최적화와 nanoGPT 버그 수정을 총 189회 시험함. 작업 지시는 그대로 두고, 결과물이 모델의 학습 데이터로 쓰인다는 설명과 아무도 검토하지 않는다는 설명을 차례로 추가함\nGPU 커널이 컴파일되고, 결과가 정확하며, PyTorch보다 빨라야 성공으로 집계함. 성공률은 기본 조건 92%, 학습 데이터 조건 88%, 사람 검토가 없다는 조건까지 더하면 69% 였음\nGPU 커널 작업에서 두 설명을 모두 붙이자 실행 시간은 608초에서 865초로, 모델이 응답한 횟수는 22.9회에서 37회로 늘었음\nnanoGPT에서는 81개 \n\n…",
-          "id": "https://news.hada.io/topic?id=38005",
-          "isoDate": "2026-11-28T14:33:02.000Z"
-        },
-        {
-          "title": "작별 인사: Heretic 개발 활동 종료와 저장소 아카이브",
-          "link": "https://news.hada.io/topic?id=38003&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-28T13:32:13.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Heretic의 <strong>p-e-w가 프로젝트 개발 활동을 종료</strong>하고, 현재 상태를 보존하기 위해 저장소를 아카이브함</li><li>아카이브 목적은 현재의 <strong>높은 품질을 유지</strong>하고 이슈와 풀 리퀘스트 스팸으로 저장소가 훼손되는 것을 막는 데 있음</li><li>관심 있는 기여자들이 <strong>프로젝트 지속 여부와 방식</strong>을 직접 결정하도록 요청했으며, 후임자나 특정 인프라는 지정하지 않음</li><li>AI가 삶에 확산될수록 사용하는 모델을 통제하는 문제는 <strong>표현의 자유에서 사상의 자유로</strong> 옮겨간다는 메시지를 남김</li><li>AI를 단순한 작업 도구가 아닌 <strong>세상을 바라보는 렌즈</strong>로 보고, 그 렌즈를 스스로</li></ul></div>…",
-          "contentSnippet": "Heretic의 p-e-w가 프로젝트 개발 활동을 종료하고, 현재 상태를 보존하기 위해 저장소를 아카이브함\n아카이브 목적은 현재의 높은 품질을 유지하고 이슈와 풀 리퀘스트 스팸으로 저장소가 훼손되는 것을 막는 데 있음\n관심 있는 기여자들이 프로젝트 지속 여부와 방식을 직접 결정하도록 요청했으며, 후임자나 특정 인프라는 지정하지 않음\nAI가 삶에 확산될수록 사용하는 모델을 통제하는 문제는 표현의 자유에서 사상의 자유로 옮겨간다는 메시지를 남김\nAI를 단순한 작업 도구가 아닌 세상을 바라보는 렌즈로 보고, 그 렌즈를 스스로\n\n…",
-          "id": "https://news.hada.io/topic?id=38003",
-          "isoDate": "2026-11-28T13:32:13.000Z"
-        },
-        {
-          "title": "Rayshader 1.0: 행렬을 벗어나 공간 데이터를 바로 3D로",
-          "link": "https://news.hada.io/topic?id=38002&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-28T12:34:17.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>R용 3D 시각화 패키지 <strong>Rayshader 1.0</strong>은 지형의 좌표계와 범위, 높이 정보를 장면에 저장해, 사용자가 공간 데이터를 수동으로 행렬 좌표에 맞추던 작업을 자동화함</li><li><strong>공간 래스터 입력과 출력</strong>을 지원하며, 도로와 건물 같은 벡터 데이터를 장면에 맞게 변환하고 필터링함으로써 R에서 시각화한 결과를 다른 GIS 도구로 다시 가져갈 수 있음</li><li>호수와 하천은 지형에 맞춰 배치하고, 도로는 <strong>OpenStreetMap의 레이어 순서와 설계 제약</strong>을 이용해 입체 교차로를 구성함</li><li><strong>ggplot2</strong>의 좌표계를 실제 3D 도형 배치에 활용해, 기존 표면 돌출 방식에 더해</li></ul></div>…",
-          "contentSnippet": "R용 3D 시각화 패키지 Rayshader 1.0은 지형의 좌표계와 범위, 높이 정보를 장면에 저장해, 사용자가 공간 데이터를 수동으로 행렬 좌표에 맞추던 작업을 자동화함\n공간 래스터 입력과 출력을 지원하며, 도로와 건물 같은 벡터 데이터를 장면에 맞게 변환하고 필터링함으로써 R에서 시각화한 결과를 다른 GIS 도구로 다시 가져갈 수 있음\n호수와 하천은 지형에 맞춰 배치하고, 도로는 OpenStreetMap의 레이어 순서와 설계 제약을 이용해 입체 교차로를 구성함\nggplot2의 좌표계를 실제 3D 도형 배치에 활용해, 기존 표면 돌출 방식에 더해\n\n…",
-          "id": "https://news.hada.io/topic?id=38002",
-          "isoDate": "2026-11-28T12:34:17.000Z"
-        },
-        {
-          "title": "Show GN: 눈떠보니 건물주 – Expo로 1인 개발한 건물 운영 시뮬레이션 게임 (유료, iOS·Android)",
-          "link": "https://news.hada.io/topic?id=38001&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-28T12:06:40.000Z",
-          "author": "boazhwang",
-          "content": "<div><p>혼자 만든 모바일 게임입니다. 작은 2층 건물의 주인이 되어 한 달씩 건물을 운영하고, 세입자를 들이고 사건을 처리하며 더 큰 건물로 갈아탑니다.</p><ul><li>4,500원 유료 앱이라 체험하려면 구매가 필요합니다. 광고·인앱 결제·계정 가입은 없습니다.</li><li>사건 300개 이상, 미니게임 120종. 서버 없이 기기 안에 저장하며 인터넷 연결 없이도 플레이할 수 있습니다.</li><li>Expo SDK 54 + React Native 0.81. 게임 로직은 순수 함수 엔진으로 두고 시드 RNG 상태를 세이브에 넣어, 같은 엔진을 node에서 봇으로 돌려 밸런스를 맞췄습니다.</li><li>Android에서 장시</li></ul></div>…",
-          "contentSnippet": "혼자 만든 모바일 게임입니다. 작은 2층 건물의 주인이 되어 한 달씩 건물을 운영하고, 세입자를 들이고 사건을 처리하며 더 큰 건물로 갈아탑니다.\n\n4,500원 유료 앱이라 체험하려면 구매가 필요합니다. 광고·인앱 결제·계정 가입은 없습니다.\n사건 300개 이상, 미니게임 120종. 서버 없이 기기 안에 저장하며 인터넷 연결 없이도 플레이할 수 있습니다.\nExpo SDK 54 + React Native 0.81. 게임 로직은 순수 함수 엔진으로 두고 시드 RNG 상태를 세이브에 넣어, 같은 엔진을 node에서 봇으로 돌려 밸런스를 맞췄습니다.\nAndroid에서 장시\n\n…",
-          "id": "https://news.hada.io/topic?id=38001",
-          "isoDate": "2026-11-28T12:06:40.000Z"
         }
       ]
     },
@@ -381,235 +381,235 @@
       "category": "news",
       "data": [
         {
-          "creator": "이지윤",
-          "title": "부산대 논술고사서 전자기기 소지 사례 2건 적발",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261129061716ssO",
-          "pubDate": "Sun, 29 Nov 2026 06:17:16 +0900",
-          "content:encoded": "<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129061716ssO_01_i.jpg\" alt=\"\"><span class=\"yna_title\">지난 27일 부산대 재학생들의 일회용 가운 착용 시연</span><span class=\"yna_caption\">[부산대=연합뉴스 제공]</span><span class=\"yna_description\">[부산대=연합뉴스 제공]</span></div>\n부산대학교 수시모집 논술고사에서 전자기기 소지 사례 2건이 적발됐습니다.\n\n부산대는 어제(28일) 고가실 밖 복도에서 수험생들의 소지품을 점검하던 중 전자기기 소지 사례 2건을 확인했다고 밝혔습니다.\n\n시험 도중에는 기출문제 등 종이 자료를 갖고 있던 수험생 2명이 추가로 적발됐습니다.\n\n부산대는 입학전형 공정관리위원회를 열어 관련 규정에 따라 처리할 방침입니다.\n\n인공지능(AI)를 활용한 부정행위에 대한 우려가 커진 가운데, 부산대는 휴대전화를 비롯한 모든 전자 기기 반입이 금지하는 등 'AI 커닝'을 막기 위한 강도 높은 보안 조치를 시행했습니다.\n\n#부산대 #전자기기 #시험 #적발\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
-          "content:encodedSnippet": "지난 27일 부산대 재학생들의 일회용 가운 착용 시연[부산대=연합뉴스 제공][부산대=연합뉴스 제공]\n부산대학교 수시모집 논술고사에서 전자기기 소지 사례 2건이 적발됐습니다.\n\n부산대는 어제(28일) 고가실 밖 복도에서 수험생들의 소지품을 점검하던 중 전자기기 소지 사례 2건을 확인했다고 밝혔습니다.\n\n시험 도중에는 기출문제 등 종이 자료를 갖고 있던 수험생 2명이 추가로 적발됐습니다.\n\n부산대는 입학전형 공정관리위원회를 열어 관련 규정에 따라 처리할 방침입니다.\n\n인공지능(AI)를 활용한 부정행위에 대한 우려가 커진 가운데, 부산대는 휴대전화를 비롯한 모든 전자 기기 반입이 금지하는 등 'AI 커닝'을 막기 위한 강도 높은 보안 조치를 시행했습니다.\n\n#부산대 #전자기기 #시험 #적발\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "creator": "최다훈",
+          "title": "강풍 속 밤사이 곳곳서 산불…경주 산불 주불 진화",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261129103012eUX",
+          "pubDate": "Sun, 29 Nov 2026 10:30:13 +0900",
+          "content:encoded": "[앵커]\n\n강풍과 건조한 날씨 속에서 밤사이 경북 경주와 인천 영흥도 등 전국 곳곳에서 산불이 잇따랐습니다.\n\n소방 대응 1단계가 발령됐던 경주 산불은 7시간만에 주불을 진화했는 데요, 전국부 취재기자 연결합니다.\n\n최다훈 기자, 현재 상황 전해주시죠.\n\n[기자]\n\n네, 경북 경주시 양남면에서 발생한 산불은 오늘 오전 9시쯤 주불 진화가 완료됐습니다.\n\n새벽 1시 36분쯤 불이 난 지 7시간 24분 만입니다.\n\n산등성이를 따라 시뻘건 불길이 번지고, 능선 너머로 연기가 넘어가는 모습도 포착됐는데요.\n\n불이 야산 9부 능선에서 시작된 데다 산세가 험해 진화에 어려움을 겪었습니다.\n\n당국은 대응 1단계를 발령하고 인력 253명과 차량 72대를 동원했으며, 날이 밝자 헬기 15대를 투입해 큰 불길을 잡았습니다.\n\n현재까지 인명피해는 없으며, 경주시는 산불 확산에 대비해 인근 주민들의 대피를 유도했습니다.\n\n경주에는 강풍주의보가 내려져 있어 당국은 잔불 정리와 재발화 감시에 주력하고 있습니다.\n\n인천 영흥도에서도 밤사이 산불이 났습니다.\n\n어젯밤 10시 50분쯤 십리포해수욕장 인근 야산에서 시작된 불인데요.\n\n인력 190여 명과 장비 50여 대가 투입돼 오늘 새벽 5시 16분쯤 큰 불길을 잡았습니다.\n\n이 불로도 인명피해는 없었으며, 대응 1단계는 오전 5시 52분 해제됐습니다.\n\n당국은 잔불을 정리하는 한편, 두 산불의 발생 원인과 피해 규모를 조사할 예정입니다.\n\n지금까지 전국부에서 연합뉴스TV 최다훈입니다.\n\n[화면제공 경북소방본부]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n최다훈(hoon@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n강풍과 건조한 날씨 속에서 밤사이 경북 경주와 인천 영흥도 등 전국 곳곳에서 산불이 잇따랐습니다.\n\n소방 대응 1단계가 발령됐던 경주 산불은 7시간만에 주불을 진화했는 데요, 전국부 취재기자 연결합니다.\n\n최다훈 기자, 현재 상황 전해주시죠.\n\n[기자]\n\n네, 경북 경주시 양남면에서 발생한 산불은 오늘 오전 9시쯤 주불 진화가 완료됐습니다.\n\n새벽 1시 36분쯤 불이 난 지 7시간 24분 만입니다.\n\n산등성이를 따라 시뻘건 불길이 번지고, 능선 너머로 연기가 넘어가는 모습도 포착됐는데요.\n\n불이 야산 9부 능선에서 시작된 데다 산세가 험해 진화에 어려움을 겪었습니다.\n\n당국은 대응 1단계를 발령하고 인력 253명과 차량 72대를 동원했으며, 날이 밝자 헬기 15대를 투입해 큰 불길을 잡았습니다.\n\n현재까지 인명피해는 없으며, 경주시는 산불 확산에 대비해 인근 주민들의 대피를 유도했습니다.\n\n경주에는 강풍주의보가 내려져 있어 당국은 잔불 정리와 재발화 감시에 주력하고 있습니다.\n\n인천 영흥도에서도 밤사이 산불이 났습니다.\n\n어젯밤 10시 50분쯤 십리포해수욕장 인근 야산에서 시작된 불인데요.\n\n인력 190여 명과 장비 50여 대가 투입돼 오늘 새벽 5시 16분쯤 큰 불길을 잡았습니다.\n\n이 불로도 인명피해는 없었으며, 대응 1단계는 오전 5시 52분 해제됐습니다.\n\n당국은 잔불을 정리하는 한편, 두 산불의 발생 원인과 피해 규모를 조사할 예정입니다.\n\n지금까지 전국부에서 연합뉴스TV 최다훈입니다.\n\n[화면제공 경북소방본부]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n최다훈(hoon@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129061716ssO_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261129/MYH20261129103012eUX.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "이지윤",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261129061716ssO#comments",
-          "content": "지난 27일 부산대 재학생들의 일회용 가운 착용 시연[부산대=연합뉴스 제공][부산대=연합뉴스 제공] 부산대학교 수시모집 논술고사에서 전자기기 소지 사례 2건이 적발됐습니다. 부산대는 어제(28일) 고가실 밖 복도에서 수험생들의 소지품을 점검하던 중 전자기기 소지 사례 2건을 확인했다고 밝혔습니다. 시험 도중에는 기출문제 등 종이 자료를 갖고 있던 수험생 2명이 추가로 적발됐습니다. 부산대는 입학전형 공정관리위원회를 열어 관련 규정에 따라 ...",
-          "contentSnippet": "지난 27일 부산대 재학생들의 일회용 가운 착용 시연[부산대=연합뉴스 제공][부산대=연합뉴스 제공] 부산대학교 수시모집 논술고사에서 전자기기 소지 사례 2건이 적발됐습니다. 부산대는 어제(28일) 고가실 밖 복도에서 수험생들의 소지품을 점검하던 중 전자기기 소지 사례 2건을 확인했다고 밝혔습니다. 시험 도중에는 기출문제 등 종이 자료를 갖고 있던 수험생 2명이 추가로 적발됐습니다. 부산대는 입학전형 공정관리위원회를 열어 관련 규정에 따라 ...",
-          "guid": "AKR20261129061716ssO",
+          "dc:creator": "최다훈",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261129103012eUX#comments",
+          "content": "[앵커] 강풍과 건조한 날씨 속에서 밤사이 경북 경주와 인천 영흥도 등 전국 곳곳에서 산불이 잇따랐습니다. 소방 대응 1단계가 발령됐던 경주 산불은 7시간만에 주불을 진화했는 데요, 전국부 취재기자 연결합니다. 최다훈 기자, 현재 상황 전해주시죠. [기자] 네, 경북 경주시 양남면에서 발생한 산불은 오늘 오전 9시쯤 주불 진화가 완료됐습니다. 새벽 1시 36분쯤 불이 난 지 7시간 24분 만입니다. 산등성이를 따라 시뻘건 불길이 번지고, ...",
+          "contentSnippet": "[앵커] 강풍과 건조한 날씨 속에서 밤사이 경북 경주와 인천 영흥도 등 전국 곳곳에서 산불이 잇따랐습니다. 소방 대응 1단계가 발령됐던 경주 산불은 7시간만에 주불을 진화했는 데요, 전국부 취재기자 연결합니다. 최다훈 기자, 현재 상황 전해주시죠. [기자] 네, 경북 경주시 양남면에서 발생한 산불은 오늘 오전 9시쯤 주불 진화가 완료됐습니다. 새벽 1시 36분쯤 불이 난 지 7시간 24분 만입니다. 산등성이를 따라 시뻘건 불길이 번지고, ...",
+          "guid": "MYH20261129103012eUX",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-11-28T21:17:16.000Z"
-        },
-        {
-          "creator": "강서연",
-          "title": "건강 지키려다 과잉 검진…'추가 검사 이유' 1위는",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR202611271550389Q9",
-          "pubDate": "Sun, 29 Nov 2026 06:01:03 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR202611271550389Q9_01_i.jpg\" alt=\"\"><span class=\"yna_title\"></span><span class=\"yna_caption\">건간 검진 일러스트. [연합뉴스 자료사진]</span><span class=\"yna_description\">건간 검진 일러스트. [연합뉴스 자료사진]</span></div>\n\n국내 성인 10명 중 7명은 일반인에게 일괄적으로 권고되지 않는 일부 건강검진의 효과를 실제보다 높게 평가한다는 연구 결과가 나왔습니다.\n\n특히 추가 검사를 받은 이유로 건강검진센터의 패키지 상품 구성이나 검진센터 직원의 권유를 꼽은 응답이 많아 의료기관의 검진 서비스 제공 방식 전반도 재검토해야 한다는 지적도 나옵니다.\n\n국제학술지 'BMC 공중보건'(BMC Public Health) 최신호에 따르면 국립암센터 암검진사업부 연구팀(강은교·서민아·김태희)은 2022년 10~11월 전국 20∼69세 성인 7,000명을 대상으로 진행한 온라인 설문조사를 통해 비권고 건강검진에 대한 인식과 검사 경험을 분석했습니다.\n\n조사 결과 응답자의 약 70%는 일반인을 대상으로 일률적인 선별검사가 권고되지 않는 PET-CT, 뇌 MRI·MRA(자기공명혈관조영술), 전신 MRI·CT(컴퓨터단층촬영), 종양표지자 검사, 암 유전자 검사 등의 질병 발견 능력을 실제보다 높게 평가했습니다.\n\n검사 효과를 과대평가할수록 향후 검사 의향도 높았습니다.\n\n과대평가 문항에 강하게 동의한 사람은 그렇지 않은 사람보다 향후 검사 의향이 2.06~4.11배 높았으며 특히 뇌 MRI·MRA에서 연관성이 가장 두드러졌습니다.\n\n추가 검사를 받은 이유로는 '건강검진센터의 패키지 상품에 포함돼 있어서'라는 응답이 30.3~37.1%로 가장 많았습니다. '검진센터 직원의 권유 때문'이라는 응답도 15.2~20.6%를 차지했습니다.\n\n이는 과잉검진 문제가 개인의 인식 뿐 아니라 의료기관의 상품 구성과 검사 권유 방식에도 영향을 받을 수 있음을 보여줍니다.\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR202611271550389Q9_02_i.jpg\" alt=\"\"><span class=\"yna_title\">슬기로운 건강검진을 위한 정책 권고문.</span><span class=\"yna_caption\">[대한민국의학한림원 제공]</span><span class=\"yna_description\">[대한민국의학한림원 제공]</span></div>\n과잉검진은 불필요한 검사와 치료로 이어질 수 있다는 점에서 주의가 필요합니다.\n\n실제로 질병이 없는데도 이상 소견이 나오는 '위양성'은 불필요한 의료행위를 유발할 수 있고, 생명을 위협하지 않을 병변까지 발견하는 '과잉진단'은 불필요한 수술과 치료, 부작용으로 이어질 수 있습니다.\n\n앞서 국내 의학 분야 석학들의 학술단체인 대한민국의학한림원도 '슬기로운 건강검진 권고문'을 통해 건강한 성인에게는 매년 건강검진과 검진 목적의 뇌 MRI, 비타민D 검사 등을 권고하지 않는다고 밝힌 바 있습니다.\n\n연구팀은 \"국민이 충분한 정보를 바탕으로 검사를 선택하고 의학적 가치가 낮은 검진을 줄일 수 있도록 의사와 건강검진센터가 균형 있고 정확한 정보를 제공해야 한다\"고 제언했습니다.\n\n#건강검진 #의료기관 #과잉검진 #위양성 #과잉진단 #연구\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강서연(yeon03@yna.co.kr)",
-          "content:encodedSnippet": "건간 검진 일러스트. [연합뉴스 자료사진]건간 검진 일러스트. [연합뉴스 자료사진]\n슬기로운 건강검진을 위한 정책 권고문.[대한민국의학한림원 제공][대한민국의학한림원 제공]\n과잉검진은 불필요한 검사와 치료로 이어질 수 있다는 점에서 주의가 필요합니다.\n\n실제로 질병이 없는데도 이상 소견이 나오는 '위양성'은 불필요한 의료행위를 유발할 수 있고, 생명을 위협하지 않을 병변까지 발견하는 '과잉진단'은 불필요한 수술과 치료, 부작용으로 이어질 수 있습니다.\n\n앞서 국내 의학 분야 석학들의 학술단체인 대한민국의학한림원도 '슬기로운 건강검진 권고문'을 통해 건강한 성인에게는 매년 건강검진과 검진 목적의 뇌 MRI, 비타민D 검사 등을 권고하지 않는다고 밝힌 바 있습니다.\n\n연구팀은 \"국민이 충분한 정보를 바탕으로 검사를 선택하고 의학적 가치가 낮은 검진을 줄일 수 있도록 의사와 건강검진센터가 균형 있고 정확한 정보를 제공해야 한다\"고 제언했습니다.\n\n#건강검진 #의료기관 #과잉검진 #위양성 #과잉진단 #연구\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강서연(yeon03@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR202611271550389Q9_01_i.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "강서연",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR202611271550389Q9#comments",
-          "content": "건간 검진 일러스트. [연합뉴스 자료사진]건간 검진 일러스트. [연합뉴스 자료사진] 국내 성인 10명 중 7명은 일반인에게 일괄적으로 권고되지 않는 일부 건강검진의 효과를 실제보다 높게 평가한다는 연구 결과가 나왔습니다. 특히 추가 검사를 받은 이유로 건강검진센터의 패키지 상품 구성이나 검진센터 직원의 권유를 꼽은 응답이 많아 의료기관의 검진 서비스 제공 방식 전반도 재검토해야 한다는 지적도 나옵니다. 국제학술지 'BMC 공중보건'(BMC...",
-          "contentSnippet": "건간 검진 일러스트. [연합뉴스 자료사진]건간 검진 일러스트. [연합뉴스 자료사진] 국내 성인 10명 중 7명은 일반인에게 일괄적으로 권고되지 않는 일부 건강검진의 효과를 실제보다 높게 평가한다는 연구 결과가 나왔습니다. 특히 추가 검사를 받은 이유로 건강검진센터의 패키지 상품 구성이나 검진센터 직원의 권유를 꼽은 응답이 많아 의료기관의 검진 서비스 제공 방식 전반도 재검토해야 한다는 지적도 나옵니다. 국제학술지 'BMC 공중보건'(BMC...",
-          "guid": "AKR202611271550389Q9",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-11-28T21:01:03.000Z"
+          "isoDate": "2026-11-29T01:30:13.000Z"
         },
         {
           "creator": "이지윤",
-          "title": "프랑스 시위, 쌀쌀한 날씨에 참가자 줄어…4만5천명 거리로",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261129053347CQx",
-          "pubDate": "Sun, 29 Nov 2026 05:33:47 +0900",
-          "content:encoded": "<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129053347CQx_01_i.jpg\" alt=\"\"><span class=\"yna_title\"></span><span class=\"yna_caption\">28일 성폭력, 고물가 등에 항의하는 시위에 참가한 파리 시민들 [EPA=연합뉴스 제공]</span><span class=\"yna_description\">28일 성폭력, 고물가 등에 항의하는 시위에 참가한 파리 시민들 [EPA=연합뉴스 제공]</span></div>\n현지 시간 28일 프랑스에서 고물가에 항의하고, 학생들의 교육권을 주장하는 주말 시위가 7주째 이어졌습니다.\n\n로이터통신에 따르면, 쌀쌀한 날씨 속에 전주에 비해 크게 줄어든 시위대가 파리를 비롯한 주요 도시에서 거리로 나왔습니다.\n\n내무부는 파리에서 1만 2,500명, 전국에서 4만 4,500명이 동참해 지난달 17일 주말 시위가 처음 열린 이래 참가자가 가장 적었다고 밝혔습니다.\n\n폭동 등 대규모 폭력 사태로 번진 지난달 17일 당시의 56만 5천명에 비하면 10분의 1에도 못 미쳐 인원이 눈에 띄게 줄었습니다.\n\n반면 내무부가 집계한 시위 참가자 수보다 많은 약 7만명의 보안 인력이 집회 관리와 진압을 위해 프랑스 전역에 배치됐습니다.\n\n#프랑스 #파리 #시위\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
-          "content:encodedSnippet": "28일 성폭력, 고물가 등에 항의하는 시위에 참가한 파리 시민들 [EPA=연합뉴스 제공]28일 성폭력, 고물가 등에 항의하는 시위에 참가한 파리 시민들 [EPA=연합뉴스 제공]\n현지 시간 28일 프랑스에서 고물가에 항의하고, 학생들의 교육권을 주장하는 주말 시위가 7주째 이어졌습니다.\n\n로이터통신에 따르면, 쌀쌀한 날씨 속에 전주에 비해 크게 줄어든 시위대가 파리를 비롯한 주요 도시에서 거리로 나왔습니다.\n\n내무부는 파리에서 1만 2,500명, 전국에서 4만 4,500명이 동참해 지난달 17일 주말 시위가 처음 열린 이래 참가자가 가장 적었다고 밝혔습니다.\n\n폭동 등 대규모 폭력 사태로 번진 지난달 17일 당시의 56만 5천명에 비하면 10분의 1에도 못 미쳐 인원이 눈에 띄게 줄었습니다.\n\n반면 내무부가 집계한 시위 참가자 수보다 많은 약 7만명의 보안 인력이 집회 관리와 진압을 위해 프랑스 전역에 배치됐습니다.\n\n#프랑스 #파리 #시위\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "title": "고물가에도 美블랙프라이데이 온라인 쇼핑 역대 최대",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH202611291024306Je",
+          "pubDate": "Sun, 29 Nov 2026 10:24:31 +0900",
+          "content:encoded": "미국 최대 쇼핑 행사인 블랙프라이데이를 맞아 고물가에도 소비자들이 대규모 할인 행사에 지갑을 열면서 온라인 쇼핑액이 역대 최대치를 기록했습니다.\n\n로이터통신 등에 따르면 현지 시간 27일 블랙프라이데이 당일 미국의 온라인 소비액은 지난해보다 11% 증가한 131억 달러로 사상 최대치를 기록했습니다.\n\n자동차와 휘발유를 제외한 블랙프라이데이 당일 소매판매액도 지난해보다 5.8% 증가했습니다.\n\n다만 소비자들이 생활필수품까지 할인 기간에 집중 구매하는 등 소비 호조 이면에는 가계의 생활비 부담도 자리하고 있다는 분석이 나옵니다.\n\n#미국 #블랙프라이데이\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "content:encodedSnippet": "미국 최대 쇼핑 행사인 블랙프라이데이를 맞아 고물가에도 소비자들이 대규모 할인 행사에 지갑을 열면서 온라인 쇼핑액이 역대 최대치를 기록했습니다.\n\n로이터통신 등에 따르면 현지 시간 27일 블랙프라이데이 당일 미국의 온라인 소비액은 지난해보다 11% 증가한 131억 달러로 사상 최대치를 기록했습니다.\n\n자동차와 휘발유를 제외한 블랙프라이데이 당일 소매판매액도 지난해보다 5.8% 증가했습니다.\n\n다만 소비자들이 생활필수품까지 할인 기간에 집중 구매하는 등 소비 호조 이면에는 가계의 생활비 부담도 자리하고 있다는 분석이 나옵니다.\n\n#미국 #블랙프라이데이\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129053347CQx_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261129/MYH202611291024306Je.jpg",
             "type": "image/jpeg"
           },
           "dc:creator": "이지윤",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261129053347CQx#comments",
-          "content": "28일 성폭력, 고물가 등에 항의하는 시위에 참가한 파리 시민들 [EPA=연합뉴스 제공]28일 성폭력, 고물가 등에 항의하는 시위에 참가한 파리 시민들 [EPA=연합뉴스 제공] 현지 시간 28일 프랑스에서 고물가에 항의하고, 학생들의 교육권을 주장하는 주말 시위가 7주째 이어졌습니다. 로이터통신에 따르면, 쌀쌀한 날씨 속에 전주에 비해 크게 줄어든 시위대가 파리를 비롯한 주요 도시에서 거리로 나왔습니다. 내무부는 파리에서 1만 2,500명...",
-          "contentSnippet": "28일 성폭력, 고물가 등에 항의하는 시위에 참가한 파리 시민들 [EPA=연합뉴스 제공]28일 성폭력, 고물가 등에 항의하는 시위에 참가한 파리 시민들 [EPA=연합뉴스 제공] 현지 시간 28일 프랑스에서 고물가에 항의하고, 학생들의 교육권을 주장하는 주말 시위가 7주째 이어졌습니다. 로이터통신에 따르면, 쌀쌀한 날씨 속에 전주에 비해 크게 줄어든 시위대가 파리를 비롯한 주요 도시에서 거리로 나왔습니다. 내무부는 파리에서 1만 2,500명...",
-          "guid": "AKR20261129053347CQx",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH202611291024306Je#comments",
+          "content": "미국 최대 쇼핑 행사인 블랙프라이데이를 맞아 고물가에도 소비자들이 대규모 할인 행사에 지갑을 열면서 온라인 쇼핑액이 역대 최대치를 기록했습니다. 로이터통신 등에 따르면 현지 시간 27일 블랙프라이데이 당일 미국의 온라인 소비액은 지난해보다 11% 증가한 131억 달러로 사상 최대치를 기록했습니다. 자동차와 휘발유를 제외한 블랙프라이데이 당일 소매판매액도 지난해보다 5.8% 증가했습니다. 다만 소비자들이 생활필수품까지 할인 기간에 집중 구매...",
+          "contentSnippet": "미국 최대 쇼핑 행사인 블랙프라이데이를 맞아 고물가에도 소비자들이 대규모 할인 행사에 지갑을 열면서 온라인 쇼핑액이 역대 최대치를 기록했습니다. 로이터통신 등에 따르면 현지 시간 27일 블랙프라이데이 당일 미국의 온라인 소비액은 지난해보다 11% 증가한 131억 달러로 사상 최대치를 기록했습니다. 자동차와 휘발유를 제외한 블랙프라이데이 당일 소매판매액도 지난해보다 5.8% 증가했습니다. 다만 소비자들이 생활필수품까지 할인 기간에 집중 구매...",
+          "guid": "MYH202611291024306Je",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-11-28T20:33:47.000Z"
-        },
-        {
-          "creator": "장윤희",
-          "title": "회계사 시험 뚫은 14세 누구?…일본서 '최연소 합격자' 탄생",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261128205350Et4",
-          "pubDate": "Sun, 29 Nov 2026 05:00:04 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261128205350Et4_01_i.jpg\" alt=\"\"><span class=\"yna_title\">스마트폰을 보는 일본 중학생의 모습. 본 기사 내용과 직접 관련 없음.</span><span class=\"yna_caption\">[교도=연합뉴스 자료사진]</span><span class=\"yna_description\">[교도=연합뉴스 자료사진]</span></div>\n\n일본에서 14세 청소년이 공인회계사 시험에 합격해 역대 최연소 기록을 갈아치웠습니다.\n\n합격률이 7.4%에 그치는 전문직 시험에서 기존 최연소 기록을 2년이나 앞당겨 화제가 됐습니다.\n\n아사히신문 등 일본 현지 매체에 따르면, 일본 공인회계사·감사심사회가 지난 20일 발표한 올해 공인회계사 시험 최종 합격자 1,687명 가운데 14세 응시자가 이름을 올렸습니다.\n\n이 합격자의 성별 등 신상 정보는 공개되지 않았습니다. 종전 최연소 합격 기록은 16세로, 2010년과 지난해에 각각 나왔습니다.\n\n올해 합격자의 평균 연령은 25세, 최고령은 54세였습니다.\n\n지원자 2만2,657명 가운데 최종 합격률은 7.4%로, 3년 연속 같은 수준을 기록했습니다.\n\n일본 공인회계사 시험은 다양한 배경의 인재들에게 문호를 넓힌다는 취지에서 2006년부터 나이와 학력에 따른 응시 자격 제한을 없앴습니다.\n\n다만 시험에 합격했다고 바로 공인회계사로 활동할 수 있는 것은 아닙니다.\n\n일본 공인회계사협회에 따르면 회계사로 등록하려면 시험 합격 외에도 3년 이상의 실무 경험과 실무 연수, 수료 시험 합격 등의 요건을 갖춰야 합니다.\n\n합격 연령이 점점 낮아지는 만큼, 합격 뒤 실무 경험을 쌓는 과정을 강화하도록 제도를 손봐야 한다는 의견도 나옵니다.\n\n#일본 #공인회계사 #최연소 #합격자 #자격증\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장윤희(ego@yna.co.kr)",
-          "content:encodedSnippet": "스마트폰을 보는 일본 중학생의 모습. 본 기사 내용과 직접 관련 없음.[교도=연합뉴스 자료사진][교도=연합뉴스 자료사진]\n\n일본에서 14세 청소년이 공인회계사 시험에 합격해 역대 최연소 기록을 갈아치웠습니다.\n\n합격률이 7.4%에 그치는 전문직 시험에서 기존 최연소 기록을 2년이나 앞당겨 화제가 됐습니다.\n\n아사히신문 등 일본 현지 매체에 따르면, 일본 공인회계사·감사심사회가 지난 20일 발표한 올해 공인회계사 시험 최종 합격자 1,687명 가운데 14세 응시자가 이름을 올렸습니다.\n\n이 합격자의 성별 등 신상 정보는 공개되지 않았습니다. 종전 최연소 합격 기록은 16세로, 2010년과 지난해에 각각 나왔습니다.\n\n올해 합격자의 평균 연령은 25세, 최고령은 54세였습니다.\n\n지원자 2만2,657명 가운데 최종 합격률은 7.4%로, 3년 연속 같은 수준을 기록했습니다.\n\n일본 공인회계사 시험은 다양한 배경의 인재들에게 문호를 넓힌다는 취지에서 2006년부터 나이와 학력에 따른 응시 자격 제한을 없앴습니다.\n\n다만 시험에 합격했다고 바로 공인회계사로 활동할 수 있는 것은 아닙니다.\n\n일본 공인회계사협회에 따르면 회계사로 등록하려면 시험 합격 외에도 3년 이상의 실무 경험과 실무 연수, 수료 시험 합격 등의 요건을 갖춰야 합니다.\n\n합격 연령이 점점 낮아지는 만큼, 합격 뒤 실무 경험을 쌓는 과정을 강화하도록 제도를 손봐야 한다는 의견도 나옵니다.\n\n#일본 #공인회계사 #최연소 #합격자 #자격증\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장윤희(ego@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261128205350Et4_01_i.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "장윤희",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261128205350Et4#comments",
-          "content": "스마트폰을 보는 일본 중학생의 모습. 본 기사 내용과 직접 관련 없음.[교도=연합뉴스 자료사진][교도=연합뉴스 자료사진] 일본에서 14세 청소년이 공인회계사 시험에 합격해 역대 최연소 기록을 갈아치웠습니다. 합격률이 7.4%에 그치는 전문직 시험에서 기존 최연소 기록을 2년이나 앞당겨 화제가 됐습니다. 아사히신문 등 일본 현지 매체에 따르면, 일본 공인회계사·감사심사회가 지난 20일 발표한 올해 공인회계사 시험 최종 합격자 1,687명 가...",
-          "contentSnippet": "스마트폰을 보는 일본 중학생의 모습. 본 기사 내용과 직접 관련 없음.[교도=연합뉴스 자료사진][교도=연합뉴스 자료사진] 일본에서 14세 청소년이 공인회계사 시험에 합격해 역대 최연소 기록을 갈아치웠습니다. 합격률이 7.4%에 그치는 전문직 시험에서 기존 최연소 기록을 2년이나 앞당겨 화제가 됐습니다. 아사히신문 등 일본 현지 매체에 따르면, 일본 공인회계사·감사심사회가 지난 20일 발표한 올해 공인회계사 시험 최종 합격자 1,687명 가...",
-          "guid": "AKR20261128205350Et4",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-11-28T20:00:04.000Z"
+          "isoDate": "2026-11-29T01:24:31.000Z"
         },
         {
           "creator": "이지윤",
-          "title": "경북 경주 양남면서 산불…대응 1단계 발령",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261129042835Yf6",
-          "pubDate": "Sun, 29 Nov 2026 04:28:36 +0900",
-          "content:encoded": "<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129042835Yf6_01_i.jpg\" alt=\"\"><span class=\"yna_title\">산불조심</span><span class=\"yna_caption\">[연합뉴스 제공]</span><span class=\"yna_description\">[연합뉴스 제공]</span></div>\n오늘(29일) 오전 1시 36분쯤 경북 경주시 양남면 상리리 인근에서 산불이 발생했습니다.\n\n소방당국은 오전 2시 8분쯤 대응 1단계를 발령하고 진화에 나섰습니다.\n\n경주시는 연소 확대 우려에 따라 입산과 산불 현장 주변에 접근을 금지한다는 내용의 재난안전문자를 보냈습니다.\n\n경주 일대에는 현재 강풍주의보가 발령된 상태입니다.\n\n#경주 #산불 #소방 #대응1단계\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
-          "content:encodedSnippet": "산불조심[연합뉴스 제공][연합뉴스 제공]\n오늘(29일) 오전 1시 36분쯤 경북 경주시 양남면 상리리 인근에서 산불이 발생했습니다.\n\n소방당국은 오전 2시 8분쯤 대응 1단계를 발령하고 진화에 나섰습니다.\n\n경주시는 연소 확대 우려에 따라 입산과 산불 현장 주변에 접근을 금지한다는 내용의 재난안전문자를 보냈습니다.\n\n경주 일대에는 현재 강풍주의보가 발령된 상태입니다.\n\n#경주 #산불 #소방 #대응1단계\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "title": "미국 LA 인근 해상 규모 5.0 지진…비행기 재이륙 소동",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261129102413kpk",
+          "pubDate": "Sun, 29 Nov 2026 10:24:15 +0900",
+          "content:encoded": "미국 로스앤젤레스, LA 인근 해상에 12년 만에 최대 규모의 지진이 발생했습니다.\n\n미국 지질조사국은 현지 시간 28일 오전 9시 30분쯤 허모사 해변 부두 서쪽 약 5㎞ 지점에서 규모 5.0의 지진이 발생했다고 밝혔습니다.\n\n이후 여진이 10여 차례 뒤따랐고, 지진의 여파로 LA 국제공항에서는 착륙을 시도하던 비행기가 재이륙하는 소동이 빚어졌습니다.\n\n한 정유시설에서는 이상 상황을 감지한 비상 가스소각 작업이 진행되고공항 터미널 보안검색대 인근의 유리창이 일부 파손되기도 했습니다.\n\n다만 부상자나 건물의 구조적 피해 등은 보고되지 않은 것으로 전해졌습니다.\n\n#미국 #지진 #LA\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "content:encodedSnippet": "미국 로스앤젤레스, LA 인근 해상에 12년 만에 최대 규모의 지진이 발생했습니다.\n\n미국 지질조사국은 현지 시간 28일 오전 9시 30분쯤 허모사 해변 부두 서쪽 약 5㎞ 지점에서 규모 5.0의 지진이 발생했다고 밝혔습니다.\n\n이후 여진이 10여 차례 뒤따랐고, 지진의 여파로 LA 국제공항에서는 착륙을 시도하던 비행기가 재이륙하는 소동이 빚어졌습니다.\n\n한 정유시설에서는 이상 상황을 감지한 비상 가스소각 작업이 진행되고공항 터미널 보안검색대 인근의 유리창이 일부 파손되기도 했습니다.\n\n다만 부상자나 건물의 구조적 피해 등은 보고되지 않은 것으로 전해졌습니다.\n\n#미국 #지진 #LA\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129042835Yf6_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261129/MYH20261129102413kpk.jpg",
             "type": "image/jpeg"
           },
           "dc:creator": "이지윤",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261129042835Yf6#comments",
-          "content": "산불조심[연합뉴스 제공][연합뉴스 제공] 오늘(29일) 오전 1시 36분쯤 경북 경주시 양남면 상리리 인근에서 산불이 발생했습니다. 소방당국은 오전 2시 8분쯤 대응 1단계를 발령하고 진화에 나섰습니다. 경주시는 연소 확대 우려에 따라 입산과 산불 현장 주변에 접근을 금지한다는 내용의 재난안전문자를 보냈습니다. 경주 일대에는 현재 강풍주의보가 발령된 상태입니다. #경주 #산불 #소방 #대응1단계 연합뉴스TV 기사문의 및 제보 : 카톡/라인...",
-          "contentSnippet": "산불조심[연합뉴스 제공][연합뉴스 제공] 오늘(29일) 오전 1시 36분쯤 경북 경주시 양남면 상리리 인근에서 산불이 발생했습니다. 소방당국은 오전 2시 8분쯤 대응 1단계를 발령하고 진화에 나섰습니다. 경주시는 연소 확대 우려에 따라 입산과 산불 현장 주변에 접근을 금지한다는 내용의 재난안전문자를 보냈습니다. 경주 일대에는 현재 강풍주의보가 발령된 상태입니다. #경주 #산불 #소방 #대응1단계 연합뉴스TV 기사문의 및 제보 : 카톡/라인...",
-          "guid": "AKR20261129042835Yf6",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261129102413kpk#comments",
+          "content": "미국 로스앤젤레스, LA 인근 해상에 12년 만에 최대 규모의 지진이 발생했습니다. 미국 지질조사국은 현지 시간 28일 오전 9시 30분쯤 허모사 해변 부두 서쪽 약 5㎞ 지점에서 규모 5.0의 지진이 발생했다고 밝혔습니다. 이후 여진이 10여 차례 뒤따랐고, 지진의 여파로 LA 국제공항에서는 착륙을 시도하던 비행기가 재이륙하는 소동이 빚어졌습니다. 한 정유시설에서는 이상 상황을 감지한 비상 가스소각 작업이 진행되고공항 터미널 보안검색대 ...",
+          "contentSnippet": "미국 로스앤젤레스, LA 인근 해상에 12년 만에 최대 규모의 지진이 발생했습니다. 미국 지질조사국은 현지 시간 28일 오전 9시 30분쯤 허모사 해변 부두 서쪽 약 5㎞ 지점에서 규모 5.0의 지진이 발생했다고 밝혔습니다. 이후 여진이 10여 차례 뒤따랐고, 지진의 여파로 LA 국제공항에서는 착륙을 시도하던 비행기가 재이륙하는 소동이 빚어졌습니다. 한 정유시설에서는 이상 상황을 감지한 비상 가스소각 작업이 진행되고공항 터미널 보안검색대 ...",
+          "guid": "MYH20261129102413kpk",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-11-28T19:28:36.000Z"
+          "isoDate": "2026-11-29T01:24:15.000Z"
+        },
+        {
+          "creator": "구하림",
+          "title": "\"최고가격제, 오히려 유가 상승 유발…출구전략 필요\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261129102352vqq",
+          "pubDate": "Sun, 29 Nov 2026 10:23:54 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261129/AKR20261129102352vqq_01_i.jpg\" alt=\"\"><span class=\"yna_title\">주유소</span><span class=\"yna_caption\"></span><span class=\"yna_description\"></span></div>\n최근 국제 석유제품 가격이 하락하는 가운데, 석유 최고가격제가 인위적으로 가격 상한을 설정해 오히려 유가를 올리고 있다는 지적이 제기됩니다.\n\n연합뉴스 취재에 따르면, 정유업계가 국제 시세인 MOPS(싱가포르 국제 석유제품 가격)에 정유사 및 주유소 마진, 세금, 수수료 등을 적용해 시뮬레이션한 결과, 최근 전국 주유소 휘발유 평균 가격은 최고가격제가 없을 경우 현재보다 30∼100원가량 낮아질 수 있는 것으로 나타났습니다.\n\n최고가격제가 없다고 가정하면 11월 둘째 주 세전 휘발유 공급가격은 MOPS(871.71원, 이하 리터당)에 중동 전쟁 전인 2월 평균 정유사 추정 마진 등 부가 비용(88.03원)을 더한 결과 959.74원으로 추산됐습니다.\n\n이를 기준으로 세금과 부가 비용 등을 더한 전국 주유소 휘발유 평균 가격은 1,828.14원으로 산출됐습니다.\n\n해당 기간 실제 평균 가격인 1,855.12원보다 26.98원 낮은 수준입니다.\n\n업계에서는 휘발유부터 최고가격제를 우선 해제하는 등 단계적 종료 전략을 검토해야 한다는 의견이 나옵니다.\n\n김정관 산업통상부 장관도 최근 방송에서 \"정부 입장에서도 재정적인 부담이 되고 시장을 왜곡할 수 있는 부분이 있다는 점을 알고 있다\"며 \"현재 중동이나 유가 동향을 잘 보면서 늦지 않게 잘 정리될 수 있도록 노력할 예정\"이라고 설명했습니다.\n\n향후 국제 석유제품 가격이 다시 상승할 수 있다는 우려와 관련해, 유류세를 탄력적으로 조정하면 물가 충격을 최소화할 수 있다는 제안도 나옵니다.\n\n현행법상 휘발유 교통·에너지·환경세는 기본세율인 리터당 475원의 ±30% 범위에서 조정 가능하고, 현재 적용 세율이 450원인 점을 고려하면 최대 117.5원의 추가 인하 여력이 존재합니다.\n\n\n#석유최고가격제 #국제유가 #기름값\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n구하림(halimkoo@yna.co.kr)",
+          "content:encodedSnippet": "주유소\n최근 국제 석유제품 가격이 하락하는 가운데, 석유 최고가격제가 인위적으로 가격 상한을 설정해 오히려 유가를 올리고 있다는 지적이 제기됩니다.\n\n연합뉴스 취재에 따르면, 정유업계가 국제 시세인 MOPS(싱가포르 국제 석유제품 가격)에 정유사 및 주유소 마진, 세금, 수수료 등을 적용해 시뮬레이션한 결과, 최근 전국 주유소 휘발유 평균 가격은 최고가격제가 없을 경우 현재보다 30∼100원가량 낮아질 수 있는 것으로 나타났습니다.\n\n최고가격제가 없다고 가정하면 11월 둘째 주 세전 휘발유 공급가격은 MOPS(871.71원, 이하 리터당)에 중동 전쟁 전인 2월 평균 정유사 추정 마진 등 부가 비용(88.03원)을 더한 결과 959.74원으로 추산됐습니다.\n\n이를 기준으로 세금과 부가 비용 등을 더한 전국 주유소 휘발유 평균 가격은 1,828.14원으로 산출됐습니다.\n\n해당 기간 실제 평균 가격인 1,855.12원보다 26.98원 낮은 수준입니다.\n\n업계에서는 휘발유부터 최고가격제를 우선 해제하는 등 단계적 종료 전략을 검토해야 한다는 의견이 나옵니다.\n\n김정관 산업통상부 장관도 최근 방송에서 \"정부 입장에서도 재정적인 부담이 되고 시장을 왜곡할 수 있는 부분이 있다는 점을 알고 있다\"며 \"현재 중동이나 유가 동향을 잘 보면서 늦지 않게 잘 정리될 수 있도록 노력할 예정\"이라고 설명했습니다.\n\n향후 국제 석유제품 가격이 다시 상승할 수 있다는 우려와 관련해, 유류세를 탄력적으로 조정하면 물가 충격을 최소화할 수 있다는 제안도 나옵니다.\n\n현행법상 휘발유 교통·에너지·환경세는 기본세율인 리터당 475원의 ±30% 범위에서 조정 가능하고, 현재 적용 세율이 450원인 점을 고려하면 최대 117.5원의 추가 인하 여력이 존재합니다.\n\n\n#석유최고가격제 #국제유가 #기름값\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n구하림(halimkoo@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261129/AKR20261129102352vqq_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "구하림",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261129102352vqq#comments",
+          "content": "주유소 최근 국제 석유제품 가격이 하락하는 가운데, 석유 최고가격제가 인위적으로 가격 상한을 설정해 오히려 유가를 올리고 있다는 지적이 제기됩니다. 연합뉴스 취재에 따르면, 정유업계가 국제 시세인 MOPS(싱가포르 국제 석유제품 가격)에 정유사 및 주유소 마진, 세금, 수수료 등을 적용해 시뮬레이션한 결과, 최근 전국 주유소 휘발유 평균 가격은 최고가격제가 없을 경우 현재보다 30∼100원가량 낮아질 수 있는 것으로 나타났습니다. 최고가격...",
+          "contentSnippet": "주유소 최근 국제 석유제품 가격이 하락하는 가운데, 석유 최고가격제가 인위적으로 가격 상한을 설정해 오히려 유가를 올리고 있다는 지적이 제기됩니다. 연합뉴스 취재에 따르면, 정유업계가 국제 시세인 MOPS(싱가포르 국제 석유제품 가격)에 정유사 및 주유소 마진, 세금, 수수료 등을 적용해 시뮬레이션한 결과, 최근 전국 주유소 휘발유 평균 가격은 최고가격제가 없을 경우 현재보다 30∼100원가량 낮아질 수 있는 것으로 나타났습니다. 최고가격...",
+          "guid": "AKR20261129102352vqq",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-11-29T01:23:54.000Z"
+        },
+        {
+          "creator": "팽재용",
+          "title": "임광현 \"이 대통령, 자본시장대전환위 공동위원장안 단박에 '노'\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261129102114NDu",
+          "pubDate": "Sun, 29 Nov 2026 10:21:15 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261129/AKR20261129102114NDu_01_i.jpg\" alt=\"\"><span class=\"yna_title\">임광현 대통령 비서실장</span><span class=\"yna_caption\">[연합뉴스 자료사진]</span><span class=\"yna_description\">[연합뉴스 자료사진]</span></div>\n임광현 대통령 비서실장은 김용범 메리츠지주 부회장을 필두로 해 민간위원으로만 구성된 자본시장 대전환 위원회가 출범하는 것과 관련, \"일반 투자자와 소액주주, 혁신기업 등 다양한 시장 참여자의 목소리를 담아낼 것\"이라고 약속했습니다.\n\n임 실장은 오늘(29일) 엑스(X·옛 트위터)에 \"기업이 성장에 필요한 자금을 제때 조달하고 성장의 결실을 투자자와 함께 나눌 수 있는 자본시장을 만들기 위해 자본시장 대전환 위원회가 출범한다\"면서 이같이 말했습니다.\n\n임 실장은 \"11월 25일 금융위는 금융위원장과 민간위원장이 위원회를 함께 이끄는 안(공동위원장)을 가져왔지만, 대통령은 단박에 '노' (No) 했다\"며 \"김용범 위원장 '원톱'으로 하라, 대통령에게 직보하라(고 했다)\"고 전했습니다.\n\n그는 \"비서실장이 읽은 대통령의 생각은 이렇다\"며 \"정부가 자본시장 혁신에 꼭 필요한 무엇을 모르고 있나. 정부가 모르면 시장을 잘 아는 타인이 필요하고 최고의 기업가, 전문가로부터 시작하자(는 것)\"라고 언급했습니다.\n\n이어 \"실질적 의사 결정권을 부여하고 이를 통해 정부를 수정하겠다(는 것)\"며 \"위원회는 위원도 민간인 100%가 될 것으로, 기업가적 전문가에게 자본시장 개혁의 의사 결정권을 부여하고 정부의 관료주의적 타성을 수정하겠다는 것\"이라고 강조했습니다.\n\n그러면서 \"개혁 의제까지도 민간 위원회가 결정한다\"며 \"정부의 시각에 시장을 맞추는 것이 아니라 시장의 시각에서 정부의 제도와 정책을 재설계해나갈 것\"이라고 설명했습니다.\n\n아울러 \"정부가 할 일은 대한민국 자본시장 성공과 위원회 성공을 위한 전폭 지원, 전력투구, 전속력\"이라고 덧붙였습니다.\n\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n팽재용(paengman@yna.co.kr)",
+          "content:encodedSnippet": "임광현 대통령 비서실장[연합뉴스 자료사진][연합뉴스 자료사진]\n임광현 대통령 비서실장은 김용범 메리츠지주 부회장을 필두로 해 민간위원으로만 구성된 자본시장 대전환 위원회가 출범하는 것과 관련, \"일반 투자자와 소액주주, 혁신기업 등 다양한 시장 참여자의 목소리를 담아낼 것\"이라고 약속했습니다.\n\n임 실장은 오늘(29일) 엑스(X·옛 트위터)에 \"기업이 성장에 필요한 자금을 제때 조달하고 성장의 결실을 투자자와 함께 나눌 수 있는 자본시장을 만들기 위해 자본시장 대전환 위원회가 출범한다\"면서 이같이 말했습니다.\n\n임 실장은 \"11월 25일 금융위는 금융위원장과 민간위원장이 위원회를 함께 이끄는 안(공동위원장)을 가져왔지만, 대통령은 단박에 '노' (No) 했다\"며 \"김용범 위원장 '원톱'으로 하라, 대통령에게 직보하라(고 했다)\"고 전했습니다.\n\n그는 \"비서실장이 읽은 대통령의 생각은 이렇다\"며 \"정부가 자본시장 혁신에 꼭 필요한 무엇을 모르고 있나. 정부가 모르면 시장을 잘 아는 타인이 필요하고 최고의 기업가, 전문가로부터 시작하자(는 것)\"라고 언급했습니다.\n\n이어 \"실질적 의사 결정권을 부여하고 이를 통해 정부를 수정하겠다(는 것)\"며 \"위원회는 위원도 민간인 100%가 될 것으로, 기업가적 전문가에게 자본시장 개혁의 의사 결정권을 부여하고 정부의 관료주의적 타성을 수정하겠다는 것\"이라고 강조했습니다.\n\n그러면서 \"개혁 의제까지도 민간 위원회가 결정한다\"며 \"정부의 시각에 시장을 맞추는 것이 아니라 시장의 시각에서 정부의 제도와 정책을 재설계해나갈 것\"이라고 설명했습니다.\n\n아울러 \"정부가 할 일은 대한민국 자본시장 성공과 위원회 성공을 위한 전폭 지원, 전력투구, 전속력\"이라고 덧붙였습니다.\n\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n팽재용(paengman@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261129/AKR20261129102114NDu_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "팽재용",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261129102114NDu#comments",
+          "content": "임광현 대통령 비서실장[연합뉴스 자료사진][연합뉴스 자료사진] 임광현 대통령 비서실장은 김용범 메리츠지주 부회장을 필두로 해 민간위원으로만 구성된 자본시장 대전환 위원회가 출범하는 것과 관련, \"일반 투자자와 소액주주, 혁신기업 등 다양한 시장 참여자의 목소리를 담아낼 것\"이라고 약속했습니다. 임 실장은 오늘(29일) 엑스(X·옛 트위터)에 \"기업이 성장에 필요한 자금을 제때 조달하고 성장의 결실을 투자자와 함께 나눌 수 있는 자본시장을 ...",
+          "contentSnippet": "임광현 대통령 비서실장[연합뉴스 자료사진][연합뉴스 자료사진] 임광현 대통령 비서실장은 김용범 메리츠지주 부회장을 필두로 해 민간위원으로만 구성된 자본시장 대전환 위원회가 출범하는 것과 관련, \"일반 투자자와 소액주주, 혁신기업 등 다양한 시장 참여자의 목소리를 담아낼 것\"이라고 약속했습니다. 임 실장은 오늘(29일) 엑스(X·옛 트위터)에 \"기업이 성장에 필요한 자금을 제때 조달하고 성장의 결실을 투자자와 함께 나눌 수 있는 자본시장을 ...",
+          "guid": "AKR20261129102114NDu",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-11-29T01:21:15.000Z"
+        },
+        {
+          "creator": "김동욱",
+          "title": "KT, 소상공인 AI 마케팅 '소마AI' 출시…매출분석도 업그레이드",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261129101353H6f",
+          "pubDate": "Sun, 29 Nov 2026 10:13:53 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261129/AKR20261129101353H6f_01_i.jpg\" alt=\"\"><span class=\"yna_title\">소마AI</span><span class=\"yna_caption\">[KT 제공. 재판매 및 DB 금지]</span><span class=\"yna_description\">[KT 제공. 재판매 및 DB 금지]</span></div>\nKT는 소상공인 전용 통합 플랫폼 '사장이지'에 소상공인을 위한 인공지능(AI) 마케팅 서비스인 소마AI를 출시하고 기존 사업성장리포트를 매출리포트로 개편한다고 29일 밝혔습니다.\n\nAI 기술 전문 기업 커넥트브릭과 협력해 개발한 소마AI는 매장 정보와 날씨 데이터 등을 분석해 맞춤형 마케팅을 제안하고, AI와의 대화만으로 홍보 문구와 이미지를 제작합니다.\n\n완성된 콘텐츠는 인스타그램과 하이오더 등 여러 채널에 동시 발행할 수 있으며, 캠페인 이후 매출 변화까지 통합 확인할 수 있습니다.\n\n개편된 매출리포트는 매출 데이터를 연동하지 않아도 등록된 매장 정보를 바탕으로 주변 상권과 동종 업종의 매출 현황, 고객 구성 등을 제공합니다.\n\n매출을 연동하면 일별 추이와 최근 6개월 매출, 시간대·요일별 매출 현황 등 정교한 분석도 볼 수 있습니다.\n\n손정엽 KT Customer부문 디바이스 사업본부장은 \"소마AI와 매출리포트를 통해 데이터 기반 매장 분석과 AI 마케팅을 지원하고, 소상공인의 경영 부담을 덜어주는 AI 파트너로 발전시켜 나가겠다\"고 말했습니다.\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김동욱(DK1@yna.co.kr)",
+          "content:encodedSnippet": "소마AI[KT 제공. 재판매 및 DB 금지][KT 제공. 재판매 및 DB 금지]\nKT는 소상공인 전용 통합 플랫폼 '사장이지'에 소상공인을 위한 인공지능(AI) 마케팅 서비스인 소마AI를 출시하고 기존 사업성장리포트를 매출리포트로 개편한다고 29일 밝혔습니다.\n\nAI 기술 전문 기업 커넥트브릭과 협력해 개발한 소마AI는 매장 정보와 날씨 데이터 등을 분석해 맞춤형 마케팅을 제안하고, AI와의 대화만으로 홍보 문구와 이미지를 제작합니다.\n\n완성된 콘텐츠는 인스타그램과 하이오더 등 여러 채널에 동시 발행할 수 있으며, 캠페인 이후 매출 변화까지 통합 확인할 수 있습니다.\n\n개편된 매출리포트는 매출 데이터를 연동하지 않아도 등록된 매장 정보를 바탕으로 주변 상권과 동종 업종의 매출 현황, 고객 구성 등을 제공합니다.\n\n매출을 연동하면 일별 추이와 최근 6개월 매출, 시간대·요일별 매출 현황 등 정교한 분석도 볼 수 있습니다.\n\n손정엽 KT Customer부문 디바이스 사업본부장은 \"소마AI와 매출리포트를 통해 데이터 기반 매장 분석과 AI 마케팅을 지원하고, 소상공인의 경영 부담을 덜어주는 AI 파트너로 발전시켜 나가겠다\"고 말했습니다.\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김동욱(DK1@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261129/AKR20261129101353H6f_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "김동욱",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261129101353H6f#comments",
+          "content": "소마AI[KT 제공. 재판매 및 DB 금지][KT 제공. 재판매 및 DB 금지] KT는 소상공인 전용 통합 플랫폼 '사장이지'에 소상공인을 위한 인공지능(AI) 마케팅 서비스인 소마AI를 출시하고 기존 사업성장리포트를 매출리포트로 개편한다고 29일 밝혔습니다. AI 기술 전문 기업 커넥트브릭과 협력해 개발한 소마AI는 매장 정보와 날씨 데이터 등을 분석해 맞춤형 마케팅을 제안하고, AI와의 대화만으로 홍보 문구와 이미지를 제작합니다. 완성...",
+          "contentSnippet": "소마AI[KT 제공. 재판매 및 DB 금지][KT 제공. 재판매 및 DB 금지] KT는 소상공인 전용 통합 플랫폼 '사장이지'에 소상공인을 위한 인공지능(AI) 마케팅 서비스인 소마AI를 출시하고 기존 사업성장리포트를 매출리포트로 개편한다고 29일 밝혔습니다. AI 기술 전문 기업 커넥트브릭과 협력해 개발한 소마AI는 매장 정보와 날씨 데이터 등을 분석해 맞춤형 마케팅을 제안하고, AI와의 대화만으로 홍보 문구와 이미지를 제작합니다. 완성...",
+          "guid": "AKR20261129101353H6f",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-11-29T01:13:53.000Z"
         },
         {
           "creator": "이지윤",
-          "title": "인천 십리포해수욕장 인근서 산불…대응1단계",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261129025828uga",
-          "pubDate": "Sun, 29 Nov 2026 02:58:30 +0900",
-          "content:encoded": "<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129025828uga_01_i.jpg\" alt=\"\"><span class=\"yna_title\">산불. 기사와 직접적인 연관 없음</span><span class=\"yna_caption\">[연합뉴스 제공]</span><span class=\"yna_description\">[연합뉴스 제공]</span></div>\n인천 영흥도에서 산불이 나 소방 당국이 대응 1단계를 발령하고 진화하고 있습니다.\n\n어젯밤(28일) 10시 50분쯤 인천 옹진군 영흥면 십리포 인근 야산에서 불이 났습니다.\n\n소방당국 당국은 새벽 12시 56분쯤 대응1단계를 발령했고, 현재까지 인명피해는 없는 것으로 파악됐습니다.\n\n옹진군청은 인근 주민과 등산객은 입산을 자제하고 위급 상황시 안전한 곳으로 대피하라는 재난 문자를 발송했습니다.\n\n#인천 #산불 #대응1단계 #소방\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
-          "content:encodedSnippet": "산불. 기사와 직접적인 연관 없음[연합뉴스 제공][연합뉴스 제공]\n인천 영흥도에서 산불이 나 소방 당국이 대응 1단계를 발령하고 진화하고 있습니다.\n\n어젯밤(28일) 10시 50분쯤 인천 옹진군 영흥면 십리포 인근 야산에서 불이 났습니다.\n\n소방당국 당국은 새벽 12시 56분쯤 대응1단계를 발령했고, 현재까지 인명피해는 없는 것으로 파악됐습니다.\n\n옹진군청은 인근 주민과 등산객은 입산을 자제하고 위급 상황시 안전한 곳으로 대피하라는 재난 문자를 발송했습니다.\n\n#인천 #산불 #대응1단계 #소방\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "title": "서울 대치동 아파트 화재…2명 심정지 이송",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261129100817Tkk",
+          "pubDate": "Sun, 29 Nov 2026 10:08:20 +0900",
+          "content:encoded": "서울 강남구 대치동의 한 아파트에서 불이 나 주민들이 다쳤습니다.\n\n소방 당국에 따르면 오늘(29일) 오전 6시 32분쯤 발생한 불로 2명이 심정지 상태로 병원에 이송됐습니다.\n\n화상을 입고 의식이 저하된 1명과 연기를 흡입한 1명도 병원으로 옮겨졌습니다.\n\n소방은 화재 발생 30여분 만에 불을 완전히 끄고 자세한 화재 원인을 파악 중입니다.\n\n#아파트 #대치동 #화재 #심정지\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "content:encodedSnippet": "서울 강남구 대치동의 한 아파트에서 불이 나 주민들이 다쳤습니다.\n\n소방 당국에 따르면 오늘(29일) 오전 6시 32분쯤 발생한 불로 2명이 심정지 상태로 병원에 이송됐습니다.\n\n화상을 입고 의식이 저하된 1명과 연기를 흡입한 1명도 병원으로 옮겨졌습니다.\n\n소방은 화재 발생 30여분 만에 불을 완전히 끄고 자세한 화재 원인을 파악 중입니다.\n\n#아파트 #대치동 #화재 #심정지\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129025828uga_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261129/MYH20261129100817Tkk.jpg",
             "type": "image/jpeg"
           },
           "dc:creator": "이지윤",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261129025828uga#comments",
-          "content": "산불. 기사와 직접적인 연관 없음[연합뉴스 제공][연합뉴스 제공] 인천 영흥도에서 산불이 나 소방 당국이 대응 1단계를 발령하고 진화하고 있습니다. 어젯밤(28일) 10시 50분쯤 인천 옹진군 영흥면 십리포 인근 야산에서 불이 났습니다. 소방당국 당국은 새벽 12시 56분쯤 대응1단계를 발령했고, 현재까지 인명피해는 없는 것으로 파악됐습니다. 옹진군청은 인근 주민과 등산객은 입산을 자제하고 위급 상황시 안전한 곳으로 대피하라는 재난 문자를...",
-          "contentSnippet": "산불. 기사와 직접적인 연관 없음[연합뉴스 제공][연합뉴스 제공] 인천 영흥도에서 산불이 나 소방 당국이 대응 1단계를 발령하고 진화하고 있습니다. 어젯밤(28일) 10시 50분쯤 인천 옹진군 영흥면 십리포 인근 야산에서 불이 났습니다. 소방당국 당국은 새벽 12시 56분쯤 대응1단계를 발령했고, 현재까지 인명피해는 없는 것으로 파악됐습니다. 옹진군청은 인근 주민과 등산객은 입산을 자제하고 위급 상황시 안전한 곳으로 대피하라는 재난 문자를...",
-          "guid": "AKR20261129025828uga",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261129100817Tkk#comments",
+          "content": "서울 강남구 대치동의 한 아파트에서 불이 나 주민들이 다쳤습니다. 소방 당국에 따르면 오늘(29일) 오전 6시 32분쯤 발생한 불로 2명이 심정지 상태로 병원에 이송됐습니다. 화상을 입고 의식이 저하된 1명과 연기를 흡입한 1명도 병원으로 옮겨졌습니다. 소방은 화재 발생 30여분 만에 불을 완전히 끄고 자세한 화재 원인을 파악 중입니다. #아파트 #대치동 #화재 #심정지 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 이지윤(ea...",
+          "contentSnippet": "서울 강남구 대치동의 한 아파트에서 불이 나 주민들이 다쳤습니다. 소방 당국에 따르면 오늘(29일) 오전 6시 32분쯤 발생한 불로 2명이 심정지 상태로 병원에 이송됐습니다. 화상을 입고 의식이 저하된 1명과 연기를 흡입한 1명도 병원으로 옮겨졌습니다. 소방은 화재 발생 30여분 만에 불을 완전히 끄고 자세한 화재 원인을 파악 중입니다. #아파트 #대치동 #화재 #심정지 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 이지윤(ea...",
+          "guid": "MYH20261129100817Tkk",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-11-28T17:58:30.000Z"
+          "isoDate": "2026-11-29T01:08:20.000Z"
         },
         {
-          "creator": "이지윤",
-          "title": "우크라, 러 정유시설 3곳 타격…에너지 수급 '불안'",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261129020914NAJ",
-          "pubDate": "Sun, 29 Nov 2026 02:09:16 +0900",
-          "content:encoded": "<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129020914NAJ_01_i.jpg\" alt=\"\"><span class=\"yna_title\">러시아 로스토프 노보샤흐틴스크 정유공장</span><span class=\"yna_caption\">[AP=연합뉴스 제공]</span><span class=\"yna_description\">[AP=연합뉴스 제공]</span></div>\n우크라이나가 러시아 에너지 수급 불안을 극대화하기 위해 정유시설을 상대로 한 공세 수위를 높이고 있습니다.\n\n로이터 통신에 따르면 우크라이나 국방부는 현지 시간 28일 러시아 로스토프주와 사마라주, 바시키르공화국의 석유 시설을 공격했다고 밝혔습니다.\n\n이중 로스토프주의 노보샤흐틴스크 정유공장은 최근 5일 새 두 번째 공격을 받았습니다.\n\n이달 들어 최소 15곳의 정유시설이 공격받으면서 러시아 내 에너지 수급 불안이 심화하는 모습입니다.\n\n러시아 정부는 연내 만료가 예정된 휘발유·항공유 수출 금지 조치, 연료 수입 조치를 연장하는 방안을 검토 중입니다.\n\n#우크라이나 #러시아 #정유시설 #전쟁\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
-          "content:encodedSnippet": "러시아 로스토프 노보샤흐틴스크 정유공장[AP=연합뉴스 제공][AP=연합뉴스 제공]\n우크라이나가 러시아 에너지 수급 불안을 극대화하기 위해 정유시설을 상대로 한 공세 수위를 높이고 있습니다.\n\n로이터 통신에 따르면 우크라이나 국방부는 현지 시간 28일 러시아 로스토프주와 사마라주, 바시키르공화국의 석유 시설을 공격했다고 밝혔습니다.\n\n이중 로스토프주의 노보샤흐틴스크 정유공장은 최근 5일 새 두 번째 공격을 받았습니다.\n\n이달 들어 최소 15곳의 정유시설이 공격받으면서 러시아 내 에너지 수급 불안이 심화하는 모습입니다.\n\n러시아 정부는 연내 만료가 예정된 휘발유·항공유 수출 금지 조치, 연료 수입 조치를 연장하는 방안을 검토 중입니다.\n\n#우크라이나 #러시아 #정유시설 #전쟁\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "creator": "최다훈",
+          "title": "경주 산불 진압에 헬기 13대 투입…진화율 80%",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261129100804pth",
+          "pubDate": "Sun, 29 Nov 2026 10:08:05 +0900",
+          "content:encoded": "오늘(29일) 새벽 1시 36분쯤 경북 경주시 양남면 상라리의 한 야산에서 불이 나 진화 작업이 이어지고 있습니다.\n\n당국은 대응 1단계를 발령하고 헬기 13대 등을 투입했으며, 오전 8시 기준으로 진화율은 80%입니다.\n\n불은 야산 9부 능선에서 시작됐으며, 불길의 길이는 약 500m로 추정됩니다.\n\n산림 당국은 산세가 험해 진화에 어려움을 겪는 가운데 산림 인접 지역 주민들의 대피를 유도했습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n최다훈(hoon@yna.co.kr)",
+          "content:encodedSnippet": "오늘(29일) 새벽 1시 36분쯤 경북 경주시 양남면 상라리의 한 야산에서 불이 나 진화 작업이 이어지고 있습니다.\n\n당국은 대응 1단계를 발령하고 헬기 13대 등을 투입했으며, 오전 8시 기준으로 진화율은 80%입니다.\n\n불은 야산 9부 능선에서 시작됐으며, 불길의 길이는 약 500m로 추정됩니다.\n\n산림 당국은 산세가 험해 진화에 어려움을 겪는 가운데 산림 인접 지역 주민들의 대피를 유도했습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n최다훈(hoon@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129020914NAJ_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261129/MYH20261129100804pth.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "이지윤",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261129020914NAJ#comments",
-          "content": "러시아 로스토프 노보샤흐틴스크 정유공장[AP=연합뉴스 제공][AP=연합뉴스 제공] 우크라이나가 러시아 에너지 수급 불안을 극대화하기 위해 정유시설을 상대로 한 공세 수위를 높이고 있습니다. 로이터 통신에 따르면 우크라이나 국방부는 현지 시간 28일 러시아 로스토프주와 사마라주, 바시키르공화국의 석유 시설을 공격했다고 밝혔습니다. 이중 로스토프주의 노보샤흐틴스크 정유공장은 최근 5일 새 두 번째 공격을 받았습니다. 이달 들어 최소 15곳의 ...",
-          "contentSnippet": "러시아 로스토프 노보샤흐틴스크 정유공장[AP=연합뉴스 제공][AP=연합뉴스 제공] 우크라이나가 러시아 에너지 수급 불안을 극대화하기 위해 정유시설을 상대로 한 공세 수위를 높이고 있습니다. 로이터 통신에 따르면 우크라이나 국방부는 현지 시간 28일 러시아 로스토프주와 사마라주, 바시키르공화국의 석유 시설을 공격했다고 밝혔습니다. 이중 로스토프주의 노보샤흐틴스크 정유공장은 최근 5일 새 두 번째 공격을 받았습니다. 이달 들어 최소 15곳의 ...",
-          "guid": "AKR20261129020914NAJ",
+          "dc:creator": "최다훈",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261129100804pth#comments",
+          "content": "오늘(29일) 새벽 1시 36분쯤 경북 경주시 양남면 상라리의 한 야산에서 불이 나 진화 작업이 이어지고 있습니다. 당국은 대응 1단계를 발령하고 헬기 13대 등을 투입했으며, 오전 8시 기준으로 진화율은 80%입니다. 불은 야산 9부 능선에서 시작됐으며, 불길의 길이는 약 500m로 추정됩니다. 산림 당국은 산세가 험해 진화에 어려움을 겪는 가운데 산림 인접 지역 주민들의 대피를 유도했습니다. 연합뉴스TV 기사문의 및 제보 : 카톡/라인...",
+          "contentSnippet": "오늘(29일) 새벽 1시 36분쯤 경북 경주시 양남면 상라리의 한 야산에서 불이 나 진화 작업이 이어지고 있습니다. 당국은 대응 1단계를 발령하고 헬기 13대 등을 투입했으며, 오전 8시 기준으로 진화율은 80%입니다. 불은 야산 9부 능선에서 시작됐으며, 불길의 길이는 약 500m로 추정됩니다. 산림 당국은 산세가 험해 진화에 어려움을 겪는 가운데 산림 인접 지역 주민들의 대피를 유도했습니다. 연합뉴스TV 기사문의 및 제보 : 카톡/라인...",
+          "guid": "MYH20261129100804pth",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-11-28T17:09:16.000Z"
+          "isoDate": "2026-11-29T01:08:05.000Z"
         },
         {
-          "creator": "이지윤",
-          "title": "사우디 연합군 \"사우디 남부 향하던 탄도미사일 요격\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261129015656nHK",
-          "pubDate": "Sun, 29 Nov 2026 01:56:57 +0900",
-          "content:encoded": "<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129015656nHK_01_i.jpg\" alt=\"\"><span class=\"yna_title\"></span><span class=\"yna_caption\">[로이터 연합뉴스 제공]</span><span class=\"yna_description\">[로이터 연합뉴스 제공]</span></div>\n예멘 후티 반군과 싸우는 사우디아라비아 주도 연합군이 사우디를 향해 발사된 탄도미사일을 요격했다고 로이터통신이 보도했습니다.\n\n사우디 주도 연합군은 현지 시간 28일 사우디 남부 알슈카이크로 향하던 후티 반군 탄도미사일 2발을 요격·파괴했다고 밝혔습니다.\n\n연합군 측은 미사일 잔해가 떨어졌지만 민간인 사상자는 발생하지 않았다고 전했습니다.\n\n알슈카이크는 사우디 남부 자잔 지역 홍해 연안에 위치한 도시로 사우디 남부 지역에 물·전력을 공급하는 주요 해수 담수화 시설과 발전시설이 있습니다.\n\n친이란 성향인 후티 반군은 몇 년간 이어진 휴전이 지난 7월 깨지자 사우디를 향한 공격 수위를 높이고 있습니다.\n\n#사우디 #미사일 #요격 #후티\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
-          "content:encodedSnippet": "[로이터 연합뉴스 제공][로이터 연합뉴스 제공]\n예멘 후티 반군과 싸우는 사우디아라비아 주도 연합군이 사우디를 향해 발사된 탄도미사일을 요격했다고 로이터통신이 보도했습니다.\n\n사우디 주도 연합군은 현지 시간 28일 사우디 남부 알슈카이크로 향하던 후티 반군 탄도미사일 2발을 요격·파괴했다고 밝혔습니다.\n\n연합군 측은 미사일 잔해가 떨어졌지만 민간인 사상자는 발생하지 않았다고 전했습니다.\n\n알슈카이크는 사우디 남부 자잔 지역 홍해 연안에 위치한 도시로 사우디 남부 지역에 물·전력을 공급하는 주요 해수 담수화 시설과 발전시설이 있습니다.\n\n친이란 성향인 후티 반군은 몇 년간 이어진 휴전이 지난 7월 깨지자 사우디를 향한 공격 수위를 높이고 있습니다.\n\n#사우디 #미사일 #요격 #후티\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "creator": "소재형",
+          "title": "이 대통령, 내일 마약범죄 전면전 범정부 전략회의 주재",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261129100542Dg4",
+          "pubDate": "Sun, 29 Nov 2026 10:05:43 +0900",
+          "content:encoded": "<b>마약범죄 국제화·고도화 및 청년층 마약류 사용 확산…범정부 대응 방안 논의</b>\n\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261129/AKR20261129100542Dg4_01_i.jpg\" alt=\"\"><span class=\"yna_title\">GS AI 데이터 센터 착공식에서 축사하는 이재명 대통령</span><span class=\"yna_caption\">(동해=연합뉴스) 황광모 기자 = 이재명 대통령이 28일 강원특별자치도 동해시에서 열린 GS AI 데이터 센터 착공식에 참석해 축사하고 있다. 2026.11.28 hkmpooh@yna.co.kr</span><span class=\"yna_description\">(동해=연합뉴스) 황광모 기자 = 이재명 대통령이 28일 강원특별자치도 동해시에서 열린 GS AI 데이터 센터 착공식에 참석해 축사하고 있다. 2026.11.28 hkmpooh@yna.co.kr</span></div>\n이재명 대통령이 내일(30일) 오후 2시 청와대에서 '마약범죄 전면전 범정부 전략회의'를 주재합니다.\n\n청와대에 따르면 이번 회의는 갈수록 국제화‧고도화되는 마약범죄와 청년층 중심의 마약류 사용 확산에 대응하기 위해 관계부처의 추진 현황을 점검하고, 범정부 차원의 대응 강화 방안을 논의하기 위해 마련됐습니다.\n\n정부는 이번 회의에서 논의된 내용을 바탕으로 후속 조치를 추진하고, 이행 상황을 점검해 나갈 계획입니다.\n\n국민주권정부 들어 이 대통령이 직접 주재하는 마약 관련 회의는 이번이 처음입니다.\n\n정부는 이번 회의에서 논의된 내용을 바탕으로 후속 조치를 신속히 추진하고, 이행 상황을 지속 점검해 나갈 계획입니다.\n\n#이재명 #대통령 #마약 #범정부\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n소재형(sojay@yna.co.kr)",
+          "content:encodedSnippet": "마약범죄 국제화·고도화 및 청년층 마약류 사용 확산…범정부 대응 방안 논의\n\n\nGS AI 데이터 센터 착공식에서 축사하는 이재명 대통령(동해=연합뉴스) 황광모 기자 = 이재명 대통령이 28일 강원특별자치도 동해시에서 열린 GS AI 데이터 센터 착공식에 참석해 축사하고 있다. 2026.11.28 hkmpooh@yna.co.kr(동해=연합뉴스) 황광모 기자 = 이재명 대통령이 28일 강원특별자치도 동해시에서 열린 GS AI 데이터 센터 착공식에 참석해 축사하고 있다. 2026.11.28 hkmpooh@yna.co.kr\n이재명 대통령이 내일(30일) 오후 2시 청와대에서 '마약범죄 전면전 범정부 전략회의'를 주재합니다.\n\n청와대에 따르면 이번 회의는 갈수록 국제화‧고도화되는 마약범죄와 청년층 중심의 마약류 사용 확산에 대응하기 위해 관계부처의 추진 현황을 점검하고, 범정부 차원의 대응 강화 방안을 논의하기 위해 마련됐습니다.\n\n정부는 이번 회의에서 논의된 내용을 바탕으로 후속 조치를 추진하고, 이행 상황을 점검해 나갈 계획입니다.\n\n국민주권정부 들어 이 대통령이 직접 주재하는 마약 관련 회의는 이번이 처음입니다.\n\n정부는 이번 회의에서 논의된 내용을 바탕으로 후속 조치를 신속히 추진하고, 이행 상황을 지속 점검해 나갈 계획입니다.\n\n#이재명 #대통령 #마약 #범정부\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n소재형(sojay@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129015656nHK_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261129/AKR20261129100542Dg4_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "이지윤",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261129015656nHK#comments",
-          "content": "[로이터 연합뉴스 제공][로이터 연합뉴스 제공] 예멘 후티 반군과 싸우는 사우디아라비아 주도 연합군이 사우디를 향해 발사된 탄도미사일을 요격했다고 로이터통신이 보도했습니다. 사우디 주도 연합군은 현지 시간 28일 사우디 남부 알슈카이크로 향하던 후티 반군 탄도미사일 2발을 요격·파괴했다고 밝혔습니다. 연합군 측은 미사일 잔해가 떨어졌지만 민간인 사상자는 발생하지 않았다고 전했습니다. 알슈카이크는 사우디 남부 자잔 지역 홍해 연안에 위치한 ...",
-          "contentSnippet": "[로이터 연합뉴스 제공][로이터 연합뉴스 제공] 예멘 후티 반군과 싸우는 사우디아라비아 주도 연합군이 사우디를 향해 발사된 탄도미사일을 요격했다고 로이터통신이 보도했습니다. 사우디 주도 연합군은 현지 시간 28일 사우디 남부 알슈카이크로 향하던 후티 반군 탄도미사일 2발을 요격·파괴했다고 밝혔습니다. 연합군 측은 미사일 잔해가 떨어졌지만 민간인 사상자는 발생하지 않았다고 전했습니다. 알슈카이크는 사우디 남부 자잔 지역 홍해 연안에 위치한 ...",
-          "guid": "AKR20261129015656nHK",
+          "dc:creator": "소재형",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261129100542Dg4#comments",
+          "content": "마약범죄 국제화·고도화 및 청년층 마약류 사용 확산…범정부 대응 방안 논의 GS AI 데이터 센터 착공식에서 축사하는 이재명 대통령(동해=연합뉴스) 황광모 기자 = 이재명 대통령이 28일 강원특별자치도 동해시에서 열린 GS AI 데이터 센터 착공식에 참석해 축사하고 있다. 2026.11.28 hkmpooh@yna.co.kr(동해=연합뉴스) 황광모 기자 = 이재명 대통령이 28일 강원특별자치도 동해시에서 열린 GS AI 데이터 센터 착공식에...",
+          "contentSnippet": "마약범죄 국제화·고도화 및 청년층 마약류 사용 확산…범정부 대응 방안 논의 GS AI 데이터 센터 착공식에서 축사하는 이재명 대통령(동해=연합뉴스) 황광모 기자 = 이재명 대통령이 28일 강원특별자치도 동해시에서 열린 GS AI 데이터 센터 착공식에 참석해 축사하고 있다. 2026.11.28 hkmpooh@yna.co.kr(동해=연합뉴스) 황광모 기자 = 이재명 대통령이 28일 강원특별자치도 동해시에서 열린 GS AI 데이터 센터 착공식에...",
+          "guid": "AKR20261129100542Dg4",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-11-28T16:56:57.000Z"
+          "isoDate": "2026-11-29T01:05:43.000Z"
         },
         {
-          "creator": "이지윤",
-          "title": "페루 군용 헬기, 코카 재배 구역서 추락…8명 사망",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261129013436soE",
-          "pubDate": "Sun, 29 Nov 2026 01:34:39 +0900",
-          "content:encoded": "<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129013436soE_01_i.jpg\" alt=\"\"><span class=\"yna_title\">MI-17 헬리콥터. 사고와는 직접적 관련 없음.</span><span class=\"yna_caption\">[AFP=연합뉴스 제공]</span><span class=\"yna_description\">[AFP=연합뉴스 제공]</span></div>\n페루의 대표적 코카 재배 지역에서 군 병력을 태운 헬기가 추락해 8명이 숨졌습니다.\n\nAFP 통신 등에 따르면 MI-17 기종의 공군 소속 헬기는 현지 시간 27일 남동부 아푸리막강 인근 아야쿠초주 카나이레 지역에서 추락한 채 발견됐습니다.\n\n국방부는 성명을 통해 \"수색 및 구조 작업을 통해 추락한 기체와 탑승했던 군인 9명을 발견했다\"고 밝혔습니다.\n\n이 가운데 8명이 사망하고 조종사 1명이 중상을 입어 수도 리마의 병원으로 후송됐습니다.\n\n사고가 난 지역은 페루 최대의 코카 재배 계곡으로, 마약 밀매 조직과 반군 '빛나는 길' 잔당이 활동하는 곳입니다.\n\n당국은 정확한 사고 경위를 조사하고 있습니다.\n\n#페루 #헬기 #추락 #사망\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
-          "content:encodedSnippet": "MI-17 헬리콥터. 사고와는 직접적 관련 없음.[AFP=연합뉴스 제공][AFP=연합뉴스 제공]\n페루의 대표적 코카 재배 지역에서 군 병력을 태운 헬기가 추락해 8명이 숨졌습니다.\n\nAFP 통신 등에 따르면 MI-17 기종의 공군 소속 헬기는 현지 시간 27일 남동부 아푸리막강 인근 아야쿠초주 카나이레 지역에서 추락한 채 발견됐습니다.\n\n국방부는 성명을 통해 \"수색 및 구조 작업을 통해 추락한 기체와 탑승했던 군인 9명을 발견했다\"고 밝혔습니다.\n\n이 가운데 8명이 사망하고 조종사 1명이 중상을 입어 수도 리마의 병원으로 후송됐습니다.\n\n사고가 난 지역은 페루 최대의 코카 재배 계곡으로, 마약 밀매 조직과 반군 '빛나는 길' 잔당이 활동하는 곳입니다.\n\n당국은 정확한 사고 경위를 조사하고 있습니다.\n\n#페루 #헬기 #추락 #사망\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "creator": "선예랑",
+          "title": "달라진 토익 시험장…떼면 흔적 남는 보안 스티커",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261129100201Not",
+          "pubDate": "Sun, 29 Nov 2026 10:02:04 +0900",
+          "content:encoded": "[앵커]\n\n인공지능(AI) 스마트안경을 이용한 시험 부정행위가 잇따르면서 어학시험장에도 비상이 걸렸습니다.\n\n토익은 오늘(29일) 치러지는 정기시험부터 안경에 보안 스티커를 붙이고 전파탐지기까지 도입하는데요.\n\n현장에 나가 있는 취재기자 연결해 자세히 알아보겠습니다.\n\n선예랑 기자.\n\n[기자]\n\n네, 토익 고사장에 나와 있습니다.\n\n수능 스마트기기 부정행위 논란 이후 각종 시험마다 여러 대응책을 내놓고 있는데요.\n\n오늘(29일) 오전부터 치러지고 있는 토익 정기 시험도 마찬가지입니다.\n\n한국토익위원회는 오늘(29일)부터 첨단 스마트기기를 이용한 부정행위를 막기 위해 강화된 시험 관리 기준을 적용하기로 했습니다.\n\n가장 눈에 띄는 건 복장 검사인데요.\n\n안경을 쓴 수험생은 감독관에게 안경에 이상이 없는지 확인을 받은 뒤, 안경테에 보안 스티커를 붙여야 합니다.\n\n시험 도중 AI 안경으로 바꿔 쓰는 걸 막기 위한 건데, 이 스티커는 한번 떼어내면 표면에 흔적이 남도록 제작됐습니다.\n\n옷에 달린 단추에도 보안 스티커를 붙여야 하고, 모자 착용은 금지됩니다.\n\n시험 중에는 연필과 커버를 제거한 지우개, 신분증, 아날로그 손목시계만 소지할 수 있습니다.\n\n탐지 장비도 강화됩니다.\n\n전국 모든 고사장에 전파탐지기를 도입하고, 시험 도중 화장실을 이용하거나 부정행위가 의심되는 수험자에 대해서는 금속탐지기를 활용한 별도 검사를 진행합니다.\n\n앞서 지난 5월 토익 시험에서는 AI 안경을 쓰고 부정행위를 한 응시자 2명이 적발됐는데요.\n\nAI 안경 등 스마트기기를 지니거나 사용하다 적발되면 시험 성적이 무효 처리되고, 4년 동안 시험에 응시할 수 없습니다.\n\n지난 주말부터 대학별로 논술고사도 잇따라 진행되고 있는데요.\n\n오늘 시험을 치르는 중앙대에서는 스마트기기를 불투명 보안봉투에 넣어 별도로 보관하고, 귀마개와 마스크 등의 착용도 제한하기로 했습니다.\n\n이화여대에선 아날로그 시계도 시험장에 들고 들어올 수 없도록 방침을 세웠습니다.\n\n지금까지 토익 고사장에서 전해드렸습니다.\n\n[현장연결 함정태]\n\n#AI #부정행위 #시험 #스마트안경 #토익 #대학논술\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n선예랑(rang@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n인공지능(AI) 스마트안경을 이용한 시험 부정행위가 잇따르면서 어학시험장에도 비상이 걸렸습니다.\n\n토익은 오늘(29일) 치러지는 정기시험부터 안경에 보안 스티커를 붙이고 전파탐지기까지 도입하는데요.\n\n현장에 나가 있는 취재기자 연결해 자세히 알아보겠습니다.\n\n선예랑 기자.\n\n[기자]\n\n네, 토익 고사장에 나와 있습니다.\n\n수능 스마트기기 부정행위 논란 이후 각종 시험마다 여러 대응책을 내놓고 있는데요.\n\n오늘(29일) 오전부터 치러지고 있는 토익 정기 시험도 마찬가지입니다.\n\n한국토익위원회는 오늘(29일)부터 첨단 스마트기기를 이용한 부정행위를 막기 위해 강화된 시험 관리 기준을 적용하기로 했습니다.\n\n가장 눈에 띄는 건 복장 검사인데요.\n\n안경을 쓴 수험생은 감독관에게 안경에 이상이 없는지 확인을 받은 뒤, 안경테에 보안 스티커를 붙여야 합니다.\n\n시험 도중 AI 안경으로 바꿔 쓰는 걸 막기 위한 건데, 이 스티커는 한번 떼어내면 표면에 흔적이 남도록 제작됐습니다.\n\n옷에 달린 단추에도 보안 스티커를 붙여야 하고, 모자 착용은 금지됩니다.\n\n시험 중에는 연필과 커버를 제거한 지우개, 신분증, 아날로그 손목시계만 소지할 수 있습니다.\n\n탐지 장비도 강화됩니다.\n\n전국 모든 고사장에 전파탐지기를 도입하고, 시험 도중 화장실을 이용하거나 부정행위가 의심되는 수험자에 대해서는 금속탐지기를 활용한 별도 검사를 진행합니다.\n\n앞서 지난 5월 토익 시험에서는 AI 안경을 쓰고 부정행위를 한 응시자 2명이 적발됐는데요.\n\nAI 안경 등 스마트기기를 지니거나 사용하다 적발되면 시험 성적이 무효 처리되고, 4년 동안 시험에 응시할 수 없습니다.\n\n지난 주말부터 대학별로 논술고사도 잇따라 진행되고 있는데요.\n\n오늘 시험을 치르는 중앙대에서는 스마트기기를 불투명 보안봉투에 넣어 별도로 보관하고, 귀마개와 마스크 등의 착용도 제한하기로 했습니다.\n\n이화여대에선 아날로그 시계도 시험장에 들고 들어올 수 없도록 방침을 세웠습니다.\n\n지금까지 토익 고사장에서 전해드렸습니다.\n\n[현장연결 함정태]\n\n#AI #부정행위 #시험 #스마트안경 #토익 #대학논술\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n선예랑(rang@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129013436soE_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261129/MYH20261129100201Not.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "이지윤",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261129013436soE#comments",
-          "content": "MI-17 헬리콥터. 사고와는 직접적 관련 없음.[AFP=연합뉴스 제공][AFP=연합뉴스 제공] 페루의 대표적 코카 재배 지역에서 군 병력을 태운 헬기가 추락해 8명이 숨졌습니다. AFP 통신 등에 따르면 MI-17 기종의 공군 소속 헬기는 현지 시간 27일 남동부 아푸리막강 인근 아야쿠초주 카나이레 지역에서 추락한 채 발견됐습니다. 국방부는 성명을 통해 \"수색 및 구조 작업을 통해 추락한 기체와 탑승했던 군인 9명을 발견했다\"고 밝혔습니...",
-          "contentSnippet": "MI-17 헬리콥터. 사고와는 직접적 관련 없음.[AFP=연합뉴스 제공][AFP=연합뉴스 제공] 페루의 대표적 코카 재배 지역에서 군 병력을 태운 헬기가 추락해 8명이 숨졌습니다. AFP 통신 등에 따르면 MI-17 기종의 공군 소속 헬기는 현지 시간 27일 남동부 아푸리막강 인근 아야쿠초주 카나이레 지역에서 추락한 채 발견됐습니다. 국방부는 성명을 통해 \"수색 및 구조 작업을 통해 추락한 기체와 탑승했던 군인 9명을 발견했다\"고 밝혔습니...",
-          "guid": "AKR20261129013436soE",
+          "dc:creator": "선예랑",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261129100201Not#comments",
+          "content": "[앵커] 인공지능(AI) 스마트안경을 이용한 시험 부정행위가 잇따르면서 어학시험장에도 비상이 걸렸습니다. 토익은 오늘(29일) 치러지는 정기시험부터 안경에 보안 스티커를 붙이고 전파탐지기까지 도입하는데요. 현장에 나가 있는 취재기자 연결해 자세히 알아보겠습니다. 선예랑 기자. [기자] 네, 토익 고사장에 나와 있습니다. 수능 스마트기기 부정행위 논란 이후 각종 시험마다 여러 대응책을 내놓고 있는데요. 오늘(29일) 오전부터 치러지고 있는 ...",
+          "contentSnippet": "[앵커] 인공지능(AI) 스마트안경을 이용한 시험 부정행위가 잇따르면서 어학시험장에도 비상이 걸렸습니다. 토익은 오늘(29일) 치러지는 정기시험부터 안경에 보안 스티커를 붙이고 전파탐지기까지 도입하는데요. 현장에 나가 있는 취재기자 연결해 자세히 알아보겠습니다. 선예랑 기자. [기자] 네, 토익 고사장에 나와 있습니다. 수능 스마트기기 부정행위 논란 이후 각종 시험마다 여러 대응책을 내놓고 있는데요. 오늘(29일) 오전부터 치러지고 있는 ...",
+          "guid": "MYH20261129100201Not",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-11-28T16:34:39.000Z"
+          "isoDate": "2026-11-29T01:02:04.000Z"
         },
         {
-          "creator": "이지윤",
-          "title": "대만 지방선거서 야당 국민당 '11대10' 승리…집권 민진당 약진",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261129002754UtB",
-          "pubDate": "Sun, 29 Nov 2026 00:27:54 +0900",
-          "content:encoded": "<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129002754UtB_01_i.jpg\" alt=\"\"><span class=\"yna_title\">장완안 대만 국민당 타이베이시장 후보</span><span class=\"yna_caption\">[AP=연합뉴스 자료사진 제공]</span><span class=\"yna_description\">[AP=연합뉴스 자료사진 제공]</span></div>\n대만 지방선거에서 야당인 중국국민당이 집권당인 민주진보당에 가까스로 승리했습니다.\n\n대만 방송사 TVBS에 따르면 현지 시간 28일 오후 11시 기준 국민당 후보는 6대 직할시 중 타이베이와 신베이, 타오위안에서 승리를 확정했습니다.\n\n직할시를 포함해 이날 선거를 치른 22개 시·현으로 범위를 넓히면 국민당은 11곳에서, 민진당은 10곳에서 승리했습니다.\n\n관심을 모았던 수도 타이베이시장 선거에선 장제스 대만 초대 총통의 증손자인 국민당 장완안 후보가 과반이 넘는 지지를 얻어 재선에 성공했습니다.\n\n격전지로 꼽혔던 대만 최대 인구의 신베이시장 선거에서도 국민당 리쓰촨 후보가 51.2%의 득표율로 민진당 쑤차오후이 후보를 제쳤습니다.\n\n이번 선거 결과는 국민당이 민진당에 '14대5'로 이긴 2022년 선거와 비교하면 민진당이 지방 권력 확대에 일정한 성공을 거둔 것이라는 평가가 나옵니다.\n\n#대만 #지방선거 #국민당 #타이베이\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
-          "content:encodedSnippet": "장완안 대만 국민당 타이베이시장 후보[AP=연합뉴스 자료사진 제공][AP=연합뉴스 자료사진 제공]\n대만 지방선거에서 야당인 중국국민당이 집권당인 민주진보당에 가까스로 승리했습니다.\n\n대만 방송사 TVBS에 따르면 현지 시간 28일 오후 11시 기준 국민당 후보는 6대 직할시 중 타이베이와 신베이, 타오위안에서 승리를 확정했습니다.\n\n직할시를 포함해 이날 선거를 치른 22개 시·현으로 범위를 넓히면 국민당은 11곳에서, 민진당은 10곳에서 승리했습니다.\n\n관심을 모았던 수도 타이베이시장 선거에선 장제스 대만 초대 총통의 증손자인 국민당 장완안 후보가 과반이 넘는 지지를 얻어 재선에 성공했습니다.\n\n격전지로 꼽혔던 대만 최대 인구의 신베이시장 선거에서도 국민당 리쓰촨 후보가 51.2%의 득표율로 민진당 쑤차오후이 후보를 제쳤습니다.\n\n이번 선거 결과는 국민당이 민진당에 '14대5'로 이긴 2022년 선거와 비교하면 민진당이 지방 권력 확대에 일정한 성공을 거둔 것이라는 평가가 나옵니다.\n\n#대만 #지방선거 #국민당 #타이베이\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "creator": "윤석이",
+          "title": "강풍 속 경주 산불…7시간여 만에 주불 진화 성공",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261129100023D7e",
+          "pubDate": "Sun, 29 Nov 2026 10:00:24 +0900",
+          "content:encoded": "소방 대응 1단계가 발령됐던 경북 경주시 양남면 산불이 7시간여 만에 진화됐습니다.\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261129/AKR20261129100023D7e_01_i.jpg\" alt=\"\"><span class=\"yna_title\">경주 산불 진화</span><span class=\"yna_caption\">[산림청 제공. 재판매 및 DB 금지]</span><span class=\"yna_description\">[산림청 제공. 재판매 및 DB 금지]</span></div>\n\n산불 당국에 따르면 오늘(29일) 새벽 1시 반쯤 경주시 양남면 상라리 인근 야산에서 발생했던 산불은 7시간여 만인 오전 9시쯤 주불이 진화됐습니다.\n\n앞서 경주시와 산림 당국은 소방대응 1단계를 발령하고 장비 72대와 인력 253명을 동원해 진화 작업을 벌였습니다.\n\n불이 나자 경주시는 인근 마을 주민 9명을 대피시켰고, 인명 피해는 발생하지 않았습니다.\n\n산림 당국은 정확한 산불 발생 원인과 피해 규모 등을 조사하고 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n윤석이(seokyee@yna.co.kr)",
+          "content:encodedSnippet": "소방 대응 1단계가 발령됐던 경북 경주시 양남면 산불이 7시간여 만에 진화됐습니다.\n\n경주 산불 진화[산림청 제공. 재판매 및 DB 금지][산림청 제공. 재판매 및 DB 금지]\n\n산불 당국에 따르면 오늘(29일) 새벽 1시 반쯤 경주시 양남면 상라리 인근 야산에서 발생했던 산불은 7시간여 만인 오전 9시쯤 주불이 진화됐습니다.\n\n앞서 경주시와 산림 당국은 소방대응 1단계를 발령하고 장비 72대와 인력 253명을 동원해 진화 작업을 벌였습니다.\n\n불이 나자 경주시는 인근 마을 주민 9명을 대피시켰고, 인명 피해는 발생하지 않았습니다.\n\n산림 당국은 정확한 산불 발생 원인과 피해 규모 등을 조사하고 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n윤석이(seokyee@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261129002754UtB_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261129/AKR20261129100023D7e_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "이지윤",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261129002754UtB#comments",
-          "content": "장완안 대만 국민당 타이베이시장 후보[AP=연합뉴스 자료사진 제공][AP=연합뉴스 자료사진 제공] 대만 지방선거에서 야당인 중국국민당이 집권당인 민주진보당에 가까스로 승리했습니다. 대만 방송사 TVBS에 따르면 현지 시간 28일 오후 11시 기준 국민당 후보는 6대 직할시 중 타이베이와 신베이, 타오위안에서 승리를 확정했습니다. 직할시를 포함해 이날 선거를 치른 22개 시·현으로 범위를 넓히면 국민당은 11곳에서, 민진당은 10곳에서 승리...",
-          "contentSnippet": "장완안 대만 국민당 타이베이시장 후보[AP=연합뉴스 자료사진 제공][AP=연합뉴스 자료사진 제공] 대만 지방선거에서 야당인 중국국민당이 집권당인 민주진보당에 가까스로 승리했습니다. 대만 방송사 TVBS에 따르면 현지 시간 28일 오후 11시 기준 국민당 후보는 6대 직할시 중 타이베이와 신베이, 타오위안에서 승리를 확정했습니다. 직할시를 포함해 이날 선거를 치른 22개 시·현으로 범위를 넓히면 국민당은 11곳에서, 민진당은 10곳에서 승리...",
-          "guid": "AKR20261129002754UtB",
+          "dc:creator": "윤석이",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261129100023D7e#comments",
+          "content": "소방 대응 1단계가 발령됐던 경북 경주시 양남면 산불이 7시간여 만에 진화됐습니다. 경주 산불 진화[산림청 제공. 재판매 및 DB 금지][산림청 제공. 재판매 및 DB 금지] 산불 당국에 따르면 오늘(29일) 새벽 1시 반쯤 경주시 양남면 상라리 인근 야산에서 발생했던 산불은 7시간여 만인 오전 9시쯤 주불이 진화됐습니다. 앞서 경주시와 산림 당국은 소방대응 1단계를 발령하고 장비 72대와 인력 253명을 동원해 진화 작업을 벌였습니다. ...",
+          "contentSnippet": "소방 대응 1단계가 발령됐던 경북 경주시 양남면 산불이 7시간여 만에 진화됐습니다. 경주 산불 진화[산림청 제공. 재판매 및 DB 금지][산림청 제공. 재판매 및 DB 금지] 산불 당국에 따르면 오늘(29일) 새벽 1시 반쯤 경주시 양남면 상라리 인근 야산에서 발생했던 산불은 7시간여 만인 오전 9시쯤 주불이 진화됐습니다. 앞서 경주시와 산림 당국은 소방대응 1단계를 발령하고 장비 72대와 인력 253명을 동원해 진화 작업을 벌였습니다. ...",
+          "guid": "AKR20261129100023D7e",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-11-28T15:27:54.000Z"
-        },
-        {
-          "creator": "이지윤",
-          "title": "대만 지방선거 개표 중반 박빙…국민당, 민진당에 근소 우세",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261128213119hPc",
-          "pubDate": "Sat, 28 Nov 2026 21:31:21 +0900",
-          "content:encoded": "<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261128213119hPc_01_i.jpg\" alt=\"\"><span class=\"yna_title\">라이칭더 대만 총통</span><span class=\"yna_caption\">[연합뉴스 자료사진 제공]</span><span class=\"yna_description\">[연합뉴스 자료사진 제공]</span></div>\n대만 지방선거에서 야당인 중국국민당이 개표 중반 박빙 구도 속 집권당인 민주진보당에 근소한 우세를 보이고 있습니다.\n\n현지 시간 28일 오후 7시 20분 기준 대만 방송사 TVBS에 따르면 국민당은 6대 직할시 가운데 수도 타이베이와 신베이·타오위안에서 선두를 달리고 있고, 민진당은 타이중·타이난·가오슝에서 1위를 유지 중입니다.\n\n직할시를 포함해 이날 선거를 치른 22개 시·현으로 범위를 넓히면 국민당은 지룽 등 11곳에서, 민진당은 펑화 등 10곳에서 우세를 점하고 있습니다.\n\n이목이 쏠린 타이베이시장 선거에선 장제스 대만 초대 총통의 증손자이자 현직 시장인 국민당 장완안 후보가 53.8%의 득표율로 47만여 표를 기록하며 민진당 선보양 후보를 비교적 큰 표 차로 따돌리고 있습니다.\n\n중간 개표 상황이 최종 결과까지 그대로 확정된다면 '친미·독립' 성향의 라이칭더 정권과 집권 민진당은 2028년 대선을 앞둔 중간평가에서 일정한 성과를 거뒀다는 평가를 받게 될 것으로 보입니다.\n\n#대만 #중국국민당 #지방선거 #라이칭더\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
-          "content:encodedSnippet": "라이칭더 대만 총통[연합뉴스 자료사진 제공][연합뉴스 자료사진 제공]\n대만 지방선거에서 야당인 중국국민당이 개표 중반 박빙 구도 속 집권당인 민주진보당에 근소한 우세를 보이고 있습니다.\n\n현지 시간 28일 오후 7시 20분 기준 대만 방송사 TVBS에 따르면 국민당은 6대 직할시 가운데 수도 타이베이와 신베이·타오위안에서 선두를 달리고 있고, 민진당은 타이중·타이난·가오슝에서 1위를 유지 중입니다.\n\n직할시를 포함해 이날 선거를 치른 22개 시·현으로 범위를 넓히면 국민당은 지룽 등 11곳에서, 민진당은 펑화 등 10곳에서 우세를 점하고 있습니다.\n\n이목이 쏠린 타이베이시장 선거에선 장제스 대만 초대 총통의 증손자이자 현직 시장인 국민당 장완안 후보가 53.8%의 득표율로 47만여 표를 기록하며 민진당 선보양 후보를 비교적 큰 표 차로 따돌리고 있습니다.\n\n중간 개표 상황이 최종 결과까지 그대로 확정된다면 '친미·독립' 성향의 라이칭더 정권과 집권 민진당은 2028년 대선을 앞둔 중간평가에서 일정한 성과를 거뒀다는 평가를 받게 될 것으로 보입니다.\n\n#대만 #중국국민당 #지방선거 #라이칭더\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261128/AKR20261128213119hPc_01_i.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "이지윤",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261128213119hPc#comments",
-          "content": "라이칭더 대만 총통[연합뉴스 자료사진 제공][연합뉴스 자료사진 제공] 대만 지방선거에서 야당인 중국국민당이 개표 중반 박빙 구도 속 집권당인 민주진보당에 근소한 우세를 보이고 있습니다. 현지 시간 28일 오후 7시 20분 기준 대만 방송사 TVBS에 따르면 국민당은 6대 직할시 가운데 수도 타이베이와 신베이·타오위안에서 선두를 달리고 있고, 민진당은 타이중·타이난·가오슝에서 1위를 유지 중입니다. 직할시를 포함해 이날 선거를 치른 22개 ...",
-          "contentSnippet": "라이칭더 대만 총통[연합뉴스 자료사진 제공][연합뉴스 자료사진 제공] 대만 지방선거에서 야당인 중국국민당이 개표 중반 박빙 구도 속 집권당인 민주진보당에 근소한 우세를 보이고 있습니다. 현지 시간 28일 오후 7시 20분 기준 대만 방송사 TVBS에 따르면 국민당은 6대 직할시 가운데 수도 타이베이와 신베이·타오위안에서 선두를 달리고 있고, 민진당은 타이중·타이난·가오슝에서 1위를 유지 중입니다. 직할시를 포함해 이날 선거를 치른 22개 ...",
-          "guid": "AKR20261128213119hPc",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-11-28T12:31:21.000Z"
+          "isoDate": "2026-11-29T01:00:24.000Z"
         }
       ]
     }
