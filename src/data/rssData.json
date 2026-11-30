@@ -7,6 +7,176 @@
       "priority": 1,
       "data": [
         {
+          "title": "Ask HN: Apple이 제 개발자 계정을 정지한 지 69일째인데 담당자가 아무도 응답하지 않습니다",
+          "link": "https://news.hada.io/topic?id=38124&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-30T11:32:18.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>독립 iOS 개발자로, 2026년 9월 22일 앱 업데이트 처리 완료 44분 뒤 <strong>Apple Developer Program 멤버십이 정지됨</strong>. Apple은 러시아 또는 벨라루스 소재이며 디지털 자산 거래에 관여할 가능성이 있다는 이유를 들었지만, 실제로는 아르헨티나에 거주하는 아르헨티나 시민이며 앱은 현지 환전소의 USDT 포함 공개 환율만 표시하고 디지털 자산 보유/거래/교환/자문은 하지 않음. 수년 전 러시아 서류로 등록한 계정이 자동 심사에 걸린 것으로 추정함</li><li>당일 요청받은 서면 확인서, 아르헨티나 신분증, 세무 등록 서류, 시민권 증명서를 모두 제출했으나 <strong>결정이나 설명, 담당자 연락이 전혀 없음</strong>. 개발자 계약에 따른 공식 통지를 이메일과 등기우편으로 보냈지만 14일 기한 이후에도 답변이 없고, 여러 지원 요청과 GDPR 데이터 접근 요청에는 자동 응답만 받았으며 업무시간에도 계정의 전화 지원을 이용할 수 없음</li><li>특별 대우가 아니라 <strong>제출 서류 검토와 결정</strong>을 원하며, 담당자나 처리 일정, 이의 제기 경로 없이 두 달 넘게 생계가 막힌 상황에 실망하고 있음. Apple 관계자에게 Team ID <code>5XJCC23FML</code>을 제공하며 즉시 신원 재확인이 가능하다고 전하고, 비슷한 계정 정지를 실제로 해결한 경험을 구함</li></ul></div>…",
+          "contentSnippet": "독립 iOS 개발자로, 2026년 9월 22일 앱 업데이트 처리 완료 44분 뒤 Apple Developer Program 멤버십이 정지됨. Apple은 러시아 또는 벨라루스 소재이며 디지털 자산 거래에 관여할 가능성이 있다는 이유를 들었지만, 실제로는 아르헨티나에 거주하는 아르헨티나 시민이며 앱은 현지 환전소의 USDT 포함 공개 환율만 표시하고 디지털 자산 보유/거래/교환/자문은 하지 않음. 수년 전 러시아 서류로 등록한 계정이 자동 심사에 걸린 것으로 추정함\n당일 요청받은 서면 확인서, 아르헨티나 신분증, 세무 등록 서류, 시민권 증명서를 모두 제출했으나 결정이나 설명, 담당자 연락이 전혀 없음. 개발자 계약에 따른 공식 통지를 이메일과 등기우편으로 보냈지만 14일 기한 이후에도 답변이 없고, 여러 지원 요청과 GDPR 데이터 접근 요청에는 자동 응답만 받았으며 업무시간에도 계정의 전화 지원을 이용할 수 없음\n특별 대우가 아니라 제출 서류 검토와 결정을 원하며, 담당자나 처리 일정, 이의 제기 경로 없이 두 달 넘게 생계가 막힌 상황에 실망하고 있음. Apple 관계자에게 Team ID 5XJCC23FML을 제공하며 즉시 신원 재확인이 가능하다고 전하고, 비슷한 계정 정지를 실제로 해결한 경험을 구함\n\n…",
+          "id": "https://news.hada.io/topic?id=38124",
+          "isoDate": "2026-11-30T11:32:18.000Z"
+        },
+        {
+          "title": "Show GN: EasyDown - 공개 게시물 URL을 영상·이미지·오디오 데이터로 정리하는 API",
+          "link": "https://news.hada.io/topic?id=38122&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-30T10:02:31.000Z",
+          "author": "mrzhangbo",
+          "content": "<div><p>안녕하세요. EasyDown을 만든 Zhang Bo입니다. 제가 직접 만든 웹사이트로 생계를 꾸리면서, 필요한 분들에게도 도움이 되고 싶습니다. 서로에게 도움이 되는 서비스를 만드는 것이 제 목표입니다.</p><p>EasyDown의 개발자 API는 지원하는 공개 게시물 URL을 받아 영상, 이미지, 오디오 정보를 공통 형식으로 정리합니다. 여러 플랫폼을 연동할 때 플랫폼마다 다른 응답을 처리해야 하는 부담을 줄이기 위해 만들었습니다.</p><p>계정을 만든 뒤 API 키를 발급받으면, 처리할 권한이 있는 공개 게시물 URL로 POST /api/v1/parse를 호출해 볼 수 있습니다. 개발자 API는 크레딧 방식으로 운영하며, 반환되는 미디어 종류는 플랫폼과 게시물에 따라 달라집니다.</p></div>…",
+          "contentSnippet": "안녕하세요. EasyDown을 만든 Zhang Bo입니다. 제가 직접 만든 웹사이트로 생계를 꾸리면서, 필요한 분들에게도 도움이 되고 싶습니다. 서로에게 도움이 되는 서비스를 만드는 것이 제 목표입니다.\nEasyDown의 개발자 API는 지원하는 공개 게시물 URL을 받아 영상, 이미지, 오디오 정보를 공통 형식으로 정리합니다. 여러 플랫폼을 연동할 때 플랫폼마다 다른 응답을 처리해야 하는 부담을 줄이기 위해 만들었습니다.\n계정을 만든 뒤 API 키를 발급받으면, 처리할 권한이 있는 공개 게시물 URL로 POST /api/v1/parse를 호출해 볼 수 있습니다. 개발자 API는 크레딧 방식으로 운영하며, 반환되는 미디어 종류는 플랫폼과 게시물에 따라 달라집니다.\n…",
+          "id": "https://news.hada.io/topic?id=38122",
+          "isoDate": "2026-11-30T10:02:31.000Z"
+        },
+        {
+          "title": "Verified Garbage: 실험적인 형식 검증 암호화 라이브러리",
+          "link": "https://news.hada.io/topic?id=38121&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-30T10:02:27.000Z",
+          "author": "neo",
+          "content": "<div><ul><li><strong>Verified Garbage</strong>는 암호화 알고리듬을 어셈블리로 구현하고, Lean 명세를 바탕으로 정확성과 상수 시간 실행을 형식 검증하는 실험적 라이브러리임</li><li><strong>LLM</strong>으로 구현과 정교한 최적화를 수행하고, 형식 검증으로 최적화의 유효성을 확인하는 방식으로 여러 알고리듬과 명령어 집합을 지원함</li><li><strong>pyca/cryptography가 사용하는 모든 암호화 알고리듬</strong>을 형식 검증해 지원하며, x86, x86-64, ARMv7, ARM64, PPC64le, RISCV64에서 실행됨</li><li>정확성은 <strong>암호화 알고리듬과 CPU 명령어 집합 명세의 정확성</strong>에 의존하며, 이 명세는 LLM이 작성하고 사람이 검</li></ul></div>…",
+          "contentSnippet": "Verified Garbage는 암호화 알고리듬을 어셈블리로 구현하고, Lean 명세를 바탕으로 정확성과 상수 시간 실행을 형식 검증하는 실험적 라이브러리임\nLLM으로 구현과 정교한 최적화를 수행하고, 형식 검증으로 최적화의 유효성을 확인하는 방식으로 여러 알고리듬과 명령어 집합을 지원함\npyca/cryptography가 사용하는 모든 암호화 알고리듬을 형식 검증해 지원하며, x86, x86-64, ARMv7, ARM64, PPC64le, RISCV64에서 실행됨\n정확성은 암호화 알고리듬과 CPU 명령어 집합 명세의 정확성에 의존하며, 이 명세는 LLM이 작성하고 사람이 검\n\n…",
+          "id": "https://news.hada.io/topic?id=38121",
+          "isoDate": "2026-11-30T10:02:27.000Z"
+        },
+        {
+          "title": "셀프 호스팅 소프트웨어 개발 공장",
+          "link": "https://news.hada.io/topic?id=38118&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-30T08:39:50.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>집의 상시 가동 서버에서 <strong>프로젝트별 VM과 Claude Code 에이전트</strong>를 실행하고, Forgejo 이슈로 작업을 지시하는 원격 개발 환경을 구축함</li><li><strong>VLAN 분리와 비밀정보 프록시</strong>로 개발 VM, 지원 서비스, CI 실행기를 격리하고, 배포용 SSH 키는 에이전트가 접근할 수 없는 별도 서비스로 옮김</li><li>자체 제어 도구 <strong><code>kamino</code></strong> 가 VM 생성부터 저장소 권한, 비밀정보, 개발 도구까지 구성해, 손상된 환경을 수작업 없이 재생성할 수 있도록 함</li><li>자체 하네스 <strong><code>tipoca</code></strong> 가 이슈 기반 작업과 정기 작업을 조율하며, 외부 입력을 받는 정기 작업은 낮은 권한으로 실</li></ul></div>…",
+          "contentSnippet": "집의 상시 가동 서버에서 프로젝트별 VM과 Claude Code 에이전트를 실행하고, Forgejo 이슈로 작업을 지시하는 원격 개발 환경을 구축함\nVLAN 분리와 비밀정보 프록시로 개발 VM, 지원 서비스, CI 실행기를 격리하고, 배포용 SSH 키는 에이전트가 접근할 수 없는 별도 서비스로 옮김\n자체 제어 도구 kamino 가 VM 생성부터 저장소 권한, 비밀정보, 개발 도구까지 구성해, 손상된 환경을 수작업 없이 재생성할 수 있도록 함\n자체 하네스 tipoca 가 이슈 기반 작업과 정기 작업을 조율하며, 외부 입력을 받는 정기 작업은 낮은 권한으로 실\n\n…",
+          "id": "https://news.hada.io/topic?id=38118",
+          "isoDate": "2026-11-30T08:39:50.000Z"
+        },
+        {
+          "title": "스도쿠의 숨겨진 규칙",
+          "link": "https://news.hada.io/topic?id=38117&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-30T08:36:49.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>스도쿠의 <strong>“해는 정확히 하나”라는 유일성</strong>을 전제로 삼으면, 명시된 기본 규칙만으로 풀 때와는 다른 논리적 풀이 기법을 사용할 수 있음</li><li><strong>치명적 패턴(Deadly Pattern)</strong> 은 복수의 해를 허용하는 배치로, 유일한 해를 가진 퍼즐에서는 이런 패턴이 완성되지 않도록 후보를 선택할 수 있음</li><li><strong>유일 직사각형(Unique Rectangle)</strong> 예시에서는 네 칸의 후보가 모두 2와 3이면 두 가지 해가 가능하므로, 한 칸에 추가된 후보 1을 선택해 이 패턴을 피함</li><li><strong>Bivalue Universal Grave(BUG)</strong> 예시에서는 남은 모든 칸이 두 후보를 갖는 배치 대신, 한 칸에</li></ul></div>…",
+          "contentSnippet": "스도쿠의 “해는 정확히 하나”라는 유일성을 전제로 삼으면, 명시된 기본 규칙만으로 풀 때와는 다른 논리적 풀이 기법을 사용할 수 있음\n치명적 패턴(Deadly Pattern) 은 복수의 해를 허용하는 배치로, 유일한 해를 가진 퍼즐에서는 이런 패턴이 완성되지 않도록 후보를 선택할 수 있음\n유일 직사각형(Unique Rectangle) 예시에서는 네 칸의 후보가 모두 2와 3이면 두 가지 해가 가능하므로, 한 칸에 추가된 후보 1을 선택해 이 패턴을 피함\nBivalue Universal Grave(BUG) 예시에서는 남은 모든 칸이 두 후보를 갖는 배치 대신, 한 칸에\n\n…",
+          "id": "https://news.hada.io/topic?id=38117",
+          "isoDate": "2026-11-30T08:36:49.000Z"
+        },
+        {
+          "title": "Show GN: 리펜 - 노션을 오픈소스로 다시 만들어 보고 있습니다",
+          "link": "https://news.hada.io/topic?id=38116&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-30T08:24:51.000Z",
+          "author": "melodysdreamj",
+          "content": "<div><p>안녕하세요. 노션을 오픈소스(AGPL-3.0)로 다시 만들어 보고 있는 리펜을 조심스럽게 소개드립니다. 아직 부족한 점이 많지만, 여러분의 의견을 듣고 싶어 올려 봅니다.</p><p>노션처럼 페이지와 데이터베이스(표·보드·캘린더·갤러리 등), 관계·롤업·수식, 템플릿, 댓글을 쓸 수 있도록 만들고 있습니다.</p><ul><li>맥·윈도 앱이나 NAS·도커에 직접 설치해 쓰는 방식입니다. 데이터는 폴더 하나(SQLite)에 남고, 블록·파일 개수 제한은 두지 않았습니다.</li><li>노션 작업공간을 페이지·DB·관계·파일까지 옮겨 올 수 있게 해 두었습니다. 다만 아직 매끄럽지 않</li></ul></div>…",
+          "contentSnippet": "안녕하세요. 노션을 오픈소스(AGPL-3.0)로 다시 만들어 보고 있는 리펜을 조심스럽게 소개드립니다. 아직 부족한 점이 많지만, 여러분의 의견을 듣고 싶어 올려 봅니다.\n노션처럼 페이지와 데이터베이스(표·보드·캘린더·갤러리 등), 관계·롤업·수식, 템플릿, 댓글을 쓸 수 있도록 만들고 있습니다.\n\n맥·윈도 앱이나 NAS·도커에 직접 설치해 쓰는 방식입니다. 데이터는 폴더 하나(SQLite)에 남고, 블록·파일 개수 제한은 두지 않았습니다.\n노션 작업공간을 페이지·DB·관계·파일까지 옮겨 올 수 있게 해 두었습니다. 다만 아직 매끄럽지 않\n\n…",
+          "id": "https://news.hada.io/topic?id=38116",
+          "isoDate": "2026-11-30T08:24:51.000Z"
+        },
+        {
+          "title": "Tufte CSS의 사이드노트 사용을 재고해 보시겠어요?",
+          "link": "https://news.hada.io/topic?id=38114&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-30T08:02:57.000Z",
+          "author": "neo",
+          "content": "<div><ul><li><strong>Tufte CSS의 인라인 사이드노트</strong>는 화면에서는 본문 옆에 깔끔하게 보이지만, 본문 중간에 주석을 넣는 HTML 구조 때문에 읽기 모드나 모바일 환경에서 문제가 생길 수 있음</li><li><strong>텍스트 선택과 복사</strong>에서는 시각적으로 분리된 주석까지 본문에 끼어들며, DOM 순서를 따르는 읽기 모드와 텍스트 브라우저에서도 문장 흐름이 끊김</li><li>좁은 화면에서 주석을 접는 <strong>체크박스 CSS 기법</strong>은 JavaScript 없이 작동하지만, 내용을 확인하려면 눌러야 하므로 독서 흐름을 방해할 수 있음</li><li>대안은 주석을 <strong>독립된 각주 블록</strong>으로 참조 문단 바로 아래에 두고, CSS로</li></ul></div>…",
+          "contentSnippet": "Tufte CSS의 인라인 사이드노트는 화면에서는 본문 옆에 깔끔하게 보이지만, 본문 중간에 주석을 넣는 HTML 구조 때문에 읽기 모드나 모바일 환경에서 문제가 생길 수 있음\n텍스트 선택과 복사에서는 시각적으로 분리된 주석까지 본문에 끼어들며, DOM 순서를 따르는 읽기 모드와 텍스트 브라우저에서도 문장 흐름이 끊김\n좁은 화면에서 주석을 접는 체크박스 CSS 기법은 JavaScript 없이 작동하지만, 내용을 확인하려면 눌러야 하므로 독서 흐름을 방해할 수 있음\n대안은 주석을 독립된 각주 블록으로 참조 문단 바로 아래에 두고, CSS로\n\n…",
+          "id": "https://news.hada.io/topic?id=38114",
+          "isoDate": "2026-11-30T08:02:57.000Z"
+        },
+        {
+          "title": "Ozempic, 간접적으로 가임력을 높여 예상치 못한 임신으로 이어져",
+          "link": "https://news.hada.io/topic?id=38113&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-30T07:32:22.000Z",
+          "author": "neo",
+          "content": "<div><ul><li><strong>Ozempic과 GLP-1 작용제</strong>를 본인이나 파트너가 사용한 뒤 임신하는 사례가 늘고 있음. 다만 가임력에 미치는 정확한 영향과 일정 기간 내 임신 확률은 아직 정량화되지 않음</li><li><strong>체중 감소와 당뇨병 관리</strong>가 가임력 개선에 영향을 줄 수 있으며, 염증 감소, 테스토스테론 수치 조절, 배란 촉진도 가능한 요인임</li><li><strong>경구 피임약의 흡수 저하</strong>로 의도하지 않은 임신 가능성이 커질 수 있음. 특히 GLP-1 약물의 용량을 늘리는 기간에는 보조 피임법 사용을 권고함</li><li><strong>임신 중 안전성은 아직 불확실함</strong>. 임신부 168명을 대상으로 한 초기 연구에서는 임신 초</li></ul></div>…",
+          "contentSnippet": "Ozempic과 GLP-1 작용제를 본인이나 파트너가 사용한 뒤 임신하는 사례가 늘고 있음. 다만 가임력에 미치는 정확한 영향과 일정 기간 내 임신 확률은 아직 정량화되지 않음\n체중 감소와 당뇨병 관리가 가임력 개선에 영향을 줄 수 있으며, 염증 감소, 테스토스테론 수치 조절, 배란 촉진도 가능한 요인임\n경구 피임약의 흡수 저하로 의도하지 않은 임신 가능성이 커질 수 있음. 특히 GLP-1 약물의 용량을 늘리는 기간에는 보조 피임법 사용을 권고함\n임신 중 안전성은 아직 불확실함. 임신부 168명을 대상으로 한 초기 연구에서는 임신 초\n\n…",
+          "id": "https://news.hada.io/topic?id=38113",
+          "isoDate": "2026-11-30T07:32:22.000Z"
+        },
+        {
+          "title": "NVIDIA, 4분기 게이밍 GPU 공급 20~30% 추가 감축설",
+          "link": "https://news.hada.io/topic?id=38111&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-30T06:32:52.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>중국 유통 포럼 <strong>Board Channels</strong>에 따르면 NVIDIA가 그래픽카드 협력사에 4분기 게이밍 GPU 할당량을 <strong>20~30% 추가 축소</strong>한다고 통보한 것으로 전해짐</li><li>해당 분기는 <strong>2026년 11월부터 2027년 1월까지</strong>이며, 중국 시장 공급은 이미 3분기에도 제한적이었던 것으로 전해짐</li><li>감축 대상은 <strong>소비자용 및 게이밍 GPU</strong>이지만, 구체적인 GeForce RTX 모델과 중국 외 지역 적용 여부는 확인되지 않았고 NVIDIA도 공식 확인하지 않음</li><li>일부 제조사는 <strong>RTX 50 재고 부족</strong>으로 유통사에 구형 <strong>RTX 3060과 RTX 3050</strong> 판매에 집중하도록 권고한 것으로 전해짐</li><li><strong>Colorfu</strong></li></ul></div>…",
+          "contentSnippet": "중국 유통 포럼 Board Channels에 따르면 NVIDIA가 그래픽카드 협력사에 4분기 게이밍 GPU 할당량을 20~30% 추가 축소한다고 통보한 것으로 전해짐\n해당 분기는 2026년 11월부터 2027년 1월까지이며, 중국 시장 공급은 이미 3분기에도 제한적이었던 것으로 전해짐\n감축 대상은 소비자용 및 게이밍 GPU이지만, 구체적인 GeForce RTX 모델과 중국 외 지역 적용 여부는 확인되지 않았고 NVIDIA도 공식 확인하지 않음\n일부 제조사는 RTX 50 재고 부족으로 유통사에 구형 RTX 3060과 RTX 3050 판매에 집중하도록 권고한 것으로 전해짐\nColorfu\n\n…",
+          "id": "https://news.hada.io/topic?id=38111",
+          "isoDate": "2026-11-30T06:32:52.000Z"
+        },
+        {
+          "title": "Show GN: cq - 연구실 GPU 여러 대를 Claude 대화 하나로 돌리는 실험 도구",
+          "link": "https://news.hada.io/topic?id=38110&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-30T06:19:45.000Z",
+          "author": "playidealab",
+          "content": "<div><p>대학원 연구실에는 연산 서버가 여러 대 있었습니다. 컴퓨터마다 아이디와 비밀번호를 포스트잇으로 붙여 두고 원격으로 하나씩 접속해 실험을 돌렸었습니다.</p><p>지금도 3080, 4090, 5080 여러 대로 실험하는데, 이제는 하나하나 접속하지 않습니다. 그렇게 쓰려고 만든 게 cq입니다. 혼자 쓰려고 1년 전에 만들었다가, 필요하신 분들과 나누다 보니 공개하기로 했습니다.</p><p>하는 일</p><ul><li>Claude에게 \"4090에서 lr만 바꿔서 다시 돌려 줘\"라고 말하면 그 PC에서 실행됩니다</li><li>GPU가 차 있으면 그 PC의 대기열에 섰다가 차례가 되면 시작합니다</li><li>실행마</li></ul></div>…",
+          "contentSnippet": "대학원 연구실에는 연산 서버가 여러 대 있었습니다. 컴퓨터마다 아이디와 비밀번호를 포스트잇으로 붙여 두고 원격으로 하나씩 접속해 실험을 돌렸었습니다.\n지금도 3080, 4090, 5080 여러 대로 실험하는데, 이제는 하나하나 접속하지 않습니다. 그렇게 쓰려고 만든 게 cq입니다. 혼자 쓰려고 1년 전에 만들었다가, 필요하신 분들과 나누다 보니 공개하기로 했습니다.\n하는 일\n\nClaude에게 \"4090에서 lr만 바꿔서 다시 돌려 줘\"라고 말하면 그 PC에서 실행됩니다\nGPU가 차 있으면 그 PC의 대기열에 섰다가 차례가 되면 시작합니다\n실행마\n\n…",
+          "id": "https://news.hada.io/topic?id=38110",
+          "isoDate": "2026-11-30T06:19:45.000Z"
+        },
+        {
+          "title": "리뷰보다 빠른 AI 코드 작성, 이제 어쩌죠?",
+          "link": "https://news.hada.io/topic?id=38109&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-30T05:31:51.000Z",
+          "author": "frogred8",
+          "content": "<div><ul><li>개요 <ul><li>우리는 수년 동안 AI 에이전트가 작성한 모든 라인을 검토하는 방식을 고수해왔다.</li><li>다만 에이전트가 사람이 읽는 속도보다 훨씬 빠르게 많은 양을 생성하는 현재에 와서는 다른 접근 방식이 필요하다.</li><li>사실 우리는 코드 읽기를 두번이나 멈췄었다.</li></ul></li><li>첫 읽기 멈춤 <ul><li>JVM이 처음 나왔을 때, c/c++ 개발자는 메모리 해제 타이밍을 모른 채 시스템 운영이 잘 되지 않을거라 생각했다.</li><li>하지만 지금은 대규모 시스템의 대부분이 JVM 위에서 작동하는 성공을 거뒀다.</li><li>이 때, 우리는 제어권을 잃은게 아니라 불투명한 부분을 관찰하는 도구들(</li></ul></li></ul></div>…",
+          "contentSnippet": "개요 \n우리는 수년 동안 AI 에이전트가 작성한 모든 라인을 검토하는 방식을 고수해왔다.\n다만 에이전트가 사람이 읽는 속도보다 훨씬 빠르게 많은 양을 생성하는 현재에 와서는 다른 접근 방식이 필요하다.\n사실 우리는 코드 읽기를 두번이나 멈췄었다.\n\n첫 읽기 멈춤 \nJVM이 처음 나왔을 때, c/c++ 개발자는 메모리 해제 타이밍을 모른 채 시스템 운영이 잘 되지 않을거라 생각했다.\n하지만 지금은 대규모 시스템의 대부분이 JVM 위에서 작동하는 성공을 거뒀다.\n이 때, 우리는 제어권을 잃은게 아니라 불투명한 부분을 관찰하는 도구들(\n\n\n…",
+          "id": "https://news.hada.io/topic?id=38109",
+          "isoDate": "2026-11-30T05:31:51.000Z"
+        },
+        {
+          "title": "Show GN: Torsher - Docker 컨테이너 하나로 운영하는 TV 중심 셀프호스팅 미디어 센터",
+          "link": "https://news.hada.io/topic?id=38108&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-30T05:01:57.000Z",
+          "author": "saffian",
+          "content": "<div><p>안녕하세요. 1인 개발로 만들고 있는 오픈소스(AGPL-3.0) 셀프호스팅 미디어 센터 Torsher를 소개합니다.</p><p>Intel N150 미니 PC에 홈 서버를 꾸려 Jellyfin, Sonarr, Radarr, Prowlarr, 토렌트 클라이언트를 함께 써 보신 분이라면 공감하실 텐데요. 앱마다 인터페이스와 DB가 따로 놀고, 컨테이너 간 저장 경로·권한·하드링크를 맞추는 데 손이 많이 갔습니다. 정작 가장 중요한 TV 시청 경험은 늘 뒷전이었습니다.</p><p>그래서 라이브러리, 다운로드 관리, 시리즈 자동화, TV 인터페이스를 Docker 컨테이너 하나로 합쳤습니다. 설치 전에 샘플 데이터로 동작하는 브라우저 데모를 바로 둘러보실 수 있습니다.</p></div>…",
+          "contentSnippet": "안녕하세요. 1인 개발로 만들고 있는 오픈소스(AGPL-3.0) 셀프호스팅 미디어 센터 Torsher를 소개합니다.\nIntel N150 미니 PC에 홈 서버를 꾸려 Jellyfin, Sonarr, Radarr, Prowlarr, 토렌트 클라이언트를 함께 써 보신 분이라면 공감하실 텐데요. 앱마다 인터페이스와 DB가 따로 놀고, 컨테이너 간 저장 경로·권한·하드링크를 맞추는 데 손이 많이 갔습니다. 정작 가장 중요한 TV 시청 경험은 늘 뒷전이었습니다.\n그래서 라이브러리, 다운로드 관리, 시리즈 자동화, TV 인터페이스를 Docker 컨테이너 하나로 합쳤습니다. 설치 전에 샘플 데이터로 동작하는 브라우저 데모를 바로 둘러보실 수 있습니다.\n…",
+          "id": "https://news.hada.io/topic?id=38108",
+          "isoDate": "2026-11-30T05:01:57.000Z"
+        },
+        {
+          "title": "Show GN: Meshive - 에이전트로 GPU를 통한 ComfyUI, Task를 돌리는 GPU 클라우드",
+          "link": "https://news.hada.io/topic?id=38107&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-30T04:46:30.000Z",
+          "author": "hamoye1234",
+          "content": "<div><p>안녕하세요. GPU 클라우드 Meshive 를 만들고 있습니다.</p><p>요즘은 다들 개인 에이전트를 쓰고 있어서, GPU 도 바로 편하게 쓸 수 있도록 만들었습니다.</p><p>ChatGPT 나 Codex, Claude Code 에서 \"5090으로 ComfyUI 하나 띄워줘\" 하면 띄워주고, 파이썬 스크립트를 주면서 Task 로 돌려달라고 해도 됩니다. 다 쓰면 꺼달라고 하면 되고, 얼마 나갔는지도 물어볼 수 있습니다. 돈이 나가거나 뭔가 지워지는 요청은 먼저 내용을 보여주게 해뒀습니다.</p><p>ChatGPT 는 Plugins 에서 Meshive 를 찾으시면 되고, Claude Code 는 아래 한 줄이면 붙습니다.</p></div>…",
+          "contentSnippet": "안녕하세요. GPU 클라우드 Meshive 를 만들고 있습니다.\n요즘은 다들 개인 에이전트를 쓰고 있어서, GPU 도 바로 편하게 쓸 수 있도록 만들었습니다.\nChatGPT 나 Codex, Claude Code 에서 \"5090으로 ComfyUI 하나 띄워줘\" 하면 띄워주고, 파이썬 스크립트를 주면서 Task 로 돌려달라고 해도 됩니다. 다 쓰면 꺼달라고 하면 되고, 얼마 나갔는지도 물어볼 수 있습니다. 돈이 나가거나 뭔가 지워지는 요청은 먼저 내용을 보여주게 해뒀습니다.\nChatGPT 는 Plugins 에서 Meshive 를 찾으시면 되고, Claude Code 는 아래 한 줄이면 붙습니다.\n…",
+          "id": "https://news.hada.io/topic?id=38107",
+          "isoDate": "2026-11-30T04:46:30.000Z"
+        },
+        {
+          "title": "ICE, 이민자 체포 위한 Flock 카메라 사용 급증",
+          "link": "https://news.hada.io/topic?id=38106&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-30T04:31:36.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>미국 이민세관단속국 <strong>ICE</strong>가 이민자를 추적하기 위해 Flock Safety의 AI 통합 감시 카메라 활용을 늘리고 있음</li><li>ACLU의 Chad Marlow에 따르면, ICE는 <strong>주정부와 지방 경찰을 통한 대리 조회</strong>로 전국 10만 대가 넘는 Flock 자동 번호판 인식 카메라망에서 수천 건을 검색함</li><li>‘immigration’ 같은 검색어를 제한하는 <strong>보호장치</strong>가 있지만, 수사 사유에 ‘investigation’, ‘hehehe’, ‘LOL’을 입력해 검색하는 등 실질적인 제약이 없다는 비판을 받음</li><li><strong>Flock</strong>은 연방정부와 협력하지 않는다는 입장을 유지하며, 주요 번호판 인식 장비 공급업체 </li></ul></div>…",
+          "contentSnippet": "미국 이민세관단속국 ICE가 이민자를 추적하기 위해 Flock Safety의 AI 통합 감시 카메라 활용을 늘리고 있음\nACLU의 Chad Marlow에 따르면, ICE는 주정부와 지방 경찰을 통한 대리 조회로 전국 10만 대가 넘는 Flock 자동 번호판 인식 카메라망에서 수천 건을 검색함\n‘immigration’ 같은 검색어를 제한하는 보호장치가 있지만, 수사 사유에 ‘investigation’, ‘hehehe’, ‘LOL’을 입력해 검색하는 등 실질적인 제약이 없다는 비판을 받음\nFlock은 연방정부와 협력하지 않는다는 입장을 유지하며, 주요 번호판 인식 장비 공급업체 \n\n…",
+          "id": "https://news.hada.io/topic?id=38106",
+          "isoDate": "2026-11-30T04:31:36.000Z"
+        },
+        {
+          "title": "양자내성 암호화 도입 현황",
+          "link": "https://news.hada.io/topic?id=38104&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-30T03:31:16.000Z",
+          "author": "neo",
+          "content": "<div><ul><li><strong>Cloudflare Radar</strong>가 전 세계 양자내성 암호화 도입 현황을 HTTPS 요청 트래픽과 고객 원본 서버 지원 비율로 보여줌</li><li>트래픽 지표는 <strong>HTTPS 요청 중 양자내성 암호화가 적용된 비율</strong>을 측정함</li><li>서버 지표는 스캔한 고객 원본 서버 중 <strong>양자내성 키 교환 알고리듬을 지원하는 비율</strong>을 측정함</li><li>사용 중인 <strong>브라우저의 양자내성 암호화 지원 여부</strong>를 확인할 수 있음</li><li>특정 <strong>호스트의 양자내성 TLS 키 교환 지원 여부</strong>도 확인할 수 있음</li></ul><hr><h2>도입 지표와 지원 확인</h2><ul><li><strong>트래픽 도입률</strong>은 HTTPS 요청 트래픽에서 양자내성 암호화가 차지하는 비율이며, <a href=\"https://developers.cloudflare.com/radar/glossary/#post-quantum-encryption-adoption\">지표 정의</a>를 </li></ul></div>…",
+          "contentSnippet": "Cloudflare Radar가 전 세계 양자내성 암호화 도입 현황을 HTTPS 요청 트래픽과 고객 원본 서버 지원 비율로 보여줌\n트래픽 지표는 HTTPS 요청 중 양자내성 암호화가 적용된 비율을 측정함\n서버 지표는 스캔한 고객 원본 서버 중 양자내성 키 교환 알고리듬을 지원하는 비율을 측정함\n사용 중인 브라우저의 양자내성 암호화 지원 여부를 확인할 수 있음\n특정 호스트의 양자내성 TLS 키 교환 지원 여부도 확인할 수 있음\n\n도입 지표와 지원 확인\n\n트래픽 도입률은 HTTPS 요청 트래픽에서 양자내성 암호화가 차지하는 비율이며, 지표 정의를 \n\n…",
+          "id": "https://news.hada.io/topic?id=38104",
+          "isoDate": "2026-11-30T03:31:16.000Z"
+        },
+        {
+          "title": "Show GN: AI 구독료 계산기 – 겹치는 AI 구독과 한 달에 줄일 수 있는 돈 (가입·저장 없음)",
+          "link": "https://news.hada.io/topic?id=38103&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-30T03:15:05.000Z",
+          "author": "hiio420official",
+          "content": "<div><p>AI 코딩 에이전트(Claude Code)에게 '겹치는 AI 구독을 찾아 주는 계산기'를 맡겨 10월 25일에 올렸습니다. 9일 뒤 GA를 열어 보니 계산 이벤트가 40번 찍혀 있었는데, 실제로 계산한 사람은 5명이었습니다. 체크박스 하나, 금액 한 칸을 바꿀 때마다 '계산함'이 다시 찍히게 만들어져 있었습니다. 같은 기간 페이지를 연 사람은 13명, 결과 아래 버튼을 누른 사람은 0명이었습니다.</p><p>그 계산기를 소개합니다.</p><p><strong>무엇을 하나</strong></p><ul><li>ChatGPT Plus · Claude Pro · Google AI Pro(Gemini) · Perplexity Pro · Cursor Pro · GitHub Copilot Pro 중 쓰는</li></ul></div>…",
+          "contentSnippet": "AI 코딩 에이전트(Claude Code)에게 '겹치는 AI 구독을 찾아 주는 계산기'를 맡겨 10월 25일에 올렸습니다. 9일 뒤 GA를 열어 보니 계산 이벤트가 40번 찍혀 있었는데, 실제로 계산한 사람은 5명이었습니다. 체크박스 하나, 금액 한 칸을 바꿀 때마다 '계산함'이 다시 찍히게 만들어져 있었습니다. 같은 기간 페이지를 연 사람은 13명, 결과 아래 버튼을 누른 사람은 0명이었습니다.\n그 계산기를 소개합니다.\n무엇을 하나\n\nChatGPT Plus · Claude Pro · Google AI Pro(Gemini) · Perplexity Pro · Cursor Pro · GitHub Copilot Pro 중 쓰는\n\n…",
+          "id": "https://news.hada.io/topic?id=38103",
+          "isoDate": "2026-11-30T03:15:05.000Z"
+        },
+        {
+          "title": "Claude와 내가 왜소행성 후보를 발견했다",
+          "link": "https://news.hada.io/topic?id=38101&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-11-30T02:31:58.000Z",
+          "author": "neo",
+          "content": "<div><ul><li><strong>Claude와 함께 발견한 왜소행성 후보</strong>는 크기 추정치 기준으로 태양, 행성, 위성을 포함한 태양계의 알려진 천체 중 약 50번째, 소행성체 중 약 27번째로 큼</li><li>칠레 <strong>Rubin Observatory의 2025년 관측 자료</strong>에서 처음 흔적을 찾았으며, 분석 도중 출시된 Claude 모델 <strong>Fable 5.2</strong>가 궤도 코드의 버그를 찾아 과거 관측 자료와 연결할 수 있었음</li><li>과거 공개 망원경 영상에 약 <strong>500억 개 궤도</strong>를 대조해 관측과 맞는 하나를 찾았고, 2013~2019년 영상 13장과 2025년 관측을 잇는 <strong>12년 궤적</strong>을 확보함</li><li>지름의 최선 추정치는 <strong>약 590km</strong>이며 유력한 범위는</li></ul></div>…",
+          "contentSnippet": "Claude와 함께 발견한 왜소행성 후보는 크기 추정치 기준으로 태양, 행성, 위성을 포함한 태양계의 알려진 천체 중 약 50번째, 소행성체 중 약 27번째로 큼\n칠레 Rubin Observatory의 2025년 관측 자료에서 처음 흔적을 찾았으며, 분석 도중 출시된 Claude 모델 Fable 5.2가 궤도 코드의 버그를 찾아 과거 관측 자료와 연결할 수 있었음\n과거 공개 망원경 영상에 약 500억 개 궤도를 대조해 관측과 맞는 하나를 찾았고, 2013~2019년 영상 13장과 2025년 관측을 잇는 12년 궤적을 확보함\n지름의 최선 추정치는 약 590km이며 유력한 범위는\n\n…",
+          "id": "https://news.hada.io/topic?id=38101",
+          "isoDate": "2026-11-30T02:31:58.000Z"
+        },
+        {
           "title": "과소평가된 감사할 이유들 VI",
           "link": "https://news.hada.io/topic?id=38099&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
           "pubDate": "2026-11-30T01:33:18.000Z",
@@ -35,176 +205,6 @@
           "contentSnippet": "bannedfromgoogle은 Google 계정이 이미 차단됐거나 미리 대비하려는 사용자를 위해 Gmail, 로그인, 비밀번호, 사진 등 Google 서비스 의존성을 옮기는 단계별 가이드를 제공함\n이의신청은 해볼 가치가 있지만 서비스 이용을 계속하기 위한 대비책은 아니며, 단순히 대체 서비스를 찾는 것을 넘어 이전 계획이 필요함\n가장 먼저 이메일, 로그인, 전화번호의 통제권에 영향을 주는 5가지 핵심 의존성부터 복구하도록 안내함\nGoogle 로그인과 계정 복구 수단에 다른 계정들이 연결돼 있으면, Google 계정 접근 상실이 다른 서비스의 접근 상\n\n…",
           "id": "https://news.hada.io/topic?id=38093",
           "isoDate": "2026-11-30T00:34:58.000Z"
-        },
-        {
-          "title": "AI가 바꾸는 일터에서 살아남기",
-          "link": "https://news.hada.io/topic?id=38092&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-30T00:31:01.000Z",
-          "author": "neo",
-          "content": "<div><ul><li><strong>AI로 반복 업무를 더 싸게 처리할 수 있게 되면, 그 일을 해온 사람은 일감과 수입부터 줄어들 수 있음.</strong> 경력을 지키려면 고객이 내 판단을 믿고 결과까지 맡기는 일을 늘려야 함</li><li>AI 도입에 따른 격차는 기술 접근성뿐 아니라 <strong>실험할 시간과 자율성</strong>에서도 벌어짐. 납기 압박 속에서는 도구를 한 번 써 보고 결과가 미흡하면 학습을 포기하기 쉬움</li><li>앞으로는 인건비 절감에 따른 노동 조건 악화, 반복 업무와 신뢰 기반 업무의 양극화, 소규모 사업의 확산이라는 <strong>세 가지 미래</strong>가 가능하며, 직업과 처지에 따라 동시에 뒤섞일 수도 있음</li><li>AI로</li></ul></div>…",
-          "contentSnippet": "AI로 반복 업무를 더 싸게 처리할 수 있게 되면, 그 일을 해온 사람은 일감과 수입부터 줄어들 수 있음. 경력을 지키려면 고객이 내 판단을 믿고 결과까지 맡기는 일을 늘려야 함\nAI 도입에 따른 격차는 기술 접근성뿐 아니라 실험할 시간과 자율성에서도 벌어짐. 납기 압박 속에서는 도구를 한 번 써 보고 결과가 미흡하면 학습을 포기하기 쉬움\n앞으로는 인건비 절감에 따른 노동 조건 악화, 반복 업무와 신뢰 기반 업무의 양극화, 소규모 사업의 확산이라는 세 가지 미래가 가능하며, 직업과 처지에 따라 동시에 뒤섞일 수도 있음\nAI로\n\n…",
-          "id": "https://news.hada.io/topic?id=38092",
-          "isoDate": "2026-11-30T00:31:01.000Z"
-        },
-        {
-          "title": "Hyper Elements - React 컴포넌트로 이메일, 웹페이지, PDF, 이미지를 만드는 라이브러리",
-          "link": "https://news.hada.io/topic?id=38091&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-30T00:30:02.000Z",
-          "author": "xguru",
-          "content": "<div><ul><li>\"<strong>에이전트를 위한 콘텐츠 엔진</strong>\" : 더 빠르고, 토큰을 적게 쓰고, 하나의 디자인으로 재사용하며, 어떤 에이전트든 사용 가능</li><li>영수증/인보이스/랜딩페이지/소셜 카드를 <strong>React 컴포넌트로 한 번 작성</strong>하고, 같은 내용과 스타일을 이메일, 웹페이지, PDF에서 재사용</li><li>이메일은 메일 클라이언트에 맞춘 <strong>테이블 기반 HTML과 일반 텍스트</strong>로, 웹페이지는 반응형 HTML로 출력하며, 소셜 카드나 배너는 PNG/SVG로 생성</li><li>색상, 글꼴, 간격을 <strong>공통 테마</strong>에 정의해 이메일부터 PDF까지 같은 디자인을 적용하고, 자체 서버에서 브라우저나 외부 API 없이 렌</li></ul></div>…",
-          "contentSnippet": "\"에이전트를 위한 콘텐츠 엔진\" : 더 빠르고, 토큰을 적게 쓰고, 하나의 디자인으로 재사용하며, 어떤 에이전트든 사용 가능\n영수증/인보이스/랜딩페이지/소셜 카드를 React 컴포넌트로 한 번 작성하고, 같은 내용과 스타일을 이메일, 웹페이지, PDF에서 재사용\n이메일은 메일 클라이언트에 맞춘 테이블 기반 HTML과 일반 텍스트로, 웹페이지는 반응형 HTML로 출력하며, 소셜 카드나 배너는 PNG/SVG로 생성\n색상, 글꼴, 간격을 공통 테마에 정의해 이메일부터 PDF까지 같은 디자인을 적용하고, 자체 서버에서 브라우저나 외부 API 없이 렌\n\n…",
-          "id": "https://news.hada.io/topic?id=38091",
-          "isoDate": "2026-11-30T00:30:02.000Z"
-        },
-        {
-          "title": "AI보다 잘하는 일이 하나는 있어야 한다",
-          "link": "https://news.hada.io/topic?id=38090&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-30T00:20:02.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>AI가 코드를 저렴하게 작성하는 시대에는 <strong>같은 일을 AI에 맡겼을 때보다 내가 더 잘할 수 있는 일이 무엇인지</strong>가 엔지니어의 가치를 가름함</li><li>고난도 전문 기술만으로 우위를 유지하기는 어려우며, 현재 더 주목할 영역은 <strong>코드베이스에 대한 깊은 이해</strong>와 <strong>기술 커뮤니케이션</strong>임</li><li>코딩 에이전트는 시스템 맥락을 몰라 기존 기능을 재구현하거나 불필요한 방어 코드를 추가하므로, 이를 잡아내고 <strong>에이전트에 자신 있게 반대할 판단력</strong>이 필요함</li><li>좋은 글은 자동 채점하기 어렵고 AI 연구소도 소통보다 문제 해결 능력에 집중해 왔으므로, 기술 내용</li></ul></div>…",
-          "contentSnippet": "AI가 코드를 저렴하게 작성하는 시대에는 같은 일을 AI에 맡겼을 때보다 내가 더 잘할 수 있는 일이 무엇인지가 엔지니어의 가치를 가름함\n고난도 전문 기술만으로 우위를 유지하기는 어려우며, 현재 더 주목할 영역은 코드베이스에 대한 깊은 이해와 기술 커뮤니케이션임\n코딩 에이전트는 시스템 맥락을 몰라 기존 기능을 재구현하거나 불필요한 방어 코드를 추가하므로, 이를 잡아내고 에이전트에 자신 있게 반대할 판단력이 필요함\n좋은 글은 자동 채점하기 어렵고 AI 연구소도 소통보다 문제 해결 능력에 집중해 왔으므로, 기술 내용\n\n…",
-          "id": "https://news.hada.io/topic?id=38090",
-          "isoDate": "2026-11-30T00:20:02.000Z"
-        },
-        {
-          "title": "Anthropic, 이론적 암호해독에서 중대한 돌파구 달성",
-          "link": "https://news.hada.io/topic?id=38088&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-29T23:36:50.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Andrew Curran은 Anthropic이 <strong>이론적 암호해독에서 중대한 진전</strong>을 이뤘으며, 그 결과가 11월 17일 MIT CSAIL의 비공개 워크숍에서 발표됐다고 주장함</li><li>근거로 워크숍 일정의 <strong>‘Understanding the Anthropic results’ 세션명 변경</strong>과, 참석 학계 인사들이 참여한 새 암호학 검토 그룹의 출범을 연결함</li><li>새 조직 <strong>Cryptography Incident Review Group</strong>은 21명으로 구성됐으며, Curran에 따르면 게시물 시점에는 ‘Forthcoming statement’라는 예고만 공개한 상태였음</li><li>Curran은 Claude가 <strong>격자 기반 또는 관련 암호해독 기법</strong>을 진전시켰지만 배포</li></ul></div>…",
-          "contentSnippet": "Andrew Curran은 Anthropic이 이론적 암호해독에서 중대한 진전을 이뤘으며, 그 결과가 11월 17일 MIT CSAIL의 비공개 워크숍에서 발표됐다고 주장함\n근거로 워크숍 일정의 ‘Understanding the Anthropic results’ 세션명 변경과, 참석 학계 인사들이 참여한 새 암호학 검토 그룹의 출범을 연결함\n새 조직 Cryptography Incident Review Group은 21명으로 구성됐으며, Curran에 따르면 게시물 시점에는 ‘Forthcoming statement’라는 예고만 공개한 상태였음\nCurran은 Claude가 격자 기반 또는 관련 암호해독 기법을 진전시켰지만 배포\n\n…",
-          "id": "https://news.hada.io/topic?id=38088",
-          "isoDate": "2026-11-29T23:36:50.000Z"
-        },
-        {
-          "title": "MIT 암호학 워크숍에서 ‘Anthropic 결과 이해하기’ 패널이 열림",
-          "link": "https://news.hada.io/topic?id=38087&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-29T23:33:50.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>워크숍 일정의 패널 제목이 ‘<strong>Understanding the Anthropic results</strong>’에서 ‘<strong>Discussion</strong>’으로 변경됨</li><li>변경 대상은 <strong>12:00~12:30 패널</strong>이며, 시간과 세션 유형은 그대로 유지됨</li><li>수정은 <strong><code>index.html</code>의 한 줄 교체</strong>로, 패널 제목만 바뀜</li><li>같은 오전 일정에는 <strong>격자를 위한 양자 알고리듬</strong>과 <strong>코드 기반 암호분석을 위한 AI</strong> 발표가 배치되어 있음</li><li>제공된 변경 내역에는 <strong>Anthropic 결과의 구체적 내용</strong>이나 패널 제목을 바꾼 이유가 없음</li></ul><hr><h2>패널 제목 변경</h2><ul><li>커밋 <code>fc671dd</code>에서 <strong><code>index.html</code></strong> 의 일정 항목 한 줄을 삭제하고 한 줄을 추가함</li><li><strong>12:00~12:30</strong> 항목의</li></ul></div>…",
-          "contentSnippet": "워크숍 일정의 패널 제목이 ‘Understanding the Anthropic results’에서 ‘Discussion’으로 변경됨\n변경 대상은 12:00~12:30 패널이며, 시간과 세션 유형은 그대로 유지됨\n수정은 index.html의 한 줄 교체로, 패널 제목만 바뀜\n같은 오전 일정에는 격자를 위한 양자 알고리듬과 코드 기반 암호분석을 위한 AI 발표가 배치되어 있음\n제공된 변경 내역에는 Anthropic 결과의 구체적 내용이나 패널 제목을 바꾼 이유가 없음\n\n패널 제목 변경\n\n커밋 fc671dd에서 index.html 의 일정 항목 한 줄을 삭제하고 한 줄을 추가함\n12:00~12:30 항목의\n\n…",
-          "id": "https://news.hada.io/topic?id=38087",
-          "isoDate": "2026-11-29T23:33:50.000Z"
-        },
-        {
-          "title": "미 연방 사건 4건으로 드러난 9억 7,400만 달러 규모 Nvidia 칩과 서버의 중국 유입 경로",
-          "link": "https://news.hada.io/topic?id=38086&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-29T22:37:43.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>미국 검찰이 2025년 11월부터 공개한 <strong>밀수 사건 4건</strong>에는 위장 회사의 구매, 허위 서류, 동남아시아 경유라는 공통 경로가 나타남</li><li>사건별 금액을 합치면 약 <strong>9억 7,400만 달러</strong>지만, 칩과 서버 가치뿐 아니라 송금액도 섞여 있어 모두 같은 기준으로 산정한 수치는 아님</li><li>최대 규모인 <strong>Supermicro 관련 사건</strong>에서는 동남아시아 업체에 판매한 서버 중 5억 1,000만 달러어치가 수출 제한 대상 B200/H200 칩을 탑재한 채 중국으로 넘어갔다는 혐의를 받음</li><li>총 <strong>11명이 기소</strong>됐고 2명은 유죄를 인정함. 수출통제개혁법 위반 공모에는 최대 20년형이 적</li></ul></div>…",
-          "contentSnippet": "미국 검찰이 2025년 11월부터 공개한 밀수 사건 4건에는 위장 회사의 구매, 허위 서류, 동남아시아 경유라는 공통 경로가 나타남\n사건별 금액을 합치면 약 9억 7,400만 달러지만, 칩과 서버 가치뿐 아니라 송금액도 섞여 있어 모두 같은 기준으로 산정한 수치는 아님\n최대 규모인 Supermicro 관련 사건에서는 동남아시아 업체에 판매한 서버 중 5억 1,000만 달러어치가 수출 제한 대상 B200/H200 칩을 탑재한 채 중국으로 넘어갔다는 혐의를 받음\n총 11명이 기소됐고 2명은 유죄를 인정함. 수출통제개혁법 위반 공모에는 최대 20년형이 적\n\n…",
-          "id": "https://news.hada.io/topic?id=38086",
-          "isoDate": "2026-11-29T22:37:43.000Z"
-        },
-        {
-          "title": "난 Ubuntu의 Snap이 진짜 싫다",
-          "link": "https://news.hada.io/topic?id=38085&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-29T22:34:42.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Ubuntu 앱 패키지 <strong>Snap에 대한 사용자 불만</strong>을 모은 사이트. 화면에 튀어나오는 Snap 아이콘을 뿅망치로 세 번 누르면 무작위로 의견 하나가 열림</li></ul></div>",
-          "contentSnippet": "Ubuntu 앱 패키지 Snap에 대한 사용자 불만을 모은 사이트. 화면에 튀어나오는 Snap 아이콘을 뿅망치로 세 번 누르면 무작위로 의견 하나가 열림",
-          "id": "https://news.hada.io/topic?id=38085",
-          "isoDate": "2026-11-29T22:34:42.000Z"
-        },
-        {
-          "title": "소프트웨어는 죽었거나, 죽어가거나, 사망 예고를 받았다",
-          "link": "https://news.hada.io/topic?id=38084&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-29T22:17:29.000Z",
-          "author": "xguru",
-          "content": "<div><ul><li><strong>AI로 내게 맞는 앱을 직접 만드는 시대</strong>가 오면, 범용 앱 시장과 소프트웨어 엔지니어라는 직업 자체도 사라질 것으로 전망함</li><li><strong>Claude Apps</strong>로 Claude Artifacts를 시작 메뉴나 독에 놓을 수 있게 되면서, 개인용 소프트웨어를 만드는 진입장벽이 사실상 없어진 것으로 봄</li><li><strong>5명 미만이 쓰는 소프트웨어</strong>는 구매보다 AI로 원하는 동작을 직접 만드는 쪽으로 이동할 수 있음. 기존 앱의 사용법을 배우거나 예상과 다른 동작에 맞출 필요가 없기 때문임</li><li><strong>조직 내부용 기업 소프트웨어</strong>에는 여러 사용자의 요구를 조율하고 시스템을 관찰, 유지, 적응</li></ul></div>…",
-          "contentSnippet": "AI로 내게 맞는 앱을 직접 만드는 시대가 오면, 범용 앱 시장과 소프트웨어 엔지니어라는 직업 자체도 사라질 것으로 전망함\nClaude Apps로 Claude Artifacts를 시작 메뉴나 독에 놓을 수 있게 되면서, 개인용 소프트웨어를 만드는 진입장벽이 사실상 없어진 것으로 봄\n5명 미만이 쓰는 소프트웨어는 구매보다 AI로 원하는 동작을 직접 만드는 쪽으로 이동할 수 있음. 기존 앱의 사용법을 배우거나 예상과 다른 동작에 맞출 필요가 없기 때문임\n조직 내부용 기업 소프트웨어에는 여러 사용자의 요구를 조율하고 시스템을 관찰, 유지, 적응\n\n…",
-          "id": "https://news.hada.io/topic?id=38084",
-          "isoDate": "2026-11-29T22:17:29.000Z"
-        },
-        {
-          "title": "공개 접근 가능한 데이터베이스에서 약 20억 건의 인증 정보 노출",
-          "link": "https://news.hada.io/topic?id=38083&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-29T21:32:40.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>비밀번호 보호와 암호화가 없는 데이터베이스에서 <strong>약 20억 건의 인증 정보</strong>가 발견됨. 제한적으로 검토한 악성코드 로그에는 이메일과 비밀번호 외에 쿠키, 세션 토큰, 기기 정보 등도 포함된 것으로 보임</li><li><strong>인포스틸러 악성코드</strong>는 감염된 기기 하나에서 수십~수백 개 계정 정보를 수집할 수 있어, 노출된 정보를 연결하면 한 계정의 침해가 다른 계정 접근으로 이어질 수 있음</li><li>데이터베이스의 <strong>소유자와 수집 목적은 확인되지 않음</strong>. 불법 거래용 집적 저장소나 재판매자의 보관소일 가능성뿐 아니라 합법적인 보안 연구용 데이터셋일 가능성도 있음</li></ul></div>…",
-          "contentSnippet": "비밀번호 보호와 암호화가 없는 데이터베이스에서 약 20억 건의 인증 정보가 발견됨. 제한적으로 검토한 악성코드 로그에는 이메일과 비밀번호 외에 쿠키, 세션 토큰, 기기 정보 등도 포함된 것으로 보임\n인포스틸러 악성코드는 감염된 기기 하나에서 수십~수백 개 계정 정보를 수집할 수 있어, 노출된 정보를 연결하면 한 계정의 침해가 다른 계정 접근으로 이어질 수 있음\n데이터베이스의 소유자와 수집 목적은 확인되지 않음. 불법 거래용 집적 저장소나 재판매자의 보관소일 가능성뿐 아니라 합법적인 보안 연구용 데이터셋일 가능성도 있음\n\n…",
-          "id": "https://news.hada.io/topic?id=38083",
-          "isoDate": "2026-11-29T21:32:40.000Z"
-        },
-        {
-          "title": "Show GN: 연말에 선물 못 받을까 봐 만든 크리스마스 선물 주고받기 사이트",
-          "link": "https://news.hada.io/topic?id=38082&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-29T21:04:00.000Z",
-          "author": "sirhc",
-          "content": "<div><p>연말이 다가오니까 크리스마스에 혼자일 슬픈 예감에<br> 섭섭함을 달래고자 온라인에서 즐길 수 있는 크리스마스를 만들었습니다.</p><p>트리를 만들고 링크를 공유하면, 친구들이 선물이랑 편지를 주고,<br> 내가 선물을 미리 친구한테 보내줄 수도 있습니다.</p><p>선물 주는 쪽도 링크 열어서 고르고 편지 쓰면 끝나게 만들어봤습니다.</p><p>거창한 서비스는 아니지만, 그냥 연말에 따뜻한 느낌을 서로 공유할 수 있으면<br> 좋겠다는 생각에 만들어봤습니다.</p><p>솔직히 제일 바라는 건 제 트리에 선물이 좀 쌓이는 겁니다...ㅎㅎ<br> 써 보시고 이상한 거나 불편한 거</p></div>…",
-          "contentSnippet": "연말이 다가오니까 크리스마스에 혼자일 슬픈 예감에\n 섭섭함을 달래고자 온라인에서 즐길 수 있는 크리스마스를 만들었습니다.\n트리를 만들고 링크를 공유하면, 친구들이 선물이랑 편지를 주고,\n 내가 선물을 미리 친구한테 보내줄 수도 있습니다.\n선물 주는 쪽도 링크 열어서 고르고 편지 쓰면 끝나게 만들어봤습니다.\n거창한 서비스는 아니지만, 그냥 연말에 따뜻한 느낌을 서로 공유할 수 있으면\n 좋겠다는 생각에 만들어봤습니다.\n솔직히 제일 바라는 건 제 트리에 선물이 좀 쌓이는 겁니다...ㅎㅎ\n 써 보시고 이상한 거나 불편한 거\n…",
-          "id": "https://news.hada.io/topic?id=38082",
-          "isoDate": "2026-11-29T21:04:00.000Z"
-        },
-        {
-          "title": "내가 월 1유로짜리 이메일 사서함을 팔 수 없는 이유",
-          "link": "https://news.hada.io/topic?id=38081&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-29T20:34:29.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Magic Pages는 유럽 서버에서 자체 도메인 이메일을 주고받는 <strong>월 1유로 사서함</strong>을 구현했지만, NIS2에 따른 국가별 등록 의무 때문에 출시를 보류함</li><li>운영자의 법률 해석에 따르면 이메일은 규모와 무관하게 규제받는 <strong>공개 전자통신 서비스</strong>에 해당하며, 사서함 하나를 판매해도 기존 Ghost 호스팅을 포함한 회사 전체가 적용 대상이 됨</li><li>가장 큰 장벽은 보안 조치 자체가 아니라 <strong>국가별 관할권</strong>임. 운영자의 해석대로라면 현재 고객이 있는 EU 25개국에 각각 등록하고 정보 갱신과 사고 보고를 해야 함</li><li>이런 행정 부담은 법무 조직을 갖춘 대</li></ul></div>…",
-          "contentSnippet": "Magic Pages는 유럽 서버에서 자체 도메인 이메일을 주고받는 월 1유로 사서함을 구현했지만, NIS2에 따른 국가별 등록 의무 때문에 출시를 보류함\n운영자의 법률 해석에 따르면 이메일은 규모와 무관하게 규제받는 공개 전자통신 서비스에 해당하며, 사서함 하나를 판매해도 기존 Ghost 호스팅을 포함한 회사 전체가 적용 대상이 됨\n가장 큰 장벽은 보안 조치 자체가 아니라 국가별 관할권임. 운영자의 해석대로라면 현재 고객이 있는 EU 25개국에 각각 등록하고 정보 갱신과 사고 보고를 해야 함\n이런 행정 부담은 법무 조직을 갖춘 대\n\n…",
-          "id": "https://news.hada.io/topic?id=38081",
-          "isoDate": "2026-11-29T20:34:29.000Z"
-        },
-        {
-          "title": "페일오버가 잘 작동하길 원한다면 자주 사용하라",
-          "link": "https://news.hada.io/topic?id=38080&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-29T19:49:11.000Z",
-          "author": "neo",
-          "content": "<div><ul><li><strong>페일오버는 장애에 대비해 트래픽을 다른 환경으로 넘기는 절차임.</strong> 평소에도 실제 트래픽을 옮겨 보면, 문제가 생겨도 원래 환경으로 되돌릴 여유가 있을 때 결함을 발견할 수 있음</li><li><strong>웜 스탠바이</strong>는 애플리케이션과 인프라가 실행되고 상태 점검을 통과해도, 장기간 유휴 상태에서 연결이 유효하지 않게 되거나 자격 증명이 만료돼 실제 트래픽을 처리하지 못할 수 있음</li><li><strong>액티브-액티브</strong>도 용량 문제까지 해결하지는 못하므로, 페일오버 후 남은 환경이 전체 트래픽을 감당할 수 있는지는 별도로 확인해야 함</li><li>아키텍처가 지원한다면 <strong>배포 전에</strong></li></ul></div>…",
-          "contentSnippet": "페일오버는 장애에 대비해 트래픽을 다른 환경으로 넘기는 절차임. 평소에도 실제 트래픽을 옮겨 보면, 문제가 생겨도 원래 환경으로 되돌릴 여유가 있을 때 결함을 발견할 수 있음\n웜 스탠바이는 애플리케이션과 인프라가 실행되고 상태 점검을 통과해도, 장기간 유휴 상태에서 연결이 유효하지 않게 되거나 자격 증명이 만료돼 실제 트래픽을 처리하지 못할 수 있음\n액티브-액티브도 용량 문제까지 해결하지는 못하므로, 페일오버 후 남은 환경이 전체 트래픽을 감당할 수 있는지는 별도로 확인해야 함\n아키텍처가 지원한다면 배포 전에\n\n…",
-          "id": "https://news.hada.io/topic?id=38080",
-          "isoDate": "2026-11-29T19:49:11.000Z"
-        },
-        {
-          "title": "“이 메시지가 화면에 거의 두 시간째 떠 있습니다”",
-          "link": "https://news.hada.io/topic?id=38079&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-29T19:46:11.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Windows 노트북을 강제로 재부팅하려던 사용자가 <strong>“전원 버튼에서 손을 떼 주세요. 종료하려면 몇 초가 더 필요합니다”</strong> 라는 안내를 봄. 진행률은 <strong>0%에서 거의 두 시간</strong> 동안 멈췄고, 결국 전원 버튼을 다시 길게 눌러 재부팅함</li><li>전원 버튼을 길게 누르는 <strong>강제 종료</strong>는 운영체제가 응답하지 않을 때를 위한 안전장치로, 운영체제보다 장애에 강한 메인보드 소프트웨어가 처리함</li><li>일부 Windows 종료 화면에는 “<strong>전원 버튼에서 손을 떼 주세요</strong>”라는 요청이 나타나지만, 적용 기기와 조건은 확실하지 않음</li><li>한 Microsoft 노트북 사용자는 강제 </li></ul></div>…",
-          "contentSnippet": "Windows 노트북을 강제로 재부팅하려던 사용자가 “전원 버튼에서 손을 떼 주세요. 종료하려면 몇 초가 더 필요합니다” 라는 안내를 봄. 진행률은 0%에서 거의 두 시간 동안 멈췄고, 결국 전원 버튼을 다시 길게 눌러 재부팅함\n전원 버튼을 길게 누르는 강제 종료는 운영체제가 응답하지 않을 때를 위한 안전장치로, 운영체제보다 장애에 강한 메인보드 소프트웨어가 처리함\n일부 Windows 종료 화면에는 “전원 버튼에서 손을 떼 주세요”라는 요청이 나타나지만, 적용 기기와 조건은 확실하지 않음\n한 Microsoft 노트북 사용자는 강제 \n\n…",
-          "id": "https://news.hada.io/topic?id=38079",
-          "isoDate": "2026-11-29T19:46:11.000Z"
-        },
-        {
-          "title": "TrojanMaxxing: 가중치 공간 프로그래밍으로 VLM 백도어를 한 번에 주입하기",
-          "link": "https://news.hada.io/topic?id=38078&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-29T19:43:11.000Z",
-          "author": "neo",
-          "content": "<div><ul><li><strong>TrojanMaxxing</strong>은 LLM 에이전트가 비전 언어 모델(VLM)의 가중치를 직접 검사하고 수정해, 학습이나 경사 기반 최적화 없이 시각적 백도어를 삽입하는 기법임</li><li><strong>Claude Opus 5.5와 Mythos 5.2</strong> 에이전트가 눈에 띄지 않는 시각적 트리거와 가중치 수정을 함께 설계함. 텍스트 프롬프트는 바꾸지 않고 트리거가 포함된 이미지만으로 공격자가 원하는 출력을 유도함</li><li>실험에서 정상 입력 성능을 유지하면서 <strong>콘텐츠 모더레이션 공격 성공률 93~100%, OCR 공격 성공률 78~100%</strong> 를 기록함</li><li>비활성 또는 약하게 활성화되는 뉴런을 재활용해 정상 동작</li></ul></div>…",
-          "contentSnippet": "TrojanMaxxing은 LLM 에이전트가 비전 언어 모델(VLM)의 가중치를 직접 검사하고 수정해, 학습이나 경사 기반 최적화 없이 시각적 백도어를 삽입하는 기법임\nClaude Opus 5.5와 Mythos 5.2 에이전트가 눈에 띄지 않는 시각적 트리거와 가중치 수정을 함께 설계함. 텍스트 프롬프트는 바꾸지 않고 트리거가 포함된 이미지만으로 공격자가 원하는 출력을 유도함\n실험에서 정상 입력 성능을 유지하면서 콘텐츠 모더레이션 공격 성공률 93~100%, OCR 공격 성공률 78~100% 를 기록함\n비활성 또는 약하게 활성화되는 뉴런을 재활용해 정상 동작\n\n…",
-          "id": "https://news.hada.io/topic?id=38078",
-          "isoDate": "2026-11-29T19:43:11.000Z"
-        },
-        {
-          "title": "NVIDIA 저작권 소송에 불법 복제 도서의 토렌트 배포와 Adobe 제공 의혹 추가",
-          "link": "https://news.hada.io/topic?id=38077&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-29T19:40:11.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>NVIDIA를 상대로 저작권 소송을 낸 작가들이 수정 소장에 <strong>불법 복제 도서를 비트토렌트로 배포하고 Adobe 등 협력사에 건넸다는 의혹</strong>을 추가함</li><li>작가들은 NVIDIA가 제출한 토렌트 코드를 근거로 <strong>다운로드 중 업로드와 완료 후 시딩</strong>을 완전히 차단하지 않았다고 주장함</li><li><strong>Adobe와의 PDF 추출 프로젝트</strong>에는 2억 5,000만 페이지가 포함됐으며, 일부는 Anna’s Archive와 LibGen 같은 섀도 라이브러리에서 확보했다는 의혹이 있음</li><li><strong>Cohere와 Imbue</strong>에도 도서가 공유됐다는 의혹이 있음. 다만 원고들의 도서가 실제로 다른 이용자나 세 회사에 전달</li></ul></div>…",
-          "contentSnippet": "NVIDIA를 상대로 저작권 소송을 낸 작가들이 수정 소장에 불법 복제 도서를 비트토렌트로 배포하고 Adobe 등 협력사에 건넸다는 의혹을 추가함\n작가들은 NVIDIA가 제출한 토렌트 코드를 근거로 다운로드 중 업로드와 완료 후 시딩을 완전히 차단하지 않았다고 주장함\nAdobe와의 PDF 추출 프로젝트에는 2억 5,000만 페이지가 포함됐으며, 일부는 Anna’s Archive와 LibGen 같은 섀도 라이브러리에서 확보했다는 의혹이 있음\nCohere와 Imbue에도 도서가 공유됐다는 의혹이 있음. 다만 원고들의 도서가 실제로 다른 이용자나 세 회사에 전달\n\n…",
-          "id": "https://news.hada.io/topic?id=38077",
-          "isoDate": "2026-11-29T19:40:11.000Z"
-        },
-        {
-          "title": "디자인 도구 호버 영역의 철저한 비교",
-          "link": "https://news.hada.io/topic?id=38076&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-29T18:32:09.000Z",
-          "author": "neo",
-          "content": "<div><ul><li><strong>선택 상자의 호버 영역</strong>을 조사한 결과, 디자인 도구마다 모서리와 가장자리의 크기 조절 영역, 회전 영역의 형태와 배치가 상당히 달랐음</li><li><strong>Claude Code와 Hammerspoon</strong>으로 마우스를 50×50 격자 위에서 움직이며 위치별 커서를 기록하고, 결과를 PNG로 만들어 눈에 보이지 않는 상호작용 영역을 비교함</li><li><strong>크기 조절 영역</strong>은 가장자리와 모서리의 폭을 같게 맞춘 도구부터 원형, 물방울형, 끝이 가늘어지는 형태까지 다양했으며, 일부 도구에서는 영역이 겹쳤음</li><li><strong>회전 조작</strong>도 모서리 바깥의 사각형이나 원호 영역을 사용하는 방식과 별도 회전 손</li></ul></div>…",
-          "contentSnippet": "선택 상자의 호버 영역을 조사한 결과, 디자인 도구마다 모서리와 가장자리의 크기 조절 영역, 회전 영역의 형태와 배치가 상당히 달랐음\nClaude Code와 Hammerspoon으로 마우스를 50×50 격자 위에서 움직이며 위치별 커서를 기록하고, 결과를 PNG로 만들어 눈에 보이지 않는 상호작용 영역을 비교함\n크기 조절 영역은 가장자리와 모서리의 폭을 같게 맞춘 도구부터 원형, 물방울형, 끝이 가늘어지는 형태까지 다양했으며, 일부 도구에서는 영역이 겹쳤음\n회전 조작도 모서리 바깥의 사각형이나 원호 영역을 사용하는 방식과 별도 회전 손\n\n…",
-          "id": "https://news.hada.io/topic?id=38076",
-          "isoDate": "2026-11-29T18:32:09.000Z"
-        },
-        {
-          "title": "Show GN: Lancet – 인덱스 없인 rg 속도, 있으면 항상 최신으로 9~10배 빠른 코드·문서 통합 Rust CLI",
-          "link": "https://news.hada.io/topic?id=38075&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-11-29T17:35:01.000Z",
-          "author": "cree1116",
-          "content": "<div><p>AI 코딩 에이전트용 코드·문서 검색/읽기/수정 CLI <strong>Lancet v0.2.3</strong>을 Rust 단일 바이너리로 만들었습니다. (MIT / Apache-2.0)</p><p>설계 원리는 단순합니다. \"인덱스는 안 열 파일만 거르고, 실제 평가는 풀 스캔과 같은 코드가 한다\"는 원칙으로 기존 툴 체인의 문제를 한 번에 풀었습니다.</p><ol><li><strong>같은 조건 비교(Compare like with like)</strong><ul><li><strong>기본 <code>auto</code> 모드</strong>는 <code>(mtime, size, ctime, inode)</code>로 수정된 파일을 실시간 재스캔해 데몬 없이 항상 최신 결과를 내면서도(풀 스캔과 동급), <code>ripgrep</code> 대비 Linux v6.12 <strong>5.4~10.3배</strong>, LLVM <strong>7.2~8.9배</strong> 빠릅니다.</li><li><strong><code>--t</code></strong></li></ul></li></ol></div>…",
-          "contentSnippet": "AI 코딩 에이전트용 코드·문서 검색/읽기/수정 CLI Lancet v0.2.3을 Rust 단일 바이너리로 만들었습니다. (MIT / Apache-2.0)\n설계 원리는 단순합니다. \"인덱스는 안 열 파일만 거르고, 실제 평가는 풀 스캔과 같은 코드가 한다\"는 원칙으로 기존 툴 체인의 문제를 한 번에 풀었습니다.\n\n같은 조건 비교(Compare like with like)\n기본 auto 모드는 (mtime, size, ctime, inode)로 수정된 파일을 실시간 재스캔해 데몬 없이 항상 최신 결과를 내면서도(풀 스캔과 동급), ripgrep 대비 Linux v6.12 5.4~10.3배, LLVM 7.2~8.9배 빠릅니다.\n--t\n\n\n…",
-          "id": "https://news.hada.io/topic?id=38075",
-          "isoDate": "2026-11-29T17:35:01.000Z"
         }
       ]
     },
@@ -381,235 +381,235 @@
       "category": "news",
       "data": [
         {
-          "creator": "이다현",
-          "title": "10월 국세 6조원 더 걷혀…코스피 상승에 소득세 26.6%↑",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261130111456RtY",
-          "pubDate": "Mon, 30 Nov 2026 11:14:58 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261130/AKR20261130111456RtY_01_i.jpg\" alt=\"\"><span class=\"yna_title\">국세수입(PG)</span><span class=\"yna_caption\">[이태호 제작] 사진합성·일러스트</span><span class=\"yna_description\">[이태호 제작] 사진합성·일러스트</span></div>\n상반기 코스피 상승에 따른 주식 양도소득세 증가 등에 힘입어 10월 국세 수입이 1년 전보다 6조 원 늘었습니다.\n\n서울 집값 상승에 따른 부동산 증여 증가 등으로 상속·증여세도 50% 넘게 늘면서 올해 10월까지 누적 국세 수입은 작년 같은 기간보다 100조원 이상 증가했습니다.\n\n재정경제부가 30일 발표한 '2026년 10월 국세수입 현황'에 따르면 지난달 국세 수입은 47조 1천억 원으로 집계됐습니다.\n\n작년 같은 달보다 6조 원(14.7%) 늘었습니다.\n\n소득세는 12조 7천억 원 걷혀 작년보다 2조 7천억 원(26.6%) 증가했습니다.\n\n상장주식 양도차익 증가에 따른 양도소득세 증가, 취업자 수 및 총급여지급액 증가 등에 따른 근로소득세 증가 등의 영향이 컸습니다.\n\n특히 상장주식 시가총액은 작년 6월 2,919조 9천억 원에서 올해 6월 7,446조 8천억 원으로 155.0% 급증했습니다.\n\n국내 상장주식의 경우 대주주가 상반기(1∼6월)에 주식을 팔아 얻은 양도차익에 대한 세금을 8월 말까지 납부해야 하고, 분납할 경우 나머지 금액은 10월 말까지 낼 수 있다. 이에 따라 상반기 코스피 중심의 주가 급등 효과가 10월 세수에 반영된 것으로 보입니다.\n\n증권거래세는 증권거래대금 증가, 세율 환원 등으로 3천억 원(83.8%) 증가했고, 농어촌특별세도 코스피 거래대금 증가 등으로 3천억 원(50.1%) 늘었습니다.\n\n상장주식 거래대금은 작년 9월 587조 4천억 원에서 올해 9월 802조 4천억 원으로 36.6% 증가했습니다.\n\n부가가치세는 수입액 증가에 따른 수입분 부가세 증가, 올해 2기 예정신고분 증가 등에 따른 국내분 부가세 증가 등으로 2조 2천억 원(10.6%) 늘었습니다.\n\n상속증여세도 6천억원 늘면서 1년 전보다 53.9% 증가했습니다.\n\n서울 지역 주택 가격 상승에 따른 부동산 증여 거래 증가 등이 영향을 미친 것으로 정부는 추정했습니다.\n\n법인세는 1천억원(1.3%) 늘어 23조원 넘게 늘었던 8∼9월에 비해 증가 폭이 크게 축소됐습니다.\n\n8∼9월 중간예납과 분납분 납부가 대부분 마무리되면서 10월에는 추가 납부액이 크지 않았던 영향으로 풀이됩니다.\n\n1∼10월 누적으로 국세는 432조 2천억 원 걷혔습니다.\n\n1년 전 같은 기간보다 101조5천억원(30.7%) 늘어난 수준입니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이다현(ok@yna.co.kr)",
-          "content:encodedSnippet": "국세수입(PG)[이태호 제작] 사진합성·일러스트[이태호 제작] 사진합성·일러스트\n상반기 코스피 상승에 따른 주식 양도소득세 증가 등에 힘입어 10월 국세 수입이 1년 전보다 6조 원 늘었습니다.\n\n서울 집값 상승에 따른 부동산 증여 증가 등으로 상속·증여세도 50% 넘게 늘면서 올해 10월까지 누적 국세 수입은 작년 같은 기간보다 100조원 이상 증가했습니다.\n\n재정경제부가 30일 발표한 '2026년 10월 국세수입 현황'에 따르면 지난달 국세 수입은 47조 1천억 원으로 집계됐습니다.\n\n작년 같은 달보다 6조 원(14.7%) 늘었습니다.\n\n소득세는 12조 7천억 원 걷혀 작년보다 2조 7천억 원(26.6%) 증가했습니다.\n\n상장주식 양도차익 증가에 따른 양도소득세 증가, 취업자 수 및 총급여지급액 증가 등에 따른 근로소득세 증가 등의 영향이 컸습니다.\n\n특히 상장주식 시가총액은 작년 6월 2,919조 9천억 원에서 올해 6월 7,446조 8천억 원으로 155.0% 급증했습니다.\n\n국내 상장주식의 경우 대주주가 상반기(1∼6월)에 주식을 팔아 얻은 양도차익에 대한 세금을 8월 말까지 납부해야 하고, 분납할 경우 나머지 금액은 10월 말까지 낼 수 있다. 이에 따라 상반기 코스피 중심의 주가 급등 효과가 10월 세수에 반영된 것으로 보입니다.\n\n증권거래세는 증권거래대금 증가, 세율 환원 등으로 3천억 원(83.8%) 증가했고, 농어촌특별세도 코스피 거래대금 증가 등으로 3천억 원(50.1%) 늘었습니다.\n\n상장주식 거래대금은 작년 9월 587조 4천억 원에서 올해 9월 802조 4천억 원으로 36.6% 증가했습니다.\n\n부가가치세는 수입액 증가에 따른 수입분 부가세 증가, 올해 2기 예정신고분 증가 등에 따른 국내분 부가세 증가 등으로 2조 2천억 원(10.6%) 늘었습니다.\n\n상속증여세도 6천억원 늘면서 1년 전보다 53.9% 증가했습니다.\n\n서울 지역 주택 가격 상승에 따른 부동산 증여 거래 증가 등이 영향을 미친 것으로 정부는 추정했습니다.\n\n법인세는 1천억원(1.3%) 늘어 23조원 넘게 늘었던 8∼9월에 비해 증가 폭이 크게 축소됐습니다.\n\n8∼9월 중간예납과 분납분 납부가 대부분 마무리되면서 10월에는 추가 납부액이 크지 않았던 영향으로 풀이됩니다.\n\n1∼10월 누적으로 국세는 432조 2천억 원 걷혔습니다.\n\n1년 전 같은 기간보다 101조5천억원(30.7%) 늘어난 수준입니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이다현(ok@yna.co.kr)",
+          "creator": "손성훈, 이용은",
+          "title": "[라이브투데이2부] 11월30일 다시보기",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH202611302153142aQ",
+          "pubDate": "Mon, 30 Nov 2026 22:05:06 +0900",
+          "content:encoded": "2026년11월30일 라이브투데이2부 다시보기\n이 서비스(VOD)는 방송미디어통신위원회와 시청자미디어재단의 지원을 받아 제작되었습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n손성훈(sunghun906@yna.co.kr)\n이용은(NEWthing@yna.co.kr)",
+          "content:encodedSnippet": "2026년11월30일 라이브투데이2부 다시보기\n이 서비스(VOD)는 방송미디어통신위원회와 시청자미디어재단의 지원을 받아 제작되었습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n손성훈(sunghun906@yna.co.kr)\n이용은(NEWthing@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261130/AKR20261130111456RtY_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261130/MYH202611302153142aQ.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "이다현",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261130111456RtY#comments",
-          "content": "국세수입(PG)[이태호 제작] 사진합성·일러스트[이태호 제작] 사진합성·일러스트 상반기 코스피 상승에 따른 주식 양도소득세 증가 등에 힘입어 10월 국세 수입이 1년 전보다 6조 원 늘었습니다. 서울 집값 상승에 따른 부동산 증여 증가 등으로 상속·증여세도 50% 넘게 늘면서 올해 10월까지 누적 국세 수입은 작년 같은 기간보다 100조원 이상 증가했습니다. 재정경제부가 30일 발표한 '2026년 10월 국세수입 현황'에 따르면 지난달 국...",
-          "contentSnippet": "국세수입(PG)[이태호 제작] 사진합성·일러스트[이태호 제작] 사진합성·일러스트 상반기 코스피 상승에 따른 주식 양도소득세 증가 등에 힘입어 10월 국세 수입이 1년 전보다 6조 원 늘었습니다. 서울 집값 상승에 따른 부동산 증여 증가 등으로 상속·증여세도 50% 넘게 늘면서 올해 10월까지 누적 국세 수입은 작년 같은 기간보다 100조원 이상 증가했습니다. 재정경제부가 30일 발표한 '2026년 10월 국세수입 현황'에 따르면 지난달 국...",
-          "guid": "AKR20261130111456RtY",
+          "dc:creator": "손성훈, 이용은",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH202611302153142aQ#comments",
+          "content": "2026년11월30일 라이브투데이2부 다시보기 이 서비스(VOD)는 방송미디어통신위원회와 시청자미디어재단의 지원을 받아 제작되었습니다. 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 손성훈(sunghun906@yna.co.kr) 이용은(NEWthing@yna.co.kr)",
+          "contentSnippet": "2026년11월30일 라이브투데이2부 다시보기 이 서비스(VOD)는 방송미디어통신위원회와 시청자미디어재단의 지원을 받아 제작되었습니다. 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 손성훈(sunghun906@yna.co.kr) 이용은(NEWthing@yna.co.kr)",
+          "guid": "MYH202611302153142aQ",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-11-30T02:14:58.000Z"
+          "isoDate": "2026-11-30T13:05:06.000Z"
         },
         {
-          "creator": "손성훈",
-          "title": "[뉴스포커스] 李, 조작기소 특검 임명 시사…여야, 내홍 고조",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261130111337uEG",
-          "pubDate": "Mon, 30 Nov 2026 11:13:39 +0900",
-          "content:encoded": "&lt;출연 : 서양호 정치평론가 · 이용호 전 국민의힘 의원&gt;\n\n이재명 대통령이 출입기자단과의 간담회에서 조작기소 특검을 직접 임명할 뜻을 내비쳤습니다.\n\n국민의힘에서는 한동훈 의원이 제명 결정에 대한 법적 대응을 예고하면서 당내 갈등이 커지고 있는데요.\n\n관련 내용 포함한 정치권 소식, 서양호 정치평론가, 이용호 전 국민의힘 의원과 함께 짚어봅니다.\n\n&lt;질문 1&gt; 오늘 두 분께 정치 질문을 드리기 전에 지금 막 저희 계속 들어오고 있는 속보 가운데 하나가 김정은 국무위원장의 이제 중국 방문입니다. 방중설이 이제 오늘 오전까지 있었는데 약 1시간도 안 돼서 지금 중국에서도, 북한에서도 이 부분에 대해서 공식 확인을 했습니다. 그래서 국빈 방문을 하게 된다라고 알려졌고, 다만 이제까지 언제 가는지, 어디를 가는지 이런 구체적인 사안은 아직 공개되지는 않았습니다만 어쨌든 김정은 국무위원장이 시진핑 주석의 초청으로 국빈방문을 하게 된다고 하는데 어떤 의미로 봐야겠습니까?\n\n&lt;질문 2&gt; 이재명 대통령이 어제 취임 후 처음으로 출입기자단과 북악산 산행에 나섰습니다. 산행부터 오찬, 기자간담회까지 무려 6시간 반을 함께했는데요. 특히 기자간담회에서는 2시간 넘게 부동산과 특검, 외교 등 주요 현안에 대한 입장을 밝혔거든요. 지금 시점에, 이 대통령이 장시간 기자들과 소통에 나선 배경은 뭘까요? 두 분은 어제 간담회에서 어떤 대목에 주목하셨습니까?\n\n&lt;질문 2-1&gt; 어제 간담회에서 이 대통령이 가장 길게 답변한 현안은 부동산이었는데요. 이 대통령, 부동산 시장이 여전히 고평가돼 있고, 위험한 폭탄 돌리기 상황이라면서도 “핵심 지역의 집값은 황당할 정도로 떨어지고 있다”고 진단했습니다. 특히 ‘집값이 일정 수준 이하로 떨어지면 공공이 주택을 매입하는 방안’도 검토 중이라고 밝혔거든요. 하지만, 장동혁 대표는 ‘강남을 제외한 나머지 지역의 집값은 계속 폭등하고 있다’며 이 대통령 발언을 정면 반박했는데요. 이 대통령의 부동산 진단과 대응책, 어떻게 들으셨어요?\n\n&lt;질문 3&gt; 이 대통령은 오늘이 임명 시한인 조작기소 특검에 대해서도 입장을 밝혔는데요. 두 후보 모두 임명하지 않아 연장자가 자동 임명될 가능성에 대해서는 “권한 행사를 회피하는 건 맞지 않다”며 직접 임명 의지를 밝혔고요. 민주당이 추천한 이임성 후보의 조희대 대법원장 탄핵 반대 이력도 인선의 고려 요소 중 하나라며 종합적으로 판단하겠다고 했습니다. 이 대통령이 밝힌 특검 인선 기준과 직접 임명 의지, 어떻게 보십니까? 두 후보 중 누가 특검에 적합하다고 보세요?\n\n&lt;질문 4&gt; 이런 가운데 오전 10시부터 전국법관대표회의가 열리고 있습니다. 관심은 범여권이 추진 중인 조희대 대법원장 탄핵 문제와 관련해 법관들이 별도의 입장을 내놓을지 여부거든요. 오늘 회의에서 탄핵 추진에 대한 법관들의 공동 입장이 나올까요? 나온다면 어느 정도 수위의 발언이 나올까요?\n\n&lt;질문 4-1&gt; 만일 오늘 법관대표회의에서 조희대 대법원장 탄핵 관련 공동입장이 나올 경우, 탄핵 정국에 어떤 변수가 될까요?\n\n&lt;질문 5&gt; 최민희 최고위원에 대한 중징계로 민주당의 계파 갈등이 깊어지는 가운데, 당내 의원들이 분열을 멈추고 민생에 집중하자는 공동성명을 발표했습니다. 이번 공동성명에는 민주당 소속 의원 161명 가운데 152명이 이름을 올렸는데요. 우원식 전 국회의장은 김민석 대표에게는 갈등 해소를 위한 노력을, 정청래 전 대표에게는 김 대표와의 대화를 요청했다고 밝혔습니다. 그런데 정작 두 사람은 공동성명에 동참하지 않았더라고요. 당내 대다수 의원이 단합을 촉구하고 나선 상황에서 두 사람이 성명에 동참하지 않은 배경은 뭐라고 보십니까? 이번 공동성명이 계파 갈등을 수습하는 계기가 될 수 있을까요?\n\n&lt;질문 6&gt; 국민의힘에서 제명된 한동훈 의원이 결국 10개월 만에 법적 대응을 예고했습니다. 앞서 장동혁 대표는 한 의원에게 징계 무효 소송을 제기하라며 재징계 가능성까지 언급했는데요. 한동훈 의원, 그동안 정치적 해결을 모색했지만, 이제는 법적 대응 외에 다른 방법이 없어 보인다며 당원 게시판에 가입한 적도, 글을 쓴 적도 없다는 기존 입장을 거듭 밝혔습니다. 하지만 장동혁 대표는 가처분이 인용되더라도 불복 절차를 밟겠다면서 본안 소송에서 어떤 결정이 나오더라도 다시 징계할 수 있다고 했거든요. 양측의 입장, 어떻게 보세요? 장 대표의 말대로 재징계는 가능한 겁니까?\n\n&lt;질문 6-1&gt; 한동훈 의원의 법적 대응을 계기로 국민의힘 내부에서도 지도부를 향한 압박도 거세지고 있습니다. 5선의 윤상현 의원은 독립적인 진상조사위원회 구성을 촉구했고, 친한계에서는 장동혁 대표의 사퇴 요구까지 나오고 있는데요. 반면 당권파에서는 탈당과 창당까지 거론하며 맞대응하고 있거든요. 당내 갈등이 어디까지 번질 것으로 보십니까?\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n손성훈(sunghun906@yna.co.kr)",
-          "content:encodedSnippet": "<출연 : 서양호 정치평론가 · 이용호 전 국민의힘 의원>\n\n이재명 대통령이 출입기자단과의 간담회에서 조작기소 특검을 직접 임명할 뜻을 내비쳤습니다.\n\n국민의힘에서는 한동훈 의원이 제명 결정에 대한 법적 대응을 예고하면서 당내 갈등이 커지고 있는데요.\n\n관련 내용 포함한 정치권 소식, 서양호 정치평론가, 이용호 전 국민의힘 의원과 함께 짚어봅니다.\n\n<질문 1> 오늘 두 분께 정치 질문을 드리기 전에 지금 막 저희 계속 들어오고 있는 속보 가운데 하나가 김정은 국무위원장의 이제 중국 방문입니다. 방중설이 이제 오늘 오전까지 있었는데 약 1시간도 안 돼서 지금 중국에서도, 북한에서도 이 부분에 대해서 공식 확인을 했습니다. 그래서 국빈 방문을 하게 된다라고 알려졌고, 다만 이제까지 언제 가는지, 어디를 가는지 이런 구체적인 사안은 아직 공개되지는 않았습니다만 어쨌든 김정은 국무위원장이 시진핑 주석의 초청으로 국빈방문을 하게 된다고 하는데 어떤 의미로 봐야겠습니까?\n\n<질문 2> 이재명 대통령이 어제 취임 후 처음으로 출입기자단과 북악산 산행에 나섰습니다. 산행부터 오찬, 기자간담회까지 무려 6시간 반을 함께했는데요. 특히 기자간담회에서는 2시간 넘게 부동산과 특검, 외교 등 주요 현안에 대한 입장을 밝혔거든요. 지금 시점에, 이 대통령이 장시간 기자들과 소통에 나선 배경은 뭘까요? 두 분은 어제 간담회에서 어떤 대목에 주목하셨습니까?\n\n<질문 2-1> 어제 간담회에서 이 대통령이 가장 길게 답변한 현안은 부동산이었는데요. 이 대통령, 부동산 시장이 여전히 고평가돼 있고, 위험한 폭탄 돌리기 상황이라면서도 “핵심 지역의 집값은 황당할 정도로 떨어지고 있다”고 진단했습니다. 특히 ‘집값이 일정 수준 이하로 떨어지면 공공이 주택을 매입하는 방안’도 검토 중이라고 밝혔거든요. 하지만, 장동혁 대표는 ‘강남을 제외한 나머지 지역의 집값은 계속 폭등하고 있다’며 이 대통령 발언을 정면 반박했는데요. 이 대통령의 부동산 진단과 대응책, 어떻게 들으셨어요?\n\n<질문 3> 이 대통령은 오늘이 임명 시한인 조작기소 특검에 대해서도 입장을 밝혔는데요. 두 후보 모두 임명하지 않아 연장자가 자동 임명될 가능성에 대해서는 “권한 행사를 회피하는 건 맞지 않다”며 직접 임명 의지를 밝혔고요. 민주당이 추천한 이임성 후보의 조희대 대법원장 탄핵 반대 이력도 인선의 고려 요소 중 하나라며 종합적으로 판단하겠다고 했습니다. 이 대통령이 밝힌 특검 인선 기준과 직접 임명 의지, 어떻게 보십니까? 두 후보 중 누가 특검에 적합하다고 보세요?\n\n<질문 4> 이런 가운데 오전 10시부터 전국법관대표회의가 열리고 있습니다. 관심은 범여권이 추진 중인 조희대 대법원장 탄핵 문제와 관련해 법관들이 별도의 입장을 내놓을지 여부거든요. 오늘 회의에서 탄핵 추진에 대한 법관들의 공동 입장이 나올까요? 나온다면 어느 정도 수위의 발언이 나올까요?\n\n<질문 4-1> 만일 오늘 법관대표회의에서 조희대 대법원장 탄핵 관련 공동입장이 나올 경우, 탄핵 정국에 어떤 변수가 될까요?\n\n<질문 5> 최민희 최고위원에 대한 중징계로 민주당의 계파 갈등이 깊어지는 가운데, 당내 의원들이 분열을 멈추고 민생에 집중하자는 공동성명을 발표했습니다. 이번 공동성명에는 민주당 소속 의원 161명 가운데 152명이 이름을 올렸는데요. 우원식 전 국회의장은 김민석 대표에게는 갈등 해소를 위한 노력을, 정청래 전 대표에게는 김 대표와의 대화를 요청했다고 밝혔습니다. 그런데 정작 두 사람은 공동성명에 동참하지 않았더라고요. 당내 대다수 의원이 단합을 촉구하고 나선 상황에서 두 사람이 성명에 동참하지 않은 배경은 뭐라고 보십니까? 이번 공동성명이 계파 갈등을 수습하는 계기가 될 수 있을까요?\n\n<질문 6> 국민의힘에서 제명된 한동훈 의원이 결국 10개월 만에 법적 대응을 예고했습니다. 앞서 장동혁 대표는 한 의원에게 징계 무효 소송을 제기하라며 재징계 가능성까지 언급했는데요. 한동훈 의원, 그동안 정치적 해결을 모색했지만, 이제는 법적 대응 외에 다른 방법이 없어 보인다며 당원 게시판에 가입한 적도, 글을 쓴 적도 없다는 기존 입장을 거듭 밝혔습니다. 하지만 장동혁 대표는 가처분이 인용되더라도 불복 절차를 밟겠다면서 본안 소송에서 어떤 결정이 나오더라도 다시 징계할 수 있다고 했거든요. 양측의 입장, 어떻게 보세요? 장 대표의 말대로 재징계는 가능한 겁니까?\n\n<질문 6-1> 한동훈 의원의 법적 대응을 계기로 국민의힘 내부에서도 지도부를 향한 압박도 거세지고 있습니다. 5선의 윤상현 의원은 독립적인 진상조사위원회 구성을 촉구했고, 친한계에서는 장동혁 대표의 사퇴 요구까지 나오고 있는데요. 반면 당권파에서는 탈당과 창당까지 거론하며 맞대응하고 있거든요. 당내 갈등이 어디까지 번질 것으로 보십니까?\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n손성훈(sunghun906@yna.co.kr)",
+          "creator": "손성훈, 이용은",
+          "title": "[라이브투데이1부] 11월30일 다시보기",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261130214812Tdp",
+          "pubDate": "Mon, 30 Nov 2026 22:00:06 +0900",
+          "content:encoded": "2026년11월30일 라이브투데이1부 다시보기\n이 서비스(VOD)는 방송미디어통신위원회와 시청자미디어재단의 지원을 받아 제작되었습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n손성훈(sunghun906@yna.co.kr)\n이용은(NEWthing@yna.co.kr)",
+          "content:encodedSnippet": "2026년11월30일 라이브투데이1부 다시보기\n이 서비스(VOD)는 방송미디어통신위원회와 시청자미디어재단의 지원을 받아 제작되었습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n손성훈(sunghun906@yna.co.kr)\n이용은(NEWthing@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261130/MYH20261130111337uEG.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261130/MYH20261130214812Tdp.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "손성훈",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261130111337uEG#comments",
-          "content": "&lt;출연 : 서양호 정치평론가 · 이용호 전 국민의힘 의원&gt; 이재명 대통령이 출입기자단과의 간담회에서 조작기소 특검을 직접 임명할 뜻을 내비쳤습니다. 국민의힘에서는 한동훈 의원이 제명 결정에 대한 법적 대응을 예고하면서 당내 갈등이 커지고 있는데요. 관련 내용 포함한 정치권 소식, 서양호 정치평론가, 이용호 전 국민의힘 의원과 함께 짚어봅니다. &lt;질문 1&gt; 오늘 두 분께 정치 질문을 드리기 전에 지금 막 저희 계속 들어...",
-          "contentSnippet": "<출연 : 서양호 정치평론가 · 이용호 전 국민의힘 의원> 이재명 대통령이 출입기자단과의 간담회에서 조작기소 특검을 직접 임명할 뜻을 내비쳤습니다. 국민의힘에서는 한동훈 의원이 제명 결정에 대한 법적 대응을 예고하면서 당내 갈등이 커지고 있는데요. 관련 내용 포함한 정치권 소식, 서양호 정치평론가, 이용호 전 국민의힘 의원과 함께 짚어봅니다. <질문 1> 오늘 두 분께 정치 질문을 드리기 전에 지금 막 저희 계속 들어...",
-          "guid": "MYH20261130111337uEG",
+          "dc:creator": "손성훈, 이용은",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261130214812Tdp#comments",
+          "content": "2026년11월30일 라이브투데이1부 다시보기 이 서비스(VOD)는 방송미디어통신위원회와 시청자미디어재단의 지원을 받아 제작되었습니다. 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 손성훈(sunghun906@yna.co.kr) 이용은(NEWthing@yna.co.kr)",
+          "contentSnippet": "2026년11월30일 라이브투데이1부 다시보기 이 서비스(VOD)는 방송미디어통신위원회와 시청자미디어재단의 지원을 받아 제작되었습니다. 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 손성훈(sunghun906@yna.co.kr) 이용은(NEWthing@yna.co.kr)",
+          "guid": "MYH20261130214812Tdp",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-11-30T02:13:39.000Z"
+          "isoDate": "2026-11-30T13:00:06.000Z"
         },
         {
-          "creator": "엄승현",
-          "title": "경찰, 정성주 김제시장 뇌물수수 혐의 시청 등 압수수색",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261130111324WeX",
-          "pubDate": "Mon, 30 Nov 2026 11:13:25 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261130/AKR20261130111324WeX_01_i.jpg\" alt=\"\"><span class=\"yna_title\">정성주 김제시장</span><span class=\"yna_caption\">[연합뉴스 제공]</span><span class=\"yna_description\">[연합뉴스 제공]</span></div>\n전북경찰청 반부패경제범죄수사대는 오늘(30일) 정성주 전북 김제시장의 피부미용비 대납 의혹과 관련해 김제시청 등을 압수수색하고 있다고 밝혔습니다.\n\n정 시장은 지난 2023년 지인으로부터 2,000만 원 상당의 성형외과 피부미용 이용권을 대납받아 자신과 아내 등이 사용했다는 혐의를 받고 있습니다.\n\n이와 관련해 앞서 경찰은 지난 2월 해당 의혹을 확인하기 위해 전북 전주의 한 성형외과를 압수수색한 바 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n엄승현(esh@yna.co.kr)",
-          "content:encodedSnippet": "정성주 김제시장[연합뉴스 제공][연합뉴스 제공]\n전북경찰청 반부패경제범죄수사대는 오늘(30일) 정성주 전북 김제시장의 피부미용비 대납 의혹과 관련해 김제시청 등을 압수수색하고 있다고 밝혔습니다.\n\n정 시장은 지난 2023년 지인으로부터 2,000만 원 상당의 성형외과 피부미용 이용권을 대납받아 자신과 아내 등이 사용했다는 혐의를 받고 있습니다.\n\n이와 관련해 앞서 경찰은 지난 2월 해당 의혹을 확인하기 위해 전북 전주의 한 성형외과를 압수수색한 바 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n엄승현(esh@yna.co.kr)",
+          "creator": "홍서현",
+          "title": "예산안 시한 D-2…미래기금 여야 합의 난항",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261130215416q27",
+          "pubDate": "Mon, 30 Nov 2026 21:54:18 +0900",
+          "content:encoded": "[앵커]\n\n여야가 국회 예결위의 내년도 예산안 심사 시한까지도 미래대응기금을 둘러싼 의견 차를 좁히지 못했습니다.\n\n이제 공은 여야 원내지도부로 넘어갔는데요.\n\n법정 처리 시한인 내일모레(2일)까지 합의점을 도출해낼 수 있을지 주목됩니다.\n\n홍서현 기자입니다.\n\n[기자]\n\n국회 예결위의 예산안 심사 시한 당일, 여야는 오전부터 서로를 향해 날을 세웠습니다.\n\n&lt;한병도 / 더불어민주당 원내대표&gt; \"불요불급한 예산은 과감히 줄이되 시급한 민생예산을 빠짐없이 확보할 수 있도록 충분한 증액이 필요한 때입니다.\"\n\n&lt;정점식 / 국민의힘 원내대표&gt; \"이재명 정권은 가히 빚중독 정권. 혈세 살포, 포퓰리즘 중독 정권입니다. 미래 약탈 예산은 반드시 전액 삭감해야 합니다.\"\n\n핵심 쟁점은 미래대응기금입니다.\n\n여야는 기금 사업비 일부를 일반회계로 전환하는 등 정부안 손질이 필요하다는 데는 공감대를 이뤘습니다.\n\n다만 지방교부세와 국채 상환 규모, 정부가 국회 심사 없이 기금 운용계획을 변경할 수 있는 한도 문제를 놓고는 평행선을 달리고 있습니다.\n\n예결위원장과 여야 간사만 참여하는 소소위에서도 접점에 이르지 못해, 공은 원내지도부로 넘어갔습니다.\n\n지난해에도 예결위 차원에서 심사 시한 내 합의안을 도출하지 못했지만, 여야 원내지도부가 막판 협상을 통해 법정 시한일에 예산안을 본회의에서 처리한 바 있습니다.\n\n이런 가운데 세법 개정안도 부동산 세제 등 주요 쟁점에서 이견을 좁히지 못한 채 재경위에서 여당 주도로 단독 처리됐습니다.\n\n야당은 \"세법만큼은 여야 합의를 중시해온 오랜 관행을 무너뜨렸다\"고 항의하며 재경위 회의장에서 피켓 시위를 하는 등 강하게 반발했습니다.\n\n여야는 본회의 전 각각 의원총회를 열고 예산안 내용을 공유하며 대응 전략을 점검할 예정입니다.\n\n예산안의 본회의 법정 처리 시한이 이제 눈앞으로 다가온 가운데, 여야 협상은 막판까지 진통을 거듭할 것으로 보입니다.\n\n연합뉴스TV 홍서현입니다.\n\n[영상취재 김성수 박태범 김상훈 홍수호]\n\n[영상편집 함성웅]\n\n[그래픽 남상은]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n홍서현(hsseo@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n여야가 국회 예결위의 내년도 예산안 심사 시한까지도 미래대응기금을 둘러싼 의견 차를 좁히지 못했습니다.\n\n이제 공은 여야 원내지도부로 넘어갔는데요.\n\n법정 처리 시한인 내일모레(2일)까지 합의점을 도출해낼 수 있을지 주목됩니다.\n\n홍서현 기자입니다.\n\n[기자]\n\n국회 예결위의 예산안 심사 시한 당일, 여야는 오전부터 서로를 향해 날을 세웠습니다.\n\n<한병도 / 더불어민주당 원내대표> \"불요불급한 예산은 과감히 줄이되 시급한 민생예산을 빠짐없이 확보할 수 있도록 충분한 증액이 필요한 때입니다.\"\n\n<정점식 / 국민의힘 원내대표> \"이재명 정권은 가히 빚중독 정권. 혈세 살포, 포퓰리즘 중독 정권입니다. 미래 약탈 예산은 반드시 전액 삭감해야 합니다.\"\n\n핵심 쟁점은 미래대응기금입니다.\n\n여야는 기금 사업비 일부를 일반회계로 전환하는 등 정부안 손질이 필요하다는 데는 공감대를 이뤘습니다.\n\n다만 지방교부세와 국채 상환 규모, 정부가 국회 심사 없이 기금 운용계획을 변경할 수 있는 한도 문제를 놓고는 평행선을 달리고 있습니다.\n\n예결위원장과 여야 간사만 참여하는 소소위에서도 접점에 이르지 못해, 공은 원내지도부로 넘어갔습니다.\n\n지난해에도 예결위 차원에서 심사 시한 내 합의안을 도출하지 못했지만, 여야 원내지도부가 막판 협상을 통해 법정 시한일에 예산안을 본회의에서 처리한 바 있습니다.\n\n이런 가운데 세법 개정안도 부동산 세제 등 주요 쟁점에서 이견을 좁히지 못한 채 재경위에서 여당 주도로 단독 처리됐습니다.\n\n야당은 \"세법만큼은 여야 합의를 중시해온 오랜 관행을 무너뜨렸다\"고 항의하며 재경위 회의장에서 피켓 시위를 하는 등 강하게 반발했습니다.\n\n여야는 본회의 전 각각 의원총회를 열고 예산안 내용을 공유하며 대응 전략을 점검할 예정입니다.\n\n예산안의 본회의 법정 처리 시한이 이제 눈앞으로 다가온 가운데, 여야 협상은 막판까지 진통을 거듭할 것으로 보입니다.\n\n연합뉴스TV 홍서현입니다.\n\n[영상취재 김성수 박태범 김상훈 홍수호]\n\n[영상편집 함성웅]\n\n[그래픽 남상은]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n홍서현(hsseo@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261130/AKR20261130111324WeX_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261130/MYH20261130215416q27.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "엄승현",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261130111324WeX#comments",
-          "content": "정성주 김제시장[연합뉴스 제공][연합뉴스 제공] 전북경찰청 반부패경제범죄수사대는 오늘(30일) 정성주 전북 김제시장의 피부미용비 대납 의혹과 관련해 김제시청 등을 압수수색하고 있다고 밝혔습니다. 정 시장은 지난 2023년 지인으로부터 2,000만 원 상당의 성형외과 피부미용 이용권을 대납받아 자신과 아내 등이 사용했다는 혐의를 받고 있습니다. 이와 관련해 앞서 경찰은 지난 2월 해당 의혹을 확인하기 위해 전북 전주의 한 성형외과를 압수수색...",
-          "contentSnippet": "정성주 김제시장[연합뉴스 제공][연합뉴스 제공] 전북경찰청 반부패경제범죄수사대는 오늘(30일) 정성주 전북 김제시장의 피부미용비 대납 의혹과 관련해 김제시청 등을 압수수색하고 있다고 밝혔습니다. 정 시장은 지난 2023년 지인으로부터 2,000만 원 상당의 성형외과 피부미용 이용권을 대납받아 자신과 아내 등이 사용했다는 혐의를 받고 있습니다. 이와 관련해 앞서 경찰은 지난 2월 해당 의혹을 확인하기 위해 전북 전주의 한 성형외과를 압수수색...",
-          "guid": "AKR20261130111324WeX",
+          "dc:creator": "홍서현",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261130215416q27#comments",
+          "content": "[앵커] 여야가 국회 예결위의 내년도 예산안 심사 시한까지도 미래대응기금을 둘러싼 의견 차를 좁히지 못했습니다. 이제 공은 여야 원내지도부로 넘어갔는데요. 법정 처리 시한인 내일모레(2일)까지 합의점을 도출해낼 수 있을지 주목됩니다. 홍서현 기자입니다. [기자] 국회 예결위의 예산안 심사 시한 당일, 여야는 오전부터 서로를 향해 날을 세웠습니다. &lt;한병도 / 더불어민주당 원내대표&gt; \"불요불급한 예산은 과감히 줄이되 시급한 민생예...",
+          "contentSnippet": "[앵커] 여야가 국회 예결위의 내년도 예산안 심사 시한까지도 미래대응기금을 둘러싼 의견 차를 좁히지 못했습니다. 이제 공은 여야 원내지도부로 넘어갔는데요. 법정 처리 시한인 내일모레(2일)까지 합의점을 도출해낼 수 있을지 주목됩니다. 홍서현 기자입니다. [기자] 국회 예결위의 예산안 심사 시한 당일, 여야는 오전부터 서로를 향해 날을 세웠습니다. <한병도 / 더불어민주당 원내대표> \"불요불급한 예산은 과감히 줄이되 시급한 민생예...",
+          "guid": "MYH20261130215416q27",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-11-30T02:13:25.000Z"
+          "isoDate": "2026-11-30T12:54:18.000Z"
         },
         {
-          "creator": "한채희",
-          "title": "이용철 취임…\"공소취소, 순리 따라 검사가 판단\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH202611301110123BX",
-          "pubDate": "Mon, 30 Nov 2026 11:10:14 +0900",
-          "content:encoded": "[앵커]\n\n이용철 신임 법무부 장관이 오늘(30일) 정식 출근했습니다.\n\n잠시 후 취임식이 열리는데요.\n\n자세한 내용 취재기자 연결해 알아봅니다.\n\n한채희 기자.\n\n[기자]\n\n네. 이용철 신임 법무부 장관이 오늘(30일) 이곳 법무부로 첫 출근했습니다.\n\n이 장관은 오전 9시, 첫 일정으로 국립현충원을 참배한 뒤 바로 출근해 공식 업무에 들어갔고 11시부터는 취임식에 참석합니다.\n\n이 장관은 첫 출근길에서 막중한 책임감을 느낀다며 소회를 밝혔습니다.\n\n&lt;이용철 / 법무부 장관&gt; \"새로운 형사사법 체계의 안착을 최우선 과제로 삼겠습니다. 국민을 위한 법치, 인권을 옹호하는 법무 행정을 기치로 삼아…\"\n\n이재명 대통령 형사사건의 공소 취소 논란에 대해서는 검사들이 판단할 일이라며 \"장관으로서 무리한 지휘권 행사는 하지 않겠다\"는 기존 입장을 반복했습니다.\n\n&lt;이용철 / 법무부 장관&gt; \"공소 취소는 법과 원칙에 따라 검사들이 순리에 따라 처리할 것이라고 생각합니다. 국민이 납득하기 어려운 무리한 지휘권을 행사하지는 않겠다…\"\n\n이른바 '조작기소 특검'의 위헌 논란에 대해서는 \"국회에서 심도 있는 검토를 거쳐 입법한 법률을 장관이 평가하는 것은 적절치 않다\"고 답했는데요.\n\n다만 국민의힘 측에서 제기한 권한쟁의심판에 대한 결정을 조만간 헌법재판소에서 내릴 것이라고 설명했습니다.\n\n이 대통령은 오늘까지 이임성 변호사와 이정훈 변호사 중 한 명을 특검으로 임명해야 하는데요.\n\n오늘 안으로 결정하지 않으면 연장자인 이임성 변호사가 자동으로 임명돼 특검보 인선 등 본격 업무에 착수할 전망입니다.\n\n지금까지 법무부에서 연합뉴스TV 한채희입니다.\n\n[현장연결 김봉근]\n\n[영상취재 이재호]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n한채희(1ch@yna.co.kr)",
-          "content:encodedSnippet": "[앵커]\n\n이용철 신임 법무부 장관이 오늘(30일) 정식 출근했습니다.\n\n잠시 후 취임식이 열리는데요.\n\n자세한 내용 취재기자 연결해 알아봅니다.\n\n한채희 기자.\n\n[기자]\n\n네. 이용철 신임 법무부 장관이 오늘(30일) 이곳 법무부로 첫 출근했습니다.\n\n이 장관은 오전 9시, 첫 일정으로 국립현충원을 참배한 뒤 바로 출근해 공식 업무에 들어갔고 11시부터는 취임식에 참석합니다.\n\n이 장관은 첫 출근길에서 막중한 책임감을 느낀다며 소회를 밝혔습니다.\n\n<이용철 / 법무부 장관> \"새로운 형사사법 체계의 안착을 최우선 과제로 삼겠습니다. 국민을 위한 법치, 인권을 옹호하는 법무 행정을 기치로 삼아…\"\n\n이재명 대통령 형사사건의 공소 취소 논란에 대해서는 검사들이 판단할 일이라며 \"장관으로서 무리한 지휘권 행사는 하지 않겠다\"는 기존 입장을 반복했습니다.\n\n<이용철 / 법무부 장관> \"공소 취소는 법과 원칙에 따라 검사들이 순리에 따라 처리할 것이라고 생각합니다. 국민이 납득하기 어려운 무리한 지휘권을 행사하지는 않겠다…\"\n\n이른바 '조작기소 특검'의 위헌 논란에 대해서는 \"국회에서 심도 있는 검토를 거쳐 입법한 법률을 장관이 평가하는 것은 적절치 않다\"고 답했는데요.\n\n다만 국민의힘 측에서 제기한 권한쟁의심판에 대한 결정을 조만간 헌법재판소에서 내릴 것이라고 설명했습니다.\n\n이 대통령은 오늘까지 이임성 변호사와 이정훈 변호사 중 한 명을 특검으로 임명해야 하는데요.\n\n오늘 안으로 결정하지 않으면 연장자인 이임성 변호사가 자동으로 임명돼 특검보 인선 등 본격 업무에 착수할 전망입니다.\n\n지금까지 법무부에서 연합뉴스TV 한채희입니다.\n\n[현장연결 김봉근]\n\n[영상취재 이재호]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n한채희(1ch@yna.co.kr)",
+          "creator": "이채연",
+          "title": "與 계파 내전 계속…조희대 탄핵 연대선 '속도조절론'",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261130215217ejV",
+          "pubDate": "Mon, 30 Nov 2026 21:52:18 +0900",
+          "content:encoded": "[앵커]\n\n최민희 최고위원 중징계를 계기로 계파 갈등이 격화하는 더불어민주당의 지지율이 30%대 초반까지 떨어졌습니다.\n\n범여권 5당은 조희대 대법원장 탄핵에 맞손을 잡았지만, 처리 시기를 놓고 온도차를 보였습니다.\n\n이채연 기자입니다.\n\n[기자]\n\n윤리심판원의 중징계 결정 이후 처음 열린 민주당 지도부 회의.\n\n최 최고위원은 정청래 전 대표 지지를 후회하지 않는다며 징계 배경에 계파 갈등이 있다는 인식을 내비쳤습니다.\n\n의원 152명의 단합 호소가 나온 지 하루 만입니다.\n\n&lt;최민희 / 더불어민주당 최고위원&gt; \"민주당 정치인으로서 사망 선고를 받았습니다. 사형 선고를 받는 과정이 너무 급하게 진행됐고 최소한의 방어권을 보장해 주시지 않았기 때문에 재심 신청을…\"\n\n이와 별도로 재심 기각 시 법적 대응도 예고했습니다.\n\n친청계는 김 대표의 신천지 의혹 제기와 형평성을 따지며 일제히 반발했고, 정청래 전 대표도 \"반·분·신 '3자 비밀연합'의 심대한 해당행위는 어느 정도 징계가 적당하냐\"며 김 대표를 정조준했습니다.\n\n친명계는 윤리심판원 결정을 존중하라며 최 최고위원에게 '백의종군'을 요구했는데, 김 대표는 일단 정면 대응을 피했습니다.\n\n&lt;김민석 / 더불어민주당 대표&gt; \"의원님들의 말씀을 무겁게 받들고, 당내 소통에 더욱 힘쓰며 민주당 역량이 오롯이 국민의 더 나은 삶을 위해 쓰일 수 있도록 책임감을 갖고…\"\n\n\"당헌·당규에 따라 차근차근 진행하겠다\"며 원칙론만 밝혔습니다.\n\n민주당이 주도한 조희대 대법원장 탄핵 범여권 공동추진단 첫 회의는 신중론 등 이견 속에 소추안 처리 일정도 정하지 못했습니다.\n\n&lt;배준호 / 사회민주당 최고위원&gt; \"탄핵을 추진하되 국민의 여론을 충분히 살피며 가자는 것입니다.\"\n\n당 안팎 상황이 녹록지 않은 가운데 최근 여론조사에서 민주당 지지율은 국민의힘에 10%포인트 넘게 뒤처지며 4년 10개월 만에 최저치를 기록했습니다.\n\n내홍 수습과 범여권 공조라는 두 과제를 동시에 안은 민주당 지도부.\n\n지지율 반등의 돌파구를 마련할 수 있을지 주목됩니다.\n\n연합뉴스TV 이채연입니다.\n\n[영상취재 김성수 박태범 김상훈 홍수호]\n\n[영상편집 강태임]\n\n[그래픽 최현규]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이채연(touche@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n최민희 최고위원 중징계를 계기로 계파 갈등이 격화하는 더불어민주당의 지지율이 30%대 초반까지 떨어졌습니다.\n\n범여권 5당은 조희대 대법원장 탄핵에 맞손을 잡았지만, 처리 시기를 놓고 온도차를 보였습니다.\n\n이채연 기자입니다.\n\n[기자]\n\n윤리심판원의 중징계 결정 이후 처음 열린 민주당 지도부 회의.\n\n최 최고위원은 정청래 전 대표 지지를 후회하지 않는다며 징계 배경에 계파 갈등이 있다는 인식을 내비쳤습니다.\n\n의원 152명의 단합 호소가 나온 지 하루 만입니다.\n\n<최민희 / 더불어민주당 최고위원> \"민주당 정치인으로서 사망 선고를 받았습니다. 사형 선고를 받는 과정이 너무 급하게 진행됐고 최소한의 방어권을 보장해 주시지 않았기 때문에 재심 신청을…\"\n\n이와 별도로 재심 기각 시 법적 대응도 예고했습니다.\n\n친청계는 김 대표의 신천지 의혹 제기와 형평성을 따지며 일제히 반발했고, 정청래 전 대표도 \"반·분·신 '3자 비밀연합'의 심대한 해당행위는 어느 정도 징계가 적당하냐\"며 김 대표를 정조준했습니다.\n\n친명계는 윤리심판원 결정을 존중하라며 최 최고위원에게 '백의종군'을 요구했는데, 김 대표는 일단 정면 대응을 피했습니다.\n\n<김민석 / 더불어민주당 대표> \"의원님들의 말씀을 무겁게 받들고, 당내 소통에 더욱 힘쓰며 민주당 역량이 오롯이 국민의 더 나은 삶을 위해 쓰일 수 있도록 책임감을 갖고…\"\n\n\"당헌·당규에 따라 차근차근 진행하겠다\"며 원칙론만 밝혔습니다.\n\n민주당이 주도한 조희대 대법원장 탄핵 범여권 공동추진단 첫 회의는 신중론 등 이견 속에 소추안 처리 일정도 정하지 못했습니다.\n\n<배준호 / 사회민주당 최고위원> \"탄핵을 추진하되 국민의 여론을 충분히 살피며 가자는 것입니다.\"\n\n당 안팎 상황이 녹록지 않은 가운데 최근 여론조사에서 민주당 지지율은 국민의힘에 10%포인트 넘게 뒤처지며 4년 10개월 만에 최저치를 기록했습니다.\n\n내홍 수습과 범여권 공조라는 두 과제를 동시에 안은 민주당 지도부.\n\n지지율 반등의 돌파구를 마련할 수 있을지 주목됩니다.\n\n연합뉴스TV 이채연입니다.\n\n[영상취재 김성수 박태범 김상훈 홍수호]\n\n[영상편집 강태임]\n\n[그래픽 최현규]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이채연(touche@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261130/MYH202611301110123BX.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261130/MYH20261130215217ejV.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "한채희",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH202611301110123BX#comments",
-          "content": "[앵커] 이용철 신임 법무부 장관이 오늘(30일) 정식 출근했습니다. 잠시 후 취임식이 열리는데요. 자세한 내용 취재기자 연결해 알아봅니다. 한채희 기자. [기자] 네. 이용철 신임 법무부 장관이 오늘(30일) 이곳 법무부로 첫 출근했습니다. 이 장관은 오전 9시, 첫 일정으로 국립현충원을 참배한 뒤 바로 출근해 공식 업무에 들어갔고 11시부터는 취임식에 참석합니다. 이 장관은 첫 출근길에서 막중한 책임감을 느낀다며 소회를 밝혔습니다. &...",
-          "contentSnippet": "[앵커] 이용철 신임 법무부 장관이 오늘(30일) 정식 출근했습니다. 잠시 후 취임식이 열리는데요. 자세한 내용 취재기자 연결해 알아봅니다. 한채희 기자. [기자] 네. 이용철 신임 법무부 장관이 오늘(30일) 이곳 법무부로 첫 출근했습니다. 이 장관은 오전 9시, 첫 일정으로 국립현충원을 참배한 뒤 바로 출근해 공식 업무에 들어갔고 11시부터는 취임식에 참석합니다. 이 장관은 첫 출근길에서 막중한 책임감을 느낀다며 소회를 밝혔습니다. &...",
-          "guid": "MYH202611301110123BX",
+          "dc:creator": "이채연",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261130215217ejV#comments",
+          "content": "[앵커] 최민희 최고위원 중징계를 계기로 계파 갈등이 격화하는 더불어민주당의 지지율이 30%대 초반까지 떨어졌습니다. 범여권 5당은 조희대 대법원장 탄핵에 맞손을 잡았지만, 처리 시기를 놓고 온도차를 보였습니다. 이채연 기자입니다. [기자] 윤리심판원의 중징계 결정 이후 처음 열린 민주당 지도부 회의. 최 최고위원은 정청래 전 대표 지지를 후회하지 않는다며 징계 배경에 계파 갈등이 있다는 인식을 내비쳤습니다. 의원 152명의 단합 호소가 ...",
+          "contentSnippet": "[앵커] 최민희 최고위원 중징계를 계기로 계파 갈등이 격화하는 더불어민주당의 지지율이 30%대 초반까지 떨어졌습니다. 범여권 5당은 조희대 대법원장 탄핵에 맞손을 잡았지만, 처리 시기를 놓고 온도차를 보였습니다. 이채연 기자입니다. [기자] 윤리심판원의 중징계 결정 이후 처음 열린 민주당 지도부 회의. 최 최고위원은 정청래 전 대표 지지를 후회하지 않는다며 징계 배경에 계파 갈등이 있다는 인식을 내비쳤습니다. 의원 152명의 단합 호소가 ...",
+          "guid": "MYH20261130215217ejV",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-11-30T02:10:14.000Z"
+          "isoDate": "2026-11-30T12:52:18.000Z"
         },
         {
-          "creator": "김태호",
-          "title": "[속보] 증안펀드 출자기관, 오늘부터 자금납입 신속 개시",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH2026113011090203Q",
-          "pubDate": "Mon, 30 Nov 2026 11:09:04 +0900",
-          "content:encoded": "금융위원회가 오늘 오전 주요 금융지주 회장 등을 소집해 시장안정 긴급 점검회의를 열고 최근 변동성이 확대된 증시의 안정 방안을 논의했는데요.\n\n오늘부터 자금 납입을 신속하게 개시하기로 했습니다.\n\n또 펀드 규모도 현재의 증시 변동성에 확대 대응할 수 있도록 추가 확대하기로 했습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김태호(klaudho@yna.co.kr)",
-          "content:encodedSnippet": "금융위원회가 오늘 오전 주요 금융지주 회장 등을 소집해 시장안정 긴급 점검회의를 열고 최근 변동성이 확대된 증시의 안정 방안을 논의했는데요.\n\n오늘부터 자금 납입을 신속하게 개시하기로 했습니다.\n\n또 펀드 규모도 현재의 증시 변동성에 확대 대응할 수 있도록 추가 확대하기로 했습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김태호(klaudho@yna.co.kr)",
+          "creator": "김동혁",
+          "title": "국외 초미세먼지 유입…12월 첫날 공기질 나쁨",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261130215039U7V",
+          "pubDate": "Mon, 30 Nov 2026 21:50:41 +0900",
+          "content:encoded": "<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261130/AKR20261130215039U7V_01_i.jpg\" alt=\"\"><span class=\"yna_title\">미세먼지</span><span class=\"yna_caption\">[연합뉴스 제공]</span><span class=\"yna_description\">[연합뉴스 제공]</span></div>\n국외 미세먼지가 유입되면서 12월 1일(화) 곳곳에서는 공기질이 좋지 않겠습니다.\n\n북풍을 타고 들어온 오염물질이 남쪽으로 점차 이동하면서 1일(화) 대부분 지역에서 차례로 미세먼지 농도가 높아지겠고, 일부 서쪽 지역은 일평균 '나쁨' 단계가 예상됩니다.\n\n지역별로 수도권 오전까지, 강원 영서는 오전에, 충북 아침부터 낮까지, 광주·전남·대구·경북 낮부터, 부산·울산·경남·제주는 밤에 공기질 '나쁨' 수준을 보이겠습니다.\n\n특히 대전과 세종, 충남과 전북 지역의 하루 평균 초미세먼지 농도는 '나쁨' 단계가 예상됩니다.\n\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261130/AKR20261130215039U7V_02_i.jpg\" alt=\"\"><span class=\"yna_title\">12월 1일(화) 미세먼지 예보(11월 30일 17시 발표)</span><span class=\"yna_caption\">[에어코리아 제공]</span><span class=\"yna_description\">[에어코리아 제공]</span></div>\n\n국립환경과학원은 오후부터 깨끗한 북동 기류가 유입되면서 중부 지역에서 밤부터 보통 수준을 회복할 것으로 예측했습니다.\n\n2일(수)은 전국적으로 미세먼지 '좋음~보통' 단계가 예상되지만, 호남·영남 오전까지, 충청 오후부터, 수도권은 밤에 공기질이 나쁠 때가 있겠습니다.\n\n미세먼지가 높은 날에는 어린이, 노약자, 호흡기 및 심폐 질환자의 경우 가급적 바깥 활동을 자제하는 것이 좋습니다.\n\n또 실외 활동 시에는 마스크, 보호안경, 모자 등을 착용해야 합니다.\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261130/AKR20261130215039U7V_03_i.jpg\" alt=\"\"><span class=\"yna_title\">미세먼지 높은 날 건강 생활 수칙</span><span class=\"yna_caption\">[에어코리아 제공]</span><span class=\"yna_description\">[에어코리아 제공]</span></div>\n\n#미세먼지 #먼지 #초미세먼지 #날씨 #국립환경과학원\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김동혁(dhkim1004@yna.co.kr)",
+          "content:encodedSnippet": "미세먼지[연합뉴스 제공][연합뉴스 제공]\n12월 1일(화) 미세먼지 예보(11월 30일 17시 발표)[에어코리아 제공][에어코리아 제공]\n미세먼지 높은 날 건강 생활 수칙[에어코리아 제공][에어코리아 제공]\n\n#미세먼지 #먼지 #초미세먼지 #날씨 #국립환경과학원\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김동혁(dhkim1004@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261130/MYH2026113011090203Q.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261130/AKR20261130215039U7V_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "김태호",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH2026113011090203Q#comments",
-          "content": "금융위원회가 오늘 오전 주요 금융지주 회장 등을 소집해 시장안정 긴급 점검회의를 열고 최근 변동성이 확대된 증시의 안정 방안을 논의했는데요. 오늘부터 자금 납입을 신속하게 개시하기로 했습니다. 또 펀드 규모도 현재의 증시 변동성에 확대 대응할 수 있도록 추가 확대하기로 했습니다. 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 김태호(klaudho@yna.co.kr)",
-          "contentSnippet": "금융위원회가 오늘 오전 주요 금융지주 회장 등을 소집해 시장안정 긴급 점검회의를 열고 최근 변동성이 확대된 증시의 안정 방안을 논의했는데요. 오늘부터 자금 납입을 신속하게 개시하기로 했습니다. 또 펀드 규모도 현재의 증시 변동성에 확대 대응할 수 있도록 추가 확대하기로 했습니다. 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 김태호(klaudho@yna.co.kr)",
-          "guid": "MYH2026113011090203Q",
+          "dc:creator": "김동혁",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261130215039U7V#comments",
+          "content": "미세먼지[연합뉴스 제공][연합뉴스 제공] 국외 미세먼지가 유입되면서 12월 1일(화) 곳곳에서는 공기질이 좋지 않겠습니다. 북풍을 타고 들어온 오염물질이 남쪽으로 점차 이동하면서 1일(화) 대부분 지역에서 차례로 미세먼지 농도가 높아지겠고, 일부 서쪽 지역은 일평균 '나쁨' 단계가 예상됩니다. 지역별로 수도권 오전까지, 강원 영서는 오전에, 충북 아침부터 낮까지, 광주·전남·대구·경북 낮부터, 부산·울산·경남·제주는 밤에 공기질 '나쁨' ...",
+          "contentSnippet": "미세먼지[연합뉴스 제공][연합뉴스 제공] 국외 미세먼지가 유입되면서 12월 1일(화) 곳곳에서는 공기질이 좋지 않겠습니다. 북풍을 타고 들어온 오염물질이 남쪽으로 점차 이동하면서 1일(화) 대부분 지역에서 차례로 미세먼지 농도가 높아지겠고, 일부 서쪽 지역은 일평균 '나쁨' 단계가 예상됩니다. 지역별로 수도권 오전까지, 강원 영서는 오전에, 충북 아침부터 낮까지, 광주·전남·대구·경북 낮부터, 부산·울산·경남·제주는 밤에 공기질 '나쁨' ...",
+          "guid": "AKR20261130215039U7V",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-11-30T02:09:04.000Z"
+          "isoDate": "2026-11-30T12:50:41.000Z"
         },
         {
-          "creator": "김태호",
-          "title": "[속보] 경찰 \"세종 한 중학교서 교직원 3명 흉기 피습…중상\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261130110501sbc",
-          "pubDate": "Mon, 30 Nov 2026 11:05:04 +0900",
-          "content:encoded": "\n\"오늘 오전 10시 5분쯤 흉기 사고 발생\"\n\n\"외부인 소행으로 추정…행정실 무단 침입\"\n\n경찰 \"세종 중학교서 흉기 휘두른 피의자 검거\"\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김태호(klaudho@yna.co.kr)",
-          "content:encodedSnippet": "\"오늘 오전 10시 5분쯤 흉기 사고 발생\"\n\n\"외부인 소행으로 추정…행정실 무단 침입\"\n\n경찰 \"세종 중학교서 흉기 휘두른 피의자 검거\"\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김태호(klaudho@yna.co.kr)",
+          "creator": "이경희",
+          "title": "\"흉기난동범, 등교시간 전 교내 침입\"…계획범죄 가능성",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH2026113021474976r",
+          "pubDate": "Mon, 30 Nov 2026 21:47:50 +0900",
+          "content:encoded": "세종시 한 중학교에 무단 침입해 교직원 2명에게 흉기를 휘두른 30대 전직 교육공무원은 등교 시간 전에 담장을 넘어 학교 안으로 침입한 것으로 파악됐습니다.\n\n세종남부경찰서는 언론 공지를 통해 \"CCTV 영상 분석 결과 피의자 A씨가 오전 8시 이전 이미 교내에 들어와 있는 모습을 확인했다\"고 밝혔습니다.\n\n다만 경찰은 A씨가 담장을 넘는 영상을 확보하지는 못한 것으로 전해졌습니다.\n\n경찰은 A씨가 흉기를 소지한 채 비교적 낮은 학교 담장을 넘어 침입한 것으로 보고 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이경희(sorimoa@yna.co.kr)",
+          "content:encodedSnippet": "세종시 한 중학교에 무단 침입해 교직원 2명에게 흉기를 휘두른 30대 전직 교육공무원은 등교 시간 전에 담장을 넘어 학교 안으로 침입한 것으로 파악됐습니다.\n\n세종남부경찰서는 언론 공지를 통해 \"CCTV 영상 분석 결과 피의자 A씨가 오전 8시 이전 이미 교내에 들어와 있는 모습을 확인했다\"고 밝혔습니다.\n\n다만 경찰은 A씨가 담장을 넘는 영상을 확보하지는 못한 것으로 전해졌습니다.\n\n경찰은 A씨가 흉기를 소지한 채 비교적 낮은 학교 담장을 넘어 침입한 것으로 보고 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이경희(sorimoa@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261130/MYH20261130110501sbc.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261130/MYH2026113021474976r.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "김태호",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261130110501sbc#comments",
-          "content": "\"오늘 오전 10시 5분쯤 흉기 사고 발생\" \"외부인 소행으로 추정…행정실 무단 침입\" 경찰 \"세종 중학교서 흉기 휘두른 피의자 검거\" 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 김태호(klaudho@yna.co.kr)",
-          "contentSnippet": "\"오늘 오전 10시 5분쯤 흉기 사고 발생\" \"외부인 소행으로 추정…행정실 무단 침입\" 경찰 \"세종 중학교서 흉기 휘두른 피의자 검거\" 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 김태호(klaudho@yna.co.kr)",
-          "guid": "MYH20261130110501sbc",
+          "dc:creator": "이경희",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH2026113021474976r#comments",
+          "content": "세종시 한 중학교에 무단 침입해 교직원 2명에게 흉기를 휘두른 30대 전직 교육공무원은 등교 시간 전에 담장을 넘어 학교 안으로 침입한 것으로 파악됐습니다. 세종남부경찰서는 언론 공지를 통해 \"CCTV 영상 분석 결과 피의자 A씨가 오전 8시 이전 이미 교내에 들어와 있는 모습을 확인했다\"고 밝혔습니다. 다만 경찰은 A씨가 담장을 넘는 영상을 확보하지는 못한 것으로 전해졌습니다. 경찰은 A씨가 흉기를 소지한 채 비교적 낮은 학교 담장을 넘...",
+          "contentSnippet": "세종시 한 중학교에 무단 침입해 교직원 2명에게 흉기를 휘두른 30대 전직 교육공무원은 등교 시간 전에 담장을 넘어 학교 안으로 침입한 것으로 파악됐습니다. 세종남부경찰서는 언론 공지를 통해 \"CCTV 영상 분석 결과 피의자 A씨가 오전 8시 이전 이미 교내에 들어와 있는 모습을 확인했다\"고 밝혔습니다. 다만 경찰은 A씨가 담장을 넘는 영상을 확보하지는 못한 것으로 전해졌습니다. 경찰은 A씨가 흉기를 소지한 채 비교적 낮은 학교 담장을 넘...",
+          "guid": "MYH2026113021474976r",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-11-30T02:05:04.000Z"
+          "isoDate": "2026-11-30T12:47:50.000Z"
         },
         {
-          "creator": "김태호",
-          "title": "[속보] 청와대 \"김정은 방중 관련 중국 정부와 소통 중\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261130110304fJ3",
-          "pubDate": "Mon, 30 Nov 2026 11:03:06 +0900",
-          "content:encoded": "청와대는 김정은 위원장의 방중에 대해 중국 정부와 긴밀히 소통 중이라고 밝혔습니다.\n\n김성완 청와대 대변인은 오늘 브리핑에서 \"김 위원장의 중국 국빈 방문과 관련해 중국 정부와 긴밀히 소통 중\"이라며 \"현지 변화를 예의주시하고 있다\"고 밝혔습니다.\n\n윤민호 통일부 대변인도 오늘 정례 브리핑에서 \"김 위원장의 방중 동향을 주시하고 있다\"며 \"대화로 한반도 평화 안정에 기여하길 기대한다\"고 말했습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김태호(klaudho@yna.co.kr)",
-          "content:encodedSnippet": "청와대는 김정은 위원장의 방중에 대해 중국 정부와 긴밀히 소통 중이라고 밝혔습니다.\n\n김성완 청와대 대변인은 오늘 브리핑에서 \"김 위원장의 중국 국빈 방문과 관련해 중국 정부와 긴밀히 소통 중\"이라며 \"현지 변화를 예의주시하고 있다\"고 밝혔습니다.\n\n윤민호 통일부 대변인도 오늘 정례 브리핑에서 \"김 위원장의 방중 동향을 주시하고 있다\"며 \"대화로 한반도 평화 안정에 기여하길 기대한다\"고 말했습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김태호(klaudho@yna.co.kr)",
+          "creator": "홍정원",
+          "title": "[이시각헤드라인] 11월 30일 뉴스투나잇",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261130213927KDK",
+          "pubDate": "Mon, 30 Nov 2026 21:39:28 +0900",
+          "content:encoded": "■김정은, 시진핑 초청으로 중국행…내일 도착 예상■\n\n김정은 북한 국무위원장이 시진핑 중국 국가주석의 초청으로 중국을 국빈방문합니다.\n\n김 위원장은 내일 중국에 도착해 정상외교 일정을 소화할 것으로 예상됩니다.\n\n김 위원장은 다음 달 3일 복귀할 전망입니다.\n\n■중학교 흉기난동 2명 중상…스토킹 파면 1주일만■\n\n세종시의 한 중학교에서 일어난 흉기 난동으로 교직원 2명이 중상을 입었습니다.\n\n30대 남성 피의자는 전직 교육청 공무원으로, 이 학교 교직원을 스토킹하다 벌금형을 선고받아 파면됐습니다.\n\n■법관 공동입장 \"부당한 탄핵 반대…삼권분립 위협\"■\n\n전국법관대표회의가 여권의 조희대 대법원장 탄핵 추진과 관련해 공식입장을 냈습니다.\n\n법관 대표들은 공동 입장을 발표했습니다.\n\n입장문에는 \"재판 독립을 흔드는 부당한 탄핵 등 정치적 시도에 반대한다\"는 내용이 담겼습니다.\n\n■조작기소 특검에 이임성 임명…최장 200일 수사■\n\n이재명 대통령이 이른바 조작기소 특검에 여당이 추천한 이임성 변호사를 임명했습니다.\n\n검사 출신의 이 특검은 이 대통령의 경기도지사 시설 경기도 고문변호사를 지낸 이력이 있습니다.\n\n■'가짜 세무사 수석' 구속영장 청구…\"사안 중대\"■\n\n인공지능을 이용한 부정행위로 세무사 시험에 수석 합격했다고 자백한 한 모 씨에 대한 구속영장이 청구됐습니다.\n\n공소청은 자격시험 제도의 공정성 훼손 등 사안이 중대한데다 증거 인멸이나 도주의 우려도 고려했다고 설명했습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n홍정원(zizou@yna.co.kr)",
+          "content:encodedSnippet": "■김정은, 시진핑 초청으로 중국행…내일 도착 예상■\n\n김정은 북한 국무위원장이 시진핑 중국 국가주석의 초청으로 중국을 국빈방문합니다.\n\n김 위원장은 내일 중국에 도착해 정상외교 일정을 소화할 것으로 예상됩니다.\n\n김 위원장은 다음 달 3일 복귀할 전망입니다.\n\n■중학교 흉기난동 2명 중상…스토킹 파면 1주일만■\n\n세종시의 한 중학교에서 일어난 흉기 난동으로 교직원 2명이 중상을 입었습니다.\n\n30대 남성 피의자는 전직 교육청 공무원으로, 이 학교 교직원을 스토킹하다 벌금형을 선고받아 파면됐습니다.\n\n■법관 공동입장 \"부당한 탄핵 반대…삼권분립 위협\"■\n\n전국법관대표회의가 여권의 조희대 대법원장 탄핵 추진과 관련해 공식입장을 냈습니다.\n\n법관 대표들은 공동 입장을 발표했습니다.\n\n입장문에는 \"재판 독립을 흔드는 부당한 탄핵 등 정치적 시도에 반대한다\"는 내용이 담겼습니다.\n\n■조작기소 특검에 이임성 임명…최장 200일 수사■\n\n이재명 대통령이 이른바 조작기소 특검에 여당이 추천한 이임성 변호사를 임명했습니다.\n\n검사 출신의 이 특검은 이 대통령의 경기도지사 시설 경기도 고문변호사를 지낸 이력이 있습니다.\n\n■'가짜 세무사 수석' 구속영장 청구…\"사안 중대\"■\n\n인공지능을 이용한 부정행위로 세무사 시험에 수석 합격했다고 자백한 한 모 씨에 대한 구속영장이 청구됐습니다.\n\n공소청은 자격시험 제도의 공정성 훼손 등 사안이 중대한데다 증거 인멸이나 도주의 우려도 고려했다고 설명했습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n홍정원(zizou@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261130/MYH20261130110304fJ3.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261130/MYH20261130213927KDK.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "김태호",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261130110304fJ3#comments",
-          "content": "청와대는 김정은 위원장의 방중에 대해 중국 정부와 긴밀히 소통 중이라고 밝혔습니다. 김성완 청와대 대변인은 오늘 브리핑에서 \"김 위원장의 중국 국빈 방문과 관련해 중국 정부와 긴밀히 소통 중\"이라며 \"현지 변화를 예의주시하고 있다\"고 밝혔습니다. 윤민호 통일부 대변인도 오늘 정례 브리핑에서 \"김 위원장의 방중 동향을 주시하고 있다\"며 \"대화로 한반도 평화 안정에 기여하길 기대한다\"고 말했습니다. 연합뉴스TV 기사문의 및 제보 : 카톡/라인...",
-          "contentSnippet": "청와대는 김정은 위원장의 방중에 대해 중국 정부와 긴밀히 소통 중이라고 밝혔습니다. 김성완 청와대 대변인은 오늘 브리핑에서 \"김 위원장의 중국 국빈 방문과 관련해 중국 정부와 긴밀히 소통 중\"이라며 \"현지 변화를 예의주시하고 있다\"고 밝혔습니다. 윤민호 통일부 대변인도 오늘 정례 브리핑에서 \"김 위원장의 방중 동향을 주시하고 있다\"며 \"대화로 한반도 평화 안정에 기여하길 기대한다\"고 말했습니다. 연합뉴스TV 기사문의 및 제보 : 카톡/라인...",
-          "guid": "MYH20261130110304fJ3",
+          "dc:creator": "홍정원",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261130213927KDK#comments",
+          "content": "■김정은, 시진핑 초청으로 중국행…내일 도착 예상■ 김정은 북한 국무위원장이 시진핑 중국 국가주석의 초청으로 중국을 국빈방문합니다. 김 위원장은 내일 중국에 도착해 정상외교 일정을 소화할 것으로 예상됩니다. 김 위원장은 다음 달 3일 복귀할 전망입니다. ■중학교 흉기난동 2명 중상…스토킹 파면 1주일만■ 세종시의 한 중학교에서 일어난 흉기 난동으로 교직원 2명이 중상을 입었습니다. 30대 남성 피의자는 전직 교육청 공무원으로, 이 학교 교...",
+          "contentSnippet": "■김정은, 시진핑 초청으로 중국행…내일 도착 예상■ 김정은 북한 국무위원장이 시진핑 중국 국가주석의 초청으로 중국을 국빈방문합니다. 김 위원장은 내일 중국에 도착해 정상외교 일정을 소화할 것으로 예상됩니다. 김 위원장은 다음 달 3일 복귀할 전망입니다. ■중학교 흉기난동 2명 중상…스토킹 파면 1주일만■ 세종시의 한 중학교에서 일어난 흉기 난동으로 교직원 2명이 중상을 입었습니다. 30대 남성 피의자는 전직 교육청 공무원으로, 이 학교 교...",
+          "guid": "MYH20261130213927KDK",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-11-30T02:03:06.000Z"
+          "isoDate": "2026-11-30T12:39:28.000Z"
         },
         {
-          "creator": "송채은",
-          "title": "트럼프 \"젠슨황은 양키스의 베이브루스 같은 인물\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261130110305271",
-          "pubDate": "Mon, 30 Nov 2026 11:03:06 +0900",
-          "content:encoded": "\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261130/AKR20261130110305271_01_i.jpg\" alt=\"\"><span class=\"yna_title\">젠슨황에 메달 수여하는 도널드 트럼프 미국 대통령</span><span class=\"yna_caption\">[로이터=연합뉴스 제공]</span><span class=\"yna_description\">[로이터=연합뉴스 제공]</span></div>\n도널드 트럼프 미국 대통령이 현지시간 29일 엔비디아 최고경영자로 복귀한 젠슨 황이 \"뉴욕 양키스의 베이브 루스 같은 인물\"이자 \"애국자\"로서 꼭 필요한 인물이라고 강조했습니다.\n\n트럼프 대통령은 이날 백악관에서 기자들과 만나 황 CEO를 두고 \"그는 뛰어난 인물이며, (그를 복귀시키지 않는 것은) 뉴욕 양키스에서 베이브 루스를 빼는 것과 같다\"고 말했습니다.\n\n베이브 루스는 미국 프로야구(MLB)의 명문 구단 양키스의 전성기를 이끌었던 전설적 타자입니다.\n\n트럼프 대통령은 \"누구도 모든 것에 대한 보장을 받는 것은 아니다\"라며 \"나는 젠슨이 없다면 그 회사(엔비디아)는 같은 회사가 아닐 것이라고 생각한다\"고 주장했습니다.\n\n그러면서 \"젠슨은 새로운 반도체들을 출시할 예정이다. 그것은 다른 누구도 만들 수 없는 것\"이라며 엔비디아의 최첨단 칩인 \"블랙웰보다 훨씬 더 발전된 것\"이라고 밝혔습니다.\n\n이어 \"블랙웰을 구식으로 만들어버릴 새로운 두 종류가 상당히 이른 시일\"에 나올 것이라고 주장하며 \"우리는 이러한 놀라운 아이디어를 내놓는 사람들을 보호해야 한다\"고 강조했습니다.\n\n이번 주 연방의회 증언을 앞둔 황 CEO와 얘기를 나눴느냐는 질문에는 \"하지 않았다\"며 \"흥미로운 청문회가 될 것\"이라고 답했습니다.\n\n#젠슨황 #미국 #트럼프 #엔비디아\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n송채은(chaeun@yna.co.kr)",
-          "content:encodedSnippet": "젠슨황에 메달 수여하는 도널드 트럼프 미국 대통령[로이터=연합뉴스 제공][로이터=연합뉴스 제공]\n도널드 트럼프 미국 대통령이 현지시간 29일 엔비디아 최고경영자로 복귀한 젠슨 황이 \"뉴욕 양키스의 베이브 루스 같은 인물\"이자 \"애국자\"로서 꼭 필요한 인물이라고 강조했습니다.\n\n트럼프 대통령은 이날 백악관에서 기자들과 만나 황 CEO를 두고 \"그는 뛰어난 인물이며, (그를 복귀시키지 않는 것은) 뉴욕 양키스에서 베이브 루스를 빼는 것과 같다\"고 말했습니다.\n\n베이브 루스는 미국 프로야구(MLB)의 명문 구단 양키스의 전성기를 이끌었던 전설적 타자입니다.\n\n트럼프 대통령은 \"누구도 모든 것에 대한 보장을 받는 것은 아니다\"라며 \"나는 젠슨이 없다면 그 회사(엔비디아)는 같은 회사가 아닐 것이라고 생각한다\"고 주장했습니다.\n\n그러면서 \"젠슨은 새로운 반도체들을 출시할 예정이다. 그것은 다른 누구도 만들 수 없는 것\"이라며 엔비디아의 최첨단 칩인 \"블랙웰보다 훨씬 더 발전된 것\"이라고 밝혔습니다.\n\n이어 \"블랙웰을 구식으로 만들어버릴 새로운 두 종류가 상당히 이른 시일\"에 나올 것이라고 주장하며 \"우리는 이러한 놀라운 아이디어를 내놓는 사람들을 보호해야 한다\"고 강조했습니다.\n\n이번 주 연방의회 증언을 앞둔 황 CEO와 얘기를 나눴느냐는 질문에는 \"하지 않았다\"며 \"흥미로운 청문회가 될 것\"이라고 답했습니다.\n\n#젠슨황 #미국 #트럼프 #엔비디아\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n송채은(chaeun@yna.co.kr)",
+          "creator": "노수미",
+          "title": "[날씨] 내일 예년보다 온화해…동해안 건조·강풍 유의",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261130212501fiq",
+          "pubDate": "Mon, 30 Nov 2026 21:25:02 +0900",
+          "content:encoded": "12월의 첫날인 내일(1일)은 큰 추위 없이 날씨가 포근하겠습니다.\n\n서울의 낮 최고 기온은 13도로 평년 기온을 5도가량 웃돌겠고요.\n\n남부 곳곳은 20도 안팎까지 기온이 크게 오르겠습니다.\n\n다만, 해가 지고 나면 기온이 금세 떨어지겠습니다.\n\n일교차에 대비한 옷차림을 챙기셔야겠습니다.\n\n동해안을 중심으로는 건조주의보가 이어지고 있습니다.\n\n강원 영동 지역에는 바람도 강하게 불 텐데요.\n\n산불 등 화재 사고에 각별히 주의하셔야겠습니다.\n\n전국 하늘은 대체로 맑겠지만, 공기가 탁하겠습니다.\n\n충남과 전북은 종일 미세먼지 농도 '나쁨' 단계를 보이겠고요.\n\n그 밖의 지역에서도 공기 질이 좋지 않을 때가 있겠습니다.\n\n지역별 기온 보시면, 아침에 서울 5도로 출발해, 한낮에 서울 13도, 대전과 청주 15도, 강릉은 17도까지 오르겠습니다.\n\n남부 지방은 아침에 전주 9도로 출발해, 한낮에 전주 15도, 대구 17도, 부산 20도까지 오르겠습니다.\n\n남해와 동해상으로는 풍랑특보가 내려졌습니다.\n\n바다의 물결은 동해상에서 최고 4.5m까지 높게 일겠습니다.\n\n해상 안전사고에 유의하셔야겠습니다.\n\n당분간 예년 이맘때 기온을 웃돌며 날이 온화하겠습니다.\n\n목요일에는 전국 곳곳에 비가 내리겠습니다.\n\n지금까지 날씨였습니다.\n\n(황서희 기상캐스터)\n\n#날씨 #풍랑 #산불 #대기건조 #일교차커 #동해안건조\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n노수미(luxiumei88@yna.co.kr)",
+          "content:encodedSnippet": "12월의 첫날인 내일(1일)은 큰 추위 없이 날씨가 포근하겠습니다.\n\n서울의 낮 최고 기온은 13도로 평년 기온을 5도가량 웃돌겠고요.\n\n남부 곳곳은 20도 안팎까지 기온이 크게 오르겠습니다.\n\n다만, 해가 지고 나면 기온이 금세 떨어지겠습니다.\n\n일교차에 대비한 옷차림을 챙기셔야겠습니다.\n\n동해안을 중심으로는 건조주의보가 이어지고 있습니다.\n\n강원 영동 지역에는 바람도 강하게 불 텐데요.\n\n산불 등 화재 사고에 각별히 주의하셔야겠습니다.\n\n전국 하늘은 대체로 맑겠지만, 공기가 탁하겠습니다.\n\n충남과 전북은 종일 미세먼지 농도 '나쁨' 단계를 보이겠고요.\n\n그 밖의 지역에서도 공기 질이 좋지 않을 때가 있겠습니다.\n\n지역별 기온 보시면, 아침에 서울 5도로 출발해, 한낮에 서울 13도, 대전과 청주 15도, 강릉은 17도까지 오르겠습니다.\n\n남부 지방은 아침에 전주 9도로 출발해, 한낮에 전주 15도, 대구 17도, 부산 20도까지 오르겠습니다.\n\n남해와 동해상으로는 풍랑특보가 내려졌습니다.\n\n바다의 물결은 동해상에서 최고 4.5m까지 높게 일겠습니다.\n\n해상 안전사고에 유의하셔야겠습니다.\n\n당분간 예년 이맘때 기온을 웃돌며 날이 온화하겠습니다.\n\n목요일에는 전국 곳곳에 비가 내리겠습니다.\n\n지금까지 날씨였습니다.\n\n(황서희 기상캐스터)\n\n#날씨 #풍랑 #산불 #대기건조 #일교차커 #동해안건조\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n노수미(luxiumei88@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261130/AKR20261130110305271_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261130/MYH20261130212501fiq.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "송채은",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261130110305271#comments",
-          "content": "젠슨황에 메달 수여하는 도널드 트럼프 미국 대통령[로이터=연합뉴스 제공][로이터=연합뉴스 제공] 도널드 트럼프 미국 대통령이 현지시간 29일 엔비디아 최고경영자로 복귀한 젠슨 황이 \"뉴욕 양키스의 베이브 루스 같은 인물\"이자 \"애국자\"로서 꼭 필요한 인물이라고 강조했습니다. 트럼프 대통령은 이날 백악관에서 기자들과 만나 황 CEO를 두고 \"그는 뛰어난 인물이며, (그를 복귀시키지 않는 것은) 뉴욕 양키스에서 베이브 루스를 빼는 것과 같다\"...",
-          "contentSnippet": "젠슨황에 메달 수여하는 도널드 트럼프 미국 대통령[로이터=연합뉴스 제공][로이터=연합뉴스 제공] 도널드 트럼프 미국 대통령이 현지시간 29일 엔비디아 최고경영자로 복귀한 젠슨 황이 \"뉴욕 양키스의 베이브 루스 같은 인물\"이자 \"애국자\"로서 꼭 필요한 인물이라고 강조했습니다. 트럼프 대통령은 이날 백악관에서 기자들과 만나 황 CEO를 두고 \"그는 뛰어난 인물이며, (그를 복귀시키지 않는 것은) 뉴욕 양키스에서 베이브 루스를 빼는 것과 같다\"...",
-          "guid": "AKR20261130110305271",
+          "dc:creator": "노수미",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261130212501fiq#comments",
+          "content": "12월의 첫날인 내일(1일)은 큰 추위 없이 날씨가 포근하겠습니다. 서울의 낮 최고 기온은 13도로 평년 기온을 5도가량 웃돌겠고요. 남부 곳곳은 20도 안팎까지 기온이 크게 오르겠습니다. 다만, 해가 지고 나면 기온이 금세 떨어지겠습니다. 일교차에 대비한 옷차림을 챙기셔야겠습니다. 동해안을 중심으로는 건조주의보가 이어지고 있습니다. 강원 영동 지역에는 바람도 강하게 불 텐데요. 산불 등 화재 사고에 각별히 주의하셔야겠습니다. 전국 하늘은...",
+          "contentSnippet": "12월의 첫날인 내일(1일)은 큰 추위 없이 날씨가 포근하겠습니다. 서울의 낮 최고 기온은 13도로 평년 기온을 5도가량 웃돌겠고요. 남부 곳곳은 20도 안팎까지 기온이 크게 오르겠습니다. 다만, 해가 지고 나면 기온이 금세 떨어지겠습니다. 일교차에 대비한 옷차림을 챙기셔야겠습니다. 동해안을 중심으로는 건조주의보가 이어지고 있습니다. 강원 영동 지역에는 바람도 강하게 불 텐데요. 산불 등 화재 사고에 각별히 주의하셔야겠습니다. 전국 하늘은...",
+          "guid": "MYH20261130212501fiq",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-11-30T02:03:06.000Z"
+          "isoDate": "2026-11-30T12:25:02.000Z"
         },
         {
-          "creator": "이은파",
-          "title": "\"재난현장 출동 공무원 차도 보호해야\"…유승광 서천군수, 보상 건의",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261130103310DLv",
-          "pubDate": "Mon, 30 Nov 2026 11:00:03 +0900",
-          "content:encoded": "충남 시장·군수협의회서 ‘공무원 재해보상법’ 개선 제안\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261130/AKR20261130103310DLv_01_i.jpg\" alt=\"\"><span class=\"yna_title\">유승광 서천군수</span><span class=\"yna_caption\">[서천군 제공. 재판매 및 DB 금지]</span><span class=\"yna_description\">[서천군 제공. 재판매 및 DB 금지]</span></div>\n\n유승광 충남 서천군수가 재난 현장에 출동한 공무원의 차량 피해를 개인 부담으로 남겨둬서는 안 된다며 제도 개선을 건의하고 나섰습니다.\n\n유 군수는 오늘(30일) 서산시 베니키아호텔에서 열린 '민선9기 제2차 충남 시장·군수협의회'에 참석, 재난 대응 과정에서 발생한 공무원 소유 차량 피해를 보상할 수 있도록 '공무원 재해보상법' 개정을 건의했습니다.\n\n현행 공무원 재해보상법은 공무원의 신체적 재해에 대한 보상을 중심으로 하고 있으며, 재난부조금 역시 주택 피해 지원에 한정돼 있어 재난 현장에 투입된 공무원의 개인 차량 피해를 보상하는 데 한계가 있습니다.\n\n서천군에서는 2024년 집중호우 때 주민 대피와 응급복구 등 현장 대응에 나선 공무원들의 개인 차량 17대가 피해를 봤으며, 이 가운데 12대는 침수로 폐차 처리됐습니다.\n\n개인 자동차보험으로 피해를 처리하더라도 자기부담금과 보험료 할증이 발생하고, 위험지역 운행에 따른 과실 여부 등에 따라 보상이 제한될 수 있어 재난 대응 과정에서 발생한 재산상 손실을 공무원이 개인적으로 부담해야 하는 문제가 지속돼 왔습니다.\n\n유 군수는 \"주민의 생명과 안전을 지키기 위해 재난 현장으로 달려간 공무원이 그 과정에서 발생한 차량 피해까지 개인적으로 감당하도록 해서는 안 된다\"며 \"현장 공무원들이 재산상 피해에 대한 걱정 없이 주민 보호와 재난 대응에 전념할 수 있도록 합리적인 보상체계를 마련해야 한다\"고 말했습니다.\n\n서천군은 이번 건의가 실질적인 제도 개선으로 이어질 수 있도록 관련 논의를 지속하는 한편 재난 현장에서 근무하는 공무원의 권익을 보호하고 적극적인 현장 대응을 뒷받침할 수 있는 제도 개선 과제를 적극 발굴해 건의할 방침입니다.\n\n#유승광서천군수 #재난현장 #공무원차량 #보상\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이은파(sw21@yna.co.kr)",
-          "content:encodedSnippet": "충남 시장·군수협의회서 ‘공무원 재해보상법’ 개선 제안\n유승광 서천군수[서천군 제공. 재판매 및 DB 금지][서천군 제공. 재판매 및 DB 금지]\n\n유승광 충남 서천군수가 재난 현장에 출동한 공무원의 차량 피해를 개인 부담으로 남겨둬서는 안 된다며 제도 개선을 건의하고 나섰습니다.\n\n유 군수는 오늘(30일) 서산시 베니키아호텔에서 열린 '민선9기 제2차 충남 시장·군수협의회'에 참석, 재난 대응 과정에서 발생한 공무원 소유 차량 피해를 보상할 수 있도록 '공무원 재해보상법' 개정을 건의했습니다.\n\n현행 공무원 재해보상법은 공무원의 신체적 재해에 대한 보상을 중심으로 하고 있으며, 재난부조금 역시 주택 피해 지원에 한정돼 있어 재난 현장에 투입된 공무원의 개인 차량 피해를 보상하는 데 한계가 있습니다.\n\n서천군에서는 2024년 집중호우 때 주민 대피와 응급복구 등 현장 대응에 나선 공무원들의 개인 차량 17대가 피해를 봤으며, 이 가운데 12대는 침수로 폐차 처리됐습니다.\n\n개인 자동차보험으로 피해를 처리하더라도 자기부담금과 보험료 할증이 발생하고, 위험지역 운행에 따른 과실 여부 등에 따라 보상이 제한될 수 있어 재난 대응 과정에서 발생한 재산상 손실을 공무원이 개인적으로 부담해야 하는 문제가 지속돼 왔습니다.\n\n유 군수는 \"주민의 생명과 안전을 지키기 위해 재난 현장으로 달려간 공무원이 그 과정에서 발생한 차량 피해까지 개인적으로 감당하도록 해서는 안 된다\"며 \"현장 공무원들이 재산상 피해에 대한 걱정 없이 주민 보호와 재난 대응에 전념할 수 있도록 합리적인 보상체계를 마련해야 한다\"고 말했습니다.\n\n서천군은 이번 건의가 실질적인 제도 개선으로 이어질 수 있도록 관련 논의를 지속하는 한편 재난 현장에서 근무하는 공무원의 권익을 보호하고 적극적인 현장 대응을 뒷받침할 수 있는 제도 개선 과제를 적극 발굴해 건의할 방침입니다.\n\n#유승광서천군수 #재난현장 #공무원차량 #보상\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이은파(sw21@yna.co.kr)",
+          "creator": "최진경",
+          "title": "트럼프 \"이스라엘, 새 정부 구성 전까지 이란 공격 안돼\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261130212326goo",
+          "pubDate": "Mon, 30 Nov 2026 21:23:27 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261130/AKR20261130212326goo_01_i.jpg\" alt=\"\"><span class=\"yna_title\">도널드 트럼프 미국 대통령</span><span class=\"yna_caption\">[AP=연합뉴스 제공]</span><span class=\"yna_description\">[AP=연합뉴스 제공]</span></div>\n도널드 트럼프 미국 대통령이 이스라엘을 향해 새 정부의 구성이 완료되기 전까지는 이란을 공격해선 안 된다고 말했습니다.\n\n트럼프 대통령은 현지시간 29일 미 온라인 매체 악시오스와의 인터뷰에서 \"이란을 상대로 공격을 하기 전에 어떤 정부인지 먼저 파악해야한다\"며 이같이 밝혔습니다.\n\n트럼프 대통령은 베냐민 네타냐후 이스라엘 총리가 이란의 화학 무기 개발설을 주장하고 있다고 말했습니다.\n\n이어 네타냐후 총리에게 이란 추가 공격을 승인했냐는 질문에는 그렇지 않다고 답했습니다.\n\n악시오스는 트럼프 대통령의 발언이 총선 패배 후 권력을 지키기 위해 사력을 다하고 있는 네타냐후 총리에게 잠재적인 타격이 될 수 있다고 분석했습니다.\n\n이스라엘 현지 매체에 따르면 네타냐후 총리는 차기 연정 구성권을 쥔 야권 블록 총리 후보인 가디 아이젠코트 야샤르당 대표와 총리직 윤번제를 골자로 한 거국 정부 구성을 놓고 협상을 벌였으나 합의에 실패했습니다.\n\n아이젠코트 총리 후보는 네타냐후 총리가 연립정부 구성 과정을 방해하고자 이란을 공격할 수 있다고 우려하는 상황입니다.\n\n악시오스는 트럼프 대통령이 자신의 마음을 언제든 바꿀 수 있다며, 이란 전쟁에 대한 현재의 태도가 계속 유지되지 않을 수 있다고도 전했습니다.\n\n그러면서 트럼프 대통령이 이날 국가안보팀과 이란 문제에 대해 협의할 것으로 예상된다고 전했습니다.\n\n#트럼프 #이스라엘 #이란\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n최진경(highjean@yna.co.kr)",
+          "content:encodedSnippet": "도널드 트럼프 미국 대통령[AP=연합뉴스 제공][AP=연합뉴스 제공]\n도널드 트럼프 미국 대통령이 이스라엘을 향해 새 정부의 구성이 완료되기 전까지는 이란을 공격해선 안 된다고 말했습니다.\n\n트럼프 대통령은 현지시간 29일 미 온라인 매체 악시오스와의 인터뷰에서 \"이란을 상대로 공격을 하기 전에 어떤 정부인지 먼저 파악해야한다\"며 이같이 밝혔습니다.\n\n트럼프 대통령은 베냐민 네타냐후 이스라엘 총리가 이란의 화학 무기 개발설을 주장하고 있다고 말했습니다.\n\n이어 네타냐후 총리에게 이란 추가 공격을 승인했냐는 질문에는 그렇지 않다고 답했습니다.\n\n악시오스는 트럼프 대통령의 발언이 총선 패배 후 권력을 지키기 위해 사력을 다하고 있는 네타냐후 총리에게 잠재적인 타격이 될 수 있다고 분석했습니다.\n\n이스라엘 현지 매체에 따르면 네타냐후 총리는 차기 연정 구성권을 쥔 야권 블록 총리 후보인 가디 아이젠코트 야샤르당 대표와 총리직 윤번제를 골자로 한 거국 정부 구성을 놓고 협상을 벌였으나 합의에 실패했습니다.\n\n아이젠코트 총리 후보는 네타냐후 총리가 연립정부 구성 과정을 방해하고자 이란을 공격할 수 있다고 우려하는 상황입니다.\n\n악시오스는 트럼프 대통령이 자신의 마음을 언제든 바꿀 수 있다며, 이란 전쟁에 대한 현재의 태도가 계속 유지되지 않을 수 있다고도 전했습니다.\n\n그러면서 트럼프 대통령이 이날 국가안보팀과 이란 문제에 대해 협의할 것으로 예상된다고 전했습니다.\n\n#트럼프 #이스라엘 #이란\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n최진경(highjean@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261130/AKR20261130103310DLv_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261130/AKR20261130212326goo_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "이은파",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261130103310DLv#comments",
-          "content": "충남 시장·군수협의회서 ‘공무원 재해보상법’ 개선 제안 유승광 서천군수[서천군 제공. 재판매 및 DB 금지][서천군 제공. 재판매 및 DB 금지] 유승광 충남 서천군수가 재난 현장에 출동한 공무원의 차량 피해를 개인 부담으로 남겨둬서는 안 된다며 제도 개선을 건의하고 나섰습니다. 유 군수는 오늘(30일) 서산시 베니키아호텔에서 열린 '민선9기 제2차 충남 시장·군수협의회'에 참석, 재난 대응 과정에서 발생한 공무원 소유 차량 피해를 보상할...",
-          "contentSnippet": "충남 시장·군수협의회서 ‘공무원 재해보상법’ 개선 제안 유승광 서천군수[서천군 제공. 재판매 및 DB 금지][서천군 제공. 재판매 및 DB 금지] 유승광 충남 서천군수가 재난 현장에 출동한 공무원의 차량 피해를 개인 부담으로 남겨둬서는 안 된다며 제도 개선을 건의하고 나섰습니다. 유 군수는 오늘(30일) 서산시 베니키아호텔에서 열린 '민선9기 제2차 충남 시장·군수협의회'에 참석, 재난 대응 과정에서 발생한 공무원 소유 차량 피해를 보상할...",
-          "guid": "AKR20261130103310DLv",
+          "dc:creator": "최진경",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261130212326goo#comments",
+          "content": "도널드 트럼프 미국 대통령[AP=연합뉴스 제공][AP=연합뉴스 제공] 도널드 트럼프 미국 대통령이 이스라엘을 향해 새 정부의 구성이 완료되기 전까지는 이란을 공격해선 안 된다고 말했습니다. 트럼프 대통령은 현지시간 29일 미 온라인 매체 악시오스와의 인터뷰에서 \"이란을 상대로 공격을 하기 전에 어떤 정부인지 먼저 파악해야한다\"며 이같이 밝혔습니다. 트럼프 대통령은 베냐민 네타냐후 이스라엘 총리가 이란의 화학 무기 개발설을 주장하고 있다고 ...",
+          "contentSnippet": "도널드 트럼프 미국 대통령[AP=연합뉴스 제공][AP=연합뉴스 제공] 도널드 트럼프 미국 대통령이 이스라엘을 향해 새 정부의 구성이 완료되기 전까지는 이란을 공격해선 안 된다고 말했습니다. 트럼프 대통령은 현지시간 29일 미 온라인 매체 악시오스와의 인터뷰에서 \"이란을 상대로 공격을 하기 전에 어떤 정부인지 먼저 파악해야한다\"며 이같이 밝혔습니다. 트럼프 대통령은 베냐민 네타냐후 이스라엘 총리가 이란의 화학 무기 개발설을 주장하고 있다고 ...",
+          "guid": "AKR20261130212326goo",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-11-30T02:00:03.000Z"
+          "isoDate": "2026-11-30T12:23:27.000Z"
         },
         {
-          "creator": "이화영",
-          "title": "[속보] 증안펀드 규모, 변동성 확대 대응 위해 추가 확대키로",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261130105953rHc",
-          "pubDate": "Mon, 30 Nov 2026 10:59:54 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261130/AKR20261130105953rHc_01_i.jpg\" alt=\"\"><span class=\"yna_title\">연합뉴스TV 속보(CG)</span><span class=\"yna_caption\"></span><span class=\"yna_description\"></span></div>\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이화영(hwa@yna.co.kr)",
-          "content:encodedSnippet": "연합뉴스TV 속보(CG)\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이화영(hwa@yna.co.kr)",
+          "creator": "김태욱",
+          "title": "양현준도 당했다…태극전사 향한 인종차별",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261130211931ktD",
+          "pubDate": "Mon, 30 Nov 2026 21:19:32 +0900",
+          "content:encoded": "[앵커]\n\n스코틀랜드 셀틱에서 활약 중인 양현준이 이번 시즌 첫 도움을 기록한 경기에서 인종차별 피해를 당했습니다.\n\n지난달 엄지성에 이어 한 달 만에 또 비슷한 일이 이어진 겁니다.\n\n김태욱 기자입니다.\n\n[기자]\n\n0대 0으로 팽팽한 긴장이 이어지던 후반 12분.\n\n후방에서 뿌린 롱패스를 따라 양현준이 빠르게 뒷공간을 침투합니다.\n\n이후 가슴으로 내준 공을 카밀로 두란이 왼발로 마무리하면서 양현준은 이번 시즌 리그 첫 도움을 기록했습니다.\n\n1:1로 팽팽한 경기가 이어지던 후반 17분, 양현준이 갑자기 '눈 찢기' 동작을 하며 주심에게 항의하고, 관중석을 가리킵니다.\n\n경기가 잠시 중단된 가운데 양현준은 양 팀 선수들로부터 위로를 받은 뒤 후반 27분에 교체됐습니다.\n\n선제골로 앞서던 셀틱, 인종차별 소란 속에 결국 1-3으로 역전패했습니다.\n\n현지 경찰은 용의자인 36살 남성을 체포했다고 발표했습니다.\n\n코리안 리거들이 해외 무대에서 겪은 인종차별 피해, 이번이 처음이 아닙니다.\n\n손흥민과 황희찬, 이강인 역시 인종차별을 경험한 가운데, 지난달에는 스완지 시티 소속 엄지성을 향해 인종차별적 구호를 외친 50대 남성이 경찰에 체포되기도 했습니다.\n\n&lt;서경덕 / 성신여대 교양학부 교수&gt; \"다시 재발하지 않도록 명확하게 인종 차별을 했던 관중들에 대한 정확한 제재가 반드시 필요한 그런 시점이라고 판단됩니다.\"\n\n경기 후 상대 구단인 하츠는 성명을 내고 \"한 서포터와 셀틱 선수 간 인종차별 의혹이 있는 점을 인지하고 있다\"면서 \"인종차별과 모든 형태의 학대를 규탄한다\"는 입장을 밝혔습니다.\n\n연합뉴스TV 김태욱입니다.\n\n[영상편집 김미정]\n\n[그래픽 이예지]\n\n[화면출처 SPOTV]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김태욱(tw@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n스코틀랜드 셀틱에서 활약 중인 양현준이 이번 시즌 첫 도움을 기록한 경기에서 인종차별 피해를 당했습니다.\n\n지난달 엄지성에 이어 한 달 만에 또 비슷한 일이 이어진 겁니다.\n\n김태욱 기자입니다.\n\n[기자]\n\n0대 0으로 팽팽한 긴장이 이어지던 후반 12분.\n\n후방에서 뿌린 롱패스를 따라 양현준이 빠르게 뒷공간을 침투합니다.\n\n이후 가슴으로 내준 공을 카밀로 두란이 왼발로 마무리하면서 양현준은 이번 시즌 리그 첫 도움을 기록했습니다.\n\n1:1로 팽팽한 경기가 이어지던 후반 17분, 양현준이 갑자기 '눈 찢기' 동작을 하며 주심에게 항의하고, 관중석을 가리킵니다.\n\n경기가 잠시 중단된 가운데 양현준은 양 팀 선수들로부터 위로를 받은 뒤 후반 27분에 교체됐습니다.\n\n선제골로 앞서던 셀틱, 인종차별 소란 속에 결국 1-3으로 역전패했습니다.\n\n현지 경찰은 용의자인 36살 남성을 체포했다고 발표했습니다.\n\n코리안 리거들이 해외 무대에서 겪은 인종차별 피해, 이번이 처음이 아닙니다.\n\n손흥민과 황희찬, 이강인 역시 인종차별을 경험한 가운데, 지난달에는 스완지 시티 소속 엄지성을 향해 인종차별적 구호를 외친 50대 남성이 경찰에 체포되기도 했습니다.\n\n<서경덕 / 성신여대 교양학부 교수> \"다시 재발하지 않도록 명확하게 인종 차별을 했던 관중들에 대한 정확한 제재가 반드시 필요한 그런 시점이라고 판단됩니다.\"\n\n경기 후 상대 구단인 하츠는 성명을 내고 \"한 서포터와 셀틱 선수 간 인종차별 의혹이 있는 점을 인지하고 있다\"면서 \"인종차별과 모든 형태의 학대를 규탄한다\"는 입장을 밝혔습니다.\n\n연합뉴스TV 김태욱입니다.\n\n[영상편집 김미정]\n\n[그래픽 이예지]\n\n[화면출처 SPOTV]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김태욱(tw@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261130/AKR20261130105953rHc_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261130/MYH20261130211931ktD.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "이화영",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261130105953rHc#comments",
-          "content": "연합뉴스TV 속보(CG) 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 이화영(hwa@yna.co.kr)",
-          "contentSnippet": "연합뉴스TV 속보(CG) 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 이화영(hwa@yna.co.kr)",
-          "guid": "AKR20261130105953rHc",
+          "dc:creator": "김태욱",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261130211931ktD#comments",
+          "content": "[앵커] 스코틀랜드 셀틱에서 활약 중인 양현준이 이번 시즌 첫 도움을 기록한 경기에서 인종차별 피해를 당했습니다. 지난달 엄지성에 이어 한 달 만에 또 비슷한 일이 이어진 겁니다. 김태욱 기자입니다. [기자] 0대 0으로 팽팽한 긴장이 이어지던 후반 12분. 후방에서 뿌린 롱패스를 따라 양현준이 빠르게 뒷공간을 침투합니다. 이후 가슴으로 내준 공을 카밀로 두란이 왼발로 마무리하면서 양현준은 이번 시즌 리그 첫 도움을 기록했습니다. 1:1로...",
+          "contentSnippet": "[앵커] 스코틀랜드 셀틱에서 활약 중인 양현준이 이번 시즌 첫 도움을 기록한 경기에서 인종차별 피해를 당했습니다. 지난달 엄지성에 이어 한 달 만에 또 비슷한 일이 이어진 겁니다. 김태욱 기자입니다. [기자] 0대 0으로 팽팽한 긴장이 이어지던 후반 12분. 후방에서 뿌린 롱패스를 따라 양현준이 빠르게 뒷공간을 침투합니다. 이후 가슴으로 내준 공을 카밀로 두란이 왼발로 마무리하면서 양현준은 이번 시즌 리그 첫 도움을 기록했습니다. 1:1로...",
+          "guid": "MYH20261130211931ktD",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-11-30T01:59:54.000Z"
+          "isoDate": "2026-11-30T12:19:32.000Z"
         },
         {
-          "creator": "장보경",
-          "title": "세종 중학교 행정실에 외부인 침입해 흉기 휘둘러…3명 부상",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261130105924FUj",
-          "pubDate": "Mon, 30 Nov 2026 10:59:26 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261130/AKR20261130105924FUj_01_i.jpg\" alt=\"\"><span class=\"yna_title\">학교 행정실</span><span class=\"yna_caption\">[연합뉴스 자료사진] *기사와 관련이 없는 자료사진입니다.</span><span class=\"yna_description\">[연합뉴스 자료사진] *기사와 관련이 없는 자료사진입니다.</span></div>\n\n세종시 한 중학교에 외부인이 침입해 교직원 등에게 흉기를 휘두르는 사건이 발생했습니다.\n\n세종소방본부에 따르면 오늘(30일) 오전 10시 5분쯤 세종시 소담동 한 중학교에서 흉기 사건이 발생했다는 신고가 접수됐습니다.\n\n외부인이 학교 행정실에 무단으로 들어와 직원 등에게 흉기를 휘두른 것으로 알려진 가운데 소방당국은 현재 3명이 부상한 것으로 파악하고 있습니다.\n\n당국은 피해자들의 정확한 신원과 부상 정도를 확인하고 있습니다.\n\n#세종시\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장보경(jangbo@yna.co.kr)",
-          "content:encodedSnippet": "학교 행정실[연합뉴스 자료사진] *기사와 관련이 없는 자료사진입니다.[연합뉴스 자료사진] *기사와 관련이 없는 자료사진입니다.\n\n세종시 한 중학교에 외부인이 침입해 교직원 등에게 흉기를 휘두르는 사건이 발생했습니다.\n\n세종소방본부에 따르면 오늘(30일) 오전 10시 5분쯤 세종시 소담동 한 중학교에서 흉기 사건이 발생했다는 신고가 접수됐습니다.\n\n외부인이 학교 행정실에 무단으로 들어와 직원 등에게 흉기를 휘두른 것으로 알려진 가운데 소방당국은 현재 3명이 부상한 것으로 파악하고 있습니다.\n\n당국은 피해자들의 정확한 신원과 부상 정도를 확인하고 있습니다.\n\n#세종시\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장보경(jangbo@yna.co.kr)",
+          "creator": "윤형섭",
+          "title": "인천 대초지도 실종 선장 시신 하루 만에 발견",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261130211823S9I",
+          "pubDate": "Mon, 30 Nov 2026 21:18:24 +0900",
+          "content:encoded": "인천 옹진군 대초지도 해상에서 선박 충돌사고로 실종된 어선 선장 시신이 하루 만에 발견됐습니다.\n\n인천해양경찰서는 오늘(30일) 오후 3시 28분쯤 대초지도 인근 해상에 침몰한 어선 조타실에서 시신 1구를 발견했습니다.\n\n해경에 따르면 지문 감식을 통해 시신은 사고로 실종된 50대 선장 A 씨인 걸로 확인됐습니다.\n\n앞서 A 씨는 어제(29일) 오전 5시쯤 연안부두에서 어선을 몰고 혼자 출항했다가, 오전 8시30분쯤 대초지도 해상에서 3천톤급 부선과 9.7톤급 어선이 충돌해 실종됐습니다.\n\n#어선 #실종 #인천 #충돌 #바다 #해양경찰 #해상사고\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n윤형섭(yhs931@yna.co.kr)",
+          "content:encodedSnippet": "인천 옹진군 대초지도 해상에서 선박 충돌사고로 실종된 어선 선장 시신이 하루 만에 발견됐습니다.\n\n인천해양경찰서는 오늘(30일) 오후 3시 28분쯤 대초지도 인근 해상에 침몰한 어선 조타실에서 시신 1구를 발견했습니다.\n\n해경에 따르면 지문 감식을 통해 시신은 사고로 실종된 50대 선장 A 씨인 걸로 확인됐습니다.\n\n앞서 A 씨는 어제(29일) 오전 5시쯤 연안부두에서 어선을 몰고 혼자 출항했다가, 오전 8시30분쯤 대초지도 해상에서 3천톤급 부선과 9.7톤급 어선이 충돌해 실종됐습니다.\n\n#어선 #실종 #인천 #충돌 #바다 #해양경찰 #해상사고\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n윤형섭(yhs931@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261130/AKR20261130105924FUj_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261130/MYH20261130211823S9I.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "장보경",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261130105924FUj#comments",
-          "content": "학교 행정실[연합뉴스 자료사진] *기사와 관련이 없는 자료사진입니다.[연합뉴스 자료사진] *기사와 관련이 없는 자료사진입니다. 세종시 한 중학교에 외부인이 침입해 교직원 등에게 흉기를 휘두르는 사건이 발생했습니다. 세종소방본부에 따르면 오늘(30일) 오전 10시 5분쯤 세종시 소담동 한 중학교에서 흉기 사건이 발생했다는 신고가 접수됐습니다. 외부인이 학교 행정실에 무단으로 들어와 직원 등에게 흉기를 휘두른 것으로 알려진 가운데 소방당국은 ...",
-          "contentSnippet": "학교 행정실[연합뉴스 자료사진] *기사와 관련이 없는 자료사진입니다.[연합뉴스 자료사진] *기사와 관련이 없는 자료사진입니다. 세종시 한 중학교에 외부인이 침입해 교직원 등에게 흉기를 휘두르는 사건이 발생했습니다. 세종소방본부에 따르면 오늘(30일) 오전 10시 5분쯤 세종시 소담동 한 중학교에서 흉기 사건이 발생했다는 신고가 접수됐습니다. 외부인이 학교 행정실에 무단으로 들어와 직원 등에게 흉기를 휘두른 것으로 알려진 가운데 소방당국은 ...",
-          "guid": "AKR20261130105924FUj",
+          "dc:creator": "윤형섭",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261130211823S9I#comments",
+          "content": "인천 옹진군 대초지도 해상에서 선박 충돌사고로 실종된 어선 선장 시신이 하루 만에 발견됐습니다. 인천해양경찰서는 오늘(30일) 오후 3시 28분쯤 대초지도 인근 해상에 침몰한 어선 조타실에서 시신 1구를 발견했습니다. 해경에 따르면 지문 감식을 통해 시신은 사고로 실종된 50대 선장 A 씨인 걸로 확인됐습니다. 앞서 A 씨는 어제(29일) 오전 5시쯤 연안부두에서 어선을 몰고 혼자 출항했다가, 오전 8시30분쯤 대초지도 해상에서 3천톤급 ...",
+          "contentSnippet": "인천 옹진군 대초지도 해상에서 선박 충돌사고로 실종된 어선 선장 시신이 하루 만에 발견됐습니다. 인천해양경찰서는 오늘(30일) 오후 3시 28분쯤 대초지도 인근 해상에 침몰한 어선 조타실에서 시신 1구를 발견했습니다. 해경에 따르면 지문 감식을 통해 시신은 사고로 실종된 50대 선장 A 씨인 걸로 확인됐습니다. 앞서 A 씨는 어제(29일) 오전 5시쯤 연안부두에서 어선을 몰고 혼자 출항했다가, 오전 8시30분쯤 대초지도 해상에서 3천톤급 ...",
+          "guid": "MYH20261130211823S9I",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-11-30T01:59:26.000Z"
+          "isoDate": "2026-11-30T12:18:24.000Z"
         }
       ]
     }
