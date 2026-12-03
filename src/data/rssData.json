@@ -7,204 +7,204 @@
       "priority": 1,
       "data": [
         {
-          "title": "Tecolot - macOS 네이티브 터미널",
-          "link": "https://news.hada.io/topic?id=38250&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-02T14:01:39.000Z",
+          "title": "Fortnite, 이제 Proton을 통해 Linux에서 이용 가능",
+          "link": "https://news.hada.io/topic?id=38283&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-03T01:43:00.000Z",
           "author": "neo",
-          "content": "<div><ul><li><strong>Tecolot</strong>은 SwiftTerm 기반 터미널 에뮬레이션에 네이티브 macOS 앱을 결합한 오픈 소스 터미널로, 별도 플러그인 계층 없이 현대적인 텍스트, 입력, 그래픽, 셸 프로토콜을 처리함</li><li><strong>CoreText</strong>로 텍스트를 배치하고 선택적으로 Metal로 그리며, 전용 렌더링 루프가 터미널 업데이트를 모아서 처리함</li><li><strong>네이티브 탭과 분할 창</strong>을 지원하며, 가로/세로로 창을 나누고 키보드만으로 포커스를 이동할 수 있음</li><li><strong>프로필</strong>별로 셸, 글꼴, 작업 디렉터리, 환경 변수, 창 동작을 설정할 수 있으며, <strong>내장 테마 141개</strong>와 iTerm2 색상 가져오기를 지원함</li><li><strong>macOS </strong></li></ul></div>…",
-          "contentSnippet": "Tecolot은 SwiftTerm 기반 터미널 에뮬레이션에 네이티브 macOS 앱을 결합한 오픈 소스 터미널로, 별도 플러그인 계층 없이 현대적인 텍스트, 입력, 그래픽, 셸 프로토콜을 처리함\nCoreText로 텍스트를 배치하고 선택적으로 Metal로 그리며, 전용 렌더링 루프가 터미널 업데이트를 모아서 처리함\n네이티브 탭과 분할 창을 지원하며, 가로/세로로 창을 나누고 키보드만으로 포커스를 이동할 수 있음\n프로필별로 셸, 글꼴, 작업 디렉터리, 환경 변수, 창 동작을 설정할 수 있으며, 내장 테마 141개와 iTerm2 색상 가져오기를 지원함\nmacOS \n\n…",
-          "id": "https://news.hada.io/topic?id=38250",
-          "isoDate": "2026-12-02T14:01:39.000Z"
+          "content": "<div><ul><li><strong>Fortnite</strong>를 이제 Linux에서 플레이할 수 있음</li><li>Linux에서의 실행은 <strong>Proton</strong>을 통해 지원됨</li><li>설치할 수 있는 버전은 <strong>베타</strong>임</li><li>베타는 <strong>Epic Games Launcher</strong>에서 설치할 수 있음</li><li>자세한 내용은 <strong>Fortnite Linux 안내 블로그</strong>에서 확인할 수 있음</li></ul><hr><h2>Linux 지원 및 설치 안내</h2><ul><li><strong>Fortnite</strong>가 Proton을 통한 Linux 지원을 시작함</li><li><strong>Epic Games Launcher</strong>에서 베타를 설치할 수 있으며, 추가 정보는 <a href=\"https://fn.gg/FortniteonLinux\">Fortnite Linux 안내 블로그</a>에서 확인 가능함</li></ul></div>",
+          "contentSnippet": "Fortnite를 이제 Linux에서 플레이할 수 있음\nLinux에서의 실행은 Proton을 통해 지원됨\n설치할 수 있는 버전은 베타임\n베타는 Epic Games Launcher에서 설치할 수 있음\n자세한 내용은 Fortnite Linux 안내 블로그에서 확인할 수 있음\n\nLinux 지원 및 설치 안내\n\nFortnite가 Proton을 통한 Linux 지원을 시작함\nEpic Games Launcher에서 베타를 설치할 수 있으며, 추가 정보는 Fortnite Linux 안내 블로그에서 확인 가능함",
+          "id": "https://news.hada.io/topic?id=38283",
+          "isoDate": "2026-12-03T01:43:00.000Z"
         },
         {
-          "title": "OpenMono: 오픈 소스 고정폭 글꼴",
-          "link": "https://news.hada.io/topic?id=38249&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-02T13:38:07.000Z",
+          "title": "GameMaker, 일관성 확립을 기대하며 Godot의 AI 정책 채택",
+          "link": "https://news.hada.io/topic?id=38282&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-03T01:40:00.000Z",
           "author": "neo",
-          "content": "<div><ul><li><strong>OpenMono</strong>는 터미널과 편집기부터 앱, 웹, 그래픽까지 사용할 수 있는 무료 고정폭 글꼴로, Anomaly가 OpenCode를 위해 제작함</li><li><strong>Iosevka의 맞춤 빌드</strong>이며, 기존 글자 형태 중 92가지 선택을 고정하고 글자 폭과 간격 등을 조정한 구성임</li><li><strong>9가지 굵기와 5가지 너비</strong>, 정자체와 이탤릭체로 총 90개 스타일을 제공하며, 각 스타일을 개별 TTF와 WOFF2 파일로 배포함</li><li>입력 문자의 셀 수를 유지하는 <strong>코드 합자 55개</strong>와 선택형 대체 글자 4개를 지원하며, 6개 문자 범주와 기호를 포함한 3,527자를 갖춤</li><li>터미널용 <strong>OpenMono Nerd</strong>는 모든 문자를 한 셀</li></ul></div>…",
-          "contentSnippet": "OpenMono는 터미널과 편집기부터 앱, 웹, 그래픽까지 사용할 수 있는 무료 고정폭 글꼴로, Anomaly가 OpenCode를 위해 제작함\nIosevka의 맞춤 빌드이며, 기존 글자 형태 중 92가지 선택을 고정하고 글자 폭과 간격 등을 조정한 구성임\n9가지 굵기와 5가지 너비, 정자체와 이탤릭체로 총 90개 스타일을 제공하며, 각 스타일을 개별 TTF와 WOFF2 파일로 배포함\n입력 문자의 셀 수를 유지하는 코드 합자 55개와 선택형 대체 글자 4개를 지원하며, 6개 문자 범주와 기호를 포함한 3,527자를 갖춤\n터미널용 OpenMono Nerd는 모든 문자를 한 셀\n\n…",
-          "id": "https://news.hada.io/topic?id=38249",
-          "isoDate": "2026-12-02T13:38:07.000Z"
+          "content": "<div><ul><li><strong>GameMaker</strong>가 소스 코드 공개 범위를 넓히면서, 엔진의 안정성과 유지보수성을 지키기 위해 <strong>Godot의 AI 기여 지침</strong>을 공식 채택함</li><li>아키텍처, 계획, 버그 수정, 승인에는 <strong>사람의 검토</strong>가 필요하며, 사용자에게 AI 작업 방식을 강요하거나 편집기를 챗봇으로 대체하지 않을 방침임</li><li>기여자는 제출할 코드를 직접 검토하고 이해해야 하며, <strong>AI 에이전트의 PR 대리 제출</strong>과 책임질 기술적 역량 없이 AI로 코드를 생성해 제출하는 행위를 금지함</li><li><strong>15줄 이하 변경</strong>은 사소한 변경으로 취급하고, 그보다 큰 변경은 개별 평가함. 엔진의 안정성, 유지보수</li></ul></div>…",
+          "contentSnippet": "GameMaker가 소스 코드 공개 범위를 넓히면서, 엔진의 안정성과 유지보수성을 지키기 위해 Godot의 AI 기여 지침을 공식 채택함\n아키텍처, 계획, 버그 수정, 승인에는 사람의 검토가 필요하며, 사용자에게 AI 작업 방식을 강요하거나 편집기를 챗봇으로 대체하지 않을 방침임\n기여자는 제출할 코드를 직접 검토하고 이해해야 하며, AI 에이전트의 PR 대리 제출과 책임질 기술적 역량 없이 AI로 코드를 생성해 제출하는 행위를 금지함\n15줄 이하 변경은 사소한 변경으로 취급하고, 그보다 큰 변경은 개별 평가함. 엔진의 안정성, 유지보수\n\n…",
+          "id": "https://news.hada.io/topic?id=38282",
+          "isoDate": "2026-12-03T01:40:00.000Z"
         },
         {
-          "title": "코드 기반 AI 일러스트레이션은 이미지 모델이 만든 이미지보다 더 유용함",
-          "link": "https://news.hada.io/topic?id=38246&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-02T11:33:57.000Z",
+          "title": "이 저장소는 새로운 공식 Heretic 커뮤니티가 유지보수함",
+          "link": "https://news.hada.io/topic?id=38281&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-03T01:36:59.000Z",
           "author": "neo",
-          "content": "<div><ul><li><strong>AI가 SVG나 HTML/CSS로 그림을 만들면</strong> 문구, 글꼴, 배치 같은 요소를 각각 수정할 수 있음. 포스터나 설명용 도표처럼 만든 뒤에도 손볼 일이 많은 작업에 유용함</li><li><strong>Gemini 4 Neon으로 카카포 보호 포스터</strong>를 만든 사례에서는 여러 차례 수정이 필요했지만, 결과물이 <strong>SVG</strong>여서 Inkscape나 Illustrator에서도 직접 편집할 수 있었음</li><li><strong>코딩 에이전트</strong>와 연결하면 SVG뿐 아니라 HTML/CSS, Canvas, Blender 스크립트, WebGPU 셰이더 등으로 이미지를 생성하고, 코드로 수정하거나 재사용할 수 있음</li><li>비트맵 이미지 모델은 편집 능력이 발전했지만, 세</li></ul></div>…",
-          "contentSnippet": "AI가 SVG나 HTML/CSS로 그림을 만들면 문구, 글꼴, 배치 같은 요소를 각각 수정할 수 있음. 포스터나 설명용 도표처럼 만든 뒤에도 손볼 일이 많은 작업에 유용함\nGemini 4 Neon으로 카카포 보호 포스터를 만든 사례에서는 여러 차례 수정이 필요했지만, 결과물이 SVG여서 Inkscape나 Illustrator에서도 직접 편집할 수 있었음\n코딩 에이전트와 연결하면 SVG뿐 아니라 HTML/CSS, Canvas, Blender 스크립트, WebGPU 셰이더 등으로 이미지를 생성하고, 코드로 수정하거나 재사용할 수 있음\n비트맵 이미지 모델은 편집 능력이 발전했지만, 세\n\n…",
-          "id": "https://news.hada.io/topic?id=38246",
-          "isoDate": "2026-12-02T11:33:57.000Z"
+          "content": "<div><ul><li><strong>Heretic</strong>은 별도 학습 없이 대조적인 예시 프롬프트와 평가 점수를 이용해 언어 모델의 행동을 수정하는 도구이며, 저장소는 새로운 공식 Heretic 커뮤니티가 유지보수한다고 안내함</li><li>기본 작업은 <strong>응답 거부 억제</strong>이며, 설정에 따라 저품질 출력, 유머, 아첨을 줄이거나 감정적 성향과 응답 길이를 바꿀 수 있음</li><li>모델 수정 플러그인과 <strong>Optuna 기반 TPE 최적화</strong>를 결합해 원하는 평가 점수를 최소화하거나 최대화하는 매개변수를 탐색함</li><li>대부분의 밀집 모델과 여러 멀티모달/MoE/하이브리드 모델을 지원하며, RTX 3090에서 기본 설정으로 <strong>Qwen</strong></li></ul></div>…",
+          "contentSnippet": "Heretic은 별도 학습 없이 대조적인 예시 프롬프트와 평가 점수를 이용해 언어 모델의 행동을 수정하는 도구이며, 저장소는 새로운 공식 Heretic 커뮤니티가 유지보수한다고 안내함\n기본 작업은 응답 거부 억제이며, 설정에 따라 저품질 출력, 유머, 아첨을 줄이거나 감정적 성향과 응답 길이를 바꿀 수 있음\n모델 수정 플러그인과 Optuna 기반 TPE 최적화를 결합해 원하는 평가 점수를 최소화하거나 최대화하는 매개변수를 탐색함\n대부분의 밀집 모델과 여러 멀티모달/MoE/하이브리드 모델을 지원하며, RTX 3090에서 기본 설정으로 Qwen\n\n…",
+          "id": "https://news.hada.io/topic?id=38281",
+          "isoDate": "2026-12-03T01:36:59.000Z"
         },
         {
-          "title": "Show GN: Blyck - AI가 열려 있는 터미널·SSH·DB 화면을 직접 보고 명령을 실행하는 데스크톱 작업대",
-          "link": "https://news.hada.io/topic?id=38242&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-02T09:07:33.000Z",
-          "author": "hapick8350",
-          "content": "<div><p>Blyck은 터미널·SSH·DB·편집기를 한 창에 두고, AI 채팅(Claude 또는 Codex)이 지금 열려 있는 칸을 직접 읽고 필요한 명령이나 SQL을 실행하는 Windows·macOS 앱입니다. blyck.dev에서 받아 설치하면 카드 등록 없이 14일 체험이 시작되고, 앱 안의 예시 DB(작은 가게 주문 장부)에 \"지난달 가장 많이 팔린 상품 5개\"처럼 물어보면 흐름을 바로 볼 수 있습니다.</p><p>Blyck을 만들고 있는 이종민입니다. AI에게 서버 문제를 물을 때마다 터미널 출력과 DB 결과를 복사해 붙여 넣는 일이 번거로워서 시작했습니다.</p><p>만들면서 가장 신경 쓴 것은 AI에게 맡겨도 되돌릴 수 없는 사고가 나지 않게 하는 것입니다.</p></div>…",
-          "contentSnippet": "Blyck은 터미널·SSH·DB·편집기를 한 창에 두고, AI 채팅(Claude 또는 Codex)이 지금 열려 있는 칸을 직접 읽고 필요한 명령이나 SQL을 실행하는 Windows·macOS 앱입니다. blyck.dev에서 받아 설치하면 카드 등록 없이 14일 체험이 시작되고, 앱 안의 예시 DB(작은 가게 주문 장부)에 \"지난달 가장 많이 팔린 상품 5개\"처럼 물어보면 흐름을 바로 볼 수 있습니다.\nBlyck을 만들고 있는 이종민입니다. AI에게 서버 문제를 물을 때마다 터미널 출력과 DB 결과를 복사해 붙여 넣는 일이 번거로워서 시작했습니다.\n만들면서 가장 신경 쓴 것은 AI에게 맡겨도 되돌릴 수 없는 사고가 나지 않게 하는 것입니다.\n…",
-          "id": "https://news.hada.io/topic?id=38242",
-          "isoDate": "2026-12-02T09:07:33.000Z"
-        },
-        {
-          "title": "Show GN: Kubeast - 내 권한 안에서만 읽고 바꾸는 AI가 들어간 쿠버네티스 멀티 클러스터 웹 콘솔(Opensource)",
-          "link": "https://news.hada.io/topic?id=38239&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-02T07:50:09.000Z",
-          "author": "cn5114",
-          "content": "<div><p>Kubeast는 쿠버네티스 클러스터 여러 개를 웹 콘솔 하나에서 보고 관리하는 오픈소스예요. 콘솔 안의 AI 어시스턴트에게 클러스터 상황을 물어볼 수도 있어요. 위 링크의 체험판에서 설치나 가입, 메일 입력 없이 콘솔 화면 여덟 개를 바로 눌러 볼 수 있습니다. 화면은 예시 데이터로 채웠고, 체험판에는 모델이 없어서 AI 채팅엔 미리 준비한 대화가 나와요. 컴퓨터에서 보시면 편해요.</p><p>제가 혼자 만들고 있는 개인 프로젝트이고, MIT 라이선스로 공개했어요.</p><h4>왜 만들었나, 무엇이 다른가</h4><p>실제 클러스터에 붙여도 안심하고 쓸 수 있는 </p></div>…",
-          "contentSnippet": "Kubeast는 쿠버네티스 클러스터 여러 개를 웹 콘솔 하나에서 보고 관리하는 오픈소스예요. 콘솔 안의 AI 어시스턴트에게 클러스터 상황을 물어볼 수도 있어요. 위 링크의 체험판에서 설치나 가입, 메일 입력 없이 콘솔 화면 여덟 개를 바로 눌러 볼 수 있습니다. 화면은 예시 데이터로 채웠고, 체험판에는 모델이 없어서 AI 채팅엔 미리 준비한 대화가 나와요. 컴퓨터에서 보시면 편해요.\n제가 혼자 만들고 있는 개인 프로젝트이고, MIT 라이선스로 공개했어요.\n왜 만들었나, 무엇이 다른가\n실제 클러스터에 붙여도 안심하고 쓸 수 있는 \n…",
-          "id": "https://news.hada.io/topic?id=38239",
-          "isoDate": "2026-12-02T07:50:09.000Z"
-        },
-        {
-          "title": "Show GN: Stikeo - AI로 3D 아이콘을 생성하고 배포하는 서비스",
-          "link": "https://news.hada.io/topic?id=38237&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-02T07:40:06.000Z",
-          "author": "je0ngmin",
-          "content": "<div><p>토스, 에어비앤비 등 UI 디자인으로 유명한 앱들뿐만 아니라 요즘 출시되는 앱 모두 3D 아이콘 활용을 많이 하고 있다는 걸 알게 되었습니다.</p><p>그래서 저도 이런 3D 아이콘을 프로젝트에 넣어보고 싶어 <strong>여러 방법을 써봤지만 모두 불편하다고 생각해 Stikeo를 만들었습니다.</strong></p><h3>만든 이유</h3><p>처음에는 ChatGPT 같은 AI 툴로 만들어보려 했고, 다른 개발자/디자이너 분들도 이 방법을 쓰고 있어 저도 똑같이 시도해 봤으나 불편한 점이 있었습니다.</p><ol><li><strong>관리와 수정이 불편함:</strong> 채팅 방식이라 예전에 만든 이미지를 다시 찾기 어렵고 대화가 길어지면 </li></ol></div>…",
-          "contentSnippet": "토스, 에어비앤비 등 UI 디자인으로 유명한 앱들뿐만 아니라 요즘 출시되는 앱 모두 3D 아이콘 활용을 많이 하고 있다는 걸 알게 되었습니다.\n그래서 저도 이런 3D 아이콘을 프로젝트에 넣어보고 싶어 여러 방법을 써봤지만 모두 불편하다고 생각해 Stikeo를 만들었습니다.\n만든 이유\n처음에는 ChatGPT 같은 AI 툴로 만들어보려 했고, 다른 개발자/디자이너 분들도 이 방법을 쓰고 있어 저도 똑같이 시도해 봤으나 불편한 점이 있었습니다.\n\n관리와 수정이 불편함: 채팅 방식이라 예전에 만든 이미지를 다시 찾기 어렵고 대화가 길어지면 \n\n…",
-          "id": "https://news.hada.io/topic?id=38237",
-          "isoDate": "2026-12-02T07:40:06.000Z"
-        },
-        {
-          "title": "보안 취약점이 나올 때마다 비상사태처럼 홍보해야 할까?",
-          "link": "https://news.hada.io/topic?id=38236&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-02T07:38:36.000Z",
+          "title": "L3Harris, 항공편 이륙을 중단시킨 FAA 시스템 장애 원인 확인",
+          "link": "https://news.hada.io/topic?id=38275&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-03T00:49:04.000Z",
           "author": "neo",
-          "content": "<div><ul><li>AI는 매우 찾기 어렵고 복잡한 취약점을 발견할 수 있지만, <strong>대규모 침해로 이어지기 어려운 취약점</strong>까지 매번 대대적으로 홍보하는 행태에는 절제가 필요함</li><li>과도한 취약점 홍보는 <strong>방어 담당자의 피로</strong>를 키우며, 실제로 인터넷 전반에 큰 피해를 줄 취약점이 등장했을 때 대응이 느려질 수 있다는 우려가 있음</li><li>긴급 대응 여부는 <strong>대규모 악용 위험</strong>과 <strong>악용 용이성</strong>을 기준으로 판단해야 하며, 악용 가능성이 있다는 사실만으로 모든 취약점을 같은 수준의 비상사태로 취급해서는 안 됨</li><li><strong>Log4Shell처럼 악용이 쉽고 대규모 피해로 이어질 수 있는</strong></li></ul></div>…",
-          "contentSnippet": "AI는 매우 찾기 어렵고 복잡한 취약점을 발견할 수 있지만, 대규모 침해로 이어지기 어려운 취약점까지 매번 대대적으로 홍보하는 행태에는 절제가 필요함\n과도한 취약점 홍보는 방어 담당자의 피로를 키우며, 실제로 인터넷 전반에 큰 피해를 줄 취약점이 등장했을 때 대응이 느려질 수 있다는 우려가 있음\n긴급 대응 여부는 대규모 악용 위험과 악용 용이성을 기준으로 판단해야 하며, 악용 가능성이 있다는 사실만으로 모든 취약점을 같은 수준의 비상사태로 취급해서는 안 됨\nLog4Shell처럼 악용이 쉽고 대규모 피해로 이어질 수 있는\n\n…",
-          "id": "https://news.hada.io/topic?id=38236",
-          "isoDate": "2026-12-02T07:38:36.000Z"
+          "content": "<div><ul><li><strong>L3Harris</strong>는 서로 다른 두 유형의 라우터 간 호환성 문제가 메시지 폭주를 일으켜, 11월 13일 미국 전역의 항공편 이륙을 수 시간 중단시킨 FAA 시스템 장애로 이어졌다고 밝힘</li><li>FAA에 따르면 <strong>주 광케이블 회선의 결함</strong> 때문에 라우터가 정상적으로 자동 구성되지 않았으며, 기술자가 구성을 강제로 진행하면서 백업 구리 회선에서 연쇄 장애가 발생함</li><li>네트워크에 <strong>4~5초마다 1,000건의 연결 시도</strong>가 유입돼, 미국 항로 관제센터 22곳 중 17곳의 무선 통신과 레이더 데이터 수신이 불안정해짐</li><li>L3Harris는 <strong>재발 방지 조치</strong>를 즉시 취하고 제조사</li></ul></div>…",
+          "contentSnippet": "L3Harris는 서로 다른 두 유형의 라우터 간 호환성 문제가 메시지 폭주를 일으켜, 11월 13일 미국 전역의 항공편 이륙을 수 시간 중단시킨 FAA 시스템 장애로 이어졌다고 밝힘\nFAA에 따르면 주 광케이블 회선의 결함 때문에 라우터가 정상적으로 자동 구성되지 않았으며, 기술자가 구성을 강제로 진행하면서 백업 구리 회선에서 연쇄 장애가 발생함\n네트워크에 4~5초마다 1,000건의 연결 시도가 유입돼, 미국 항로 관제센터 22곳 중 17곳의 무선 통신과 레이더 데이터 수신이 불안정해짐\nL3Harris는 재발 방지 조치를 즉시 취하고 제조사\n\n…",
+          "id": "https://news.hada.io/topic?id=38275",
+          "isoDate": "2026-12-03T00:49:04.000Z"
         },
         {
-          "title": "게이머들의 도움으로 염증성 장 질환과 연관된 세균 확인",
-          "link": "https://news.hada.io/topic?id=38234&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-02T07:35:36.000Z",
+          "title": "Show HN: 코딩 에이전트가 쓴 글을 다듬는 GUI, Draftmux",
+          "link": "https://news.hada.io/topic?id=38274&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-03T00:46:04.000Z",
           "author": "neo",
-          "content": "<div><ul><li>UC 샌디에이고와 맥길대 연구진이 <strong>게임 플레이 데이터를 활용해 염증성 장질환과 연관된 장내 세균 두 그룹</strong>을 확인함</li><li><strong>Borderlands 3의 미니게임</strong>에서 플레이어는 장내 세균의 DNA 조각을 맞추는 퍼즐을 풂. 연구진은 퍼즐 2만 5,000개의 <strong>풀이 약 100만 건</strong>을 골라 AI가 서열을 맞추는 방법을 학습하도록 함</li><li>AI가 개선한 서열 정렬을 바탕으로 <strong>약 2만 명의 장내 미생물 데이터</strong>를 분석해, 염증성 장 질환과 연관된 세균을 찾아냄</li><li><strong>Alistipes</strong>는 기존 연구에서 보호 효과와 염증 촉진 효과가 엇갈렸으며, <strong>Pseudoruminococcus</strong>는 비교적 최근 정의</li></ul></div>…",
-          "contentSnippet": "UC 샌디에이고와 맥길대 연구진이 게임 플레이 데이터를 활용해 염증성 장질환과 연관된 장내 세균 두 그룹을 확인함\nBorderlands 3의 미니게임에서 플레이어는 장내 세균의 DNA 조각을 맞추는 퍼즐을 풂. 연구진은 퍼즐 2만 5,000개의 풀이 약 100만 건을 골라 AI가 서열을 맞추는 방법을 학습하도록 함\nAI가 개선한 서열 정렬을 바탕으로 약 2만 명의 장내 미생물 데이터를 분석해, 염증성 장 질환과 연관된 세균을 찾아냄\nAlistipes는 기존 연구에서 보호 효과와 염증 촉진 효과가 엇갈렸으며, Pseudoruminococcus는 비교적 최근 정의\n\n…",
-          "id": "https://news.hada.io/topic?id=38234",
-          "isoDate": "2026-12-02T07:35:36.000Z"
+          "content": "<div><ul><li><strong>Draftmux</strong>는 코딩 에이전트가 작성한 PR 설명, 이슈, Slack 업데이트를 에이전트와 함께 수정하고, 게시 대상에 맞는 모습을 실시간으로 확인하는 편집기임</li><li><strong>기존 대화를 분기</strong>해 이미 논의한 맥락으로 초안을 작성하므로, 작업 중인 세션에서 글 다듬기로 이어갈 수 있음</li><li>Markdown을 편집하면서 <strong>GitHub, Slack, 서식 있는 텍스트, 일반 텍스트</strong> 형태의 미리보기를 확인할 수 있음</li><li>텍스트를 선택해 대안을 받거나 짧고 간결하게 다듬을 수 있으며, 선택한 상태에서 채팅하면 <strong>해당 부분만 수정</strong>함</li><li>완성한 글은 대상에 맞는 서식으로 복사하거나</li></ul></div>…",
+          "contentSnippet": "Draftmux는 코딩 에이전트가 작성한 PR 설명, 이슈, Slack 업데이트를 에이전트와 함께 수정하고, 게시 대상에 맞는 모습을 실시간으로 확인하는 편집기임\n기존 대화를 분기해 이미 논의한 맥락으로 초안을 작성하므로, 작업 중인 세션에서 글 다듬기로 이어갈 수 있음\nMarkdown을 편집하면서 GitHub, Slack, 서식 있는 텍스트, 일반 텍스트 형태의 미리보기를 확인할 수 있음\n텍스트를 선택해 대안을 받거나 짧고 간결하게 다듬을 수 있으며, 선택한 상태에서 채팅하면 해당 부분만 수정함\n완성한 글은 대상에 맞는 서식으로 복사하거나\n\n…",
+          "id": "https://news.hada.io/topic?id=38274",
+          "isoDate": "2026-12-03T00:46:04.000Z"
         },
         {
-          "title": "CellGemma - 암 치료 연구를 위한 세포 반응 예측 모델",
-          "link": "https://news.hada.io/topic?id=38233&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-02T06:49:24.000Z",
+          "title": "Nvidia, SpaceX와 협력해 데이터센터 우주 발사 추진",
+          "link": "https://news.hada.io/topic?id=38273&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-03T00:43:04.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>Nvidia가 SpaceX와 공동 설계한 <strong>우주용 AI 시스템 Kyber Galaxy</strong>를 공개함. 태양광으로 구동하는 <strong>Starmind 위성에 탑재해 2027년 발사</strong>할 계획임</li><li>지상용 Vera Rubin NVL72의 <strong>약 3분의 1 크기</strong>에 Rubin GPU 72개와 Vera CPU 36개를 담음. 방사선에 견디도록 설계하고, 액체 냉각과 펼쳐지는 방열판으로 열을 우주로 내보냄</li><li><strong>CUDA 기반 도구와 AI 모델을 궤도에서도 실행</strong>할 수 있어, 위성이 수집한 지구 관측 데이터를 지상으로 보내기 전에 분석할 수 있음</li><li>지상 데이터센터의 부지와 전력 수요, 지역사회 반발이 커지면서 <strong>궤도 데이터센터</strong>에 대</li></ul></div>…",
+          "contentSnippet": "Nvidia가 SpaceX와 공동 설계한 우주용 AI 시스템 Kyber Galaxy를 공개함. 태양광으로 구동하는 Starmind 위성에 탑재해 2027년 발사할 계획임\n지상용 Vera Rubin NVL72의 약 3분의 1 크기에 Rubin GPU 72개와 Vera CPU 36개를 담음. 방사선에 견디도록 설계하고, 액체 냉각과 펼쳐지는 방열판으로 열을 우주로 내보냄\nCUDA 기반 도구와 AI 모델을 궤도에서도 실행할 수 있어, 위성이 수집한 지구 관측 데이터를 지상으로 보내기 전에 분석할 수 있음\n지상 데이터센터의 부지와 전력 수요, 지역사회 반발이 커지면서 궤도 데이터센터에 대\n\n…",
+          "id": "https://news.hada.io/topic?id=38273",
+          "isoDate": "2026-12-03T00:43:04.000Z"
+        },
+        {
+          "title": "프리랜서 웹 개발의 종말",
+          "link": "https://news.hada.io/topic?id=38272&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-03T00:40:04.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>17년간 프리랜서로 일한 개발자가 <strong>웹 개발 사업 폐업</strong>을 고민하고 있음. 고객이 훨씬 적은 토큰 비용으로 더 나은 결과를 얻을 수 있는 한 자신의 사업은 지속하기 어렵다고 판단함</li><li>코딩 에이전트를 다루는 일은 아직 <strong>미세 관리</strong>에 가까움. 오류를 피하려면 LLM의 출력을 모두 읽어야 하므로 프로그래밍 지식은 여전히 검증에 유리하지만, 개발 과정은 끝없는 코드 리뷰처럼 느껴지기도 함</li><li>LLM으로 <strong>macOS용 사전 제작과 복원</strong>을 각각 며칠 만에 수행함. 원본 파일 구조를 직접 살펴보지 않고도 일본어-프랑스어 사전을 변환하고, 더 이상 실행되지 않는 프랑스어 사전을 되살림</li></ul></div>…",
+          "contentSnippet": "17년간 프리랜서로 일한 개발자가 웹 개발 사업 폐업을 고민하고 있음. 고객이 훨씬 적은 토큰 비용으로 더 나은 결과를 얻을 수 있는 한 자신의 사업은 지속하기 어렵다고 판단함\n코딩 에이전트를 다루는 일은 아직 미세 관리에 가까움. 오류를 피하려면 LLM의 출력을 모두 읽어야 하므로 프로그래밍 지식은 여전히 검증에 유리하지만, 개발 과정은 끝없는 코드 리뷰처럼 느껴지기도 함\nLLM으로 macOS용 사전 제작과 복원을 각각 며칠 만에 수행함. 원본 파일 구조를 직접 살펴보지 않고도 일본어-프랑스어 사전을 변환하고, 더 이상 실행되지 않는 프랑스어 사전을 되살림\n\n…",
+          "id": "https://news.hada.io/topic?id=38272",
+          "isoDate": "2026-12-03T00:40:04.000Z"
+        },
+        {
+          "title": "Ephyra - AI 에이전트를 위한 속성 기반 테스트 라이브러리",
+          "link": "https://news.hada.io/topic?id=38271&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-03T00:30:03.000Z",
           "author": "xguru",
-          "content": "<div><ul><li>Google DeepMind가 후보 치료에 대한 인간 세포의 반응을 예측하는 오픈 기반 모델 <strong>CellGemma</strong>를 공개함. 수천 가지 약물과 유전자 표적을 가상으로 선별해 유망한 치료 전략의 실험 우선순위를 정하도록 지원함</li><li><strong>Gemma 4 E4B</strong> 기반의 경량 모델로, 단일 최신 워크스테이션 GPU에서 대규모 가상 스크리닝을 실행할 수 있음. <strong>5억 6,400만 개 이상 세포 상태</strong>로 학습해 네 가지 주요 생물학적 개입에 대한 반응을 예측함</li><li>유전자별 전용 토큰과 생물학적 맥락을 활용하고, 평균 반응과 다른 <strong>치료 특이적 유전자 활성 변화</strong>에 집중함. 연구 내 비교 모델 중 유일하게 32개 벤치마크 평가 모두에서 집단 평균 기준선을 넘어섬</li></ul></div>…",
-          "contentSnippet": "Google DeepMind가 후보 치료에 대한 인간 세포의 반응을 예측하는 오픈 기반 모델 CellGemma를 공개함. 수천 가지 약물과 유전자 표적을 가상으로 선별해 유망한 치료 전략의 실험 우선순위를 정하도록 지원함\nGemma 4 E4B 기반의 경량 모델로, 단일 최신 워크스테이션 GPU에서 대규모 가상 스크리닝을 실행할 수 있음. 5억 6,400만 개 이상 세포 상태로 학습해 네 가지 주요 생물학적 개입에 대한 반응을 예측함\n유전자별 전용 토큰과 생물학적 맥락을 활용하고, 평균 반응과 다른 치료 특이적 유전자 활성 변화에 집중함. 연구 내 비교 모델 중 유일하게 32개 벤치마크 평가 모두에서 집단 평균 기준선을 넘어섬\n\n…",
-          "id": "https://news.hada.io/topic?id=38233",
-          "isoDate": "2026-12-02T06:49:24.000Z"
+          "content": "<div><ul><li><strong>속성 기반 테스트</strong>는 \"정렬 전후에 각 원소의 개수가 같아야 한다\"처럼 지켜야 할 조건을 정하고, 다양한 입력을 자동으로 만들어 검사하는 방식</li><li><strong>AI 에이전트가 테스트 입력을 만드는 코드 자체를 개선</strong>함. 테스트가 실행한 코드 범위를 보고, 아직 지나가지 않은 경로를 확인할 수 있도록 입력 생성기를 고침</li><li>입력 형식과 제약을 생성기에 넣어두면 <strong>SQL 쿼리처럼 구조가 있는 입력</strong>도 유효한 형태를 유지하면서 다양하게 시험 가능</li><li>실패한 입력은 <strong>같은 문제를 일으키는 더 작은 예제</strong>로 줄이고, 다음 테스트에서 다시 확인할 회귀 사례로 보</li></ul></div>…",
+          "contentSnippet": "속성 기반 테스트는 \"정렬 전후에 각 원소의 개수가 같아야 한다\"처럼 지켜야 할 조건을 정하고, 다양한 입력을 자동으로 만들어 검사하는 방식\nAI 에이전트가 테스트 입력을 만드는 코드 자체를 개선함. 테스트가 실행한 코드 범위를 보고, 아직 지나가지 않은 경로를 확인할 수 있도록 입력 생성기를 고침\n입력 형식과 제약을 생성기에 넣어두면 SQL 쿼리처럼 구조가 있는 입력도 유효한 형태를 유지하면서 다양하게 시험 가능\n실패한 입력은 같은 문제를 일으키는 더 작은 예제로 줄이고, 다음 테스트에서 다시 확인할 회귀 사례로 보\n\n…",
+          "id": "https://news.hada.io/topic?id=38271",
+          "isoDate": "2026-12-03T00:30:03.000Z"
         },
         {
-          "title": "Show GN: 마티네 앱 — 서울 극장 영화 상영 회차를 가격순으로 비교",
-          "link": "https://news.hada.io/topic?id=38232&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-02T06:25:28.000Z",
-          "author": "cyk809",
-          "content": "<div><p>서울 극장의 영화 상영 회차를 시간과 가격으로 비교하는 앱 마티네(matinee)를 만들었습니다.</p><p>영화관입장권통합전산망(KOBIS)에 극장이 올린 상영시간표를 매일 모으고, 각 극장 공식 요금표로 회차마다 정가를 계산합니다. CGV·메가박스·롯데시네마와 독립·예술영화관을 한 화면에서 싼 순서대로 볼 수 있습니다. 통신사 멤버십 할인을 고르면 그 조건으로 다시 계산하고, 보고 싶은 영화에 재개봉 알림을 걸 수 있습니다.</p><p>낮 공연을 뜻하는 마티네와 이름이 같아서, 찾을 때는 마티네 앱이나 마티네 영화로 검색하면 됩니다. iOS와 웹에서 무료입니다.</p></div>…",
-          "contentSnippet": "서울 극장의 영화 상영 회차를 시간과 가격으로 비교하는 앱 마티네(matinee)를 만들었습니다.\n영화관입장권통합전산망(KOBIS)에 극장이 올린 상영시간표를 매일 모으고, 각 극장 공식 요금표로 회차마다 정가를 계산합니다. CGV·메가박스·롯데시네마와 독립·예술영화관을 한 화면에서 싼 순서대로 볼 수 있습니다. 통신사 멤버십 할인을 고르면 그 조건으로 다시 계산하고, 보고 싶은 영화에 재개봉 알림을 걸 수 있습니다.\n낮 공연을 뜻하는 마티네와 이름이 같아서, 찾을 때는 마티네 앱이나 마티네 영화로 검색하면 됩니다. iOS와 웹에서 무료입니다.\n…",
-          "id": "https://news.hada.io/topic?id=38232",
-          "isoDate": "2026-12-02T06:25:28.000Z"
-        },
-        {
-          "title": "Show GN: HIMI – 기구 없이 집에서 하는 맨몸 운동, 체력을 재서 8주 계획을 짜 주는 iOS 앱",
-          "link": "https://news.hada.io/topic?id=38231&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-02T06:16:22.000Z",
-          "author": "s3onghyun",
-          "content": "<div><p>기구 없이 집에서 하는 맨몸 운동 앱을 만들었습니다. 무료이고 가입 없이 바로 써 볼 수 있습니다.</p><ul><li>처음에 턱걸이, 2분 푸시업, 플랭크, 스쿼트를 재면 그 결과로 동작 난이도와 횟수를 정해 8주 계획을 짭니다. 철봉이 없으면 턱걸이는 빼고 짭니다.</li><li>목표를 두 번 연속 채우면 한 단계 올라가고, 힘든 날 일부만 기록해도 다음 계획이 맞춰집니다. 4주마다 다시 잽니다.</li><li>운동 중에는 남은 횟수, 휴식 끝 같은 것만 짧게 음성으로 알려 줍니다. 유튜브 뮤직이나 스포티파이는 멈추지 않고, 안내하는 동안만 잠깐 소리를 줄입니다.</li><li>통증 </li></ul></div>…",
-          "contentSnippet": "기구 없이 집에서 하는 맨몸 운동 앱을 만들었습니다. 무료이고 가입 없이 바로 써 볼 수 있습니다.\n\n처음에 턱걸이, 2분 푸시업, 플랭크, 스쿼트를 재면 그 결과로 동작 난이도와 횟수를 정해 8주 계획을 짭니다. 철봉이 없으면 턱걸이는 빼고 짭니다.\n목표를 두 번 연속 채우면 한 단계 올라가고, 힘든 날 일부만 기록해도 다음 계획이 맞춰집니다. 4주마다 다시 잽니다.\n운동 중에는 남은 횟수, 휴식 끝 같은 것만 짧게 음성으로 알려 줍니다. 유튜브 뮤직이나 스포티파이는 멈추지 않고, 안내하는 동안만 잠깐 소리를 줄입니다.\n통증 \n\n…",
-          "id": "https://news.hada.io/topic?id=38231",
-          "isoDate": "2026-12-02T06:16:22.000Z"
-        },
-        {
-          "title": "Voxtral Transcribe 3: 내부 구조 살펴보기",
-          "link": "https://news.hada.io/topic?id=38230&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-02T06:08:06.000Z",
-          "author": "axis0",
-          "content": "<div><ul><li>Mistral에서 2026년 12월 1일에 mistral.ai 에 올린 글임.</li><li>Voxtral Transcribe 3 와 Voxtral Transcribe Realtime 3 의 구조와 학습 방법을 설명하고 받아쓰기와 화자 구분에서 최고 수준 점수를 낸다고 함.</li><li>화자 구분에서는 시간으로 측정하는 기존 지표의 부족한 점을 언급하며 받아쓰기로 측정하는 지표를 사용하자고 하며 받아쓰기 지표에서는 Voxtral Transcribe 3 가 앞선 결과를 낸다고 함.</li><li>지원 언어는 53개로 늘었고 유럽연합 공식 언어 22개와 함께 아시아 쪽 언어가 많음.</li></ul></div>",
-          "contentSnippet": "Mistral에서 2026년 12월 1일에 mistral.ai 에 올린 글임.\nVoxtral Transcribe 3 와 Voxtral Transcribe Realtime 3 의 구조와 학습 방법을 설명하고 받아쓰기와 화자 구분에서 최고 수준 점수를 낸다고 함.\n화자 구분에서는 시간으로 측정하는 기존 지표의 부족한 점을 언급하며 받아쓰기로 측정하는 지표를 사용하자고 하며 받아쓰기 지표에서는 Voxtral Transcribe 3 가 앞선 결과를 낸다고 함.\n지원 언어는 53개로 늘었고 유럽연합 공식 언어 22개와 함께 아시아 쪽 언어가 많음.",
-          "id": "https://news.hada.io/topic?id=38230",
-          "isoDate": "2026-12-02T06:08:06.000Z"
-        },
-        {
-          "title": "Show GN: Equalang - 수식·표 레이아웃을 유지하는 PDF 번역과 웹·영상·통화 대조 번역기",
-          "link": "https://news.hada.io/topic?id=38229&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-02T06:07:27.000Z",
-          "author": "equalang",
-          "content": "<div><p>안녕하세요, 다국어 논문·문서와 기술 영상을 볼 때 원문 맥락과 수식·표가 깨지는 문제를 해결하기 위해 개발한 AI 대조 번역 도구 Equalang(이퀄랭)을 소개합니다.</p><p>주요 기능 및 특징:</p><ul><li>레이아웃 보존 문서 번역: PDF(2단 논문·도표·캡션 연결 포함), Word, PPT, Excel(수식 참조 시트명 보존), EPUB의 레이아웃과 LaTeX 수식·표를 원래 자리에 유지한 채 번역하며, 원문+번역문 나란히 보기 PDF도 출력합니다.</li><li>Zotero 7/8 오픈소스 플러그인: 논문 열람 중 클릭 한 번으로 원문 레이아웃을 살린 대조 번역과 문맥 사전 조회를 지원합니</li></ul></div>…",
-          "contentSnippet": "안녕하세요, 다국어 논문·문서와 기술 영상을 볼 때 원문 맥락과 수식·표가 깨지는 문제를 해결하기 위해 개발한 AI 대조 번역 도구 Equalang(이퀄랭)을 소개합니다.\n주요 기능 및 특징:\n\n레이아웃 보존 문서 번역: PDF(2단 논문·도표·캡션 연결 포함), Word, PPT, Excel(수식 참조 시트명 보존), EPUB의 레이아웃과 LaTeX 수식·표를 원래 자리에 유지한 채 번역하며, 원문+번역문 나란히 보기 PDF도 출력합니다.\nZotero 7/8 오픈소스 플러그인: 논문 열람 중 클릭 한 번으로 원문 레이아웃을 살린 대조 번역과 문맥 사전 조회를 지원합니\n\n…",
-          "id": "https://news.hada.io/topic?id=38229",
-          "isoDate": "2026-12-02T06:07:27.000Z"
-        },
-        {
-          "title": "AI Slop : 리뷰에서 같은 질문이 돌아올 때",
-          "link": "https://news.hada.io/topic?id=38228&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-02T05:51:38.000Z",
-          "author": "panda",
-          "content": "<div><p>Codex 팀에서 일한 Kiriti의 인터뷰를 보고, 리뷰에서 반복되는 질문을 제품 동작과 테스트로 어떻게 남길지 정리했습니다.</p><p>특히 제가 지금 기여하고있는 트레이스라는 제품에 빗대어 생각해보았는데 글을 오랜만에 쓰는것도 있지만 글을 쓸때마다 시대에대한 불안과 기대, 회의감이 공존하는것 같습니다 ㅎㅎ</p></div>",
-          "contentSnippet": "Codex 팀에서 일한 Kiriti의 인터뷰를 보고, 리뷰에서 반복되는 질문을 제품 동작과 테스트로 어떻게 남길지 정리했습니다.\n특히 제가 지금 기여하고있는 트레이스라는 제품에 빗대어 생각해보았는데 글을 오랜만에 쓰는것도 있지만 글을 쓸때마다 시대에대한 불안과 기대, 회의감이 공존하는것 같습니다 ㅎㅎ",
-          "id": "https://news.hada.io/topic?id=38228",
-          "isoDate": "2026-12-02T05:51:38.000Z"
-        },
-        {
-          "title": "Show GN: vibe-check: 내 2026년 Claude Code / Codex 사용패턴 결산을 영수증 한 장으로 뽑아드립니다!",
-          "link": "https://news.hada.io/topic?id=38227&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-02T05:48:21.000Z",
-          "author": "luftaquila",
-          "content": "<div><p>사이트의 프롬프트를 붙여 넣으면 에이전트가 내 로컬에 있는 Claude Code와 Codex 사용 기록을 집계해 영수증으로 만들어 줍니다.</p><p>영수증에는 지금까지 보낸 프롬프트 개수, 잔디밭, 사용 패턴, '아니'나 욕이 포함된 프롬프트 비율, 칭호 등등이 포함되며, 사이트에서 실제로 제가 올해 사용한 기록으로 만든 예시 영수증을 보실 수 있습니다.</p><p>저는 올해 약 2만개의 프롬프트를 보냈고 욕설이 포함된 프롬프트 비율이 6.4%입니다..</p><p>에이전트가 집계한 통계를 정해진 규칙에 맞춰서 Github Pages에서 호스팅되는 정적 영수증 생성기 페이</p></div>…",
-          "contentSnippet": "사이트의 프롬프트를 붙여 넣으면 에이전트가 내 로컬에 있는 Claude Code와 Codex 사용 기록을 집계해 영수증으로 만들어 줍니다.\n영수증에는 지금까지 보낸 프롬프트 개수, 잔디밭, 사용 패턴, '아니'나 욕이 포함된 프롬프트 비율, 칭호 등등이 포함되며, 사이트에서 실제로 제가 올해 사용한 기록으로 만든 예시 영수증을 보실 수 있습니다.\n저는 올해 약 2만개의 프롬프트를 보냈고 욕설이 포함된 프롬프트 비율이 6.4%입니다..\n에이전트가 집계한 통계를 정해진 규칙에 맞춰서 Github Pages에서 호스팅되는 정적 영수증 생성기 페이\n…",
-          "id": "https://news.hada.io/topic?id=38227",
-          "isoDate": "2026-12-02T05:48:21.000Z"
-        },
-        {
-          "title": "GTA 6와 저작권의 무기화",
-          "link": "https://news.hada.io/topic?id=38226&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-02T03:34:19.000Z",
+          "title": "WebP 이미지의 민감한 정보를 가릴 때 주의할 점",
+          "link": "https://news.hada.io/topic?id=38269&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-03T00:02:14.000Z",
           "author": "neo",
-          "content": "<div><ul><li>Take-Two가 <strong>유출된 GTA 6 콘솔 빌드를 PC에서 실행하려는 프로젝트</strong>에 DMCA 통지 4건을 보냈고, GitHub는 원본과 포크를 합쳐 <strong>약 1만 100개 저장소를 비활성화</strong>함. 저작권 집행이 별도로 작성된 재컴파일 도구에까지 미칠 수 있는지가 쟁점임</li><li>Take-Two는 VIctory 포크에 Rockstar의 코드나 게임 자산이 들어 있는 <strong>구체적인 파일을 특정하지 않았음</strong>. GitHub는 기술적 보호조치 우회 여부를 판단할 정보가 부족했지만, 통지에 담긴 다른 저작권 주장을 근거로 저장소를 비활성화함</li><li><strong>호환 소프트웨어 개발</strong>을 위한 역공학과 중간 복제는 공정 이용으로 인정될 수 있지만, 유출 바이너리의 출처 등은 별도 법적 쟁점이며 독립 개발 코드도 자동으로 면책되지는 않음</li></ul></div>…",
-          "contentSnippet": "Take-Two가 유출된 GTA 6 콘솔 빌드를 PC에서 실행하려는 프로젝트에 DMCA 통지 4건을 보냈고, GitHub는 원본과 포크를 합쳐 약 1만 100개 저장소를 비활성화함. 저작권 집행이 별도로 작성된 재컴파일 도구에까지 미칠 수 있는지가 쟁점임\nTake-Two는 VIctory 포크에 Rockstar의 코드나 게임 자산이 들어 있는 구체적인 파일을 특정하지 않았음. GitHub는 기술적 보호조치 우회 여부를 판단할 정보가 부족했지만, 통지에 담긴 다른 저작권 주장을 근거로 저장소를 비활성화함\n호환 소프트웨어 개발을 위한 역공학과 중간 복제는 공정 이용으로 인정될 수 있지만, 유출 바이너리의 출처 등은 별도 법적 쟁점이며 독립 개발 코드도 자동으로 면책되지는 않음\n\n…",
-          "id": "https://news.hada.io/topic?id=38226",
-          "isoDate": "2026-12-02T03:34:19.000Z"
+          "content": "<div><ul><li>이미 <strong>손실 압축된 이미지</strong>에서 민감한 부분을 가려도, 압축 과정에서 주변 픽셀에 퍼진 정보가 가림 영역 밖에 남을 수 있음</li><li>JPEG는 민감한 내용 주변에 <strong>최소 8px 여유</strong>를 두고 가리는 방법이 있지만, 손실 WebP에는 같은 방식의 8×8 픽셀 단위 격리가 없음</li><li>‘YES’와 ‘NO’를 각각 넣은 이미지를 압축한 뒤 글자를 가리는 합성 실험에서, <strong>가림 영역 밖의 픽셀 차이</strong>로 원래 내용을 원리상 추론할 수 있었음</li><li>같은 실험을 <strong>손실 WebP(VP8)</strong> 로 반복하자 원래 글자의 영향이 이미지 전체에 나타났으며, 누출을 막을 명확한 가림 방법은 확인되지</li></ul></div>…",
+          "contentSnippet": "이미 손실 압축된 이미지에서 민감한 부분을 가려도, 압축 과정에서 주변 픽셀에 퍼진 정보가 가림 영역 밖에 남을 수 있음\nJPEG는 민감한 내용 주변에 최소 8px 여유를 두고 가리는 방법이 있지만, 손실 WebP에는 같은 방식의 8×8 픽셀 단위 격리가 없음\n‘YES’와 ‘NO’를 각각 넣은 이미지를 압축한 뒤 글자를 가리는 합성 실험에서, 가림 영역 밖의 픽셀 차이로 원래 내용을 원리상 추론할 수 있었음\n같은 실험을 손실 WebP(VP8) 로 반복하자 원래 글자의 영향이 이미지 전체에 나타났으며, 누출을 막을 명확한 가림 방법은 확인되지\n\n…",
+          "id": "https://news.hada.io/topic?id=38269",
+          "isoDate": "2026-12-03T00:02:14.000Z"
         },
         {
-          "title": "Show GN: lmux - 가볍고 한글 입력이 안 깨지는 Claude Code·Codex용 macOS 터미널",
-          "link": "https://news.hada.io/topic?id=38223&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-02T02:15:10.000Z",
-          "author": "sooftware",
-          "content": "<div><p>Claude Code와 Codex를 여러 세션 띄워 놓고 일하다가, 터미널이 갈수록 무거워져서 직접 만든 macOS 터미널입니다.<br> libghostty 위에 Swift로 처음부터 짠 네이티브 앱이고, macOS 14 이상 Apple silicon 전용, MIT 라이선스입니다.<br><code>brew install --cask sooftware/tap/lmux</code>나 GitHub Releases의 dmg로 설치하면 바로 써 볼 수 있습니다.</p><p><strong>만든 이유</strong></p><ul><li>그전에는 cmux를 썼음. 좋은 앱인데 가만히 둬도 CPU를 7~8% 씀 (M4 Pro 기준)</li><li>내장 브라우저나 SSH 워크스페이스는 쓸 일이 없었음</li><li>그래서 그런 기능은 빼고 매일 쓰는 것만 남긴 다음, </li></ul></div>…",
-          "contentSnippet": "Claude Code와 Codex를 여러 세션 띄워 놓고 일하다가, 터미널이 갈수록 무거워져서 직접 만든 macOS 터미널입니다.\n libghostty 위에 Swift로 처음부터 짠 네이티브 앱이고, macOS 14 이상 Apple silicon 전용, MIT 라이선스입니다.\nbrew install --cask sooftware/tap/lmux나 GitHub Releases의 dmg로 설치하면 바로 써 볼 수 있습니다.\n만든 이유\n\n그전에는 cmux를 썼음. 좋은 앱인데 가만히 둬도 CPU를 7~8% 씀 (M4 Pro 기준)\n내장 브라우저나 SSH 워크스페이스는 쓸 일이 없었음\n그래서 그런 기능은 빼고 매일 쓰는 것만 남긴 다음, \n\n…",
-          "id": "https://news.hada.io/topic?id=38223",
-          "isoDate": "2026-12-02T02:15:10.000Z"
+          "title": "Show GN: 동시에 프로젝트/세션을 한 화면에 띄워놓고 사용할 수 있는 멀티 터미널 워크 플로우",
+          "link": "https://news.hada.io/topic?id=38268&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-02T23:56:45.000Z",
+          "author": "zzamjak",
+          "content": "<div><p>동시에 프로젝트 여러개를 띄워놓고 바이브 코딩을 하곤 합니다.<br> VS CODE와 같은 IDE를 사용하거나, 또는 Claude Code/Chat GPT 앱을 사용하거나, 터미널을 사용하죠.<br> 저는 주로 CLI 기반으로 바이브 코딩을 하기 때문에 터미널을 여러개 띄워놓고 작업하는 방식이었습니다.<br> 계속 반복하다보니 어느새 좀더 효율적으로 여러 세션을 제어하고 싶었습니다.<br> 또다른 이유로는 제가 M1 맥북을 사용중인데, 메모리 부족을 자주 겪게 되더군요.<br> 그래서 최대한 시스템 메모리를 최소화하기 위해서 경량화된 단일 앱 \"Terminal Assistance\"를</p></div>…",
+          "contentSnippet": "동시에 프로젝트 여러개를 띄워놓고 바이브 코딩을 하곤 합니다.\n VS CODE와 같은 IDE를 사용하거나, 또는 Claude Code/Chat GPT 앱을 사용하거나, 터미널을 사용하죠.\n 저는 주로 CLI 기반으로 바이브 코딩을 하기 때문에 터미널을 여러개 띄워놓고 작업하는 방식이었습니다.\n 계속 반복하다보니 어느새 좀더 효율적으로 여러 세션을 제어하고 싶었습니다.\n 또다른 이유로는 제가 M1 맥북을 사용중인데, 메모리 부족을 자주 겪게 되더군요.\n 그래서 최대한 시스템 메모리를 최소화하기 위해서 경량화된 단일 앱 \"Terminal Assistance\"를\n…",
+          "id": "https://news.hada.io/topic?id=38268",
+          "isoDate": "2026-12-02T23:56:45.000Z"
         },
         {
-          "title": "ATProto의 비공개 데이터 프로토콜, 베타 출시",
-          "link": "https://news.hada.io/topic?id=38222&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-02T01:33:09.000Z",
+          "title": "Apple, 홈페이지에서 워런 버핏을 기림",
+          "link": "https://news.hada.io/topic?id=38267&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-02T23:50:07.000Z",
           "author": "neo",
-          "content": "<div><ul><li><strong>atproto spaces</strong> 공개 베타가 출시되어, 인터넷 전체가 아닌 특정 사람이나 그룹에 데이터를 공유하는 소셜 앱을 개발할 수 있게 됨</li><li><strong>Space</strong>는 개인의 PDS에 데이터를 저장하는 기존 구조를 유지하면서 접근 경계를 설정하며, 권한을 받은 사람이나 앱은 <strong>해당 Space 안의 모든 데이터</strong>에 접근할 수 있음</li><li>개발자는 지금 Spaces 앱을 개발, 테스트, 출시할 수 있으며, <strong>Atmosphere의 수백만 사용자</strong>는 기존 계정으로 로그인해 사용할 수 있음</li><li><strong>Atmosphere Groups</strong>는 Spaces 위에서 여러 앱에 걸쳐 사용할 수 있는 소셜 그룹을 정의하는 명세로, 그룹</li></ul></div>…",
-          "contentSnippet": "atproto spaces 공개 베타가 출시되어, 인터넷 전체가 아닌 특정 사람이나 그룹에 데이터를 공유하는 소셜 앱을 개발할 수 있게 됨\nSpace는 개인의 PDS에 데이터를 저장하는 기존 구조를 유지하면서 접근 경계를 설정하며, 권한을 받은 사람이나 앱은 해당 Space 안의 모든 데이터에 접근할 수 있음\n개발자는 지금 Spaces 앱을 개발, 테스트, 출시할 수 있으며, Atmosphere의 수백만 사용자는 기존 계정으로 로그인해 사용할 수 있음\nAtmosphere Groups는 Spaces 위에서 여러 앱에 걸쳐 사용할 수 있는 소셜 그룹을 정의하는 명세로, 그룹\n\n…",
-          "id": "https://news.hada.io/topic?id=38222",
-          "isoDate": "2026-12-02T01:33:09.000Z"
+          "content": "<div><ul><li>Apple이 홈페이지에 <strong>워런 버핏(Warren Buffett)</strong> 의 이름과 인용문을 게시해 그를 기림</li><li>이름 아래에는 <strong>1930~2026</strong>이라는 연도가 표시됨</li><li>인용문은 수많은 방법 중 어떤 방식으로든 <strong>누군가를 돕는 일이 세상을 돕는 일</strong>이라는 메시지를 담고 있음</li><li><strong>친절에는 비용이 들지 않는다</strong>는 문구가 포함됨</li><li>동시에 친절은 <strong>값을 매길 수 없을 만큼 귀중하다</strong>는 메시지로 끝남</li></ul></div>",
+          "contentSnippet": "Apple이 홈페이지에 워런 버핏(Warren Buffett) 의 이름과 인용문을 게시해 그를 기림\n이름 아래에는 1930~2026이라는 연도가 표시됨\n인용문은 수많은 방법 중 어떤 방식으로든 누군가를 돕는 일이 세상을 돕는 일이라는 메시지를 담고 있음\n친절에는 비용이 들지 않는다는 문구가 포함됨\n동시에 친절은 값을 매길 수 없을 만큼 귀중하다는 메시지로 끝남",
+          "id": "https://news.hada.io/topic?id=38267",
+          "isoDate": "2026-12-02T23:50:07.000Z"
         },
         {
-          "title": "워런 버핏 별세",
-          "link": "https://news.hada.io/topic?id=38216&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-02T00:37:37.000Z",
+          "title": "WireGuard, 양자내성암호 도입을 위한 v2 설계 검토",
+          "link": "https://news.hada.io/topic?id=38266&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-02T23:47:07.000Z",
           "author": "neo",
-          "content": "<div><ul><li><strong>Warren Buffett</strong>이 96세로 별세했으며 Berkshire Hathaway가 사망 소식을 발표함. 약 1,600억 달러의 개인 재산을 일군 투자자이자 자선사업가였음</li><li>Berkshire를 이끈 60년 동안 <strong>연복리 수익률 약 20%</strong> 를 기록해 S&amp;P 500의 거의 두 배에 달하는 성과를 냄</li><li><strong>우량 기업을 적정 가격에 사서 장기 보유</strong>하는 투자 철학을 확립했으며, 오랜 동업자 Charlie Munger가 이 전략으로의 전환에 중요한 역할을 함</li><li><strong>경영권 승계</strong>는 사망 전에 진행됨. Greg Abel이 2025년 말 CEO를 이어받았고, 아들 Howard Buffett은 2026년 9월 회장에 취임함</li><li>재산의 <strong>99% </strong></li></ul></div>…",
-          "contentSnippet": "Warren Buffett이 96세로 별세했으며 Berkshire Hathaway가 사망 소식을 발표함. 약 1,600억 달러의 개인 재산을 일군 투자자이자 자선사업가였음\nBerkshire를 이끈 60년 동안 연복리 수익률 약 20% 를 기록해 S&P 500의 거의 두 배에 달하는 성과를 냄\n우량 기업을 적정 가격에 사서 장기 보유하는 투자 철학을 확립했으며, 오랜 동업자 Charlie Munger가 이 전략으로의 전환에 중요한 역할을 함\n경영권 승계는 사망 전에 진행됨. Greg Abel이 2025년 말 CEO를 이어받았고, 아들 Howard Buffett은 2026년 9월 회장에 취임함\n재산의 99% \n\n…",
-          "id": "https://news.hada.io/topic?id=38216",
-          "isoDate": "2026-12-02T00:37:37.000Z"
+          "content": "<div><ul><li>WireGuard 개발자 <strong>제이슨 도넨펠드</strong>가 AI를 활용한 암호 분석의 진전에 대응해 <strong>양자내성암호를 도입할 WireGuard v2 설계 검토</strong>에 착수함</li><li>현재 버전에서도 통신 양쪽이 <strong>256비트 사전 공유 키(PSK)</strong> 를 안전한 오프라인 경로로 미리 나누면, 기존 공개키 방식에 별도의 대칭키 보호를 더할 수 있음</li><li>오프라인 키 공유가 어렵다면, 이미 연결된 WireGuard 터널에서 <strong>양자내성 키 교환</strong>을 수행하고 그 결과를 사전 공유 키로 설정하는 방법을 사용할 수 있음</li><li><strong>WireGuard v2</strong>를 위한 프로토콜 업데이트 검토가 시작됐으며, 버전을 올려 새로운 암호 기</li></ul></div>…",
+          "contentSnippet": "WireGuard 개발자 제이슨 도넨펠드가 AI를 활용한 암호 분석의 진전에 대응해 양자내성암호를 도입할 WireGuard v2 설계 검토에 착수함\n현재 버전에서도 통신 양쪽이 256비트 사전 공유 키(PSK) 를 안전한 오프라인 경로로 미리 나누면, 기존 공개키 방식에 별도의 대칭키 보호를 더할 수 있음\n오프라인 키 공유가 어렵다면, 이미 연결된 WireGuard 터널에서 양자내성 키 교환을 수행하고 그 결과를 사전 공유 키로 설정하는 방법을 사용할 수 있음\nWireGuard v2를 위한 프로토콜 업데이트 검토가 시작됐으며, 버전을 올려 새로운 암호 기\n\n…",
+          "id": "https://news.hada.io/topic?id=38266",
+          "isoDate": "2026-12-02T23:47:07.000Z"
         },
         {
-          "title": "Cursor가 이제 Grok Build가 됩니다",
-          "link": "https://news.hada.io/topic?id=38215&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-02T00:30:02.000Z",
-          "author": "xguru",
-          "content": "<div><ul><li>AI 개발 시대를 열었던 Cursor가 SpaceX에 인수된 뒤, 이제 Grok Build로 이름을 바꿈</li><li>기존 IDE 기능, 에이전트 세션, 타사 모델 지원은 그대로 이용할 수 있음</li><li>Grok Build TUI도 함께 제공하며, Cursor의 에이전트 하네스를 적용</li><li>에이전트 코딩의 주 인터페이스인 <strong>Agents Window</strong>를 전면 재작성, 3-10배 빠르고 더 적은 메모리를 사용</li><li>무거운 작업을 별도 <strong>워커 스레드</strong>로 옮겨 렌더러가 사용자 동작에 빠르게 반응하도록 앱 구조를 변경하고, 수십~수백 개 에이전트를 병렬 관리하도록 설계</li><li><strong>웹 버전</strong>도 데스크톱과 동등하게 클라우드 에이전</li></ul></div>…",
-          "contentSnippet": "AI 개발 시대를 열었던 Cursor가 SpaceX에 인수된 뒤, 이제 Grok Build로 이름을 바꿈\n기존 IDE 기능, 에이전트 세션, 타사 모델 지원은 그대로 이용할 수 있음\nGrok Build TUI도 함께 제공하며, Cursor의 에이전트 하네스를 적용\n에이전트 코딩의 주 인터페이스인 Agents Window를 전면 재작성, 3-10배 빠르고 더 적은 메모리를 사용\n무거운 작업을 별도 워커 스레드로 옮겨 렌더러가 사용자 동작에 빠르게 반응하도록 앱 구조를 변경하고, 수십~수백 개 에이전트를 병렬 관리하도록 설계\n웹 버전도 데스크톱과 동등하게 클라우드 에이전\n\n…",
-          "id": "https://news.hada.io/topic?id=38215",
-          "isoDate": "2026-12-02T00:30:02.000Z"
+          "title": "Anthropic과 OpenAI는 비밀리에 사용하는 내부 모델을 공개해야 한다",
+          "link": "https://news.hada.io/topic?id=38265&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-02T23:44:07.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>드워케시 파텔은 <strong>새 AI 모델을 일반 사용자에게 최소 90일간 제공한 뒤에야</strong> 그 모델을 더 강력한 후속 모델 개발에 쓸 수 있도록 법으로 정하자고 제안함</li><li>입법 전에도 Anthropic과 OpenAI가 자발적으로 시작할 수 있음. Anthropic이 발표한 <strong>14일 대기 기간</strong>을 참고해, 그 기간을 <strong>훈련 완료일 대신 일반 사용자에게 모델을 제공한 날부터</strong> 세자는 제안임</li><li>대중에게 제공하기에는 정렬과 감시가 불충분한 모델이라면 <strong>재귀적 자기개선(RSI)</strong> 에 투입하는 것은 더욱 위험할 수 있음</li><li><strong>실제 환경에서의 반복적 배포</strong>는 평가만으로 드러나지 않는 기만</li></ul></div>…",
+          "contentSnippet": "드워케시 파텔은 새 AI 모델을 일반 사용자에게 최소 90일간 제공한 뒤에야 그 모델을 더 강력한 후속 모델 개발에 쓸 수 있도록 법으로 정하자고 제안함\n입법 전에도 Anthropic과 OpenAI가 자발적으로 시작할 수 있음. Anthropic이 발표한 14일 대기 기간을 참고해, 그 기간을 훈련 완료일 대신 일반 사용자에게 모델을 제공한 날부터 세자는 제안임\n대중에게 제공하기에는 정렬과 감시가 불충분한 모델이라면 재귀적 자기개선(RSI) 에 투입하는 것은 더욱 위험할 수 있음\n실제 환경에서의 반복적 배포는 평가만으로 드러나지 않는 기만\n\n…",
+          "id": "https://news.hada.io/topic?id=38265",
+          "isoDate": "2026-12-02T23:44:07.000Z"
+        },
+        {
+          "title": "NSA의 양자내성암호 전환 권고를 어떻게 해석해야 할까",
+          "link": "https://news.hada.io/topic?id=38264&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-02T23:41:07.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>NSA가 미국 국가안보시스템에 <strong>양자내성암호(PQC) 전환을 앞당기라</strong>고 권고함. 암호 엔지니어 필리포 발소르다는 권고문을 바탕으로 키 교환과 인증에서 무엇부터 바꿀지 짚음</li><li>발소르다는 <strong>P-256과 Curve25519 계열(X25519, Ed25519)</strong> 의 보안이 예상보다 약해졌을 가능성을 제기함. 미국 정부는 영향을 받은 알고리듬이나 공격 방법을 공개하지 않았으며, 공동성명에서는 즉각적이고 광범위한 위협으로 보지 않는다고 밝힘.</li><li>우선순위는 <strong>ML-KEM 기반 키 교환</strong>으로 기밀성을 확보하는 것이며, 양자내성 인증도 더 이상 뒤로 미룰 일이 아님</li><li><strong>RSA</strong></li></ul></div>…",
+          "contentSnippet": "NSA가 미국 국가안보시스템에 양자내성암호(PQC) 전환을 앞당기라고 권고함. 암호 엔지니어 필리포 발소르다는 권고문을 바탕으로 키 교환과 인증에서 무엇부터 바꿀지 짚음\n발소르다는 P-256과 Curve25519 계열(X25519, Ed25519) 의 보안이 예상보다 약해졌을 가능성을 제기함. 미국 정부는 영향을 받은 알고리듬이나 공격 방법을 공개하지 않았으며, 공동성명에서는 즉각적이고 광범위한 위협으로 보지 않는다고 밝힘.\n우선순위는 ML-KEM 기반 키 교환으로 기밀성을 확보하는 것이며, 양자내성 인증도 더 이상 뒤로 미룰 일이 아님\nRSA\n\n…",
+          "id": "https://news.hada.io/topic?id=38264",
+          "isoDate": "2026-12-02T23:41:07.000Z"
+        },
+        {
+          "title": "최근에 변이체를 죽여 본 적 있나요?",
+          "link": "https://news.hada.io/topic?id=38263&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-02T23:03:22.000Z",
+          "author": "neo",
+          "content": "<div><ul><li><strong>변이 커버리지(mutation coverage)</strong> 는 코드에 작은 오류를 의도적으로 넣고 테스트가 이를 잡아내는 비율을 측정해, 단순한 코드 실행 여부보다 테스트의 버그 탐지 능력을 직접 확인함</li><li><strong>구문 커버리지와 분기 커버리지 100%</strong> 도 잘못된 동작을 걸러낸다는 보장은 아님. 비용 정산 스크립트 예제에서는 모든 분기를 실행하는 테스트가 실제 오타를 놓침</li><li>오류를 넣은 코드인 <strong>변이체(mutant)</strong> 가 테스트를 모두 통과하면, 해당 로직에 테스트 공백이 있을 수 있음. 다만 동작을 바꾸지 않는 변이도 있어 100% 달성이 현실적인 목표는 아닐 수 있음</li></ul></div>…",
+          "contentSnippet": "변이 커버리지(mutation coverage) 는 코드에 작은 오류를 의도적으로 넣고 테스트가 이를 잡아내는 비율을 측정해, 단순한 코드 실행 여부보다 테스트의 버그 탐지 능력을 직접 확인함\n구문 커버리지와 분기 커버리지 100% 도 잘못된 동작을 걸러낸다는 보장은 아님. 비용 정산 스크립트 예제에서는 모든 분기를 실행하는 테스트가 실제 오타를 놓침\n오류를 넣은 코드인 변이체(mutant) 가 테스트를 모두 통과하면, 해당 로직에 테스트 공백이 있을 수 있음. 다만 동작을 바꾸지 않는 변이도 있어 100% 달성이 현실적인 목표는 아닐 수 있음\n\n…",
+          "id": "https://news.hada.io/topic?id=38263",
+          "isoDate": "2026-12-02T23:03:22.000Z"
+        },
+        {
+          "title": "경쟁 우위의 해자가 가라앉고 있다",
+          "link": "https://news.hada.io/topic?id=38261&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-02T17:37:39.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>개발자가 찾아내는 <strong>에이전트 조율 기법과 작업 흐름</strong>은 자신의 장기적 경쟁력보다 Anthropic이 모델에 흡수할 아이디어를 제공하는 무급 실험이 될 수 있음</li><li>모델이 래퍼 제품의 경쟁 우위를 잠식한 것처럼, <strong>엔지니어가 구축한 작업 방식</strong>도 같은 위협을 받을 수 있음</li><li>AI의 노동시장 영향은 일자리 창출과 소멸의 양자택일보다 <strong>AWS식 주문형 공급 모델</strong>로 이해할 수 있으며, 엔지니어링 역량도 필요할 때만 비용을 지불하는 자원이 될 수 있음</li><li><strong>생산수단이 엔지니어에서 Anthropic으로 이동</strong>하고 있지만, AI 기업의 경제성이 성립하지 않고 실제</li></ul></div>…",
+          "contentSnippet": "개발자가 찾아내는 에이전트 조율 기법과 작업 흐름은 자신의 장기적 경쟁력보다 Anthropic이 모델에 흡수할 아이디어를 제공하는 무급 실험이 될 수 있음\n모델이 래퍼 제품의 경쟁 우위를 잠식한 것처럼, 엔지니어가 구축한 작업 방식도 같은 위협을 받을 수 있음\nAI의 노동시장 영향은 일자리 창출과 소멸의 양자택일보다 AWS식 주문형 공급 모델로 이해할 수 있으며, 엔지니어링 역량도 필요할 때만 비용을 지불하는 자원이 될 수 있음\n생산수단이 엔지니어에서 Anthropic으로 이동하고 있지만, AI 기업의 경제성이 성립하지 않고 실제\n\n…",
+          "id": "https://news.hada.io/topic?id=38261",
+          "isoDate": "2026-12-02T17:37:39.000Z"
+        },
+        {
+          "title": "벤치마크 점수는 왜 왜곡되기 시작하나 — 지수 개편과 Terminal-Bench 2.1 이후의 급락",
+          "link": "https://news.hada.io/topic?id=38260&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-02T17:37:26.000Z",
+          "author": "folkbench",
+          "content": "<div><p>Folkbench 팀에서 썼습니다. 2026년 12월 1일까지의 공개 평가 방법 변경 기록과 강화학습 논문을 정리한 글입니다.</p><p>핵심은 이겁니다. 모델이 일곱 주 만에 추론 능력을 잃은 게 아니라, 자가 바뀌었습니다.</p><p>9월 초 Artificial Analysis Intelligence Index v4.3에서는 선두 오픈 웨이트 모델이 클로즈드 선두와 3점 차이였습니다. 공개 Terminal-Bench 2.1에서는 DeepSeek V4.1 Flash(90.6%), GPT-5.6 Sol(88.8%), Grok 4.6(88.4%), Kimi K3(88.3%), GLM-5.3(88.2%)가 90% 근처 2.5포인트 안에 몰려 있었습니다. 일곱 주 뒤인 10월 27일 Index v5.0이 나왔고, 기존 모델 가중치는 그대로인데 오픈 웨이트 격차는 3점에서 12점으로 벌어졌습니다. 출시 당시 실제로 내려받을 수 있던 가중치 기준으로는 Claude Opus 5.5와의 차이가 26점이었습니다.</p></div>…",
+          "contentSnippet": "Folkbench 팀에서 썼습니다. 2026년 12월 1일까지의 공개 평가 방법 변경 기록과 강화학습 논문을 정리한 글입니다.\n핵심은 이겁니다. 모델이 일곱 주 만에 추론 능력을 잃은 게 아니라, 자가 바뀌었습니다.\n9월 초 Artificial Analysis Intelligence Index v4.3에서는 선두 오픈 웨이트 모델이 클로즈드 선두와 3점 차이였습니다. 공개 Terminal-Bench 2.1에서는 DeepSeek V4.1 Flash(90.6%), GPT-5.6 Sol(88.8%), Grok 4.6(88.4%), Kimi K3(88.3%), GLM-5.3(88.2%)가 90% 근처 2.5포인트 안에 몰려 있었습니다. 일곱 주 뒤인 10월 27일 Index v5.0이 나왔고, 기존 모델 가중치는 그대로인데 오픈 웨이트 격차는 3점에서 12점으로 벌어졌습니다. 출시 당시 실제로 내려받을 수 있던 가중치 기준으로는 Claude Opus 5.5와의 차이가 26점이었습니다.\n…",
+          "id": "https://news.hada.io/topic?id=38260",
+          "isoDate": "2026-12-02T17:37:26.000Z"
+        },
+        {
+          "title": "미 NSA, 양자 내성 암호로 즉각 전환 권고",
+          "link": "https://news.hada.io/topic?id=38259&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-02T17:34:39.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>미국 국가안보국(NSA)이 <strong>국가안보시스템(NSS)의 소유자, 운영자, 공급업체</strong>에 양자내성암호(PQC) 전환을 즉시 앞당기라고 권고함</li><li>최신 AI 모델을 개발하는 기업들이 <strong>현재 쓰이는 일부 암호 기술의 보안에 영향을 주는 연구 결과</strong>를 미국 정부에 알림. 같은 날 나온 미국 정부 공동성명은 최근 AI 발전이 해당 암호에 <strong>즉각적이고 광범위한 위협을 주지는 않는다</strong>고 평가함</li><li>공격자는 향후 복호화 능력이 확보될 때를 대비해 <strong>암호화된 정보를 이미 수집</strong>하고 있으며, 현대화 지연은 민감한 정보 노출, 비용 증가, 핵심 임무 시스템의 운영 차질을 초래함</li></ul></div>…",
+          "contentSnippet": "미국 국가안보국(NSA)이 국가안보시스템(NSS)의 소유자, 운영자, 공급업체에 양자내성암호(PQC) 전환을 즉시 앞당기라고 권고함\n최신 AI 모델을 개발하는 기업들이 현재 쓰이는 일부 암호 기술의 보안에 영향을 주는 연구 결과를 미국 정부에 알림. 같은 날 나온 미국 정부 공동성명은 최근 AI 발전이 해당 암호에 즉각적이고 광범위한 위협을 주지는 않는다고 평가함\n공격자는 향후 복호화 능력이 확보될 때를 대비해 암호화된 정보를 이미 수집하고 있으며, 현대화 지연은 민감한 정보 노출, 비용 증가, 핵심 임무 시스템의 운영 차질을 초래함\n\n…",
+          "id": "https://news.hada.io/topic?id=38259",
+          "isoDate": "2026-12-02T17:34:39.000Z"
+        },
+        {
+          "title": "쓰라린 교훈이 당신의 AI 팩토리를 집어삼켰다",
+          "link": "https://news.hada.io/topic?id=38258&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-02T16:40:25.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>더 크고 똑똑한 모델이 등장하면 모델 위에 덧붙인 <strong>워크플로와 하네스</strong>가 효용을 잃지만, 많은 사용자는 수개월 동안 낡은 방식을 고수함</li><li>복잡한 지시가 항상 성능을 높이지는 않음. <strong>Zstd 구현 에이전트 실험</strong>에서는 추가 지시가 없는 조건이 평균을 크게 웃돌았고, 인기 있는 테스트 스킬은 부진했음</li><li>모델 발전에 따라 프롬프트 기법, 계획 모드, 명세 기반 개발, 검토자 워크플로가 차례로 불필요해졌으며, <strong>워크플로의 유효 기간</strong>도 계속 짧아지고 있다고 봄</li><li>최첨단 모델에는 팩토리의 제약보다 <strong>간결한 프롬프트와 판단의 자율성</strong>이 더 유리</li></ul></div>…",
+          "contentSnippet": "더 크고 똑똑한 모델이 등장하면 모델 위에 덧붙인 워크플로와 하네스가 효용을 잃지만, 많은 사용자는 수개월 동안 낡은 방식을 고수함\n복잡한 지시가 항상 성능을 높이지는 않음. Zstd 구현 에이전트 실험에서는 추가 지시가 없는 조건이 평균을 크게 웃돌았고, 인기 있는 테스트 스킬은 부진했음\n모델 발전에 따라 프롬프트 기법, 계획 모드, 명세 기반 개발, 검토자 워크플로가 차례로 불필요해졌으며, 워크플로의 유효 기간도 계속 짧아지고 있다고 봄\n최첨단 모델에는 팩토리의 제약보다 간결한 프롬프트와 판단의 자율성이 더 유리\n\n…",
+          "id": "https://news.hada.io/topic?id=38258",
+          "isoDate": "2026-12-02T16:40:25.000Z"
+        },
+        {
+          "title": "‘AI’에 반대하는 이유",
+          "link": "https://news.hada.io/topic?id=38257&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-02T16:37:25.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>마스토돈 창립자 <strong>오이겐 로흐코</strong>가 <strong>대규모 언어 모델(LLM)을 쓰고 그 생성물을 소비하는 데 반대하는 이유</strong>를 윤리, 개인, 사회 차원에서 정리함</li><li>윤리적 반대의 핵심은 <strong>창작물의 무단 이용과 에너지 낭비</strong>, 그리고 경제적 권력과 정보 통제력이 소수의 LLM 소유자에게 집중되는 문제임</li><li>생성물은 실제 정보와 경쟁하며 <strong>디지털 오염</strong>을 일으킴. 실제 새끼 공작의 모습이나 동물의 해부학적 구조와 몸짓을 잘못 전달하는 이미지와 영상이 그 사례임</li><li>창작을 LLM에 맡기면 <strong>동료와 협업하고 시행착오를 통해 배우는 기회</strong>가 줄어듦. 정보 수집과 판단</li></ul></div>…",
+          "contentSnippet": "마스토돈 창립자 오이겐 로흐코가 대규모 언어 모델(LLM)을 쓰고 그 생성물을 소비하는 데 반대하는 이유를 윤리, 개인, 사회 차원에서 정리함\n윤리적 반대의 핵심은 창작물의 무단 이용과 에너지 낭비, 그리고 경제적 권력과 정보 통제력이 소수의 LLM 소유자에게 집중되는 문제임\n생성물은 실제 정보와 경쟁하며 디지털 오염을 일으킴. 실제 새끼 공작의 모습이나 동물의 해부학적 구조와 몸짓을 잘못 전달하는 이미지와 영상이 그 사례임\n창작을 LLM에 맡기면 동료와 협업하고 시행착오를 통해 배우는 기회가 줄어듦. 정보 수집과 판단\n\n…",
+          "id": "https://news.hada.io/topic?id=38257",
+          "isoDate": "2026-12-02T16:37:25.000Z"
         }
       ]
     },
@@ -381,235 +381,235 @@
       "category": "news",
       "data": [
         {
-          "creator": "한지이",
-          "title": "이 대통령, 여야 예산안 합의에 \"오랜만에 훈훈\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261203010633TB9",
-          "pubDate": "Thu, 03 Dec 2026 01:06:36 +0900",
-          "content:encoded": "이재명 대통령은 국회의 내년도 예산안 합의와 관련해 \"여야 지도자와 국회의원들께 감사드린다\"고 밝혔습니다.\n\n이 대통령은 어제(2일) 엑스에 \"오랜만에 보는 훈훈한 모습\"이라며 \"확정해 주시는 예산을 투명하고 합리적으로 잘 집행하겠다\"고 적었습니다.\n\n이어 \"더 나은 대한민국과 국민의 삶을 위해 최선을 다하겠다\"고 강조했습니다.\n\n여야는 정부안보다 4조 1천억 원 순증한 825조 원 규모의 내년도 예산안을 법정 처리 시한인 어제(2일) 본회의에서 처리했습니다.\n\n청와대는 예산안이 여야 합의로 법정 기한을 지킬 수 있게 된 것을 환영하며, 관련 부수법안 통과까지 최선을 다하겠다고 밝혔습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n한지이(hanji@yna.co.kr)",
-          "content:encodedSnippet": "이재명 대통령은 국회의 내년도 예산안 합의와 관련해 \"여야 지도자와 국회의원들께 감사드린다\"고 밝혔습니다.\n\n이 대통령은 어제(2일) 엑스에 \"오랜만에 보는 훈훈한 모습\"이라며 \"확정해 주시는 예산을 투명하고 합리적으로 잘 집행하겠다\"고 적었습니다.\n\n이어 \"더 나은 대한민국과 국민의 삶을 위해 최선을 다하겠다\"고 강조했습니다.\n\n여야는 정부안보다 4조 1천억 원 순증한 825조 원 규모의 내년도 예산안을 법정 처리 시한인 어제(2일) 본회의에서 처리했습니다.\n\n청와대는 예산안이 여야 합의로 법정 기한을 지킬 수 있게 된 것을 환영하며, 관련 부수법안 통과까지 최선을 다하겠다고 밝혔습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n한지이(hanji@yna.co.kr)",
+          "creator": "이초원",
+          "title": "프로야구 KT, 새 아시아쿼터 루이스 소프 영입",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261203104604A1f",
+          "pubDate": "Thu, 03 Dec 2026 10:46:04 +0900",
+          "content:encoded": "\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261203/AKR20261203104604A1f_01_i.jpg\" alt=\"\"><span class=\"yna_title\">kt wiz와 계약한 호주 출신 왼손 투수 소프</span><span class=\"yna_caption\">[kt wiz 제공. 재판매 및 DB 금지]</span><span class=\"yna_description\">[kt wiz 제공. 재판매 및 DB 금지]</span></div>\n프로야구 kt wiz가 새 아시아 쿼터 투수로 호주 출신 좌완 루이스 소프를 영입했습니다.\n\nKT는 \"소프와 계약금 3만 달러, 연봉 10만 달러, 옵션 7만 달러를 합쳐 총액 20만 달러, 우리 돈으로 약 2억 6천 원에 계약했다\"고 3일 밝혔습니다.\n\n왼손 투수 소프는 2019년 미네소타 트윈스의 지명을 받아 미국프로야구 메이저리그에 데뷔했습니다.\n\n2021년까지 메이저리그 3시즌 24경기 등판해 3승 5패, 평균자책점 5.76을 기록했습니다.\n\n이후에는 마이너리그, 멕시코·호주 리그 등에서 뛰었습니다.\n\n구단은 \"소프는 시속 140㎞ 후반대의 힘 있는 직구와 다양한 변화구를 던지는 선수로, 호주와 멕시코 리그에서 안정적인 경기 운영 능력을 보여 준 만큼 내년 시즌 투수진에 한 축을 담당해 주기를 기대한다\"고 설명했습니다.\n\n#KBO #KT위즈 #루이스소프\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이초원(grass@yna.co.kr)",
+          "content:encodedSnippet": "kt wiz와 계약한 호주 출신 왼손 투수 소프[kt wiz 제공. 재판매 및 DB 금지][kt wiz 제공. 재판매 및 DB 금지]\n프로야구 kt wiz가 새 아시아 쿼터 투수로 호주 출신 좌완 루이스 소프를 영입했습니다.\n\nKT는 \"소프와 계약금 3만 달러, 연봉 10만 달러, 옵션 7만 달러를 합쳐 총액 20만 달러, 우리 돈으로 약 2억 6천 원에 계약했다\"고 3일 밝혔습니다.\n\n왼손 투수 소프는 2019년 미네소타 트윈스의 지명을 받아 미국프로야구 메이저리그에 데뷔했습니다.\n\n2021년까지 메이저리그 3시즌 24경기 등판해 3승 5패, 평균자책점 5.76을 기록했습니다.\n\n이후에는 마이너리그, 멕시코·호주 리그 등에서 뛰었습니다.\n\n구단은 \"소프는 시속 140㎞ 후반대의 힘 있는 직구와 다양한 변화구를 던지는 선수로, 호주와 멕시코 리그에서 안정적인 경기 운영 능력을 보여 준 만큼 내년 시즌 투수진에 한 축을 담당해 주기를 기대한다\"고 설명했습니다.\n\n#KBO #KT위즈 #루이스소프\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이초원(grass@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261202/MYH20261203010633TB9.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261203/AKR20261203104604A1f_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "한지이",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261203010633TB9#comments",
-          "content": "이재명 대통령은 국회의 내년도 예산안 합의와 관련해 \"여야 지도자와 국회의원들께 감사드린다\"고 밝혔습니다. 이 대통령은 어제(2일) 엑스에 \"오랜만에 보는 훈훈한 모습\"이라며 \"확정해 주시는 예산을 투명하고 합리적으로 잘 집행하겠다\"고 적었습니다. 이어 \"더 나은 대한민국과 국민의 삶을 위해 최선을 다하겠다\"고 강조했습니다. 여야는 정부안보다 4조 1천억 원 순증한 825조 원 규모의 내년도 예산안을 법정 처리 시한인 어제(2일) 본회의에...",
-          "contentSnippet": "이재명 대통령은 국회의 내년도 예산안 합의와 관련해 \"여야 지도자와 국회의원들께 감사드린다\"고 밝혔습니다. 이 대통령은 어제(2일) 엑스에 \"오랜만에 보는 훈훈한 모습\"이라며 \"확정해 주시는 예산을 투명하고 합리적으로 잘 집행하겠다\"고 적었습니다. 이어 \"더 나은 대한민국과 국민의 삶을 위해 최선을 다하겠다\"고 강조했습니다. 여야는 정부안보다 4조 1천억 원 순증한 825조 원 규모의 내년도 예산안을 법정 처리 시한인 어제(2일) 본회의에...",
-          "guid": "MYH20261203010633TB9",
+          "dc:creator": "이초원",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261203104604A1f#comments",
+          "content": "kt wiz와 계약한 호주 출신 왼손 투수 소프[kt wiz 제공. 재판매 및 DB 금지][kt wiz 제공. 재판매 및 DB 금지] 프로야구 kt wiz가 새 아시아 쿼터 투수로 호주 출신 좌완 루이스 소프를 영입했습니다. KT는 \"소프와 계약금 3만 달러, 연봉 10만 달러, 옵션 7만 달러를 합쳐 총액 20만 달러, 우리 돈으로 약 2억 6천 원에 계약했다\"고 3일 밝혔습니다. 왼손 투수 소프는 2019년 미네소타 트윈스의 지명을 받...",
+          "contentSnippet": "kt wiz와 계약한 호주 출신 왼손 투수 소프[kt wiz 제공. 재판매 및 DB 금지][kt wiz 제공. 재판매 및 DB 금지] 프로야구 kt wiz가 새 아시아 쿼터 투수로 호주 출신 좌완 루이스 소프를 영입했습니다. KT는 \"소프와 계약금 3만 달러, 연봉 10만 달러, 옵션 7만 달러를 합쳐 총액 20만 달러, 우리 돈으로 약 2억 6천 원에 계약했다\"고 3일 밝혔습니다. 왼손 투수 소프는 2019년 미네소타 트윈스의 지명을 받...",
+          "guid": "AKR20261203104604A1f",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-02T16:06:36.000Z"
+          "isoDate": "2026-12-03T01:46:04.000Z"
         },
         {
-          "creator": "홍서현",
-          "title": "825조 슈퍼예산 국회 처리…2년 연속 시한 지켜",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261203010547Dao",
-          "pubDate": "Thu, 03 Dec 2026 01:05:47 +0900",
-          "content:encoded": "[앵커]\n\n825조 원 규모의 역대급 슈퍼 예산안이 국회 문턱을 넘었습니다.\n\n여야가 협상을 거듭한 끝에, 지난해에 이어 올해도 법정 시한 안에 극적으로 합의를 이뤄냈습니다.\n\n보도에 홍서현 기자입니다.\n\n[기자]\n\n수차례에 걸친 줄다리기 끝에 내년도 예산안이 본회의를 통과했습니다.\n\n&lt;조정식 / 국회의장&gt; \"재석 251인 중 찬성 181인, 반대 34인, 기권 36인으로서 2027년도 예산안에 대한 수정안은 가결되었음을 선포합니다.\"\n\n이로써 여야는 지난해에 이어 2년 연속으로 예산안을 법정 시한 내에 처리하는 기록을 세웠습니다.\n\n예산안 규모는 기존 정부안보다 4조 1천억 원이 늘어난 825조 원으로 확정됐습니다.\n\n늘어난 예산은 추가로 국채를 발행하는 대신 미래대응기금 재원으로 충당합니다.\n\n최대 쟁점이었던 미래대응기금은 정부의 자체 변경 한도를 30%에서 20%로 낮춰 국회의 통제를 강화했습니다.\n\n기금의 여유 자금을 국채 상환에 쓸 수 있는 법적 근거도 신설했습니다.\n\n지방 재정이 위축될 수 있다는 우려도 고려해, 초과세수 10조 8천억 원을 더한 총 15조 8천억 원을 지방에 내려보내게 됩니다.\n\n이와 함께 1주택자의 종합부동산세 기본공제액을 실거주 여부에 따라 차등 적용하는 등 예산부수법안들도 본회의를 통과했습니다.\n\n민주당은 이번 예산이 \"민생을 안정시키고 경제가 다시 도약하는 마중물이 될 것\"이라며 환영했고,\n\n&lt;한병도 / 더불어민주당 원내대표&gt; \"825조 원, 역대 최대 규모의 재정 투자가 대한민국의 새로운 30년을 설계하는 든든한 밑거름이 될 것입니다.\"\n\n당초 미래대응기금 전액 삭감을 주장했던 국민의힘은 여당의 강행 처리를 막았다는 데 의미를 두면서도 견제를 이어갔습니다.\n\n&lt;박충권 / 국민의힘 수석대변인&gt; \"국민의힘은 미래세대의 곳간을 총선 밑천으로 털어 쓰려는 어떤 시도도 결코 좌시하지 않을 것임을 엄중히 경고합니다.\"\n\n여야가 진통 끝에 내년도 예산안을 확정했지만, 향후 미래대응기금이 실제 집행되는 과정을 놓고 팽팽한 신경전은 계속될 전망입니다.\n\n연합뉴스TV 홍서현입니다.\n\n[영상취재 김성수 박태범 김상훈 홍수호]\n\n[영상편집 김경미]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n홍서현(hsseo@yna.co.kr)",
-          "content:encodedSnippet": "[앵커]\n\n825조 원 규모의 역대급 슈퍼 예산안이 국회 문턱을 넘었습니다.\n\n여야가 협상을 거듭한 끝에, 지난해에 이어 올해도 법정 시한 안에 극적으로 합의를 이뤄냈습니다.\n\n보도에 홍서현 기자입니다.\n\n[기자]\n\n수차례에 걸친 줄다리기 끝에 내년도 예산안이 본회의를 통과했습니다.\n\n<조정식 / 국회의장> \"재석 251인 중 찬성 181인, 반대 34인, 기권 36인으로서 2027년도 예산안에 대한 수정안은 가결되었음을 선포합니다.\"\n\n이로써 여야는 지난해에 이어 2년 연속으로 예산안을 법정 시한 내에 처리하는 기록을 세웠습니다.\n\n예산안 규모는 기존 정부안보다 4조 1천억 원이 늘어난 825조 원으로 확정됐습니다.\n\n늘어난 예산은 추가로 국채를 발행하는 대신 미래대응기금 재원으로 충당합니다.\n\n최대 쟁점이었던 미래대응기금은 정부의 자체 변경 한도를 30%에서 20%로 낮춰 국회의 통제를 강화했습니다.\n\n기금의 여유 자금을 국채 상환에 쓸 수 있는 법적 근거도 신설했습니다.\n\n지방 재정이 위축될 수 있다는 우려도 고려해, 초과세수 10조 8천억 원을 더한 총 15조 8천억 원을 지방에 내려보내게 됩니다.\n\n이와 함께 1주택자의 종합부동산세 기본공제액을 실거주 여부에 따라 차등 적용하는 등 예산부수법안들도 본회의를 통과했습니다.\n\n민주당은 이번 예산이 \"민생을 안정시키고 경제가 다시 도약하는 마중물이 될 것\"이라며 환영했고,\n\n<한병도 / 더불어민주당 원내대표> \"825조 원, 역대 최대 규모의 재정 투자가 대한민국의 새로운 30년을 설계하는 든든한 밑거름이 될 것입니다.\"\n\n당초 미래대응기금 전액 삭감을 주장했던 국민의힘은 여당의 강행 처리를 막았다는 데 의미를 두면서도 견제를 이어갔습니다.\n\n<박충권 / 국민의힘 수석대변인> \"국민의힘은 미래세대의 곳간을 총선 밑천으로 털어 쓰려는 어떤 시도도 결코 좌시하지 않을 것임을 엄중히 경고합니다.\"\n\n여야가 진통 끝에 내년도 예산안을 확정했지만, 향후 미래대응기금이 실제 집행되는 과정을 놓고 팽팽한 신경전은 계속될 전망입니다.\n\n연합뉴스TV 홍서현입니다.\n\n[영상취재 김성수 박태범 김상훈 홍수호]\n\n[영상편집 김경미]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n홍서현(hsseo@yna.co.kr)",
+          "creator": "이성섭",
+          "title": "알바 제안에 현금·골드바 수거한 10대…배후 리딩방 사기조직 추적",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261203104429SIc",
+          "pubDate": "Thu, 03 Dec 2026 10:44:31 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261203/AKR20261203104429SIc_01_i.jpg\" alt=\"\"><span class=\"yna_title\">경기 용인서부경찰서</span><span class=\"yna_caption\">[자료 사진]</span><span class=\"yna_description\">[자료 사진]</span></div>\n주식 리딩방 사기 조직의 지시를 받고 피해자들로부터 현금과 골드바 등을 수거한 혐의를 받는 10대가 구속 상태로 공소청에 넘겨졌습니다.\n\n경기 용인서부경찰서는 전기통신금융사기 피해 방지 및 피해금 환급에 관한 특별법 위반 혐의로 A군을 지난 1일 구속 송치했다고 오늘(3일) 밝혔습니다.\n\nA군은 지난달 4일부터 23일까지 주식 리딩방 사기 조직의 수거책으로 활동하며 피해자 9명으로부터 투자금 명목으로 2억 원 상당의 골드바와 현금 등을 건네받아 다른 조직원에게 전달한 혐의를 받습니다.\n\nA군은 텔레그램을 통해 돈을 수거하면 건당 일정 금액을 주겠다는 아르바이트 제안을 받고 범행에 가담한 것으로 드러났습니다.\n\n경찰은 A군에게 현금 3,000만 원을 건넨 피해자 진정서를 접수해 수사에 착수했으며, 지난달 23일 이 피해자로부터 1,600만 원을 추가로 받으려던 A군을 검거했습니다.\n\nA군은 자신이 수거한 돈이 범죄 피해금인 줄 몰랐다고 주장했습니다.\n\n그러나 경찰은 A군이 피해자들에게 신분을 속이는 등 정상적인 아르바이트로 보기 어려운 일을 반복한 점을 근거로 범죄임을 알고도 가담했다고 판단했습니다.\n\n경찰은 A군에게 금품을 건넨 피해자가 더 있는지 확인하는 한편 A군에게 피해금 수거를 지시한 일당을 추적하고 있습니다.\n\n#리딩방 #수거책 #10대\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이성섭(leess@yna.co.kr)",
+          "content:encodedSnippet": "경기 용인서부경찰서[자료 사진][자료 사진]\n주식 리딩방 사기 조직의 지시를 받고 피해자들로부터 현금과 골드바 등을 수거한 혐의를 받는 10대가 구속 상태로 공소청에 넘겨졌습니다.\n\n경기 용인서부경찰서는 전기통신금융사기 피해 방지 및 피해금 환급에 관한 특별법 위반 혐의로 A군을 지난 1일 구속 송치했다고 오늘(3일) 밝혔습니다.\n\nA군은 지난달 4일부터 23일까지 주식 리딩방 사기 조직의 수거책으로 활동하며 피해자 9명으로부터 투자금 명목으로 2억 원 상당의 골드바와 현금 등을 건네받아 다른 조직원에게 전달한 혐의를 받습니다.\n\nA군은 텔레그램을 통해 돈을 수거하면 건당 일정 금액을 주겠다는 아르바이트 제안을 받고 범행에 가담한 것으로 드러났습니다.\n\n경찰은 A군에게 현금 3,000만 원을 건넨 피해자 진정서를 접수해 수사에 착수했으며, 지난달 23일 이 피해자로부터 1,600만 원을 추가로 받으려던 A군을 검거했습니다.\n\nA군은 자신이 수거한 돈이 범죄 피해금인 줄 몰랐다고 주장했습니다.\n\n그러나 경찰은 A군이 피해자들에게 신분을 속이는 등 정상적인 아르바이트로 보기 어려운 일을 반복한 점을 근거로 범죄임을 알고도 가담했다고 판단했습니다.\n\n경찰은 A군에게 금품을 건넨 피해자가 더 있는지 확인하는 한편 A군에게 피해금 수거를 지시한 일당을 추적하고 있습니다.\n\n#리딩방 #수거책 #10대\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이성섭(leess@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261202/MYH20261203010547Dao.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261203/AKR20261203104429SIc_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "홍서현",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261203010547Dao#comments",
-          "content": "[앵커] 825조 원 규모의 역대급 슈퍼 예산안이 국회 문턱을 넘었습니다. 여야가 협상을 거듭한 끝에, 지난해에 이어 올해도 법정 시한 안에 극적으로 합의를 이뤄냈습니다. 보도에 홍서현 기자입니다. [기자] 수차례에 걸친 줄다리기 끝에 내년도 예산안이 본회의를 통과했습니다. &lt;조정식 / 국회의장&gt; \"재석 251인 중 찬성 181인, 반대 34인, 기권 36인으로서 2027년도 예산안에 대한 수정안은 가결되었음을 선포합니다.\" 이...",
-          "contentSnippet": "[앵커] 825조 원 규모의 역대급 슈퍼 예산안이 국회 문턱을 넘었습니다. 여야가 협상을 거듭한 끝에, 지난해에 이어 올해도 법정 시한 안에 극적으로 합의를 이뤄냈습니다. 보도에 홍서현 기자입니다. [기자] 수차례에 걸친 줄다리기 끝에 내년도 예산안이 본회의를 통과했습니다. <조정식 / 국회의장> \"재석 251인 중 찬성 181인, 반대 34인, 기권 36인으로서 2027년도 예산안에 대한 수정안은 가결되었음을 선포합니다.\" 이...",
-          "guid": "MYH20261203010547Dao",
+          "dc:creator": "이성섭",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261203104429SIc#comments",
+          "content": "경기 용인서부경찰서[자료 사진][자료 사진] 주식 리딩방 사기 조직의 지시를 받고 피해자들로부터 현금과 골드바 등을 수거한 혐의를 받는 10대가 구속 상태로 공소청에 넘겨졌습니다. 경기 용인서부경찰서는 전기통신금융사기 피해 방지 및 피해금 환급에 관한 특별법 위반 혐의로 A군을 지난 1일 구속 송치했다고 오늘(3일) 밝혔습니다. A군은 지난달 4일부터 23일까지 주식 리딩방 사기 조직의 수거책으로 활동하며 피해자 9명으로부터 투자금 명목으...",
+          "contentSnippet": "경기 용인서부경찰서[자료 사진][자료 사진] 주식 리딩방 사기 조직의 지시를 받고 피해자들로부터 현금과 골드바 등을 수거한 혐의를 받는 10대가 구속 상태로 공소청에 넘겨졌습니다. 경기 용인서부경찰서는 전기통신금융사기 피해 방지 및 피해금 환급에 관한 특별법 위반 혐의로 A군을 지난 1일 구속 송치했다고 오늘(3일) 밝혔습니다. A군은 지난달 4일부터 23일까지 주식 리딩방 사기 조직의 수거책으로 활동하며 피해자 9명으로부터 투자금 명목으...",
+          "guid": "AKR20261203104429SIc",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-02T16:05:47.000Z"
+          "isoDate": "2026-12-03T01:44:31.000Z"
         },
         {
-          "creator": "최덕재",
-          "title": "[속보] 김정은, 中톈진서 귀국길 오른듯…첫 국빈방중 마무리",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261203005234p0U",
-          "pubDate": "Thu, 03 Dec 2026 00:52:35 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261202/AKR20261203005234p0U_01_i.jpg\" alt=\"\"><span class=\"yna_title\">연합뉴스TV 속보(CG)</span><span class=\"yna_caption\"></span><span class=\"yna_description\"></span></div>\n\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n최덕재(DJY@yna.co.kr)",
-          "content:encodedSnippet": "연합뉴스TV 속보(CG)\n\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n최덕재(DJY@yna.co.kr)",
+          "creator": "문승욱",
+          "title": "생방송 인터뷰 중 '현장 난입'…골프스타 디섐보 놀라게 한 불청객",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR202612031043263MV",
+          "pubDate": "Thu, 03 Dec 2026 10:43:28 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261203/AKR202612031043263MV_01_i.jpg\" alt=\"\"><span class=\"yna_title\">브라이슨 디섐보가 DP월드투어와의 인터뷰 중 개코원숭이를 발견하고 놀라 웃음 짓는 모습.</span><span class=\"yna_caption\">(사진=DP월드투어 엑스 인터뷰 갈무리)</span><span class=\"yna_description\">(사진=DP월드투어 엑스 인터뷰 갈무리)</span></div>\n남아프리카공화국에서 골프 대회에 출전한 미국의 골프 스타 브라이슨 디섐보가 인터뷰 도중 갑자기 나타난 개코원숭이 때문에 깜짝 놀라는 일이 벌어졌습니다.\n\n개코원숭이가 디섐보의 매니저를 향해 달려들었고, 디섐보는 매니저가 공격 당할 뻔한 상황을 목격하며 놀란 반응을 보였습니다.\n\n미국 폭스뉴스는 현지시간 2일 디섐보가 남아공 선시티의 게리 플레이어 컨트리클럽에서 열리는 DP월드투어 네드뱅크 골프 챌린지를 앞두고 이런 소동을 겪었다고 보도했습니다.\n\n디섐보는 DP월드투어와 생방송 인터뷰를 하던 중 카메라 뒤편에서 움직이는 개코원숭이를 발견했습니다.\n\n개코원숭이는 처음에는 멀어지는 듯하더니, 이내 디섐보의 매니저 저스틴을 향해 달려들었습니다.\n\n이를 본 디섐보는 \"안 돼, 저 사람한테 달려들고 있어\"라며 놀랐고, 이어 \"저스틴, 거의 잡아먹힐 뻔했잖아. 저 사람이 내 매니저야. 세상에, 개코원숭이한테 거의 잡아먹힐 뻔했어\"라고 외쳤습니다.\n\n게리 플레이어 컨트리클럽은 필란스버그 국립공원과 맞닿아 있어 원숭이와 개코원숭이 같은 야생동물이 자주 나타나는 곳입니다.\n\n디섐보는 2027 시즌부터 DP월드투어에서 본격적으로 뛸 예정입니다. 이번 대회에는 윈덤 클라크, 저스틴 로즈, 벤 그리핀, 브라이언 하먼 등도 출전합니다.\n\n\n#개코원숭이 #남아프리카공화국 #남아공 #골프 #브라이슨디섐보 #디섐보\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n문승욱(winnerwook@yna.co.kr)",
+          "content:encodedSnippet": "브라이슨 디섐보가 DP월드투어와의 인터뷰 중 개코원숭이를 발견하고 놀라 웃음 짓는 모습.(사진=DP월드투어 엑스 인터뷰 갈무리)(사진=DP월드투어 엑스 인터뷰 갈무리)\n남아프리카공화국에서 골프 대회에 출전한 미국의 골프 스타 브라이슨 디섐보가 인터뷰 도중 갑자기 나타난 개코원숭이 때문에 깜짝 놀라는 일이 벌어졌습니다.\n\n개코원숭이가 디섐보의 매니저를 향해 달려들었고, 디섐보는 매니저가 공격 당할 뻔한 상황을 목격하며 놀란 반응을 보였습니다.\n\n미국 폭스뉴스는 현지시간 2일 디섐보가 남아공 선시티의 게리 플레이어 컨트리클럽에서 열리는 DP월드투어 네드뱅크 골프 챌린지를 앞두고 이런 소동을 겪었다고 보도했습니다.\n\n디섐보는 DP월드투어와 생방송 인터뷰를 하던 중 카메라 뒤편에서 움직이는 개코원숭이를 발견했습니다.\n\n개코원숭이는 처음에는 멀어지는 듯하더니, 이내 디섐보의 매니저 저스틴을 향해 달려들었습니다.\n\n이를 본 디섐보는 \"안 돼, 저 사람한테 달려들고 있어\"라며 놀랐고, 이어 \"저스틴, 거의 잡아먹힐 뻔했잖아. 저 사람이 내 매니저야. 세상에, 개코원숭이한테 거의 잡아먹힐 뻔했어\"라고 외쳤습니다.\n\n게리 플레이어 컨트리클럽은 필란스버그 국립공원과 맞닿아 있어 원숭이와 개코원숭이 같은 야생동물이 자주 나타나는 곳입니다.\n\n디섐보는 2027 시즌부터 DP월드투어에서 본격적으로 뛸 예정입니다. 이번 대회에는 윈덤 클라크, 저스틴 로즈, 벤 그리핀, 브라이언 하먼 등도 출전합니다.\n\n\n#개코원숭이 #남아프리카공화국 #남아공 #골프 #브라이슨디섐보 #디섐보\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n문승욱(winnerwook@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261202/AKR20261203005234p0U_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261203/AKR202612031043263MV_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "최덕재",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261203005234p0U#comments",
-          "content": "연합뉴스TV 속보(CG) 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 최덕재(DJY@yna.co.kr)",
-          "contentSnippet": "연합뉴스TV 속보(CG) 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 최덕재(DJY@yna.co.kr)",
-          "guid": "AKR20261203005234p0U",
+          "dc:creator": "문승욱",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR202612031043263MV#comments",
+          "content": "브라이슨 디섐보가 DP월드투어와의 인터뷰 중 개코원숭이를 발견하고 놀라 웃음 짓는 모습.(사진=DP월드투어 엑스 인터뷰 갈무리)(사진=DP월드투어 엑스 인터뷰 갈무리) 남아프리카공화국에서 골프 대회에 출전한 미국의 골프 스타 브라이슨 디섐보가 인터뷰 도중 갑자기 나타난 개코원숭이 때문에 깜짝 놀라는 일이 벌어졌습니다. 개코원숭이가 디섐보의 매니저를 향해 달려들었고, 디섐보는 매니저가 공격 당할 뻔한 상황을 목격하며 놀란 반응을 보였습니다....",
+          "contentSnippet": "브라이슨 디섐보가 DP월드투어와의 인터뷰 중 개코원숭이를 발견하고 놀라 웃음 짓는 모습.(사진=DP월드투어 엑스 인터뷰 갈무리)(사진=DP월드투어 엑스 인터뷰 갈무리) 남아프리카공화국에서 골프 대회에 출전한 미국의 골프 스타 브라이슨 디섐보가 인터뷰 도중 갑자기 나타난 개코원숭이 때문에 깜짝 놀라는 일이 벌어졌습니다. 개코원숭이가 디섐보의 매니저를 향해 달려들었고, 디섐보는 매니저가 공격 당할 뻔한 상황을 목격하며 놀란 반응을 보였습니다....",
+          "guid": "AKR202612031043263MV",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-02T15:52:35.000Z"
+          "isoDate": "2026-12-03T01:43:28.000Z"
         },
         {
-          "creator": "김도헌",
-          "title": "민주당, 예산안 통과에 \"국민 삶 변화로 이어지도록 살필 것\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261203003302W7f",
-          "pubDate": "Thu, 03 Dec 2026 00:33:04 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261202/AKR20261203003302W7f_01_i.jpg\" alt=\"\"><span class=\"yna_title\">내년도 예산안 합의, 손 맞잡은 여야</span><span class=\"yna_caption\">[연합뉴스 자료사진]</span><span class=\"yna_description\">[연합뉴스 자료사진]</span></div>\n더불어민주당은 내년도 예산안이 법정 시한을 지켜 국회 본회의를 통과한 데 대해 \"하루라도 빨리 민생의 어려움을 덜겠다는 국회의 의지를 국민께 보여드린 것\"이라고 강조했습니다.\n\n전은수 민주당 원내대변인은 어제(2일) 예산안 통과 직후 서면브리핑을 통해 \"2027년도 예산안이 법정 시한 안에 국회 본회의를 통과했다\"며 \"2014년 예산안 자동 부의 제도가 도입된 후 2년 연속 법정 시한 내에 통과라는 점에서 의미가 크다\"고 밝혔습니다.\n\n전 원내대변인은 현재 경제 상황에 대해 \"기후변화와 인구위기에 더해 인공지능 대전환과 급변하는 국제질서 등 거대한 변화의 파고 앞에 서 있다\"며 \"일부 지역과 계층, 소수 기업에 성장의 기회와 성과가 집중되는 K자형 양극화는 우리 경제의 성장 기반을 약화하고 있다\"고 진단했습니다.\n\n이어 \"위기로부터 국민을 지키고 우리의 성장 동력을 마련해 국민의 삶을 실질적으로 개선하는 것이 시대적 과제\"라고 했습니다.\n\n내년도 예산을 두고는 \"이재명 대통령이 밝힌 대로 대체불가 대한민국을 지향하며 선도국가로 도약하기 위한 미래선점 예산이자 국가의 성장을 국민의 성장으로 이어가는 성장확산 예산\"이라고 규정했습니다.\n\n그러면서 \"이제 관건은 실행과 속도\"라며 \"정부는 이번 예산이 민생 회복을 앞당기고 우리 경제의 성장 잠재력을 높일 수 있도록 신속하고 내실 있는 집행에 총력을 기울여 주길 바란다\"고 당부했습니다.\n\n또 \"민주당은 예산이 제때 필요한 곳에 쓰이고 대한민국의 성장이 국민 한 사람 한 사람의 삶의 변화로 이어질 수 있도록 끝까지 책임 있게 살피겠다\"고 덧붙였습니다.\n\n#더불어민주당 #국회 #예산안\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김도헌(dohoney@yna.co.kr)",
-          "content:encodedSnippet": "내년도 예산안 합의, 손 맞잡은 여야[연합뉴스 자료사진][연합뉴스 자료사진]\n더불어민주당은 내년도 예산안이 법정 시한을 지켜 국회 본회의를 통과한 데 대해 \"하루라도 빨리 민생의 어려움을 덜겠다는 국회의 의지를 국민께 보여드린 것\"이라고 강조했습니다.\n\n전은수 민주당 원내대변인은 어제(2일) 예산안 통과 직후 서면브리핑을 통해 \"2027년도 예산안이 법정 시한 안에 국회 본회의를 통과했다\"며 \"2014년 예산안 자동 부의 제도가 도입된 후 2년 연속 법정 시한 내에 통과라는 점에서 의미가 크다\"고 밝혔습니다.\n\n전 원내대변인은 현재 경제 상황에 대해 \"기후변화와 인구위기에 더해 인공지능 대전환과 급변하는 국제질서 등 거대한 변화의 파고 앞에 서 있다\"며 \"일부 지역과 계층, 소수 기업에 성장의 기회와 성과가 집중되는 K자형 양극화는 우리 경제의 성장 기반을 약화하고 있다\"고 진단했습니다.\n\n이어 \"위기로부터 국민을 지키고 우리의 성장 동력을 마련해 국민의 삶을 실질적으로 개선하는 것이 시대적 과제\"라고 했습니다.\n\n내년도 예산을 두고는 \"이재명 대통령이 밝힌 대로 대체불가 대한민국을 지향하며 선도국가로 도약하기 위한 미래선점 예산이자 국가의 성장을 국민의 성장으로 이어가는 성장확산 예산\"이라고 규정했습니다.\n\n그러면서 \"이제 관건은 실행과 속도\"라며 \"정부는 이번 예산이 민생 회복을 앞당기고 우리 경제의 성장 잠재력을 높일 수 있도록 신속하고 내실 있는 집행에 총력을 기울여 주길 바란다\"고 당부했습니다.\n\n또 \"민주당은 예산이 제때 필요한 곳에 쓰이고 대한민국의 성장이 국민 한 사람 한 사람의 삶의 변화로 이어질 수 있도록 끝까지 책임 있게 살피겠다\"고 덧붙였습니다.\n\n#더불어민주당 #국회 #예산안\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김도헌(dohoney@yna.co.kr)",
+          "creator": "이경희",
+          "title": "[속보] 인권위 '尹방어권 보장 권고' 대국민 사과…반대 측은 불참",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261203103736goy",
+          "pubDate": "Thu, 03 Dec 2026 10:37:37 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261203/AKR20261203103736goy_01_i.jpg\" alt=\"\"><span class=\"yna_title\">윤 대통령 방어권 보장 의결 관련 호소문 발표 나선 인권위 직원들</span><span class=\"yna_caption\">(서울=연합뉴스) 임화영 기자 = 국가인권위원회 문정호 노조위원장 및 직원들이 11일 서울 중구 국가인권위원회에서 윤석열 대통령의 탄핵심판 방어권 보장 권고 의결 규탄 호소문을 발표하고 있다. 2025.2.11 hwayoung7@yna.co.kr</span><span class=\"yna_description\">(서울=연합뉴스) 임화영 기자 = 국가인권위원회 문정호 노조위원장 및 직원들이 11일 서울 중구 국가인권위원회에서 윤석열 대통령의 탄핵심판 방어권 보장 권고 의결 규탄 호소문을 발표하고 있다. 2025.2.11 hwayoung7@yna.co.kr</span></div>\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이경희(sorimoa@yna.co.kr)",
+          "content:encodedSnippet": "윤 대통령 방어권 보장 의결 관련 호소문 발표 나선 인권위 직원들(서울=연합뉴스) 임화영 기자 = 국가인권위원회 문정호 노조위원장 및 직원들이 11일 서울 중구 국가인권위원회에서 윤석열 대통령의 탄핵심판 방어권 보장 권고 의결 규탄 호소문을 발표하고 있다. 2025.2.11 hwayoung7@yna.co.kr(서울=연합뉴스) 임화영 기자 = 국가인권위원회 문정호 노조위원장 및 직원들이 11일 서울 중구 국가인권위원회에서 윤석열 대통령의 탄핵심판 방어권 보장 권고 의결 규탄 호소문을 발표하고 있다. 2025.2.11 hwayoung7@yna.co.kr\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이경희(sorimoa@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261202/AKR20261203003302W7f_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261203/AKR20261203103736goy_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "김도헌",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261203003302W7f#comments",
-          "content": "내년도 예산안 합의, 손 맞잡은 여야[연합뉴스 자료사진][연합뉴스 자료사진] 더불어민주당은 내년도 예산안이 법정 시한을 지켜 국회 본회의를 통과한 데 대해 \"하루라도 빨리 민생의 어려움을 덜겠다는 국회의 의지를 국민께 보여드린 것\"이라고 강조했습니다. 전은수 민주당 원내대변인은 어제(2일) 예산안 통과 직후 서면브리핑을 통해 \"2027년도 예산안이 법정 시한 안에 국회 본회의를 통과했다\"며 \"2014년 예산안 자동 부의 제도가 도입된 후 ...",
-          "contentSnippet": "내년도 예산안 합의, 손 맞잡은 여야[연합뉴스 자료사진][연합뉴스 자료사진] 더불어민주당은 내년도 예산안이 법정 시한을 지켜 국회 본회의를 통과한 데 대해 \"하루라도 빨리 민생의 어려움을 덜겠다는 국회의 의지를 국민께 보여드린 것\"이라고 강조했습니다. 전은수 민주당 원내대변인은 어제(2일) 예산안 통과 직후 서면브리핑을 통해 \"2027년도 예산안이 법정 시한 안에 국회 본회의를 통과했다\"며 \"2014년 예산안 자동 부의 제도가 도입된 후 ...",
-          "guid": "AKR20261203003302W7f",
+          "dc:creator": "이경희",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261203103736goy#comments",
+          "content": "윤 대통령 방어권 보장 의결 관련 호소문 발표 나선 인권위 직원들(서울=연합뉴스) 임화영 기자 = 국가인권위원회 문정호 노조위원장 및 직원들이 11일 서울 중구 국가인권위원회에서 윤석열 대통령의 탄핵심판 방어권 보장 권고 의결 규탄 호소문을 발표하고 있다. 2025.2.11 hwayoung7@yna.co.kr(서울=연합뉴스) 임화영 기자 = 국가인권위원회 문정호 노조위원장 및 직원들이 11일 서울 중구 국가인권위원회에서 윤석열 대통령의 탄...",
+          "contentSnippet": "윤 대통령 방어권 보장 의결 관련 호소문 발표 나선 인권위 직원들(서울=연합뉴스) 임화영 기자 = 국가인권위원회 문정호 노조위원장 및 직원들이 11일 서울 중구 국가인권위원회에서 윤석열 대통령의 탄핵심판 방어권 보장 권고 의결 규탄 호소문을 발표하고 있다. 2025.2.11 hwayoung7@yna.co.kr(서울=연합뉴스) 임화영 기자 = 국가인권위원회 문정호 노조위원장 및 직원들이 11일 서울 중구 국가인권위원회에서 윤석열 대통령의 탄...",
+          "guid": "AKR20261203103736goy",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-02T15:33:04.000Z"
+          "isoDate": "2026-12-03T01:37:37.000Z"
         },
         {
-          "creator": "정주희",
-          "title": "이 대통령 \"권력 잃었을 때 광인 행태\"…유시민 발언 파열음",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261203002153W74",
-          "pubDate": "Thu, 03 Dec 2026 00:21:54 +0900",
-          "content:encoded": "[앵커]\n\n이재명 대통령이 \"권력을 얻거나 잃었을 때 극단적 광인 행태를 보이는 사람들이 있다\"고 비판하는 글을 올렸습니다.\n\n유시민 작가가 이 대통령을 공개 비판한 직후라, 유 작가를 겨냥한 것이란 해석이 나왔는데요.\n\n친명계 의원들도 유 작가의 발언에 거세게 반발했습니다.\n\n정주희 기자입니다.\n\n[기자]\n\n이재명 대통령은 SNS에 \"인간의 본성을 시험하려면 권력을 주어보라\"는 미국 정치가의 말을 인용하며 \"권력을 얻거나 잃었을 때 도저히 이해할 수 없는 극단적 광인 행태를 보이는 사람들이 있다\"고 적었습니다.\n\n'절대반지'와 '완장'을 언급하며 \"권력을 얻거나 잃으면서 자신까지 잃고, 심지어 사회에 해악을 끼치는 사람들을 보면 참 안타깝다\"고 했습니다.\n\n구체적 설명을 덧붙이지는 않았지만, 여당 안팎에서는 이 대통령을 권력 중독이라고 공개 비판한 유 작가를 겨냥한 것이란 해석이 나왔습니다.\n\n전날 유 작가는 윤석열 전 대통령에 빗대며 이 대통령을 비판했습니다.\n\n&lt;유시민 / 작가 (유튜브 '새날', 지난 1일)&gt; \"권력에 중독되면 타인의 말을 경청하지 않고 자신의 직관을 신뢰하게 돼요. 심각합니다. 모든 증상들이 이재명 대통령은 점점 더 윤석열과 닮아가고 있고요.\"\n\n유 작가는 민주당이 망해가고 있다며 최민희 최고위원 징계를 소설 '동물농장' 속 숙청에 비유하기도 했는데, 친명계는 강하게 반발했습니다.\n\n\"듣기 힘든 저주의 망언\", \"셀럽 권력 중독\"이라며, \"선을 한참 넘었다\", \"배신자의 말로는 역사가 증명한다\"는 등의 격앙된 반응이 쏟아졌습니다.\n\n&lt;이용우 / 더불어민주당 의원 (KBS라디오 '전격시사')&gt; \"막연한 뇌피셜로 이런 주장을 매우 어떻게 보면 심각할 수 있는 주장을 막 하는 거예요.\"\n\n한편, '친청계'에서는 최 최고위원 징계가 과도하다며 신천지 의혹을 제기했던 김민석 대표에게도 책임을 물어야 한다는 주장이 이어졌습니다.\n\n&lt;이성윤 / 더불어민주당 최고위원&gt; \"당원이든 최고위원이든 당 대표든 누구나 같은 기준이 적용돼야…\"\n\n최 최고위원은 \"신천지 의혹 책임을 묻지 않겠다\"며 온도차를 보였지만 신천지 당원 입당 시기는 공개해야 한다고 요구했습니다.\n\n이런 가운데 정청래 전 대표는 SNS에 계엄 당시 CCTV 영상을 올리고 \"내란의 밤 동지였던 사람들이 똘똘 뭉쳐야 한다\"며 \"작금의 상황이 집권여당 일원으로서 국민들께 죄송하고 답답하지만, 어떻게 한번 해보겠다.\n\n제 위치에서 최선을 다하겠다\"고 밝혔습니다.\n\n유시민 작가의 발언을 둘러싼 진영 내 공방까지 더해지면서, 여권 내 갈등의 전선은 더욱 확대되는 양상입니다.\n\n연합뉴스TV 정주희입니다.\n\n[영상취재 김성수 박태범 김상훈 홍수호]\n\n[영상편집 함성웅]\n\n[그래픽 문수진]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정주희(gee@yna.co.kr)",
-          "content:encodedSnippet": "[앵커]\n\n이재명 대통령이 \"권력을 얻거나 잃었을 때 극단적 광인 행태를 보이는 사람들이 있다\"고 비판하는 글을 올렸습니다.\n\n유시민 작가가 이 대통령을 공개 비판한 직후라, 유 작가를 겨냥한 것이란 해석이 나왔는데요.\n\n친명계 의원들도 유 작가의 발언에 거세게 반발했습니다.\n\n정주희 기자입니다.\n\n[기자]\n\n이재명 대통령은 SNS에 \"인간의 본성을 시험하려면 권력을 주어보라\"는 미국 정치가의 말을 인용하며 \"권력을 얻거나 잃었을 때 도저히 이해할 수 없는 극단적 광인 행태를 보이는 사람들이 있다\"고 적었습니다.\n\n'절대반지'와 '완장'을 언급하며 \"권력을 얻거나 잃으면서 자신까지 잃고, 심지어 사회에 해악을 끼치는 사람들을 보면 참 안타깝다\"고 했습니다.\n\n구체적 설명을 덧붙이지는 않았지만, 여당 안팎에서는 이 대통령을 권력 중독이라고 공개 비판한 유 작가를 겨냥한 것이란 해석이 나왔습니다.\n\n전날 유 작가는 윤석열 전 대통령에 빗대며 이 대통령을 비판했습니다.\n\n<유시민 / 작가 (유튜브 '새날', 지난 1일)> \"권력에 중독되면 타인의 말을 경청하지 않고 자신의 직관을 신뢰하게 돼요. 심각합니다. 모든 증상들이 이재명 대통령은 점점 더 윤석열과 닮아가고 있고요.\"\n\n유 작가는 민주당이 망해가고 있다며 최민희 최고위원 징계를 소설 '동물농장' 속 숙청에 비유하기도 했는데, 친명계는 강하게 반발했습니다.\n\n\"듣기 힘든 저주의 망언\", \"셀럽 권력 중독\"이라며, \"선을 한참 넘었다\", \"배신자의 말로는 역사가 증명한다\"는 등의 격앙된 반응이 쏟아졌습니다.\n\n<이용우 / 더불어민주당 의원 (KBS라디오 '전격시사')> \"막연한 뇌피셜로 이런 주장을 매우 어떻게 보면 심각할 수 있는 주장을 막 하는 거예요.\"\n\n한편, '친청계'에서는 최 최고위원 징계가 과도하다며 신천지 의혹을 제기했던 김민석 대표에게도 책임을 물어야 한다는 주장이 이어졌습니다.\n\n<이성윤 / 더불어민주당 최고위원> \"당원이든 최고위원이든 당 대표든 누구나 같은 기준이 적용돼야…\"\n\n최 최고위원은 \"신천지 의혹 책임을 묻지 않겠다\"며 온도차를 보였지만 신천지 당원 입당 시기는 공개해야 한다고 요구했습니다.\n\n이런 가운데 정청래 전 대표는 SNS에 계엄 당시 CCTV 영상을 올리고 \"내란의 밤 동지였던 사람들이 똘똘 뭉쳐야 한다\"며 \"작금의 상황이 집권여당 일원으로서 국민들께 죄송하고 답답하지만, 어떻게 한번 해보겠다.\n\n제 위치에서 최선을 다하겠다\"고 밝혔습니다.\n\n유시민 작가의 발언을 둘러싼 진영 내 공방까지 더해지면서, 여권 내 갈등의 전선은 더욱 확대되는 양상입니다.\n\n연합뉴스TV 정주희입니다.\n\n[영상취재 김성수 박태범 김상훈 홍수호]\n\n[영상편집 함성웅]\n\n[그래픽 문수진]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정주희(gee@yna.co.kr)",
+          "creator": "장효인",
+          "title": "'최연소' 노벨위원장 전격 해임…과거 부당이득 논란",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261203103242N18",
+          "pubDate": "Thu, 03 Dec 2026 10:32:42 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261203/AKR20261203103242N18_01_i.jpg\" alt=\"\"><span class=\"yna_title\">노르웨이 노벨위원회 위원장 요르겐 바트네 프뤼드네스</span><span class=\"yna_caption\">[EPA=연합뉴스 자료사진 제공]</span><span class=\"yna_description\">[EPA=연합뉴스 자료사진 제공]</span></div>\n노벨평화상 수상자를 결정하는 노벨위원회 위원장이 이례적으로 해임됐습니다.\n\n현지시간 2일 미국 일간 뉴욕타임스(NYT)에 따르면 노르웨이 의회는 이날 투표를 통해 요르겐 바트네 프뤼드네스 노벨위원회 위원장의 위원 임기를 갱신하지 않기로 했습니다.\n\n후임으로는 저명한 신학자인 스툴라 스탈셋을 지명했습니다.\n\nNYT는 현직 위원장이 연임하지 못하는 경우는 매우 드물다고 짚었습니다.\n\n스웨덴이 주관하는 다른 노벨상과 달리, 노벨평화상은 노르웨이 노벨위원회가 수상자를 선정해 시상합니다.\n\n프뤼드네스 위원장은 2021년 노벨위원회 위원으로 뽑혔고, 3년 전 39세의 나이로 역대 최연소 위원장으로 선출됐습니다.\n\n그러나 위원장직을 맡기 전까지 운영했던 비영리 단체의 재정 관리 부실 의혹이 제기되며 압박을 받아왔습니다.\n\n해당 단체는 2011년 7월 연쇄 테러로 70여 명이 숨진 노르웨이 우토야섬의 재건을 돕는 활동을 해 왔습니다.\n\n프뤼드네스 위원장은 12년간 이 단체에 몸담으며 자신의 저서를 해당 단체에 판매해 수익을 얻은 점이 뒤늦게 알려졌습니다.\n\nNYT는 이번 사태로 노벨위원회가 정치와 완전히 무관하지 않다는 점이 드러났다고 지적했습니다.\n\n전임 노벨위원회 위원장이자 프뤼드네스의 변호사로도 활동했던 베리트 라이스-안데르센은 프뤼드네스를 \"지역 정치 게임의 피해자\"라고 옹호했습니다.\n\n#노벨평화상 #노벨위원회\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장효인(hijang@yna.co.kr)",
+          "content:encodedSnippet": "노르웨이 노벨위원회 위원장 요르겐 바트네 프뤼드네스[EPA=연합뉴스 자료사진 제공][EPA=연합뉴스 자료사진 제공]\n노벨평화상 수상자를 결정하는 노벨위원회 위원장이 이례적으로 해임됐습니다.\n\n현지시간 2일 미국 일간 뉴욕타임스(NYT)에 따르면 노르웨이 의회는 이날 투표를 통해 요르겐 바트네 프뤼드네스 노벨위원회 위원장의 위원 임기를 갱신하지 않기로 했습니다.\n\n후임으로는 저명한 신학자인 스툴라 스탈셋을 지명했습니다.\n\nNYT는 현직 위원장이 연임하지 못하는 경우는 매우 드물다고 짚었습니다.\n\n스웨덴이 주관하는 다른 노벨상과 달리, 노벨평화상은 노르웨이 노벨위원회가 수상자를 선정해 시상합니다.\n\n프뤼드네스 위원장은 2021년 노벨위원회 위원으로 뽑혔고, 3년 전 39세의 나이로 역대 최연소 위원장으로 선출됐습니다.\n\n그러나 위원장직을 맡기 전까지 운영했던 비영리 단체의 재정 관리 부실 의혹이 제기되며 압박을 받아왔습니다.\n\n해당 단체는 2011년 7월 연쇄 테러로 70여 명이 숨진 노르웨이 우토야섬의 재건을 돕는 활동을 해 왔습니다.\n\n프뤼드네스 위원장은 12년간 이 단체에 몸담으며 자신의 저서를 해당 단체에 판매해 수익을 얻은 점이 뒤늦게 알려졌습니다.\n\nNYT는 이번 사태로 노벨위원회가 정치와 완전히 무관하지 않다는 점이 드러났다고 지적했습니다.\n\n전임 노벨위원회 위원장이자 프뤼드네스의 변호사로도 활동했던 베리트 라이스-안데르센은 프뤼드네스를 \"지역 정치 게임의 피해자\"라고 옹호했습니다.\n\n#노벨평화상 #노벨위원회\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장효인(hijang@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261202/MYH20261203002153W74.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261203/AKR20261203103242N18_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "정주희",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261203002153W74#comments",
-          "content": "[앵커] 이재명 대통령이 \"권력을 얻거나 잃었을 때 극단적 광인 행태를 보이는 사람들이 있다\"고 비판하는 글을 올렸습니다. 유시민 작가가 이 대통령을 공개 비판한 직후라, 유 작가를 겨냥한 것이란 해석이 나왔는데요. 친명계 의원들도 유 작가의 발언에 거세게 반발했습니다. 정주희 기자입니다. [기자] 이재명 대통령은 SNS에 \"인간의 본성을 시험하려면 권력을 주어보라\"는 미국 정치가의 말을 인용하며 \"권력을 얻거나 잃었을 때 도저히 이해할 ...",
-          "contentSnippet": "[앵커] 이재명 대통령이 \"권력을 얻거나 잃었을 때 극단적 광인 행태를 보이는 사람들이 있다\"고 비판하는 글을 올렸습니다. 유시민 작가가 이 대통령을 공개 비판한 직후라, 유 작가를 겨냥한 것이란 해석이 나왔는데요. 친명계 의원들도 유 작가의 발언에 거세게 반발했습니다. 정주희 기자입니다. [기자] 이재명 대통령은 SNS에 \"인간의 본성을 시험하려면 권력을 주어보라\"는 미국 정치가의 말을 인용하며 \"권력을 얻거나 잃었을 때 도저히 이해할 ...",
-          "guid": "MYH20261203002153W74",
+          "dc:creator": "장효인",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261203103242N18#comments",
+          "content": "노르웨이 노벨위원회 위원장 요르겐 바트네 프뤼드네스[EPA=연합뉴스 자료사진 제공][EPA=연합뉴스 자료사진 제공] 노벨평화상 수상자를 결정하는 노벨위원회 위원장이 이례적으로 해임됐습니다. 현지시간 2일 미국 일간 뉴욕타임스(NYT)에 따르면 노르웨이 의회는 이날 투표를 통해 요르겐 바트네 프뤼드네스 노벨위원회 위원장의 위원 임기를 갱신하지 않기로 했습니다. 후임으로는 저명한 신학자인 스툴라 스탈셋을 지명했습니다. NYT는 현직 위원장이 ...",
+          "contentSnippet": "노르웨이 노벨위원회 위원장 요르겐 바트네 프뤼드네스[EPA=연합뉴스 자료사진 제공][EPA=연합뉴스 자료사진 제공] 노벨평화상 수상자를 결정하는 노벨위원회 위원장이 이례적으로 해임됐습니다. 현지시간 2일 미국 일간 뉴욕타임스(NYT)에 따르면 노르웨이 의회는 이날 투표를 통해 요르겐 바트네 프뤼드네스 노벨위원회 위원장의 위원 임기를 갱신하지 않기로 했습니다. 후임으로는 저명한 신학자인 스툴라 스탈셋을 지명했습니다. NYT는 현직 위원장이 ...",
+          "guid": "AKR20261203103242N18",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-02T15:21:54.000Z"
+          "isoDate": "2026-12-03T01:32:42.000Z"
         },
         {
-          "creator": "김도헌",
-          "title": "국민의힘, 예산안 처리에 \"아쉽지만 나름 최선\"…\"국힘은 들러리\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261203001925S9A",
-          "pubDate": "Thu, 03 Dec 2026 00:19:27 +0900",
-          "content:encoded": "\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261202/AKR20261203001925S9A_01_i.jpg\" alt=\"\"><span class=\"yna_title\">손 맞잡은 여야</span><span class=\"yna_caption\">[연합뉴스 자료사진]</span><span class=\"yna_description\">[연합뉴스 자료사진]</span></div>\n국민의힘은 어제(2일) 여당인 더불어민주당과 합의로 내년도 예산안을 처리한 것과 관련해 미래대응기금 신설을 막지 못한 점을 아쉬워하면서도 국가 채무 관리와 재정 건전성 확보를 위한 제도적 장치를 마련하는 성과를 거뒀다고 자평했습니다.\n\n여야 원내지도부 협상에 참여해 온 김승수 원내운영수석부대표는 페이스북을 통해 \"논란이 됐던 미래대응기금의 국회 통제 장치를 강화하고 국채 상환 근거를 마련했다\"며 \"정부의 기금 운용 계획 변경 범위도 기존 30%에서 20%로 축소했다\"는 점을 성과로 꼽았습니다.\n\n예산결산특별위원회 예산소위 심사에 참여한 송언석 의원도 페이스북 글에서 \"야당이 정부에 요구한 세 가지는 지방에 돌아갈 재원을 보강하고, 기금 여유자금으로 나랏빚 부담을 줄이고, 국회가 정한 예산의 쓰임을 정부가 임의로 바꿀 수 있는 범위를 줄이라는 것이었다\"며 \"여야 합의에 그 요구가 반영됐다\"고 강조했습니다.\n\n예결위 예산소위에서 활동한 나경원 의원 역시 SNS에 \"거대 여당이 밀어붙인 확장 예산 앞에서 국민의힘으로서는 나름대로 최선의 선택을 했다\"며 \"정부안 대비 순증을 4.1조 원에 그치게 했고, 그 순증분은 추가 국채 발행 없이 메우기로 했으며, 국채 순증 발행 규모는 정부안보다 5조 원을 더 줄였다\"고 말했습니다.\n\n이어 \"미래대응기금을 완전히 폐지하지 못한 것은 못내 아쉽다\"며 \"국회의 예산 심사를 우회하는 기금은 아예 없앴어야 맞는다\"면서도 \"정부가 국회 동의 없이 30%까지 마음대로 바꿀 수 있었던 자체 변경 범위를 20%로 낮췄고, 남는 돈은 나랏빚 갚는 데 쓸 수 있도록 근거를 새로 만들었다\"고 덧붙였습니다.\n\n국민의힘은 보도자료를 내고 \"적자 국채 5조 원 축소, 지방교부세 10조 원 복원을 관철했고, 사립대 등록금 부담 인하를 내년 예산안에 포함했다\"며 \"'국민 민생 예산'을 15조 5,166억 원 증액시키는 성과를 거뒀다\"고 강조했습니다.\n\n다만 일각에서는 불만의 목소리도 나왔습니다.\n\n유승민 전 의원은 페이스북을 통해 \"소수 야당으로서 이만큼이라도 합의하는 게 여당의 일방적 통과보다 낫다고 생각하겠지만, 이 합의의 대가로 국가 재정의 중요한 원칙과 명분을 훼손하는 데 국민의힘이 들러리를 서게 된 것은 뼈아픈 대목\"이라고 말했습니다.\n\n또 \"미래대응기금은 오랫동안 국민의힘이 고수해 온 재정 원칙을 크게 훼손하는 것으로 끝까지 반대했어야 한다\"고 지적했습니다.\n\n재정경제기획위원회 소속 박수영 의원은 페이스북 글에서 \"정부가 크게 양보한 듯 생색을 내지만 실상은 한 발짝도 물러서지 않았다\"며 \"국채도, 세법도, 미래대응기금도 그대로\"라고 비판했습니다.\n\n#국회 #예산안 #국민의힘\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김도헌(dohoney@yna.co.kr)",
-          "content:encodedSnippet": "손 맞잡은 여야[연합뉴스 자료사진][연합뉴스 자료사진]\n국민의힘은 어제(2일) 여당인 더불어민주당과 합의로 내년도 예산안을 처리한 것과 관련해 미래대응기금 신설을 막지 못한 점을 아쉬워하면서도 국가 채무 관리와 재정 건전성 확보를 위한 제도적 장치를 마련하는 성과를 거뒀다고 자평했습니다.\n\n여야 원내지도부 협상에 참여해 온 김승수 원내운영수석부대표는 페이스북을 통해 \"논란이 됐던 미래대응기금의 국회 통제 장치를 강화하고 국채 상환 근거를 마련했다\"며 \"정부의 기금 운용 계획 변경 범위도 기존 30%에서 20%로 축소했다\"는 점을 성과로 꼽았습니다.\n\n예산결산특별위원회 예산소위 심사에 참여한 송언석 의원도 페이스북 글에서 \"야당이 정부에 요구한 세 가지는 지방에 돌아갈 재원을 보강하고, 기금 여유자금으로 나랏빚 부담을 줄이고, 국회가 정한 예산의 쓰임을 정부가 임의로 바꿀 수 있는 범위를 줄이라는 것이었다\"며 \"여야 합의에 그 요구가 반영됐다\"고 강조했습니다.\n\n예결위 예산소위에서 활동한 나경원 의원 역시 SNS에 \"거대 여당이 밀어붙인 확장 예산 앞에서 국민의힘으로서는 나름대로 최선의 선택을 했다\"며 \"정부안 대비 순증을 4.1조 원에 그치게 했고, 그 순증분은 추가 국채 발행 없이 메우기로 했으며, 국채 순증 발행 규모는 정부안보다 5조 원을 더 줄였다\"고 말했습니다.\n\n이어 \"미래대응기금을 완전히 폐지하지 못한 것은 못내 아쉽다\"며 \"국회의 예산 심사를 우회하는 기금은 아예 없앴어야 맞는다\"면서도 \"정부가 국회 동의 없이 30%까지 마음대로 바꿀 수 있었던 자체 변경 범위를 20%로 낮췄고, 남는 돈은 나랏빚 갚는 데 쓸 수 있도록 근거를 새로 만들었다\"고 덧붙였습니다.\n\n국민의힘은 보도자료를 내고 \"적자 국채 5조 원 축소, 지방교부세 10조 원 복원을 관철했고, 사립대 등록금 부담 인하를 내년 예산안에 포함했다\"며 \"'국민 민생 예산'을 15조 5,166억 원 증액시키는 성과를 거뒀다\"고 강조했습니다.\n\n다만 일각에서는 불만의 목소리도 나왔습니다.\n\n유승민 전 의원은 페이스북을 통해 \"소수 야당으로서 이만큼이라도 합의하는 게 여당의 일방적 통과보다 낫다고 생각하겠지만, 이 합의의 대가로 국가 재정의 중요한 원칙과 명분을 훼손하는 데 국민의힘이 들러리를 서게 된 것은 뼈아픈 대목\"이라고 말했습니다.\n\n또 \"미래대응기금은 오랫동안 국민의힘이 고수해 온 재정 원칙을 크게 훼손하는 것으로 끝까지 반대했어야 한다\"고 지적했습니다.\n\n재정경제기획위원회 소속 박수영 의원은 페이스북 글에서 \"정부가 크게 양보한 듯 생색을 내지만 실상은 한 발짝도 물러서지 않았다\"며 \"국채도, 세법도, 미래대응기금도 그대로\"라고 비판했습니다.\n\n#국회 #예산안 #국민의힘\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김도헌(dohoney@yna.co.kr)",
+          "creator": "정지훈",
+          "title": "출근·등교 시간에 수돗물 끊겨…대구 성당동 130여 세대 불편",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261203103130K9s",
+          "pubDate": "Thu, 03 Dec 2026 10:31:30 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261203/AKR20261203103130K9s_01_i.jpg\" alt=\"\"><span class=\"yna_title\">상수도관 파열 복구 현장</span><span class=\"yna_caption\">[화면=대구 달서구]</span><span class=\"yna_description\">[화면=대구 달서구]</span></div>\n대구 달서구 성당동에서 상수도관이 파열돼 출근·등교 시간대부터 130여 세대의 수돗물 공급이 중단돼 주민들이 불편을 겪고 있습니다.\n\n오늘(3일) 오전 2시쯤 성당동의 한 도로에 매설된 상수도관이 터졌습니다.\n\n흘러나온 물이 한때 도로 주변에 고이면서 경찰 등이 현장을 통제했습니다.\n\n시는 복구 작업을 위해 오전 7시 30분부터 성당동 일대 130여 세대의 수돗물 공급을 중단했습니다.\n\n단수는 낮 12시까지 이어질 예정입니다.\n\n당국은 굴착기를 동원해 도로를 파내고 파열 원인과 손상 부위를 확인하며 복구 작업을 진행하고 있습니다.\n\n#대구_달서구 #상수도관_파열 #단수 #출근길 #주민불편\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정지훈(daegurain@yna.co.kr)",
+          "content:encodedSnippet": "상수도관 파열 복구 현장[화면=대구 달서구][화면=대구 달서구]\n대구 달서구 성당동에서 상수도관이 파열돼 출근·등교 시간대부터 130여 세대의 수돗물 공급이 중단돼 주민들이 불편을 겪고 있습니다.\n\n오늘(3일) 오전 2시쯤 성당동의 한 도로에 매설된 상수도관이 터졌습니다.\n\n흘러나온 물이 한때 도로 주변에 고이면서 경찰 등이 현장을 통제했습니다.\n\n시는 복구 작업을 위해 오전 7시 30분부터 성당동 일대 130여 세대의 수돗물 공급을 중단했습니다.\n\n단수는 낮 12시까지 이어질 예정입니다.\n\n당국은 굴착기를 동원해 도로를 파내고 파열 원인과 손상 부위를 확인하며 복구 작업을 진행하고 있습니다.\n\n#대구_달서구 #상수도관_파열 #단수 #출근길 #주민불편\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정지훈(daegurain@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261202/AKR20261203001925S9A_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261203/AKR20261203103130K9s_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "김도헌",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261203001925S9A#comments",
-          "content": "손 맞잡은 여야[연합뉴스 자료사진][연합뉴스 자료사진] 국민의힘은 어제(2일) 여당인 더불어민주당과 합의로 내년도 예산안을 처리한 것과 관련해 미래대응기금 신설을 막지 못한 점을 아쉬워하면서도 국가 채무 관리와 재정 건전성 확보를 위한 제도적 장치를 마련하는 성과를 거뒀다고 자평했습니다. 여야 원내지도부 협상에 참여해 온 김승수 원내운영수석부대표는 페이스북을 통해 \"논란이 됐던 미래대응기금의 국회 통제 장치를 강화하고 국채 상환 근거를 마...",
-          "contentSnippet": "손 맞잡은 여야[연합뉴스 자료사진][연합뉴스 자료사진] 국민의힘은 어제(2일) 여당인 더불어민주당과 합의로 내년도 예산안을 처리한 것과 관련해 미래대응기금 신설을 막지 못한 점을 아쉬워하면서도 국가 채무 관리와 재정 건전성 확보를 위한 제도적 장치를 마련하는 성과를 거뒀다고 자평했습니다. 여야 원내지도부 협상에 참여해 온 김승수 원내운영수석부대표는 페이스북을 통해 \"논란이 됐던 미래대응기금의 국회 통제 장치를 강화하고 국채 상환 근거를 마...",
-          "guid": "AKR20261203001925S9A",
+          "dc:creator": "정지훈",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261203103130K9s#comments",
+          "content": "상수도관 파열 복구 현장[화면=대구 달서구][화면=대구 달서구] 대구 달서구 성당동에서 상수도관이 파열돼 출근·등교 시간대부터 130여 세대의 수돗물 공급이 중단돼 주민들이 불편을 겪고 있습니다. 오늘(3일) 오전 2시쯤 성당동의 한 도로에 매설된 상수도관이 터졌습니다. 흘러나온 물이 한때 도로 주변에 고이면서 경찰 등이 현장을 통제했습니다. 시는 복구 작업을 위해 오전 7시 30분부터 성당동 일대 130여 세대의 수돗물 공급을 중단했습니...",
+          "contentSnippet": "상수도관 파열 복구 현장[화면=대구 달서구][화면=대구 달서구] 대구 달서구 성당동에서 상수도관이 파열돼 출근·등교 시간대부터 130여 세대의 수돗물 공급이 중단돼 주민들이 불편을 겪고 있습니다. 오늘(3일) 오전 2시쯤 성당동의 한 도로에 매설된 상수도관이 터졌습니다. 흘러나온 물이 한때 도로 주변에 고이면서 경찰 등이 현장을 통제했습니다. 시는 복구 작업을 위해 오전 7시 30분부터 성당동 일대 130여 세대의 수돗물 공급을 중단했습니...",
+          "guid": "AKR20261203103130K9s",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-02T15:19:27.000Z"
+          "isoDate": "2026-12-03T01:31:30.000Z"
         },
         {
-          "creator": "강은나래",
-          "title": "미래기금 신설·실거주 1주택자 종부세 공제 14억…국회 통과",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261203001823aAS",
-          "pubDate": "Thu, 03 Dec 2026 00:18:24 +0900",
-          "content:encoded": "국회는 어제(2일) 본회의를 열고 미래대응기금 설치법과 종부세법·소득세법 개정안 등 예산 부수법안을 처리했습니다.\n\n반도체 호황에 따른 초과 세수를 적립하는 미래대응기금이 새로 만들어지고, 정부가 국회 의결 없이 바꿀 수 있는 지출 한도는 20%로 정해졌습니다.\n\n실거주 1주택자의 종부세 기본공제액은 12억 원에서 14억 원으로 오르고, 양도세 장기보유특별공제는 보유보다 거주 기간 중심으로 바뀝니다.\n\n가상자산 소득 과세는 2029년으로 2년 더 미뤄졌고, 상장사 대주주의 이른바 '주가 누르기'를 막는 상속·증여세법 개정안도 통과됐습니다.\n\n또 반도체와 전기차 등 7개 분야 전략 품목에 국내생산세액공제가 신설되고, 월세 세액공제 한도는 연 1천만 원에서 1,400만 원으로 높아집니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강은나래(rae@yna.co.kr)",
-          "content:encodedSnippet": "국회는 어제(2일) 본회의를 열고 미래대응기금 설치법과 종부세법·소득세법 개정안 등 예산 부수법안을 처리했습니다.\n\n반도체 호황에 따른 초과 세수를 적립하는 미래대응기금이 새로 만들어지고, 정부가 국회 의결 없이 바꿀 수 있는 지출 한도는 20%로 정해졌습니다.\n\n실거주 1주택자의 종부세 기본공제액은 12억 원에서 14억 원으로 오르고, 양도세 장기보유특별공제는 보유보다 거주 기간 중심으로 바뀝니다.\n\n가상자산 소득 과세는 2029년으로 2년 더 미뤄졌고, 상장사 대주주의 이른바 '주가 누르기'를 막는 상속·증여세법 개정안도 통과됐습니다.\n\n또 반도체와 전기차 등 7개 분야 전략 품목에 국내생산세액공제가 신설되고, 월세 세액공제 한도는 연 1천만 원에서 1,400만 원으로 높아집니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강은나래(rae@yna.co.kr)",
+          "creator": "이은파",
+          "title": "AI와 공연예술의 융합 '어게인 백제' 12일 공주 호서극장서 첫선",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261203103105TRU",
+          "pubDate": "Thu, 03 Dec 2026 10:31:06 +0900",
+          "content:encoded": "AI 기반 하이브리드 실연극으로 백제 역사와 문화 재조명\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261203/AKR20261203103105TRU_01_i.jpg\" alt=\"\"><span class=\"yna_title\">AI 기반 하이브리드 실연극 '어게인 백제' 포스터</span><span class=\"yna_caption\">[공주시 제공. 재판매 및 DB 금지]</span><span class=\"yna_description\">[공주시 제공. 재판매 및 DB 금지]</span></div>\n\n인공지능(AI) 기반 하이브리드 실연극 '어게인 백제(Again Baekje)'가 오는 12일 충남 공주시 호서극장에서 첫선을 보입니다.\n\n공주문화관광재단이 주최·주관하고 공주시가 후원하는 어게인 백제는 한성백제 멸망 이후의 혼란기를 배경으로 동성왕 시해와 무령왕 즉위, 백가의 반란을 중심으로 백제의 위기와 재건의 역사를 극적으로 풀어낸 역사드라마입니다.\n\n고마플랜이 제작하고 오창석 감독이 극본과 연출을 맡은 이번 작품은 AI 영상기술과 전문 배우들의 무대 실연을 유기적으로 결합한 새로운 형태의 융복합 공연 콘텐츠입니다.\n\n기존 연극의 물리적 공간과 시간적 한계를 극복하기 위해 AI 기반의 가상 인물과 역사적 공간을 구현하고, 실제 배우와 영상 속 인물의 상호작용을 통해 관객의 몰입감을 높이는 몰입형 공연기법을 적용했습니다.\n\n특히 왕궁과 가림성, 전투 현장 등 다채로운 역사적 공간을 AI 영상으로 생생하게 구현하고, 배우의 동선과 대사, 영상의 장면 전환, 음향, 조명을 정교하게 연계해 영화적 영상미와 연극 특유의 현장성을 동시에 경험할 수 있도록 구성했습니다.\n\n이 작품에는 송용태, 임병기, 정승호, 이경영, 이화영, 노현희, 김하림 등 베테랑 중견 배우들과 KBS 역사드라마 전문 제작진이 대거 참여해 작품의 전문성과 완성도를 한층 높였습니다.\n\n오창석 감독은 2년 전부터 과학기술과 공연예술의 융합을 구상해 왔으며, 이번 시범공연을 통해 AI 영상과 무대 실연을 결합한 독자적인 공연 제작방식의 실현 가능성과 확장성을 모색할 계획입니다.\n\n이번 공연은 백제의 역사문화자원을 현대적 기술과 예술적 감각으로 재해석하는 한편 지역 문화관광 콘텐츠의 경쟁력을 강화하고 미래형 공연예술의 새로운 방향을 제시한다는 점에서 의미가 크다고 시는 설명했습니다.\n\n공연은 오는 12일 오후 4시와 오후 7시 두 차례 진행되며, 관람료는 전석 무료입니다. 예매는 호서극장 누리집을 통해 선착순으로 진행됩니다.\n\n최원철 시장은 \"백제의 찬란한 역사와 첨단 인공지능 기술이 결합한 이번 공연이 시민과 관광객에게 색다른 문화적 감동을 선사할 것으로 기대한다\"며 \"지역의 고유한 역사문화자원을 활용한 창의적이고 수준 높은 문화예술 콘텐츠를 꾸준히 선보이겠다\"고 말했습니다.\n\n#공주시 #어게인백제 #AI기반하이브리드실연극\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이은파(sw21@yna.co.kr)",
+          "content:encodedSnippet": "AI 기반 하이브리드 실연극으로 백제 역사와 문화 재조명\n\nAI 기반 하이브리드 실연극 '어게인 백제' 포스터[공주시 제공. 재판매 및 DB 금지][공주시 제공. 재판매 및 DB 금지]\n\n인공지능(AI) 기반 하이브리드 실연극 '어게인 백제(Again Baekje)'가 오는 12일 충남 공주시 호서극장에서 첫선을 보입니다.\n\n공주문화관광재단이 주최·주관하고 공주시가 후원하는 어게인 백제는 한성백제 멸망 이후의 혼란기를 배경으로 동성왕 시해와 무령왕 즉위, 백가의 반란을 중심으로 백제의 위기와 재건의 역사를 극적으로 풀어낸 역사드라마입니다.\n\n고마플랜이 제작하고 오창석 감독이 극본과 연출을 맡은 이번 작품은 AI 영상기술과 전문 배우들의 무대 실연을 유기적으로 결합한 새로운 형태의 융복합 공연 콘텐츠입니다.\n\n기존 연극의 물리적 공간과 시간적 한계를 극복하기 위해 AI 기반의 가상 인물과 역사적 공간을 구현하고, 실제 배우와 영상 속 인물의 상호작용을 통해 관객의 몰입감을 높이는 몰입형 공연기법을 적용했습니다.\n\n특히 왕궁과 가림성, 전투 현장 등 다채로운 역사적 공간을 AI 영상으로 생생하게 구현하고, 배우의 동선과 대사, 영상의 장면 전환, 음향, 조명을 정교하게 연계해 영화적 영상미와 연극 특유의 현장성을 동시에 경험할 수 있도록 구성했습니다.\n\n이 작품에는 송용태, 임병기, 정승호, 이경영, 이화영, 노현희, 김하림 등 베테랑 중견 배우들과 KBS 역사드라마 전문 제작진이 대거 참여해 작품의 전문성과 완성도를 한층 높였습니다.\n\n오창석 감독은 2년 전부터 과학기술과 공연예술의 융합을 구상해 왔으며, 이번 시범공연을 통해 AI 영상과 무대 실연을 결합한 독자적인 공연 제작방식의 실현 가능성과 확장성을 모색할 계획입니다.\n\n이번 공연은 백제의 역사문화자원을 현대적 기술과 예술적 감각으로 재해석하는 한편 지역 문화관광 콘텐츠의 경쟁력을 강화하고 미래형 공연예술의 새로운 방향을 제시한다는 점에서 의미가 크다고 시는 설명했습니다.\n\n공연은 오는 12일 오후 4시와 오후 7시 두 차례 진행되며, 관람료는 전석 무료입니다. 예매는 호서극장 누리집을 통해 선착순으로 진행됩니다.\n\n최원철 시장은 \"백제의 찬란한 역사와 첨단 인공지능 기술이 결합한 이번 공연이 시민과 관광객에게 색다른 문화적 감동을 선사할 것으로 기대한다\"며 \"지역의 고유한 역사문화자원을 활용한 창의적이고 수준 높은 문화예술 콘텐츠를 꾸준히 선보이겠다\"고 말했습니다.\n\n#공주시 #어게인백제 #AI기반하이브리드실연극\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이은파(sw21@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261202/MYH20261203001823aAS.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261203/AKR20261203103105TRU_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "강은나래",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261203001823aAS#comments",
-          "content": "국회는 어제(2일) 본회의를 열고 미래대응기금 설치법과 종부세법·소득세법 개정안 등 예산 부수법안을 처리했습니다. 반도체 호황에 따른 초과 세수를 적립하는 미래대응기금이 새로 만들어지고, 정부가 국회 의결 없이 바꿀 수 있는 지출 한도는 20%로 정해졌습니다. 실거주 1주택자의 종부세 기본공제액은 12억 원에서 14억 원으로 오르고, 양도세 장기보유특별공제는 보유보다 거주 기간 중심으로 바뀝니다. 가상자산 소득 과세는 2029년으로 2년 ...",
-          "contentSnippet": "국회는 어제(2일) 본회의를 열고 미래대응기금 설치법과 종부세법·소득세법 개정안 등 예산 부수법안을 처리했습니다. 반도체 호황에 따른 초과 세수를 적립하는 미래대응기금이 새로 만들어지고, 정부가 국회 의결 없이 바꿀 수 있는 지출 한도는 20%로 정해졌습니다. 실거주 1주택자의 종부세 기본공제액은 12억 원에서 14억 원으로 오르고, 양도세 장기보유특별공제는 보유보다 거주 기간 중심으로 바뀝니다. 가상자산 소득 과세는 2029년으로 2년 ...",
-          "guid": "MYH20261203001823aAS",
+          "dc:creator": "이은파",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261203103105TRU#comments",
+          "content": "AI 기반 하이브리드 실연극으로 백제 역사와 문화 재조명 AI 기반 하이브리드 실연극 '어게인 백제' 포스터[공주시 제공. 재판매 및 DB 금지][공주시 제공. 재판매 및 DB 금지] 인공지능(AI) 기반 하이브리드 실연극 '어게인 백제(Again Baekje)'가 오는 12일 충남 공주시 호서극장에서 첫선을 보입니다. 공주문화관광재단이 주최·주관하고 공주시가 후원하는 어게인 백제는 한성백제 멸망 이후의 혼란기를 배경으로 동성왕 시해와 무...",
+          "contentSnippet": "AI 기반 하이브리드 실연극으로 백제 역사와 문화 재조명 AI 기반 하이브리드 실연극 '어게인 백제' 포스터[공주시 제공. 재판매 및 DB 금지][공주시 제공. 재판매 및 DB 금지] 인공지능(AI) 기반 하이브리드 실연극 '어게인 백제(Again Baekje)'가 오는 12일 충남 공주시 호서극장에서 첫선을 보입니다. 공주문화관광재단이 주최·주관하고 공주시가 후원하는 어게인 백제는 한성백제 멸망 이후의 혼란기를 배경으로 동성왕 시해와 무...",
+          "guid": "AKR20261203103105TRU",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-02T15:18:24.000Z"
+          "isoDate": "2026-12-03T01:31:06.000Z"
         },
         {
-          "creator": "정현욱",
-          "title": "[속보] 김정은, 오늘 밤 귀국길 오를 듯…열대 열차 지연",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261203001626P2j",
-          "pubDate": "Thu, 03 Dec 2026 00:16:29 +0900",
-          "content:encoded": "조금 전 들어온 속보 전해드리겠습니다.\n\n김정은 북한 국무위원장이 오늘 밤 귀국길에 오를 것이라는 소식이 들어왔는데요.\n\n이로 인해서 일대 열차가 지연됐다는 소식도 들어왔습니다.\n\n또, 톈진 호텔 예약이 재개 됐고, 주변 교통 통제도 해제 됐다는 소식이 들어왔습니다.\n\n김정은 위원장은 귀국길에 중국 내 추가 시찰 가능성도 거론되고 있습니다.\n\n더 자세한 내용은 들어오는 대로 전해드리겠습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정현욱(junghw@yna.co.kr)",
-          "content:encodedSnippet": "조금 전 들어온 속보 전해드리겠습니다.\n\n김정은 북한 국무위원장이 오늘 밤 귀국길에 오를 것이라는 소식이 들어왔는데요.\n\n이로 인해서 일대 열차가 지연됐다는 소식도 들어왔습니다.\n\n또, 톈진 호텔 예약이 재개 됐고, 주변 교통 통제도 해제 됐다는 소식이 들어왔습니다.\n\n김정은 위원장은 귀국길에 중국 내 추가 시찰 가능성도 거론되고 있습니다.\n\n더 자세한 내용은 들어오는 대로 전해드리겠습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정현욱(junghw@yna.co.kr)",
+          "creator": "이은파",
+          "title": "청양 우산성 2차 발굴조사…백제부터 조선까지 성곽 변천사 확인",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261203103047AAI",
+          "pubDate": "Thu, 03 Dec 2026 10:30:48 +0900",
+          "content:encoded": "백제 연화문수막새·벼루편 등도 출토… 우산성 역사적·학술적 가치 재조명\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261203/AKR20261203103047AAI_01_i.jpeg\" alt=\"\"><span class=\"yna_title\">청양 우산성 서문지 발굴조사 장면</span><span class=\"yna_caption\">[청양군 제공. 재판매 및 DB 금지]</span><span class=\"yna_description\">[청양군 제공. 재판매 및 DB 금지]</span></div>\n\n충남 청양군은 최근 충남기념물인 청양읍 송방리 우산성에 대한 2차 발굴 조사 결과 백제부터 조선시대까지 이어지는 성벽과 문지(門址)의 변화 양상을 확인했다고 오늘(3일) 밝혔습니다.\n\n2023년 10월부터 10개월간 진행된 1차 발굴조사에서는 백제 성벽과 유물을 확인한 바 있습니다.\n\n이번 조사에서는 서문지 일대에서는 크게 3단계에 걸쳐 조성·개축된 성벽과 문지 흔적이 확인됐습니다.\n\n먼저 1단계인 백제시대 층위에서는 안쪽과 바깥쪽에 잘 다듬은 돌을 쌓고, 그 사이를 돌로 채운 협축식 성벽 구조가 드러났습니다.\n\n특히 성벽 외벽은 최대 15단, 7.3m 높이까지 양호하게 남아 있어 당시 축성기법과 성벽 구조를 구체적으로 살펴볼 수 있는 중요한 자료로 평가됩니다.\n\n성벽 서쪽에서는 배수를 위한 수구 2기도 함께 확인됐습니다.\n\n2단계 통일신라시대 층위에서는 기존 성벽을 보수한 흔적과 함께 문지 통로부의 석축단, 바닥석, 문루 초석으로 추정되는 석재 5매가 확인돼 당시 서문지의 출입 시설과 문루 구조를 파악할 수 있는 단서를 확보했습니다.\n\n이어 3단계 조선시대 층위에서는 기존 문지 시설을 덮고 통로부를 가로지르는 암거형 석축 배수로를 조성한 흔적이 발견돼 우산성이 시대에 따라 성곽과 출입 시설을 변화시키며 계속 활용됐음을 보여줬습니다.\n\n출토 유물도 주목됩니다.\n\n백제 연화문수막새와 벼루편, 인장와를 비롯해 통일신라시대 명문기와와 토기, 조선시대 자기편 등이 다수 출토됐습니다.\n\n특히 백제 유물은 사비도성과의 문화적 연관성을 엿볼 수 있어 우산성이 백제의 주요 거점으로 기능했을 가능성을 뒷받침합니다.\n\n'古良夫..'라는 지역명이 새겨진 통일신라시대 명문기와는 백제 이후에도 우산성이 중요한 거점으로 활용됐음을 입증하는 의미 있는 자료로 꼽힙니다.\n\n발굴　조사 성과를 확인하기 위한 전문가 현장 자문에서도 우산성의 역사적·학술적 가치가 높이 평가됐습니다.\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261203/AKR20261203103047AAI_02_i.jpeg\" alt=\"\"><span class=\"yna_title\">청양 우산성 서문지 발굴조사서 출토된 유물</span><span class=\"yna_caption\">[청양군 제공. 재판매 및 DB 금지]</span><span class=\"yna_description\">[청양군 제공. 재판매 및 DB 금지]</span></div>\n\n국가유산청 한 문화유산위원은 \"최근 발굴된 다른 성곽 유적과 비교해도 성벽의 잔존 상태가 매우 양호하고, 백제 사비기 성벽으로서 왕도 방어에 중요한 역할을 했던 산성으로 판단된다\"며 \"적의 침입을 막기 위해 정교하게 축조된 성곽이라는 점에서 이번 조사 성과가 크다\"고 평가했습니다.\n\n군 관계자는 \"이번 발굴조사는 그동안 추정에 머물렀던 우산성 서문지의 구조와 축성 양상을 구체적으로 확인했다는 점에서 의미가 크다\"며 \"전문가 자문과 추가 학술 검토를 통해 발굴 성과를 면밀히 분석하고 우산성의 역사적 가치를 명확히 밝혀 국가사적 지정 추진과 체계적인 보존·정비에 적극 활용하겠다\" 말했습니다.\n\n#청양군 #우성산 #서문지 #국가유산청 #성곽변천사\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이은파(sw21@yna.co.kr)",
+          "content:encodedSnippet": "백제 연화문수막새·벼루편 등도 출토… 우산성 역사적·학술적 가치 재조명\n\n청양 우산성 서문지 발굴조사 장면[청양군 제공. 재판매 및 DB 금지][청양군 제공. 재판매 및 DB 금지]\n청양 우산성 서문지 발굴조사서 출토된 유물[청양군 제공. 재판매 및 DB 금지][청양군 제공. 재판매 및 DB 금지]\n\n국가유산청 한 문화유산위원은 \"최근 발굴된 다른 성곽 유적과 비교해도 성벽의 잔존 상태가 매우 양호하고, 백제 사비기 성벽으로서 왕도 방어에 중요한 역할을 했던 산성으로 판단된다\"며 \"적의 침입을 막기 위해 정교하게 축조된 성곽이라는 점에서 이번 조사 성과가 크다\"고 평가했습니다.\n\n군 관계자는 \"이번 발굴조사는 그동안 추정에 머물렀던 우산성 서문지의 구조와 축성 양상을 구체적으로 확인했다는 점에서 의미가 크다\"며 \"전문가 자문과 추가 학술 검토를 통해 발굴 성과를 면밀히 분석하고 우산성의 역사적 가치를 명확히 밝혀 국가사적 지정 추진과 체계적인 보존·정비에 적극 활용하겠다\" 말했습니다.\n\n#청양군 #우성산 #서문지 #국가유산청 #성곽변천사\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이은파(sw21@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261202/MYH20261203001626P2j.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261203/AKR20261203103047AAI_01_i.jpeg",
             "type": "image/jpeg"
           },
-          "dc:creator": "정현욱",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261203001626P2j#comments",
-          "content": "조금 전 들어온 속보 전해드리겠습니다. 김정은 북한 국무위원장이 오늘 밤 귀국길에 오를 것이라는 소식이 들어왔는데요. 이로 인해서 일대 열차가 지연됐다는 소식도 들어왔습니다. 또, 톈진 호텔 예약이 재개 됐고, 주변 교통 통제도 해제 됐다는 소식이 들어왔습니다. 김정은 위원장은 귀국길에 중국 내 추가 시찰 가능성도 거론되고 있습니다. 더 자세한 내용은 들어오는 대로 전해드리겠습니다. 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23...",
-          "contentSnippet": "조금 전 들어온 속보 전해드리겠습니다. 김정은 북한 국무위원장이 오늘 밤 귀국길에 오를 것이라는 소식이 들어왔는데요. 이로 인해서 일대 열차가 지연됐다는 소식도 들어왔습니다. 또, 톈진 호텔 예약이 재개 됐고, 주변 교통 통제도 해제 됐다는 소식이 들어왔습니다. 김정은 위원장은 귀국길에 중국 내 추가 시찰 가능성도 거론되고 있습니다. 더 자세한 내용은 들어오는 대로 전해드리겠습니다. 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23...",
-          "guid": "MYH20261203001626P2j",
+          "dc:creator": "이은파",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261203103047AAI#comments",
+          "content": "백제 연화문수막새·벼루편 등도 출토… 우산성 역사적·학술적 가치 재조명 청양 우산성 서문지 발굴조사 장면[청양군 제공. 재판매 및 DB 금지][청양군 제공. 재판매 및 DB 금지] 충남 청양군은 최근 충남기념물인 청양읍 송방리 우산성에 대한 2차 발굴 조사 결과 백제부터 조선시대까지 이어지는 성벽과 문지(門址)의 변화 양상을 확인했다고 오늘(3일) 밝혔습니다. 2023년 10월부터 10개월간 진행된 1차 발굴조사에서는 백제 성벽과 유물을 ...",
+          "contentSnippet": "백제 연화문수막새·벼루편 등도 출토… 우산성 역사적·학술적 가치 재조명 청양 우산성 서문지 발굴조사 장면[청양군 제공. 재판매 및 DB 금지][청양군 제공. 재판매 및 DB 금지] 충남 청양군은 최근 충남기념물인 청양읍 송방리 우산성에 대한 2차 발굴 조사 결과 백제부터 조선시대까지 이어지는 성벽과 문지(門址)의 변화 양상을 확인했다고 오늘(3일) 밝혔습니다. 2023년 10월부터 10개월간 진행된 1차 발굴조사에서는 백제 성벽과 유물을 ...",
+          "guid": "AKR20261203103047AAI",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-02T15:16:29.000Z"
+          "isoDate": "2026-12-03T01:30:48.000Z"
         },
         {
-          "creator": "강은나래",
-          "title": "825조 예산안 국회 통과…추가 국채 없이 4.1조 증액",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261203000851kOt",
-          "pubDate": "Thu, 03 Dec 2026 00:08:53 +0900",
-          "content:encoded": "국회는 어제(2일) 본회의를 열고 825조 원 규모의 내년도 예산안을 통과시켰습니다.\n\n정부안보다 4조 1천억 원 늘어난 규모로, 증액분은 추가 국채 발행 없이 미래대응기금으로 충당합니다.\n\n최대 쟁점이던 미래대응기금은 정부가 국회 의결 없이 바꿀 수 있는 범위를 30%에서 20%로 줄였고, 지방재정 15조 8천억 원 지원과 영유아 보육료·참전명예수당 증액 등 내용도 담았습니다.\n\n여야가 법정 시한 당일인 어제(2일) 극적으로 합의하면서, 국회는 선진화법 도입 이후 2년 연속 예산안 처리 시한을 지켰습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강은나래(rae@yna.co.kr)",
-          "content:encodedSnippet": "국회는 어제(2일) 본회의를 열고 825조 원 규모의 내년도 예산안을 통과시켰습니다.\n\n정부안보다 4조 1천억 원 늘어난 규모로, 증액분은 추가 국채 발행 없이 미래대응기금으로 충당합니다.\n\n최대 쟁점이던 미래대응기금은 정부가 국회 의결 없이 바꿀 수 있는 범위를 30%에서 20%로 줄였고, 지방재정 15조 8천억 원 지원과 영유아 보육료·참전명예수당 증액 등 내용도 담았습니다.\n\n여야가 법정 시한 당일인 어제(2일) 극적으로 합의하면서, 국회는 선진화법 도입 이후 2년 연속 예산안 처리 시한을 지켰습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강은나래(rae@yna.co.kr)",
+          "creator": "이은파",
+          "title": "아산시, 충남 최초 기본사회 조례 제정…아산형 정책 추진 본격화",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261203103019nsY",
+          "pubDate": "Thu, 03 Dec 2026 10:30:20 +0900",
+          "content:encoded": "5년 종합계획·기본사회위 설치 근거 마련…시민 기본적 삶 보장 정책체계 구축\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261203/AKR20261203103019nsY_01_i.jpg\" alt=\"\"><span class=\"yna_title\">아산시청 전경</span><span class=\"yna_caption\">[아산시 제공. 재판매 및 DB 금지]</span><span class=\"yna_description\">[아산시 제공. 재판매 및 DB 금지]</span></div>\n\n충남 아산시가 도내 최초로 기본사회 실현을 위한 조례를 제정하고, 시민 누구나 기본적인 삶을 누릴 수 있는 아산형 기본사회 정책을 본격 추진합니다.\n\n오늘(3일) 아산시의회는 전날 열린 제269회 제2차 정례회 제2차 본회의에서 시가 제출한 '기본사회 실현을 위한 기본 조례안'을 수정 의결했습니다.\n\n해당 조례는 오는 15일 공포와 동시에 시행될 예정입니다.\n\n기본사회는 시민 누구나 사는 곳과 관계없이 기본적인 삶의 조건을 보장받는 사회를 말합니다.\n\n시는 지역 특성과 재정 여건 등을 고려해 주거·돌봄·교육·교통·소득·일자리 등 부서별로 분산된 정책을 연계·조정하는 통합 정책체계를 구축할 계획입니다.\n\n정부는 지난 4월 대통령 소속 기본사회위원회를 출범시킨 데 이어 9월 지방정부 추진 지침을 통해 조례에 근거한 지역 기본사회위원회 구성을 제시했습니다.\n\n시는 정부의 기본사회 정책을 지역에서 구체화할 제도적 기반을 충남에서 가장 먼저 마련하게 됐습니다.\n\n조례에는 ▲ 5년 단위 종합계획과 매년 세부 실행계획 수립 ▲ 정책을 심의·조정할 30명 이내의 기본사회위원회 설치 ▲ 실태조사와 시민참여 등이 담겼습니다.\n\n시의회 심사 과정에서는 읍·면·동별 생활 서비스 격차를 계획에 반영하고, 종합계획과 추진실적을 시의회에 보고하도록 하는 내용이 추가됐습니다.\n\n시는 지난해 7월 충남 최초로 기본사회 전담팀을 신설하는 등 정책 추진 기반을 다져왔습니다.\n\n해당 조례 시행에 따라 내년 상반기 기본사회위원회를 구성하고, 같은 해 세부 실행계획을 수립해 부서별 정책을 유기적으로 연계·추진할 방침입니다.\n\n오세현 시장은 \"성장의 결실이 시민 한 분 한 분의 더 나은 삶으로 이어질 때 50만 자족도시 아산이 완성된다\"며 \"이번 조례는 시의회와 함께 다듬어낸 아산형 기본사회의 제도적 기틀\"이라고 말했습니다.\n\n#아산시 #기본사회 #충남최초 #시민기본적삶보장\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이은파(sw21@yna.co.kr)",
+          "content:encodedSnippet": "5년 종합계획·기본사회위 설치 근거 마련…시민 기본적 삶 보장 정책체계 구축\n\n아산시청 전경[아산시 제공. 재판매 및 DB 금지][아산시 제공. 재판매 및 DB 금지]\n\n충남 아산시가 도내 최초로 기본사회 실현을 위한 조례를 제정하고, 시민 누구나 기본적인 삶을 누릴 수 있는 아산형 기본사회 정책을 본격 추진합니다.\n\n오늘(3일) 아산시의회는 전날 열린 제269회 제2차 정례회 제2차 본회의에서 시가 제출한 '기본사회 실현을 위한 기본 조례안'을 수정 의결했습니다.\n\n해당 조례는 오는 15일 공포와 동시에 시행될 예정입니다.\n\n기본사회는 시민 누구나 사는 곳과 관계없이 기본적인 삶의 조건을 보장받는 사회를 말합니다.\n\n시는 지역 특성과 재정 여건 등을 고려해 주거·돌봄·교육·교통·소득·일자리 등 부서별로 분산된 정책을 연계·조정하는 통합 정책체계를 구축할 계획입니다.\n\n정부는 지난 4월 대통령 소속 기본사회위원회를 출범시킨 데 이어 9월 지방정부 추진 지침을 통해 조례에 근거한 지역 기본사회위원회 구성을 제시했습니다.\n\n시는 정부의 기본사회 정책을 지역에서 구체화할 제도적 기반을 충남에서 가장 먼저 마련하게 됐습니다.\n\n조례에는 ▲ 5년 단위 종합계획과 매년 세부 실행계획 수립 ▲ 정책을 심의·조정할 30명 이내의 기본사회위원회 설치 ▲ 실태조사와 시민참여 등이 담겼습니다.\n\n시의회 심사 과정에서는 읍·면·동별 생활 서비스 격차를 계획에 반영하고, 종합계획과 추진실적을 시의회에 보고하도록 하는 내용이 추가됐습니다.\n\n시는 지난해 7월 충남 최초로 기본사회 전담팀을 신설하는 등 정책 추진 기반을 다져왔습니다.\n\n해당 조례 시행에 따라 내년 상반기 기본사회위원회를 구성하고, 같은 해 세부 실행계획을 수립해 부서별 정책을 유기적으로 연계·추진할 방침입니다.\n\n오세현 시장은 \"성장의 결실이 시민 한 분 한 분의 더 나은 삶으로 이어질 때 50만 자족도시 아산이 완성된다\"며 \"이번 조례는 시의회와 함께 다듬어낸 아산형 기본사회의 제도적 기틀\"이라고 말했습니다.\n\n#아산시 #기본사회 #충남최초 #시민기본적삶보장\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이은파(sw21@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261202/MYH20261203000851kOt.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261203/AKR20261203103019nsY_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "강은나래",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261203000851kOt#comments",
-          "content": "국회는 어제(2일) 본회의를 열고 825조 원 규모의 내년도 예산안을 통과시켰습니다. 정부안보다 4조 1천억 원 늘어난 규모로, 증액분은 추가 국채 발행 없이 미래대응기금으로 충당합니다. 최대 쟁점이던 미래대응기금은 정부가 국회 의결 없이 바꿀 수 있는 범위를 30%에서 20%로 줄였고, 지방재정 15조 8천억 원 지원과 영유아 보육료·참전명예수당 증액 등 내용도 담았습니다. 여야가 법정 시한 당일인 어제(2일) 극적으로 합의하면서, 국회...",
-          "contentSnippet": "국회는 어제(2일) 본회의를 열고 825조 원 규모의 내년도 예산안을 통과시켰습니다. 정부안보다 4조 1천억 원 늘어난 규모로, 증액분은 추가 국채 발행 없이 미래대응기금으로 충당합니다. 최대 쟁점이던 미래대응기금은 정부가 국회 의결 없이 바꿀 수 있는 범위를 30%에서 20%로 줄였고, 지방재정 15조 8천억 원 지원과 영유아 보육료·참전명예수당 증액 등 내용도 담았습니다. 여야가 법정 시한 당일인 어제(2일) 극적으로 합의하면서, 국회...",
-          "guid": "MYH20261203000851kOt",
+          "dc:creator": "이은파",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261203103019nsY#comments",
+          "content": "5년 종합계획·기본사회위 설치 근거 마련…시민 기본적 삶 보장 정책체계 구축 아산시청 전경[아산시 제공. 재판매 및 DB 금지][아산시 제공. 재판매 및 DB 금지] 충남 아산시가 도내 최초로 기본사회 실현을 위한 조례를 제정하고, 시민 누구나 기본적인 삶을 누릴 수 있는 아산형 기본사회 정책을 본격 추진합니다. 오늘(3일) 아산시의회는 전날 열린 제269회 제2차 정례회 제2차 본회의에서 시가 제출한 '기본사회 실현을 위한 기본 조례안'...",
+          "contentSnippet": "5년 종합계획·기본사회위 설치 근거 마련…시민 기본적 삶 보장 정책체계 구축 아산시청 전경[아산시 제공. 재판매 및 DB 금지][아산시 제공. 재판매 및 DB 금지] 충남 아산시가 도내 최초로 기본사회 실현을 위한 조례를 제정하고, 시민 누구나 기본적인 삶을 누릴 수 있는 아산형 기본사회 정책을 본격 추진합니다. 오늘(3일) 아산시의회는 전날 열린 제269회 제2차 정례회 제2차 본회의에서 시가 제출한 '기본사회 실현을 위한 기본 조례안'...",
+          "guid": "AKR20261203103019nsY",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-02T15:08:53.000Z"
+          "isoDate": "2026-12-03T01:30:20.000Z"
         },
         {
-          "creator": "홍정원",
-          "title": "[속보] 김정은, 귀국길에 중국 내 추가 시찰 가능성도",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261203000557EYN",
-          "pubDate": "Thu, 03 Dec 2026 00:05:58 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261202/AKR20261203000557EYN_01_i.jpg\" alt=\"\"><span class=\"yna_title\">연합뉴스TV 속보(CG)</span><span class=\"yna_caption\"></span><span class=\"yna_description\"></span></div>\n\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n홍정원(zizou@yna.co.kr)",
-          "content:encodedSnippet": "연합뉴스TV 속보(CG)\n\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n홍정원(zizou@yna.co.kr)",
+          "creator": "김재훈",
+          "title": "우리 기술로 관측한 오로라…200m 해상도로 미세 구조 포착",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261203103002Ip3",
+          "pubDate": "Thu, 03 Dec 2026 10:30:02 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261203/AKR20261203103002Ip3_01_i.jpg\" alt=\"\"><span class=\"yna_title\">2026년 8월 18일 로키츠가 남극 해안 상공에서 촬영한 오로라</span><span class=\"yna_caption\">[한국천문연구원 제공]</span><span class=\"yna_description\">[한국천문연구원 제공]</span></div>\n우리나라가 독자 개발한 위성 탑재체가 남북극 상공에서 나타나는 다양한 형태의 오로라를 고해상도로 포착하는 데 성공했습니다.\n\n오늘(3일) 한국천문연구원은 지난해 누리호 4차 발사로 우주에 오른 차세대중형위성 3호 탑재체 로키츠(ROKITS, Republic Of Korea Imaging Test System)의 지난 1년간 오로라 관측 성과를 공개했습니다.\n\n로키츠는 지구 상공의 오로라를 관측하는 광시야 카메라로 폭 700km가 넘는 넓은 영역을 한 장의 영상에 담으면서도 약 200m의 해상도로 오로라의 미세한 구조까지 촬영할 수 있습니다.\n\n기존 저궤도 위성은 관측 영역을 한 줄씩 훑어 영상을 만들지만, 로키츠는 넓은 영역의 오로라를 한 번에 2차원 영상으로 담고 이를 연속 촬영할 수 있습니다.\n\n우주에 오른 로키츠는 지난 1년간 남극과 북극 상공에서 다양한 형태의 오로라를 관측하며 역동적인 오로라의 모습과 미세 구조까지 선명하게 포착했습니다.\n\n오로라의 미세 구조는 지구 자기권의 에너지가 어떤 과정을 거쳐 지구 대기로 전달되는지를 보여주는 단서로, 자기권과 지구 대기 상호작용을 이해하는 데 중요한 자료가 됩니다.\n\n또한, 거대한 오로라 타원체(Auroral Oval)의 모습도 담아냈는데 오로라 타원체의 크기와 위치는 우주 날씨를 진단하는 핵심 지표로 사용됩니다.\n\n한국천문연구원은 \"해외 위성 자료에 의존해 온 우주환경 영상 관측 분야에서 독자적인 관측 역량을 확보했다는 데 의의가 있다\"며  \"우리나라가 우주환경 관측 자료 수요국에서 국제 연구 사회에 관측 자료를 제공하는 국가로 발돋움하는 기반이 될 것”이라고  밝혔습니다.\n\n로키츠는 지난 11월 임무 연장이 확정돼 2028년 5월까지 우주환경 관측을 이어갈 예정입니다.\n\n#오로라 #로키츠 #차세대중형위성3호 #한국천문연구원\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김재훈(kimjh0@yna.co.kr)",
+          "content:encodedSnippet": "2026년 8월 18일 로키츠가 남극 해안 상공에서 촬영한 오로라[한국천문연구원 제공][한국천문연구원 제공]\n우리나라가 독자 개발한 위성 탑재체가 남북극 상공에서 나타나는 다양한 형태의 오로라를 고해상도로 포착하는 데 성공했습니다.\n\n오늘(3일) 한국천문연구원은 지난해 누리호 4차 발사로 우주에 오른 차세대중형위성 3호 탑재체 로키츠(ROKITS, Republic Of Korea Imaging Test System)의 지난 1년간 오로라 관측 성과를 공개했습니다.\n\n로키츠는 지구 상공의 오로라를 관측하는 광시야 카메라로 폭 700km가 넘는 넓은 영역을 한 장의 영상에 담으면서도 약 200m의 해상도로 오로라의 미세한 구조까지 촬영할 수 있습니다.\n\n기존 저궤도 위성은 관측 영역을 한 줄씩 훑어 영상을 만들지만, 로키츠는 넓은 영역의 오로라를 한 번에 2차원 영상으로 담고 이를 연속 촬영할 수 있습니다.\n\n우주에 오른 로키츠는 지난 1년간 남극과 북극 상공에서 다양한 형태의 오로라를 관측하며 역동적인 오로라의 모습과 미세 구조까지 선명하게 포착했습니다.\n\n오로라의 미세 구조는 지구 자기권의 에너지가 어떤 과정을 거쳐 지구 대기로 전달되는지를 보여주는 단서로, 자기권과 지구 대기 상호작용을 이해하는 데 중요한 자료가 됩니다.\n\n또한, 거대한 오로라 타원체(Auroral Oval)의 모습도 담아냈는데 오로라 타원체의 크기와 위치는 우주 날씨를 진단하는 핵심 지표로 사용됩니다.\n\n한국천문연구원은 \"해외 위성 자료에 의존해 온 우주환경 영상 관측 분야에서 독자적인 관측 역량을 확보했다는 데 의의가 있다\"며  \"우리나라가 우주환경 관측 자료 수요국에서 국제 연구 사회에 관측 자료를 제공하는 국가로 발돋움하는 기반이 될 것”이라고  밝혔습니다.\n\n로키츠는 지난 11월 임무 연장이 확정돼 2028년 5월까지 우주환경 관측을 이어갈 예정입니다.\n\n#오로라 #로키츠 #차세대중형위성3호 #한국천문연구원\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김재훈(kimjh0@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261202/AKR20261203000557EYN_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261203/AKR20261203103002Ip3_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "홍정원",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261203000557EYN#comments",
-          "content": "연합뉴스TV 속보(CG) 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 홍정원(zizou@yna.co.kr)",
-          "contentSnippet": "연합뉴스TV 속보(CG) 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 홍정원(zizou@yna.co.kr)",
-          "guid": "AKR20261203000557EYN",
+          "dc:creator": "김재훈",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261203103002Ip3#comments",
+          "content": "2026년 8월 18일 로키츠가 남극 해안 상공에서 촬영한 오로라[한국천문연구원 제공][한국천문연구원 제공] 우리나라가 독자 개발한 위성 탑재체가 남북극 상공에서 나타나는 다양한 형태의 오로라를 고해상도로 포착하는 데 성공했습니다. 오늘(3일) 한국천문연구원은 지난해 누리호 4차 발사로 우주에 오른 차세대중형위성 3호 탑재체 로키츠(ROKITS, Republic Of Korea Imaging Test System)의 지난 1년간 오로라 관...",
+          "contentSnippet": "2026년 8월 18일 로키츠가 남극 해안 상공에서 촬영한 오로라[한국천문연구원 제공][한국천문연구원 제공] 우리나라가 독자 개발한 위성 탑재체가 남북극 상공에서 나타나는 다양한 형태의 오로라를 고해상도로 포착하는 데 성공했습니다. 오늘(3일) 한국천문연구원은 지난해 누리호 4차 발사로 우주에 오른 차세대중형위성 3호 탑재체 로키츠(ROKITS, Republic Of Korea Imaging Test System)의 지난 1년간 오로라 관...",
+          "guid": "AKR20261203103002Ip3",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-02T15:05:58.000Z"
+          "isoDate": "2026-12-03T01:30:02.000Z"
         },
         {
-          "creator": "홍정원",
-          "title": "[속보] 톈진 호텔 예약 재개…주변 교통 통제도 해제",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261203000530XcY",
-          "pubDate": "Thu, 03 Dec 2026 00:05:31 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261202/AKR20261203000530XcY_01_i.jpg\" alt=\"\"><span class=\"yna_title\">연합뉴스TV 속보(CG)</span><span class=\"yna_caption\"></span><span class=\"yna_description\"></span></div>\n\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n홍정원(zizou@yna.co.kr)",
-          "content:encodedSnippet": "연합뉴스TV 속보(CG)\n\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n홍정원(zizou@yna.co.kr)",
+          "creator": "박준혁",
+          "title": "국회, 오늘 '12·3 국민주권의 날' 기념행사",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261203102812Ruf",
+          "pubDate": "Thu, 03 Dec 2026 10:28:14 +0900",
+          "content:encoded": "국회가 대통령 직속 빛의위원회 등과 함께 비상계엄 사태 2년을 맞아 '12·3 국민주권의 날' 기념행사를 엽니다.\n\n국회 중앙잔디광장에서 열리는 기념식에는 조정식 국회의장과 여야 지도부, 시민사회단체 등이 참여합니다.\n\n기념식 전후로는 문화·예술 공연 등이 예정됐습니다.\n\n시민들이 참여하는 '비상계엄 현장 투어' 행사도 마련됐는데, 12·3 비상계엄 해제 의결 당시 국회의장이었던 더불어민주당 우원식 의원이 해설사로 나섭니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박준혁(baktoyou@yna.co.kr)",
+          "content:encodedSnippet": "국회가 대통령 직속 빛의위원회 등과 함께 비상계엄 사태 2년을 맞아 '12·3 국민주권의 날' 기념행사를 엽니다.\n\n국회 중앙잔디광장에서 열리는 기념식에는 조정식 국회의장과 여야 지도부, 시민사회단체 등이 참여합니다.\n\n기념식 전후로는 문화·예술 공연 등이 예정됐습니다.\n\n시민들이 참여하는 '비상계엄 현장 투어' 행사도 마련됐는데, 12·3 비상계엄 해제 의결 당시 국회의장이었던 더불어민주당 우원식 의원이 해설사로 나섭니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박준혁(baktoyou@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261202/AKR20261203000530XcY_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261203/MYH20261203102812Ruf.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "홍정원",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261203000530XcY#comments",
-          "content": "연합뉴스TV 속보(CG) 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 홍정원(zizou@yna.co.kr)",
-          "contentSnippet": "연합뉴스TV 속보(CG) 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 홍정원(zizou@yna.co.kr)",
-          "guid": "AKR20261203000530XcY",
+          "dc:creator": "박준혁",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261203102812Ruf#comments",
+          "content": "국회가 대통령 직속 빛의위원회 등과 함께 비상계엄 사태 2년을 맞아 '12·3 국민주권의 날' 기념행사를 엽니다. 국회 중앙잔디광장에서 열리는 기념식에는 조정식 국회의장과 여야 지도부, 시민사회단체 등이 참여합니다. 기념식 전후로는 문화·예술 공연 등이 예정됐습니다. 시민들이 참여하는 '비상계엄 현장 투어' 행사도 마련됐는데, 12·3 비상계엄 해제 의결 당시 국회의장이었던 더불어민주당 우원식 의원이 해설사로 나섭니다. 연합뉴스TV 기사문...",
+          "contentSnippet": "국회가 대통령 직속 빛의위원회 등과 함께 비상계엄 사태 2년을 맞아 '12·3 국민주권의 날' 기념행사를 엽니다. 국회 중앙잔디광장에서 열리는 기념식에는 조정식 국회의장과 여야 지도부, 시민사회단체 등이 참여합니다. 기념식 전후로는 문화·예술 공연 등이 예정됐습니다. 시민들이 참여하는 '비상계엄 현장 투어' 행사도 마련됐는데, 12·3 비상계엄 해제 의결 당시 국회의장이었던 더불어민주당 우원식 의원이 해설사로 나섭니다. 연합뉴스TV 기사문...",
+          "guid": "MYH20261203102812Ruf",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-02T15:05:31.000Z"
+          "isoDate": "2026-12-03T01:28:14.000Z"
         }
       ]
     }
