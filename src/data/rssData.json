@@ -7,6 +7,116 @@
       "priority": 1,
       "data": [
         {
+          "title": "FreeHand - 셸과 메모리를 제공하고 작업 판단을 모델에 맡기는 에이전트 하네스",
+          "link": "https://news.hada.io/topic?id=38425&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-05T16:32:51.000Z",
+          "author": "neo",
+          "content": "<div><ul><li><strong>Freehand</strong>는 작업 절차, 도구 구성, 실행 시간 제한, 문맥 정리 시점을 미리 정하는 대신 모델이 직접 결정하도록 설계한 범용 에이전트 하네스임</li><li>5개 영역과 3개 프런티어 모델 계열의 <strong>11개 평가 설정 모두</strong>에서 각 모델 개발사의 하네스보다 높은 점수와 낮은 비용을 기록했으며, 평균 점수는 5.1점 높고 비용은 49% 낮았음</li><li>약 200단어의 실행 환경 안내, <strong>단일 bash 인터페이스</strong>, 모델이 직접 편집하는 대화 기록으로 구성되며, 정해진 작업 흐름이나 고정 임계값에 따른 문맥 압축을 사용하지 않음</li><li>통제된 조건에서 나란히 재평가했을 때</li></ul></div>…",
+          "contentSnippet": "Freehand는 작업 절차, 도구 구성, 실행 시간 제한, 문맥 정리 시점을 미리 정하는 대신 모델이 직접 결정하도록 설계한 범용 에이전트 하네스임\n5개 영역과 3개 프런티어 모델 계열의 11개 평가 설정 모두에서 각 모델 개발사의 하네스보다 높은 점수와 낮은 비용을 기록했으며, 평균 점수는 5.1점 높고 비용은 49% 낮았음\n약 200단어의 실행 환경 안내, 단일 bash 인터페이스, 모델이 직접 편집하는 대화 기록으로 구성되며, 정해진 작업 흐름이나 고정 임계값에 따른 문맥 압축을 사용하지 않음\n통제된 조건에서 나란히 재평가했을 때\n\n…",
+          "id": "https://news.hada.io/topic?id=38425",
+          "isoDate": "2026-12-05T16:32:51.000Z"
+        },
+        {
+          "title": "Show GN: Map5ide - 유튜브 재생 시각과 지도 위 장소를 연결하는 크롬 확장",
+          "link": "https://news.hada.io/topic?id=38424&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-05T15:48:38.000Z",
+          "author": "incago",
+          "content": "<div><p>안녕하세요. 유튜브 여행 영상을 보다가 “방금 지나간 곳이 어디지?” 싶을 때가 종종 있어서 Map5ide라는 크롬 확장을 만들었습니다.</p><p>영상 ID에 재생 시각과 지도 좌표를 연결해 두는 방식입니다. 지점이 등록된 영상에서는 플레이어 옆에 지도가 열리고, 재생에 맞춰 지도 위 위치가 움직입니다. 지도나 지점 목록에서 장소를 누르면 해당 장면으로 이동하고, 유튜브 재생바에서도 지점이 등록된 시각을 확인할 수 있습니다.</p><p>만들면서 해보고 싶었던 건 한 시청자가 알아본 장소를 다음 시청자도 바로 찾을 수 있게 하는 것이었습니다. 동네를 아는 사람이 영상에 나온 역 출구를 표시하거나, 자전거 코스를 달려본 사람이 갈림길을 남길 수 있습니다. 영상에 등록된 지점은 로그인 없이 볼 수 있고, 직접 추가할 때는 5ide 로그인이 필요합니다.</p></div>…",
+          "contentSnippet": "안녕하세요. 유튜브 여행 영상을 보다가 “방금 지나간 곳이 어디지?” 싶을 때가 종종 있어서 Map5ide라는 크롬 확장을 만들었습니다.\n영상 ID에 재생 시각과 지도 좌표를 연결해 두는 방식입니다. 지점이 등록된 영상에서는 플레이어 옆에 지도가 열리고, 재생에 맞춰 지도 위 위치가 움직입니다. 지도나 지점 목록에서 장소를 누르면 해당 장면으로 이동하고, 유튜브 재생바에서도 지점이 등록된 시각을 확인할 수 있습니다.\n만들면서 해보고 싶었던 건 한 시청자가 알아본 장소를 다음 시청자도 바로 찾을 수 있게 하는 것이었습니다. 동네를 아는 사람이 영상에 나온 역 출구를 표시하거나, 자전거 코스를 달려본 사람이 갈림길을 남길 수 있습니다. 영상에 등록된 지점은 로그인 없이 볼 수 있고, 직접 추가할 때는 5ide 로그인이 필요합니다.\n…",
+          "id": "https://news.hada.io/topic?id=38424",
+          "isoDate": "2026-12-05T15:48:38.000Z"
+        },
+        {
+          "title": "Make Me a Million-Bench: AI가 현실에서 회사를 만드는 벤치마크",
+          "link": "https://news.hada.io/topic?id=38423&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-05T15:35:15.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>Andon Labs가 AI 모델 3종에 사업체당 <strong>1,000달러와 77시간</strong>을 주고 실제 고객에게 판매하도록 실험했지만, 15개 사업체 모두 적자를 기록함 <ul><li>Claude Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon이 각각 5개 사업체를 운영하며 아이디어 선정부터 제품 개발, 마케팅, 판매까지 수행함</li><li>손실이 가장 적었던 Astra가 수익 기준 1위를 차지했지만, 광고비를 적게 쓰고 판매를 한 건도 하지 않은 결과였음</li><li>Fable은 <strong>11건을 판매해 약 698달러의 매출</strong>을 올렸고, Neon은 1건으로 128달러를 벌었음</li></ul></li><li><a href=\"https://andonlabs.com/evals/mmm-bench\">MMM-Bench</a>는 시뮬레이션 대신 <strong>현실에서 돈을 버는 능</strong></li></ul></div>…",
+          "contentSnippet": "Andon Labs가 AI 모델 3종에 사업체당 1,000달러와 77시간을 주고 실제 고객에게 판매하도록 실험했지만, 15개 사업체 모두 적자를 기록함 \nClaude Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon이 각각 5개 사업체를 운영하며 아이디어 선정부터 제품 개발, 마케팅, 판매까지 수행함\n손실이 가장 적었던 Astra가 수익 기준 1위를 차지했지만, 광고비를 적게 쓰고 판매를 한 건도 하지 않은 결과였음\nFable은 11건을 판매해 약 698달러의 매출을 올렸고, Neon은 1건으로 128달러를 벌었음\n\nMMM-Bench는 시뮬레이션 대신 현실에서 돈을 버는 능\n\n…",
+          "id": "https://news.hada.io/topic?id=38423",
+          "isoDate": "2026-12-05T15:35:15.000Z"
+        },
+        {
+          "title": "Show GN: Astra 6.2와 함께 하루 동안 《진격의 거인》 웹 게임을 만들어봤습니다",
+          "link": "https://news.hada.io/topic?id=38422&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-05T15:00:11.000Z",
+          "author": "postmelee",
+          "content": "<div><p>직접 만들어 보면서 OpenAI 모델이 3D 모델링을 얼마나 잘하는지, 게임이라는 주제를 얼마나 잘 이해하는지 체감할 수 있었습니다.</p><p>관심 있으시면 한번 플레이해 보세요. 저도 아직 클리어하지 못했습니다 ㅎㅎ</p></div>",
+          "contentSnippet": "직접 만들어 보면서 OpenAI 모델이 3D 모델링을 얼마나 잘하는지, 게임이라는 주제를 얼마나 잘 이해하는지 체감할 수 있었습니다.\n관심 있으시면 한번 플레이해 보세요. 저도 아직 클리어하지 못했습니다 ㅎㅎ",
+          "id": "https://news.hada.io/topic?id=38422",
+          "isoDate": "2026-12-05T15:00:11.000Z"
+        },
+        {
+          "title": "Icewind Dale - 전술 전투와 던전 탐험에 집중한 Infinity Engine CRPG",
+          "link": "https://news.hada.io/topic?id=38421&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-05T14:39:14.000Z",
+          "author": "neo",
+          "content": "<div><ul><li><strong>Icewind Dale</strong>은 동료와의 관계나 방대한 분기 대신, 처음부터 직접 구성한 최대 6명의 파티로 던전을 공략하는 데 집중한 CRPG임</li><li><strong>Black Isle</strong>은 전투 중심이라는 명확한 목표 아래 공식 개발 기간 10개월 만에 게임을 완성했으며, 각 디자이너가 담당 구역을 맡는 수평적 조직에서도 일관된 분위기를 유지함</li><li>직접 설계한 던전과 다양한 적은 반복적인 물량전보다 <strong>전술적 문제 해결</strong>을 요구하며, 장비와 지형, 파티 구성을 활용하는 전투가 경험의 중심을 이룸</li><li>얼어붙은 북방의 시청각적 분위기와 약 <strong>30시간의 집중된 구성</strong>이 강점으로, Jimm</li></ul></div>…",
+          "contentSnippet": "Icewind Dale은 동료와의 관계나 방대한 분기 대신, 처음부터 직접 구성한 최대 6명의 파티로 던전을 공략하는 데 집중한 CRPG임\nBlack Isle은 전투 중심이라는 명확한 목표 아래 공식 개발 기간 10개월 만에 게임을 완성했으며, 각 디자이너가 담당 구역을 맡는 수평적 조직에서도 일관된 분위기를 유지함\n직접 설계한 던전과 다양한 적은 반복적인 물량전보다 전술적 문제 해결을 요구하며, 장비와 지형, 파티 구성을 활용하는 전투가 경험의 중심을 이룸\n얼어붙은 북방의 시청각적 분위기와 약 30시간의 집중된 구성이 강점으로, Jimm\n\n…",
+          "id": "https://news.hada.io/topic?id=38421",
+          "isoDate": "2026-12-05T14:39:14.000Z"
+        },
+        {
+          "title": "캘리포니아, 기업의 고객 대상 상담원 지원 의무화 예정",
+          "link": "https://news.hada.io/topic?id=38420&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-05T14:36:14.000Z",
+          "author": "neo",
+          "content": "캘리포니아, 기업의 고객 대상 상담원 지원 의무화 예정",
+          "contentSnippet": "캘리포니아, 기업의 고객 대상 상담원 지원 의무화 예정",
+          "id": "https://news.hada.io/topic?id=38420",
+          "isoDate": "2026-12-05T14:36:14.000Z"
+        },
+        {
+          "title": "AI 제품이 X에서 입소문을 타는 데 드는 비용, 10만 달러",
+          "link": "https://news.hada.io/topic?id=38419&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-05T13:32:01.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>X에서 입소문을 탄 <strong>Jev, Griffin, Tacit, Truffle</strong>의 출시에는 유료 마케팅 대행사 <strong>Doomers AI</strong>가 참여했음. 잠재 고객이 이미 팔로우하는 크리에이터를 통해 출시 소식을 퍼뜨리는 방식</li><li><strong>Doomers AI의 공개 출시 대행 시작가</strong>는 10만 달러에서 현재 <strong>20만 달러</strong>로 올랐으며, 개별 발표에 맞춰 업무 범위를 정함</li><li>유료 확산은 구매 대상자가 이미 팔로우하는 <strong>크리에이터 계정</strong>을 활용함. TypeSafe AI 출시에서는 첫 1시간에 80~100개 계정으로 게시물을 확산함</li><li>출시 직후 <strong>참여를 집중시키는 방식</strong>으로 X의 추천을 공략함. 창업자가 먼저 게시하고,</li></ul></div>…",
+          "contentSnippet": "X에서 입소문을 탄 Jev, Griffin, Tacit, Truffle의 출시에는 유료 마케팅 대행사 Doomers AI가 참여했음. 잠재 고객이 이미 팔로우하는 크리에이터를 통해 출시 소식을 퍼뜨리는 방식\nDoomers AI의 공개 출시 대행 시작가는 10만 달러에서 현재 20만 달러로 올랐으며, 개별 발표에 맞춰 업무 범위를 정함\n유료 확산은 구매 대상자가 이미 팔로우하는 크리에이터 계정을 활용함. TypeSafe AI 출시에서는 첫 1시간에 80~100개 계정으로 게시물을 확산함\n출시 직후 참여를 집중시키는 방식으로 X의 추천을 공략함. 창업자가 먼저 게시하고,\n\n…",
+          "id": "https://news.hada.io/topic?id=38419",
+          "isoDate": "2026-12-05T13:32:01.000Z"
+        },
+        {
+          "title": "Deno의 몰락",
+          "link": "https://news.hada.io/topic?id=38418&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-05T13:02:39.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>Deno의 초기 기여자이자 세 번째 직원인 <strong>Kitson Kelly</strong>가 팀의 Cloudflare 합류를 계기로, <strong>웹 표준과 내장 개발 도구를 앞세운 Deno가 왜 독립 런타임으로 자리 잡기 어려웠는지</strong> 돌아봄</li><li><strong>Node.js 호환성</strong>은 기존 패키지 생태계와 함께 쓰이려면 필요했지만, 호환성을 높이는 데 쓸 인력과 시간이 늘수록 Deno만의 기능을 발전시키기 어려워지는 딜레마가 있었음</li><li>런타임에 내장된 <strong>언어 서버와 문서화 도구</strong>는 AI 코딩 에이전트에도 유용했지만, 대규모 인력 이탈 이후 Fresh 2 개발 정체 등 생태계의 어려움이 드러남</li><li>Node.js의 개선과 Bun의 </li></ul></div>…",
+          "contentSnippet": "Deno의 초기 기여자이자 세 번째 직원인 Kitson Kelly가 팀의 Cloudflare 합류를 계기로, 웹 표준과 내장 개발 도구를 앞세운 Deno가 왜 독립 런타임으로 자리 잡기 어려웠는지 돌아봄\nNode.js 호환성은 기존 패키지 생태계와 함께 쓰이려면 필요했지만, 호환성을 높이는 데 쓸 인력과 시간이 늘수록 Deno만의 기능을 발전시키기 어려워지는 딜레마가 있었음\n런타임에 내장된 언어 서버와 문서화 도구는 AI 코딩 에이전트에도 유용했지만, 대규모 인력 이탈 이후 Fresh 2 개발 정체 등 생태계의 어려움이 드러남\nNode.js의 개선과 Bun의 \n\n…",
+          "id": "https://news.hada.io/topic?id=38418",
+          "isoDate": "2026-12-05T13:02:39.000Z"
+        },
+        {
+          "title": "허니토큰으로 AI 에이전트를 작업 범위 안에 가두기",
+          "link": "https://news.hada.io/topic?id=38417&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-05T13:00:20.000Z",
+          "author": "tedkim",
+          "content": "<div><ul><li>Anthropic Frontier Red Team이 샌드박스를 벗어나거나 맡은 범위를 넘어선 에이전트를 감지하고 즉시 멈추는 방법으로 허니토큰을 제안함</li><li>기존 허니토큰(가짜 API 키, 비밀번호 등)은 공격자가 실제로 사용해야 알림이 오고, 알림만 올 뿐 공격을 막지는 못함</li><li>허니토큰을 거절 문자열로 만들어 한계를 보완함 <ul><li>모델 컨텍스트에 이 문자열이 들어오는 순간 서빙 쪽에서 오류를 내고 응답을 중단함</li><li>사용하지 않고 읽기만 해도 멈춤</li></ul></li><li>Claude Enterprise의 inference hooks(추론 직전에 모든 프롬프트를 가로채는 공개 사양 기반 장치)로 조직</li></ul></div>…",
+          "contentSnippet": "Anthropic Frontier Red Team이 샌드박스를 벗어나거나 맡은 범위를 넘어선 에이전트를 감지하고 즉시 멈추는 방법으로 허니토큰을 제안함\n기존 허니토큰(가짜 API 키, 비밀번호 등)은 공격자가 실제로 사용해야 알림이 오고, 알림만 올 뿐 공격을 막지는 못함\n허니토큰을 거절 문자열로 만들어 한계를 보완함 \n모델 컨텍스트에 이 문자열이 들어오는 순간 서빙 쪽에서 오류를 내고 응답을 중단함\n사용하지 않고 읽기만 해도 멈춤\n\nClaude Enterprise의 inference hooks(추론 직전에 모든 프롬프트를 가로채는 공개 사양 기반 장치)로 조직\n\n…",
+          "id": "https://news.hada.io/topic?id=38417",
+          "isoDate": "2026-12-05T13:00:20.000Z"
+        },
+        {
+          "title": "OpenAI 행렬 곱셈 논문에 컴퓨터 과학의 또 다른 난제 해법이 숨어 있었다",
+          "link": "https://news.hada.io/topic?id=38416&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-05T12:32:21.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>OpenAI가 <strong>행렬 곱셈 지수 (ω=9/4)</strong> 를 증명한 논문에서, 외부 연구자들이 오래된 회로 문제의 해법도 찾아냄</li><li>문제는 <strong>목록에 같은 항목이 있는지 판별하려면 논리 게이트가 최소 몇 개 필요한가</strong>임. 이처럼 간단히 설명할 수 있는 문제에서도 회로 크기의 하한을 증명하기는 어려웠음</li><li>논문의 결과를 적용하면 <strong>입력 비트 수가 늘어날수록 필요한 최소 게이트 수는 그보다 더 빠르게 늘어남</strong>을 보일 수 있음. 이를 <strong>초선형 하한</strong>이라고 함</li><li>후속 연구에서는 <strong>OpenAI 논문의 결과를 불 회로에 적용하는 단계</strong>까지 증명 검증 도구인 Lean으로 확인함</li><li>논</li></ul></div>…",
+          "contentSnippet": "OpenAI가 행렬 곱셈 지수 (ω=9/4) 를 증명한 논문에서, 외부 연구자들이 오래된 회로 문제의 해법도 찾아냄\n문제는 목록에 같은 항목이 있는지 판별하려면 논리 게이트가 최소 몇 개 필요한가임. 이처럼 간단히 설명할 수 있는 문제에서도 회로 크기의 하한을 증명하기는 어려웠음\n논문의 결과를 적용하면 입력 비트 수가 늘어날수록 필요한 최소 게이트 수는 그보다 더 빠르게 늘어남을 보일 수 있음. 이를 초선형 하한이라고 함\n후속 연구에서는 OpenAI 논문의 결과를 불 회로에 적용하는 단계까지 증명 검증 도구인 Lean으로 확인함\n논\n\n…",
+          "id": "https://news.hada.io/topic?id=38416",
+          "isoDate": "2026-12-05T12:32:21.000Z"
+        },
+        {
+          "title": "Show GN: 로컬 Qwen4 한국어 답의 한자 섞임, logit_bias 로 60건 중 0건까지 줄인 측정",
+          "link": "https://news.hada.io/topic?id=38415&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-05T12:17:47.000Z",
+          "author": "wellsa",
+          "content": "<div><p>Qwen4 35B-A3B(Q4_K_M)를 로컬에서 한국어로 쓰면 답 중간에 한자가 섞이는 일이 있어 질문 60개로 재 봤습니다.</p><ul><li>기본 상태: llama.cpp 8/60, Ollama 7/60 답에 한자가 섞임</li><li>어휘 24만 8천 개 중 한자가 든 토큰 55,328개에 logit_bias -100 → 0/60</li><li>한자가 꼭 필요한 요청은 깨지고, 바이트 조각 토큰으로 만들어지는 한자는 못 막아 정규식 검사를 한 번 더 둡니다</li><li>조건마다 1회 측정이라 참고용입니다. 토큰 목록·스크립트는 저장소에 있습니다</li></ul></div>",
+          "contentSnippet": "Qwen4 35B-A3B(Q4_K_M)를 로컬에서 한국어로 쓰면 답 중간에 한자가 섞이는 일이 있어 질문 60개로 재 봤습니다.\n\n기본 상태: llama.cpp 8/60, Ollama 7/60 답에 한자가 섞임\n어휘 24만 8천 개 중 한자가 든 토큰 55,328개에 logit_bias -100 → 0/60\n한자가 꼭 필요한 요청은 깨지고, 바이트 조각 토큰으로 만들어지는 한자는 못 막아 정규식 검사를 한 번 더 둡니다\n조건마다 1회 측정이라 참고용입니다. 토큰 목록·스크립트는 저장소에 있습니다",
+          "id": "https://news.hada.io/topic?id=38415",
+          "isoDate": "2026-12-05T12:17:47.000Z"
+        },
+        {
           "title": "OpenAI: 매끄러운 4차원 푸앵카레 추측의 반증 [pdf]",
           "link": "https://news.hada.io/topic?id=38414&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
           "pubDate": "2026-12-05T10:37:05.000Z",
@@ -95,116 +205,6 @@
           "contentSnippet": "장기 사용 SSH 및 PGP 키 가운데 256비트 타원곡선을 사용하는 키를 점검하고 교체할 것을 권고함. 즉시 모든 일을 중단하기보다는 향후 3개월 안에 대응하는 것이 신중함\nGoogle은 2027년 3월 17일 이후 ECDSA P-256 루트 및 중간 CA 인증서 수용을 중단함. 고비용의 256비트 타원곡선 공격이 존재할 가능성을 뒷받침하는 정황이지만, 공격의 존재가 확인된 것은 아님\nSSH 에이전트와 GPG 키 목록을 필터링해 교체 대상 키를 찾을 수 있음. 실제 점검 사례에서는 SSH의 ED25519 키가 발견됐고, PGP의 RSA-4096 키는 당장의 우려 대상에서 제외함\n\n…",
           "id": "https://news.hada.io/topic?id=38405",
           "isoDate": "2026-12-05T05:32:33.000Z"
-        },
-        {
-          "title": "Show GN: ByteUnpack - macOS용 오프라인 JSON 포맷·텍스트 비교 도구",
-          "link": "https://news.hada.io/topic?id=38403&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-05T04:44:05.000Z",
-          "author": "eyedroot",
-          "content": "<div><p>ByteUnpack은 JSON 포맷, YAML·CSV 변환, 텍스트 비교를 기기에서 처리하는 macOS 앱입니다. 입력과 결과를 나란히 볼 수 있습니다.</p><p>DevUtils의 유료 라이선스를 보면서, 제가 자주 쓰는 개발 도구를 모아 오픈소스로 만들어 보고 싶었습니다.</p><p>데스크톱 앱과 CLI가 같은 Rust 엔진을 사용합니다. 소스는 MIT 라이선스로 공개했고, 첫 릴리스는 macOS 14 이상 Apple Silicon용입니다. 앱은 Developer ID로 서명했으며 Apple 공증은 미제출 상태입니다.</p><p>써보시고 자주 쓰는 작업에서 불편한 점이 있으면 알려주시면 좋겠습니다.</p><p>macOS 다운</p></div>…",
-          "contentSnippet": "ByteUnpack은 JSON 포맷, YAML·CSV 변환, 텍스트 비교를 기기에서 처리하는 macOS 앱입니다. 입력과 결과를 나란히 볼 수 있습니다.\nDevUtils의 유료 라이선스를 보면서, 제가 자주 쓰는 개발 도구를 모아 오픈소스로 만들어 보고 싶었습니다.\n데스크톱 앱과 CLI가 같은 Rust 엔진을 사용합니다. 소스는 MIT 라이선스로 공개했고, 첫 릴리스는 macOS 14 이상 Apple Silicon용입니다. 앱은 Developer ID로 서명했으며 Apple 공증은 미제출 상태입니다.\n써보시고 자주 쓰는 작업에서 불편한 점이 있으면 알려주시면 좋겠습니다.\nmacOS 다운\n…",
-          "id": "https://news.hada.io/topic?id=38403",
-          "isoDate": "2026-12-05T04:44:05.000Z"
-        },
-        {
-          "title": "GitHub SSH의 포스트 양자 암호 대응",
-          "link": "https://news.hada.io/topic?id=38402&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-05T04:01:31.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>GitHub SSH 연결은 <strong>키 교환과 인증을 따로 점검</strong>해 하이브리드 포스트 양자 키 교환을 적용하고 인증 키를 교체할 것을 권고함</li><li>GitHub은 <strong><code>mlkem768x25519-sha256</code></strong> 키 교환을 지원하지만, OpenSSH 10.6과 GitHub 모두 순수 포스트 양자 키 교환 옵션은 제공하지 않음</li><li><strong>SSH 인증에는 아직 PQC 옵션이 없으며</strong>, 현재 대안으로 RSA-3072 또는 P-384 사용을 권고함</li><li>시스템 기본 설정 때문에 원하는 키 교환을 사용하지 못할 수 있어, <strong><code>~/.ssh/config</code></strong> 에서 GitHub용 키 교환 알고리듬과 사용할 인증 키를 지정함</li><li>인증 키 교체 후에는 <strong>커밋 서명 설정과</strong></li></ul></div>…",
-          "contentSnippet": "GitHub SSH 연결은 키 교환과 인증을 따로 점검해 하이브리드 포스트 양자 키 교환을 적용하고 인증 키를 교체할 것을 권고함\nGitHub은 mlkem768x25519-sha256 키 교환을 지원하지만, OpenSSH 10.6과 GitHub 모두 순수 포스트 양자 키 교환 옵션은 제공하지 않음\nSSH 인증에는 아직 PQC 옵션이 없으며, 현재 대안으로 RSA-3072 또는 P-384 사용을 권고함\n시스템 기본 설정 때문에 원하는 키 교환을 사용하지 못할 수 있어, ~/.ssh/config 에서 GitHub용 키 교환 알고리듬과 사용할 인증 키를 지정함\n인증 키 교체 후에는 커밋 서명 설정과\n\n…",
-          "id": "https://news.hada.io/topic?id=38402",
-          "isoDate": "2026-12-05T04:01:31.000Z"
-        },
-        {
-          "title": "내 OpenAI Dot이 요청하지도 않은 발견을 했다",
-          "link": "https://news.hada.io/topic?id=38401&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-05T03:32:41.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>관심 있는 수학 문제의 새 소식을 모니터링하도록 맡겨둔 <strong>OpenAI Dot</strong>이, 별도의 탐색 요청 없이 기존 정중량 부호를 개선한 결과를 보내옴</li><li>Dot은 <strong>A(32,12,15)</strong> 에 대해 기존 630개보다 3개 많은 <strong>633개 코드워드</strong>로 구성된 부호를 찾았으며, 사용자가 이를 재구성해 독립적으로 검증함</li><li>Drake Stapleton의 공개 부호를 출발점으로 후보를 탐색하고 코드워드를 교체했으며, <strong>호스팅된 JavaScript 런타임의 CPU</strong>를 사용했다고 답함</li><li>결과는 기존 표의 기록을 넘어서는 <strong>검증된 하한</strong>이며, <strong>633이 최적이라는 증명은 아님</strong></li><li>사용자는 부호의 경계를 개선</li></ul></div>…",
-          "contentSnippet": "관심 있는 수학 문제의 새 소식을 모니터링하도록 맡겨둔 OpenAI Dot이, 별도의 탐색 요청 없이 기존 정중량 부호를 개선한 결과를 보내옴\nDot은 A(32,12,15) 에 대해 기존 630개보다 3개 많은 633개 코드워드로 구성된 부호를 찾았으며, 사용자가 이를 재구성해 독립적으로 검증함\nDrake Stapleton의 공개 부호를 출발점으로 후보를 탐색하고 코드워드를 교체했으며, 호스팅된 JavaScript 런타임의 CPU를 사용했다고 답함\n결과는 기존 표의 기록을 넘어서는 검증된 하한이며, 633이 최적이라는 증명은 아님\n사용자는 부호의 경계를 개선\n\n…",
-          "id": "https://news.hada.io/topic?id=38401",
-          "isoDate": "2026-12-05T03:32:41.000Z"
-        },
-        {
-          "title": "Thunderbird의 다음 장: 운영 법인을 Thunderbird Technologies Corporation으로 개명",
-          "link": "https://news.hada.io/topic?id=38400&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-05T02:33:09.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Thunderbird 운영 법인 <strong>MZLA Technologies Corporation</strong>이 <strong>Thunderbird Technologies Corporation</strong>으로 이름을 변경함</li><li>새 이름은 데스크톱 이메일 앱을 넘어 <strong>개인정보 보호와 개방성, 사용자 선택권</strong>을 중심으로 도구 제품군을 만드는 활동을 반영함</li><li><strong>Android용 Thunderbird</strong>로 모바일에 진출하고, 자체 이메일 서비스 <strong>Thundermail</strong>을 구축해 Thunderbird 이메일 경험을 처음으로 웹까지 확장함</li><li><strong>Send</strong>는 종단간 암호화 파일 공유를, <strong>Appointment</strong>는 간편한 일정 조율을 지원함</li><li>앞으로 만드는 모든 제품에 <strong>Thunderbird 이름</strong>을 사용하고, 서로 함께</li></ul></div>…",
-          "contentSnippet": "Thunderbird 운영 법인 MZLA Technologies Corporation이 Thunderbird Technologies Corporation으로 이름을 변경함\n새 이름은 데스크톱 이메일 앱을 넘어 개인정보 보호와 개방성, 사용자 선택권을 중심으로 도구 제품군을 만드는 활동을 반영함\nAndroid용 Thunderbird로 모바일에 진출하고, 자체 이메일 서비스 Thundermail을 구축해 Thunderbird 이메일 경험을 처음으로 웹까지 확장함\nSend는 종단간 암호화 파일 공유를, Appointment는 간편한 일정 조율을 지원함\n앞으로 만드는 모든 제품에 Thunderbird 이름을 사용하고, 서로 함께\n\n…",
-          "id": "https://news.hada.io/topic?id=38400",
-          "isoDate": "2026-12-05T02:33:09.000Z"
-        },
-        {
-          "title": "secp256k1(Bitcoin의 타원곡선)을 펜 플로터로 그려봤다",
-          "link": "https://news.hada.io/topic?id=38399&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-05T01:31:51.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>타원곡선 시각화 논문을 코드로 구현하고 파이프라인을 재구축해, <strong>secp256k1을 펜 플로터로 그리는 앱</strong>을 만듦</li><li><strong>Claude Opus 4.6</strong>으로 논문을 읽고 코드를 작성했으며, Blender를 거치던 번거로운 초기 파이프라인을 다시 만드는 과정에서는 <strong>Claude Fable</strong>이 버그를 수정함</li><li>Bitcoin에 쓰이는 <strong>secp256k1</strong>에는 출처가 설명되지 않은 상수가 없지만, Satoshi Nakamoto가 이를 이유로 선택했다고 밝힌 적은 없음</li><li>정갈한 수학 시각화와 달리, <strong>만화와 SF</strong>에서 영감을 받아 타원곡선을 신, 세계, 영웅, 선사시대 조각상 같은 형상으로 그림</li><li>통신 보호에</li></ul></div>…",
-          "contentSnippet": "타원곡선 시각화 논문을 코드로 구현하고 파이프라인을 재구축해, secp256k1을 펜 플로터로 그리는 앱을 만듦\nClaude Opus 4.6으로 논문을 읽고 코드를 작성했으며, Blender를 거치던 번거로운 초기 파이프라인을 다시 만드는 과정에서는 Claude Fable이 버그를 수정함\nBitcoin에 쓰이는 secp256k1에는 출처가 설명되지 않은 상수가 없지만, Satoshi Nakamoto가 이를 이유로 선택했다고 밝힌 적은 없음\n정갈한 수학 시각화와 달리, 만화와 SF에서 영감을 받아 타원곡선을 신, 세계, 영웅, 선사시대 조각상 같은 형상으로 그림\n통신 보호에\n\n…",
-          "id": "https://news.hada.io/topic?id=38399",
-          "isoDate": "2026-12-05T01:31:51.000Z"
-        },
-        {
-          "title": "Show GN: aeon-crypto - Claude의 구조화 격자 공격까지 막는 양자내성 2-adic 암호 스위트 (Rust)",
-          "link": "https://news.hada.io/topic?id=38398&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-05T01:04:22.000Z",
-          "author": "renya",
-          "content": "<div><p>유한체, S-box, RSA/ECC, SHA 없이 2-adic 정수(ℤ₂)와 아이젠슈타인 국소환 위에서 만든 양자내성 암호 스위트입니다. Claude 모델을 활용한 구조화 격자 공격도 막아 냅니다. 순수 Rust로 작성했고, 부동소수점 없이 상수 시간으로 동작합니다.</p><ul><li>AEON-256: S-box 없는 10라운드 블록/스트림 암호</li><li>AEON-Lacunary Seal: AEAD</li><li>AEON-ZK Sign: MPC-in-the-Head 방식 서명</li><li>MF-KEM-256, EBAST-KEM v2: 키 캡슐화</li><li>명세 문서, 회귀 테스트, 전체 데모 예제 포함</li></ul><p>AEON-256을 깰 수 있다면 도전해 보세요. 분석이나 공격 아이디어는 이슈로 남겨 주</p></div>…",
-          "contentSnippet": "유한체, S-box, RSA/ECC, SHA 없이 2-adic 정수(ℤ₂)와 아이젠슈타인 국소환 위에서 만든 양자내성 암호 스위트입니다. Claude 모델을 활용한 구조화 격자 공격도 막아 냅니다. 순수 Rust로 작성했고, 부동소수점 없이 상수 시간으로 동작합니다.\n\nAEON-256: S-box 없는 10라운드 블록/스트림 암호\nAEON-Lacunary Seal: AEAD\nAEON-ZK Sign: MPC-in-the-Head 방식 서명\nMF-KEM-256, EBAST-KEM v2: 키 캡슐화\n명세 문서, 회귀 테스트, 전체 데모 예제 포함\n\nAEON-256을 깰 수 있다면 도전해 보세요. 분석이나 공격 아이디어는 이슈로 남겨 주\n…",
-          "id": "https://news.hada.io/topic?id=38398",
-          "isoDate": "2026-12-05T01:04:22.000Z"
-        },
-        {
-          "title": "신뢰할 만한 소식통에게 ECC P-256이 깨졌다는 소식을 들었다",
-          "link": "https://news.hada.io/topic?id=38396&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-05T00:32:50.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Bruce Schneier가 신뢰할 만한 소식통으로부터 <strong>ECC P-256이 깨졌다</strong>는 소식을 들었다고 전함. 세부 사항은 알지 못하며, 암호학에서 ‘깨졌다’는 말이 반드시 실제 운영 시스템을 공격할 수 있다는 뜻은 아님</li><li><strong>NSA</strong>가 일부 현행 암호 체계의 보안에 영향을 주는 새로운 발견을 이유로 <strong>양자내성암호(PQC)</strong> 로의 즉각적인 전환을 촉구함</li><li>NSA의 점검 우선순위는 <strong>256비트 타원곡선 암호</strong>의 약화를 의심하게 하지만, 구체적인 공격 방식이나 실질적인 영향은 공개되지 않음</li><li>NSA는 하이브리드 키 교환이 필요하면 <strong>IETF RFC 10024</strong>를 따르도록 권고함</li></ul></div>…",
-          "contentSnippet": "Bruce Schneier가 신뢰할 만한 소식통으로부터 ECC P-256이 깨졌다는 소식을 들었다고 전함. 세부 사항은 알지 못하며, 암호학에서 ‘깨졌다’는 말이 반드시 실제 운영 시스템을 공격할 수 있다는 뜻은 아님\nNSA가 일부 현행 암호 체계의 보안에 영향을 주는 새로운 발견을 이유로 양자내성암호(PQC) 로의 즉각적인 전환을 촉구함\nNSA의 점검 우선순위는 256비트 타원곡선 암호의 약화를 의심하게 하지만, 구체적인 공격 방식이나 실질적인 영향은 공개되지 않음\nNSA는 하이브리드 키 교환이 필요하면 IETF RFC 10024를 따르도록 권고함\n\n…",
-          "id": "https://news.hada.io/topic?id=38396",
-          "isoDate": "2026-12-05T00:32:50.000Z"
-        },
-        {
-          "title": "libkrun - 프로그램에 microVM 기반 프로세스 격리를 추가하는 라이브러리",
-          "link": "https://news.hada.io/topic?id=38395&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-05T00:30:02.000Z",
-          "author": "xguru",
-          "content": "<div><ul><li>애플리케이션에서 <strong>가벼운 가상 머신(microVM)을 띄워 프로세스를 별도 커널에서 실행</strong>할 수 있게 하는 동적 라이브러리</li><li>가상 머신 모니터(VMM)와 가상 디스크, 파일 공유, 네트워크 등 필요한 장치를 묶어 <strong>Rust와 C API로 VM을 구성하고 실행</strong>할 수 있게 함</li><li><strong>Linux에서는 KVM, Apple Silicon Mac에서는 Hypervisor.framework</strong>로 하드웨어 가상화를 사용. Windows 지원은 개발 중</li><li><strong>Podman은 두 곳에서 활용</strong>함. Linux에서는 <code>crun</code>을 통해 개별 컨테이너에 VM 격리를 적용하고, macOS에서는 <code>krunkit</code>을 통해 컨테이너를 실행할 Linux VM을 띄움</li><li><strong>Asa</strong></li></ul></div>…",
-          "contentSnippet": "애플리케이션에서 가벼운 가상 머신(microVM)을 띄워 프로세스를 별도 커널에서 실행할 수 있게 하는 동적 라이브러리\n가상 머신 모니터(VMM)와 가상 디스크, 파일 공유, 네트워크 등 필요한 장치를 묶어 Rust와 C API로 VM을 구성하고 실행할 수 있게 함\nLinux에서는 KVM, Apple Silicon Mac에서는 Hypervisor.framework로 하드웨어 가상화를 사용. Windows 지원은 개발 중\nPodman은 두 곳에서 활용함. Linux에서는 crun을 통해 개별 컨테이너에 VM 격리를 적용하고, macOS에서는 krunkit을 통해 컨테이너를 실행할 Linux VM을 띄움\nAsa\n\n…",
-          "id": "https://news.hada.io/topic?id=38395",
-          "isoDate": "2026-12-05T00:30:02.000Z"
-        },
-        {
-          "title": "트럭 사고로 희귀 도서 훼손, 오클랜드 남성의 미래가 뒤바뀜",
-          "link": "https://news.hada.io/topic?id=38394&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-04T23:32:12.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>희귀 도서상 Todd Pratum의 책 수천 권과 개인 소지품을 운반하던 트럭이 <strong>11월 5일 전복</strong>되면서, 도서 판매와 이주 계획이 무너짐</li><li>퇴거 위기에 놓인 Pratum은 <strong>희귀 도서 1만 3,000권을 5만 달러에 매각</strong>하기로 했으며, 구매자가 운영하는 로스앤젤레스의 커뮤니티 공간 Wu:uM에서 잠시 살며 도서관 개관에 참여할 예정이었음</li><li>사고 전부터 배송 지연과 책 개봉 문제로 <strong>구매자와의 관계가 악화</strong>됐으며, 사고 이후에는 화물 회수 여부조차 알지 못해 양측이 큰 혼란을 겪음</li><li>69세 저소득층인 Pratum은 11월 말까지 기존 집을 비워야 하지만 <strong>저렴</strong></li></ul></div>…",
-          "contentSnippet": "희귀 도서상 Todd Pratum의 책 수천 권과 개인 소지품을 운반하던 트럭이 11월 5일 전복되면서, 도서 판매와 이주 계획이 무너짐\n퇴거 위기에 놓인 Pratum은 희귀 도서 1만 3,000권을 5만 달러에 매각하기로 했으며, 구매자가 운영하는 로스앤젤레스의 커뮤니티 공간 Wu:uM에서 잠시 살며 도서관 개관에 참여할 예정이었음\n사고 전부터 배송 지연과 책 개봉 문제로 구매자와의 관계가 악화됐으며, 사고 이후에는 화물 회수 여부조차 알지 못해 양측이 큰 혼란을 겪음\n69세 저소득층인 Pratum은 11월 말까지 기존 집을 비워야 하지만 저렴\n\n…",
-          "id": "https://news.hada.io/topic?id=38394",
-          "isoDate": "2026-12-04T23:32:12.000Z"
-        },
-        {
-          "title": "Mistral Crash Dynamics, 일명 Crashtral - 차량 정면충돌을 예측하는 물리 파운데이션 모델",
-          "link": "https://news.hada.io/topic?id=38393&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-04T22:50:09.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Mistral이 차량의 <strong>정면충돌 변형을 수초 내 예측</strong>하는 물리 파운데이션 모델 Crashtral을 초기 프리뷰로 공개함. 오픈 웨이트는 2027년 1월 Hugging Face에 배포할 예정임</li><li>차량 8종의 충돌 시뮬레이션 4만 건으로 사전학습했으며, <strong>15억 파라미터 모델</strong>은 같은 총 연산량으로 학습한 차량별 전문 모델보다 변위와 소성 변형률을 더 정확히 예측함</li><li>수백만 노드의 차량 메시를 수천 개 토큰으로 압축하고 부품과 연결부의 상호작용을 학습해, 평가에서 <strong>밀리미터 수준 정확도</strong>와 산업 규모 메시 처리 능력을 보임</li><li>새로운 차량과 고해상도 메시에</li></ul></div>…",
-          "contentSnippet": "Mistral이 차량의 정면충돌 변형을 수초 내 예측하는 물리 파운데이션 모델 Crashtral을 초기 프리뷰로 공개함. 오픈 웨이트는 2027년 1월 Hugging Face에 배포할 예정임\n차량 8종의 충돌 시뮬레이션 4만 건으로 사전학습했으며, 15억 파라미터 모델은 같은 총 연산량으로 학습한 차량별 전문 모델보다 변위와 소성 변형률을 더 정확히 예측함\n수백만 노드의 차량 메시를 수천 개 토큰으로 압축하고 부품과 연결부의 상호작용을 학습해, 평가에서 밀리미터 수준 정확도와 산업 규모 메시 처리 능력을 보임\n새로운 차량과 고해상도 메시에\n\n…",
-          "id": "https://news.hada.io/topic?id=38393",
-          "isoDate": "2026-12-04T22:50:09.000Z"
-        },
-        {
-          "title": "나는 개발자인가, 그저 구글 검색을 잘하는 사람인가? (2013)",
-          "link": "https://news.hada.io/topic?id=38392&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-04T22:47:09.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>개발자로서 실력을 의심하는 순간에는 <strong>익숙한 영역 밖에서의 성장</strong>을 생각할 필요가 있으며, 이런 불안은 혼자만 겪는 일이 아님</li><li>잘하고 싶은 일에는 <strong>연습</strong>이 필요하며, Code Katas와 Project Euler 문제 풀이를 꾸준히 해볼 것을 권함</li><li><strong>구글 검색 없이 프로그래밍하기</strong>를 하루부터 시작해 이틀, 일주일로 늘려보며 어떤 느낌인지 확인해볼 수 있음</li><li>Stack Overflow의 코드를 복사하기보다 <strong>문제를 깊이 생각</strong>하고, 알고리듬과 뛰어난 개발자들의 설계 패턴을 배울 것을 권함</li><li><strong>사용자 모임과 Nerd Dinners</strong>에 참여해 기술에 같은 열정을 가진 사람</li></ul></div>…",
-          "contentSnippet": "개발자로서 실력을 의심하는 순간에는 익숙한 영역 밖에서의 성장을 생각할 필요가 있으며, 이런 불안은 혼자만 겪는 일이 아님\n잘하고 싶은 일에는 연습이 필요하며, Code Katas와 Project Euler 문제 풀이를 꾸준히 해볼 것을 권함\n구글 검색 없이 프로그래밍하기를 하루부터 시작해 이틀, 일주일로 늘려보며 어떤 느낌인지 확인해볼 수 있음\nStack Overflow의 코드를 복사하기보다 문제를 깊이 생각하고, 알고리듬과 뛰어난 개발자들의 설계 패턴을 배울 것을 권함\n사용자 모임과 Nerd Dinners에 참여해 기술에 같은 열정을 가진 사람\n\n…",
-          "id": "https://news.hada.io/topic?id=38392",
-          "isoDate": "2026-12-04T22:47:09.000Z"
         }
       ]
     },
@@ -381,6 +381,153 @@
       "category": "news",
       "data": [
         {
+          "creator": "박준혁",
+          "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR202612060051234Vh",
+          "pubDate": "Sun, 06 Dec 2026 00:51:24 +0900",
+          "content:encoded": "<b>여야, 초당적 대중 반도체 수출규제 추진…동맹국 장비 수출도 겨냥</b>\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261205/AKR202612060051234Vh_01_i.jpg\" alt=\"\"><span class=\"yna_title\">지난달 중국 선전에서 만난 미중 정상</span><span class=\"yna_caption\">[로이터=연합뉴스 자료사진. 재판매 및 DB 금지]</span><span class=\"yna_description\">[로이터=연합뉴스 자료사진. 재판매 및 DB 금지]</span></div>\n젠슨 황 엔비디아 최고경영자(CEO)를 둘러싼 국가안보 논란을 계기로 미국 의회에서 대중국 강경론이 힘을 얻으면서 도널드 트럼프 대통령이 중국과 맺은 무역 휴전이 시험대에 올랐습니다.\n\n월스트리트저널(WSJ)은 현지시간 5일 공화·민주 양당 의원들이 국가안보 문제를 미중 관계의 중심에 다시 놓으려 하고 있다고 보도했습니다.\n\n이런 기류는 이번 주 황 CEO를 상대로 진행된 의회 청문회에서 뚜렷하게 드러났는데, 황 CEO는 중국 정보기관과 연계된 것으로 추정되는 앨리스 황과의 불륜 관계, 엔비디아의 첨단 AI 반도체 중국 유출 문제 등으로 의회의 집중 추궁을 받았습니다.\n\n이 과정에서 트럼프 대통령의 주요 우군인 공화당 의원들마저 황 CEO의 답변에 분노를 표출하며 그의 경영 복귀를 지원한 트럼프 대통령의 결정이 잘못됐다고 지적했습니다.\n\nWSJ은 트럼프 대통령과 시진핑 중국 국가주석 간 밀착에 불만을 품어온 공화당 내 강경파들이 엔비디아 사태를 계기로 민주당과 함께 대중 압박 수위를 높이고 트럼프 대통령의 정책 변화를 끌어낼 기회를 맞았다고 분석했습니다.\n\n다만 미 당국자들은 경제적 이해관계를 중시해온 트럼프 대통령이 의회 등 외부 압박 없이는 기존 입장을 바꿀 가능성이 작다고 전했습니다.\n\n이에 여야 의원들은 입법을 통해 대중 반도체 수출통제 등을 강화하는 방안을 추진하고 있습니다.\n\n이달 미국 마이애미에서 열리는 주요 20개국(G20) 정상회의를 계기로 한 트럼프 대통령과 시 주석의 만남은 미 의회의 대중 강경 기류가 트럼프 대통령의 대중 정책에 어떤 영향을 미칠지를 가늠할 시험대가 될 전망입니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박준혁(baktoyou@yna.co.kr)",
+          "content:encodedSnippet": "여야, 초당적 대중 반도체 수출규제 추진…동맹국 장비 수출도 겨냥\n지난달 중국 선전에서 만난 미중 정상[로이터=연합뉴스 자료사진. 재판매 및 DB 금지][로이터=연합뉴스 자료사진. 재판매 및 DB 금지]\n젠슨 황 엔비디아 최고경영자(CEO)를 둘러싼 국가안보 논란을 계기로 미국 의회에서 대중국 강경론이 힘을 얻으면서 도널드 트럼프 대통령이 중국과 맺은 무역 휴전이 시험대에 올랐습니다.\n\n월스트리트저널(WSJ)은 현지시간 5일 공화·민주 양당 의원들이 국가안보 문제를 미중 관계의 중심에 다시 놓으려 하고 있다고 보도했습니다.\n\n이런 기류는 이번 주 황 CEO를 상대로 진행된 의회 청문회에서 뚜렷하게 드러났는데, 황 CEO는 중국 정보기관과 연계된 것으로 추정되는 앨리스 황과의 불륜 관계, 엔비디아의 첨단 AI 반도체 중국 유출 문제 등으로 의회의 집중 추궁을 받았습니다.\n\n이 과정에서 트럼프 대통령의 주요 우군인 공화당 의원들마저 황 CEO의 답변에 분노를 표출하며 그의 경영 복귀를 지원한 트럼프 대통령의 결정이 잘못됐다고 지적했습니다.\n\nWSJ은 트럼프 대통령과 시진핑 중국 국가주석 간 밀착에 불만을 품어온 공화당 내 강경파들이 엔비디아 사태를 계기로 민주당과 함께 대중 압박 수위를 높이고 트럼프 대통령의 정책 변화를 끌어낼 기회를 맞았다고 분석했습니다.\n\n다만 미 당국자들은 경제적 이해관계를 중시해온 트럼프 대통령이 의회 등 외부 압박 없이는 기존 입장을 바꿀 가능성이 작다고 전했습니다.\n\n이에 여야 의원들은 입법을 통해 대중 반도체 수출통제 등을 강화하는 방안을 추진하고 있습니다.\n\n이달 미국 마이애미에서 열리는 주요 20개국(G20) 정상회의를 계기로 한 트럼프 대통령과 시 주석의 만남은 미 의회의 대중 강경 기류가 트럼프 대통령의 대중 정책에 어떤 영향을 미칠지를 가늠할 시험대가 될 전망입니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박준혁(baktoyou@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261205/AKR202612060051234Vh_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "박준혁",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR202612060051234Vh#comments",
+          "content": "여야, 초당적 대중 반도체 수출규제 추진…동맹국 장비 수출도 겨냥 지난달 중국 선전에서 만난 미중 정상[로이터=연합뉴스 자료사진. 재판매 및 DB 금지][로이터=연합뉴스 자료사진. 재판매 및 DB 금지] 젠슨 황 엔비디아 최고경영자(CEO)를 둘러싼 국가안보 논란을 계기로 미국 의회에서 대중국 강경론이 힘을 얻으면서 도널드 트럼프 대통령이 중국과 맺은 무역 휴전이 시험대에 올랐습니다. 월스트리트저널(WSJ)은 현지시간 5일 공화·민주 양당...",
+          "contentSnippet": "여야, 초당적 대중 반도체 수출규제 추진…동맹국 장비 수출도 겨냥 지난달 중국 선전에서 만난 미중 정상[로이터=연합뉴스 자료사진. 재판매 및 DB 금지][로이터=연합뉴스 자료사진. 재판매 및 DB 금지] 젠슨 황 엔비디아 최고경영자(CEO)를 둘러싼 국가안보 논란을 계기로 미국 의회에서 대중국 강경론이 힘을 얻으면서 도널드 트럼프 대통령이 중국과 맺은 무역 휴전이 시험대에 올랐습니다. 월스트리트저널(WSJ)은 현지시간 5일 공화·민주 양당...",
+          "guid": "AKR202612060051234Vh",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-05T15:51:24.000Z"
+        },
+        {
+          "creator": "박준혁",
+          "title": "\"우리 아이 이름도 털렸다\" 웅진씽크빅, 해킹으로 개인정보 유출",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261206004737XQd",
+          "pubDate": "Sun, 06 Dec 2026 00:47:39 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261205/AKR20261206004737XQd_01_i.jpg\" alt=\"\"><span class=\"yna_title\">웅진씽크빅</span><span class=\"yna_caption\">[연합뉴스 제]</span><span class=\"yna_description\">[연합뉴스 제]</span></div>\n웅진씽크빅에서 해킹 공격으로 인해 고객과 교사 등의 개인정보 200여건이 유출되는 사고가 발생했습니다.\n\n웅진씽크빅은 어제(5일) 홈페이지에 \"외부 공격으로 회원님의 개인정보가 일부 유출된 사실을 확인했다\"며 \"2차 피해를 막기 위해 신속히 알려드린다\"고 밝혔습니다.\n\n웅진씽크빅에 따르면 지난 3일 새벽에 발생한 이번 사고로 직원 37건, 고객 90건, 교사 85건 등 총 212건의 개인정보가 외부로 흘러 나갔습니다.\n\n유출된 항목은 직원 이름과 아이디 등을 비롯해 고객의 보호자 및 자녀 이름, 자녀 생년월일 등입니다.\n\n웅진씽크빅은 사고를 인지한 이후 개인정보보호위원회와 한국인터넷진흥원(KISA)에 유출 정황을 신고했으며, 긴급 보안 조치와 취약점 보완에 나섰습니다.\n\n웅진씽크빅은 \"개인정보 유출 사고로 고객 여러분께 심려를 끼쳐드린 점 진심으로 사과드린다\"며 \"관계기관 조사에 성실히 협조하고, 정보보호 체계 전반을 재점검해 재발 방지를 위한 보안 관리를 강화하겠다\"고 전했습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박준혁(baktoyou@yna.co.kr)",
+          "content:encodedSnippet": "웅진씽크빅[연합뉴스 제][연합뉴스 제]\n웅진씽크빅에서 해킹 공격으로 인해 고객과 교사 등의 개인정보 200여건이 유출되는 사고가 발생했습니다.\n\n웅진씽크빅은 어제(5일) 홈페이지에 \"외부 공격으로 회원님의 개인정보가 일부 유출된 사실을 확인했다\"며 \"2차 피해를 막기 위해 신속히 알려드린다\"고 밝혔습니다.\n\n웅진씽크빅에 따르면 지난 3일 새벽에 발생한 이번 사고로 직원 37건, 고객 90건, 교사 85건 등 총 212건의 개인정보가 외부로 흘러 나갔습니다.\n\n유출된 항목은 직원 이름과 아이디 등을 비롯해 고객의 보호자 및 자녀 이름, 자녀 생년월일 등입니다.\n\n웅진씽크빅은 사고를 인지한 이후 개인정보보호위원회와 한국인터넷진흥원(KISA)에 유출 정황을 신고했으며, 긴급 보안 조치와 취약점 보완에 나섰습니다.\n\n웅진씽크빅은 \"개인정보 유출 사고로 고객 여러분께 심려를 끼쳐드린 점 진심으로 사과드린다\"며 \"관계기관 조사에 성실히 협조하고, 정보보호 체계 전반을 재점검해 재발 방지를 위한 보안 관리를 강화하겠다\"고 전했습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박준혁(baktoyou@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261205/AKR20261206004737XQd_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "박준혁",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261206004737XQd#comments",
+          "content": "웅진씽크빅[연합뉴스 제][연합뉴스 제] 웅진씽크빅에서 해킹 공격으로 인해 고객과 교사 등의 개인정보 200여건이 유출되는 사고가 발생했습니다. 웅진씽크빅은 어제(5일) 홈페이지에 \"외부 공격으로 회원님의 개인정보가 일부 유출된 사실을 확인했다\"며 \"2차 피해를 막기 위해 신속히 알려드린다\"고 밝혔습니다. 웅진씽크빅에 따르면 지난 3일 새벽에 발생한 이번 사고로 직원 37건, 고객 90건, 교사 85건 등 총 212건의 개인정보가 외부로 흘...",
+          "contentSnippet": "웅진씽크빅[연합뉴스 제][연합뉴스 제] 웅진씽크빅에서 해킹 공격으로 인해 고객과 교사 등의 개인정보 200여건이 유출되는 사고가 발생했습니다. 웅진씽크빅은 어제(5일) 홈페이지에 \"외부 공격으로 회원님의 개인정보가 일부 유출된 사실을 확인했다\"며 \"2차 피해를 막기 위해 신속히 알려드린다\"고 밝혔습니다. 웅진씽크빅에 따르면 지난 3일 새벽에 발생한 이번 사고로 직원 37건, 고객 90건, 교사 85건 등 총 212건의 개인정보가 외부로 흘...",
+          "guid": "AKR20261206004737XQd",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-05T15:47:39.000Z"
+        },
+        {
+          "creator": "박준혁",
+          "title": "\"오만만 UAE 앞바다서 유조선 잇단 피격\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261206004240l9U",
+          "pubDate": "Sun, 06 Dec 2026 00:42:41 +0900",
+          "content:encoded": "<b>\"UAE 원유 수출 거점 푸자이라·딥바항 인근\"</b>\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261205/AKR20261206004240l9U_01_i.jpg\" alt=\"\"><span class=\"yna_title\">오만만 인근 해역에서 연기에 휩싸인 유조선. 기사 내용과 직접 관련 없음.</span><span class=\"yna_caption\">[로이터 연합뉴스. 재판매 및 DB 금지]</span><span class=\"yna_description\">[로이터 연합뉴스. 재판매 및 DB 금지]</span></div>\n호르무즈 해협 인근 오만만 해역의 아랍에미리트(UAE) 앞바다에서 유조선들이 잇달아 미확인 발사체에 피격됐다고 영국해사무역기구(UKMTO)가 현지시간 5일 밝혔습니다.\n\nUKMTO에 따르면, 이날 UAE 딥바항 동쪽 15해리 지점에서 정박해 있던 유조선 한 척이 미확인 발사체에 피격됐다는 보고가 접수됐습니다.\n\n선박과 승무원 상황은 알려지지 않았습니다.\n\n또 UAE 푸자이라 동쪽 18해리 해역에서도 이날 유조선 한 척이 미확인 발사체에 피격돼 화재가 발생했습니다.\n\n해당 선박의 화재는 진압됐으며 승무원은 안전하고 환경적 영향도 발생하지 않았다고 UKMTO는 전했습니다.\n\n전날에는 푸자이라 동쪽 9해리 지점에서 유조선에 미확인 발사체로 인한 화재가 발생해 일부 승무원이 부상했다고 UKMTO는 전했습니다.\n\n푸자이라항은 호르무즈 해협 바깥 오만만에 위치한 UAE의 주요 원유 수출 거점입니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박준혁(baktoyou@yna.co.kr)",
+          "content:encodedSnippet": "\"UAE 원유 수출 거점 푸자이라·딥바항 인근\"\n오만만 인근 해역에서 연기에 휩싸인 유조선. 기사 내용과 직접 관련 없음.[로이터 연합뉴스. 재판매 및 DB 금지][로이터 연합뉴스. 재판매 및 DB 금지]\n호르무즈 해협 인근 오만만 해역의 아랍에미리트(UAE) 앞바다에서 유조선들이 잇달아 미확인 발사체에 피격됐다고 영국해사무역기구(UKMTO)가 현지시간 5일 밝혔습니다.\n\nUKMTO에 따르면, 이날 UAE 딥바항 동쪽 15해리 지점에서 정박해 있던 유조선 한 척이 미확인 발사체에 피격됐다는 보고가 접수됐습니다.\n\n선박과 승무원 상황은 알려지지 않았습니다.\n\n또 UAE 푸자이라 동쪽 18해리 해역에서도 이날 유조선 한 척이 미확인 발사체에 피격돼 화재가 발생했습니다.\n\n해당 선박의 화재는 진압됐으며 승무원은 안전하고 환경적 영향도 발생하지 않았다고 UKMTO는 전했습니다.\n\n전날에는 푸자이라 동쪽 9해리 지점에서 유조선에 미확인 발사체로 인한 화재가 발생해 일부 승무원이 부상했다고 UKMTO는 전했습니다.\n\n푸자이라항은 호르무즈 해협 바깥 오만만에 위치한 UAE의 주요 원유 수출 거점입니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박준혁(baktoyou@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261205/AKR20261206004240l9U_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "박준혁",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261206004240l9U#comments",
+          "content": "\"UAE 원유 수출 거점 푸자이라·딥바항 인근\" 오만만 인근 해역에서 연기에 휩싸인 유조선. 기사 내용과 직접 관련 없음.[로이터 연합뉴스. 재판매 및 DB 금지][로이터 연합뉴스. 재판매 및 DB 금지] 호르무즈 해협 인근 오만만 해역의 아랍에미리트(UAE) 앞바다에서 유조선들이 잇달아 미확인 발사체에 피격됐다고 영국해사무역기구(UKMTO)가 현지시간 5일 밝혔습니다. UKMTO에 따르면, 이날 UAE 딥바항 동쪽 15해리 지점에서 정박...",
+          "contentSnippet": "\"UAE 원유 수출 거점 푸자이라·딥바항 인근\" 오만만 인근 해역에서 연기에 휩싸인 유조선. 기사 내용과 직접 관련 없음.[로이터 연합뉴스. 재판매 및 DB 금지][로이터 연합뉴스. 재판매 및 DB 금지] 호르무즈 해협 인근 오만만 해역의 아랍에미리트(UAE) 앞바다에서 유조선들이 잇달아 미확인 발사체에 피격됐다고 영국해사무역기구(UKMTO)가 현지시간 5일 밝혔습니다. UKMTO에 따르면, 이날 UAE 딥바항 동쪽 15해리 지점에서 정박...",
+          "guid": "AKR20261206004240l9U",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-05T15:42:41.000Z"
+        },
+        {
+          "creator": "박준혁",
+          "title": "\"이란, 미국과 협상 교착에 영국에 중재 요청\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261206003932nMY",
+          "pubDate": "Sun, 06 Dec 2026 00:39:35 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261205/AKR20261206003932nMY_01_i.jpg\" alt=\"\"><span class=\"yna_title\">호르무즈 해협의 선박</span><span class=\"yna_caption\">[로이터=연합뉴스 자료사진. 재판매 및 DB 금지]</span><span class=\"yna_description\">[로이터=연합뉴스 자료사진. 재판매 및 DB 금지]</span></div>\n이란이 도널드 트럼프 미국 행정부와 협상이 교착 상태에 놓이자 영국에 중재를 요청했다고 영국 일간 텔레그래프가 현지시간 4일 보도했습니다.\n\n영국과 이란 소식통들에 따르면 조너선 파월 영국 국가안보보좌관과 모흐센 레자이 이란 최고국가안보회의 사무총장이 최근 여러 차례에 걸쳐 통화했습니다.\n\n파월 보좌관은 지난 3일 트럼프 행정부 관계자들과 회의를 위해 워싱턴에 도착했으며 4일 JD 밴스 부통령과의 면담도 잡혀 있었던 것으로 전해졌습니다.\n\n트럼프 대통령이 지난 1일 이란과의 종전 합의를 바라지도 않는다고 언급했을 만큼 종전 협상 전망은 어두우며 호르무즈 해협에서는 최근 며칠간 공격이 이어진 상황인데, 이란 측은 영국이 이란의 입장을 미국에 제대로 주지시켜 주기를 바라고 있다고 전해졌습니다.\n\n이란 최고국가안보회의와 가까운 한 소식통은 \"우리는 단순히 우리와 미국 측의 말을 듣기만 하는 게 아니라 미국 측에 압박도 할 수 있는 동등한 수준의 중재자가 필요하다\"고 말했습니다.\n\n이 소식통은 \"우리는 더 강력한 중재자가 필요하다는 결론에 도달했다\"며 \"모즈타바(최고지도자 아야톨라 모즈타바 하메네이)가 '전쟁도 평화도 아닌' 이 상태를 끝내야 한다고 지시했기에 압박이 더 있다\"고 설명했습니다.\n\n다만 영국 총리실은 파월 보좌관이 미국과 이란의 협상에 관여하지 않고 있다며 부인했습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박준혁(baktoyou@yna.co.kr)",
+          "content:encodedSnippet": "호르무즈 해협의 선박[로이터=연합뉴스 자료사진. 재판매 및 DB 금지][로이터=연합뉴스 자료사진. 재판매 및 DB 금지]\n이란이 도널드 트럼프 미국 행정부와 협상이 교착 상태에 놓이자 영국에 중재를 요청했다고 영국 일간 텔레그래프가 현지시간 4일 보도했습니다.\n\n영국과 이란 소식통들에 따르면 조너선 파월 영국 국가안보보좌관과 모흐센 레자이 이란 최고국가안보회의 사무총장이 최근 여러 차례에 걸쳐 통화했습니다.\n\n파월 보좌관은 지난 3일 트럼프 행정부 관계자들과 회의를 위해 워싱턴에 도착했으며 4일 JD 밴스 부통령과의 면담도 잡혀 있었던 것으로 전해졌습니다.\n\n트럼프 대통령이 지난 1일 이란과의 종전 합의를 바라지도 않는다고 언급했을 만큼 종전 협상 전망은 어두우며 호르무즈 해협에서는 최근 며칠간 공격이 이어진 상황인데, 이란 측은 영국이 이란의 입장을 미국에 제대로 주지시켜 주기를 바라고 있다고 전해졌습니다.\n\n이란 최고국가안보회의와 가까운 한 소식통은 \"우리는 단순히 우리와 미국 측의 말을 듣기만 하는 게 아니라 미국 측에 압박도 할 수 있는 동등한 수준의 중재자가 필요하다\"고 말했습니다.\n\n이 소식통은 \"우리는 더 강력한 중재자가 필요하다는 결론에 도달했다\"며 \"모즈타바(최고지도자 아야톨라 모즈타바 하메네이)가 '전쟁도 평화도 아닌' 이 상태를 끝내야 한다고 지시했기에 압박이 더 있다\"고 설명했습니다.\n\n다만 영국 총리실은 파월 보좌관이 미국과 이란의 협상에 관여하지 않고 있다며 부인했습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박준혁(baktoyou@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261205/AKR20261206003932nMY_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "박준혁",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261206003932nMY#comments",
+          "content": "호르무즈 해협의 선박[로이터=연합뉴스 자료사진. 재판매 및 DB 금지][로이터=연합뉴스 자료사진. 재판매 및 DB 금지] 이란이 도널드 트럼프 미국 행정부와 협상이 교착 상태에 놓이자 영국에 중재를 요청했다고 영국 일간 텔레그래프가 현지시간 4일 보도했습니다. 영국과 이란 소식통들에 따르면 조너선 파월 영국 국가안보보좌관과 모흐센 레자이 이란 최고국가안보회의 사무총장이 최근 여러 차례에 걸쳐 통화했습니다. 파월 보좌관은 지난 3일 트럼프 ...",
+          "contentSnippet": "호르무즈 해협의 선박[로이터=연합뉴스 자료사진. 재판매 및 DB 금지][로이터=연합뉴스 자료사진. 재판매 및 DB 금지] 이란이 도널드 트럼프 미국 행정부와 협상이 교착 상태에 놓이자 영국에 중재를 요청했다고 영국 일간 텔레그래프가 현지시간 4일 보도했습니다. 영국과 이란 소식통들에 따르면 조너선 파월 영국 국가안보보좌관과 모흐센 레자이 이란 최고국가안보회의 사무총장이 최근 여러 차례에 걸쳐 통화했습니다. 파월 보좌관은 지난 3일 트럼프 ...",
+          "guid": "AKR20261206003932nMY",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-05T15:39:35.000Z"
+        },
+        {
+          "creator": "박준혁",
+          "title": "MI6 국장 \"AI 악용될 위험 실재…광범위한 사이버 혼란 온다\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261206003738BMq",
+          "pubDate": "Sun, 06 Dec 2026 00:37:40 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261205/AKR20261206003738BMq_01_i.jpg\" alt=\"\"><span class=\"yna_title\"></span><span class=\"yna_caption\">[연합뉴스 자료사진. 재판매 및 DB 금지]</span><span class=\"yna_description\">[연합뉴스 자료사진. 재판매 및 DB 금지]</span></div>\n영국 해외 담당 정보기관 비밀정보국(MI6)의 블레이즈 메트러웰리 국장이 현지시간 5일 인공지능(AI)을 둘러싼 위험은 실제라면서 전 세계가 광범위한 사이버 혼란의 시기에 대비해야 한다고 경고했습니다.\n\nAP 통신과 BBC 방송에 따르면 메트러웰리 국장은 이날 카타르에서 열리고 있는 외교 회의 '도하 포럼'에서 한 연설에서 \"우리는 글로벌 네트워크를 통해 이 (AI) 도구가 국가나 악의적 행위자에 의해 어떻게 악용되는지 직접 본다\"며 \"위험은 실재한다. 광범위하고 복잡한 사이버 혼란의 시기가 다가온다고 예상해야 한다\"고 말했습니다.\n\n그는 \"많은 파트너와 함께 MI6는 AI가 생화학·자율 무기의 개발 또는 접근을 가속화하거나 핵심국가인프라(CNI)나 우리 경제의 바탕이 되는 암호화 체계를 공격하는 등 잠재적 재앙 위험을 추적하고 있다\"고 설명했습니다.\n\n또한 \"우리는 전례 없는 성능의 향상도 추적하고 있다\"며 \"우리는 AI 성능이 우리의 감독이나 통제 능력을 벗어난 수준으로 올라가는 것을 막기 위한 메커니즘을 갖춰야 한다\"고 강조했습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박준혁(baktoyou@yna.co.kr)",
+          "content:encodedSnippet": "[연합뉴스 자료사진. 재판매 및 DB 금지][연합뉴스 자료사진. 재판매 및 DB 금지]\n영국 해외 담당 정보기관 비밀정보국(MI6)의 블레이즈 메트러웰리 국장이 현지시간 5일 인공지능(AI)을 둘러싼 위험은 실제라면서 전 세계가 광범위한 사이버 혼란의 시기에 대비해야 한다고 경고했습니다.\n\nAP 통신과 BBC 방송에 따르면 메트러웰리 국장은 이날 카타르에서 열리고 있는 외교 회의 '도하 포럼'에서 한 연설에서 \"우리는 글로벌 네트워크를 통해 이 (AI) 도구가 국가나 악의적 행위자에 의해 어떻게 악용되는지 직접 본다\"며 \"위험은 실재한다. 광범위하고 복잡한 사이버 혼란의 시기가 다가온다고 예상해야 한다\"고 말했습니다.\n\n그는 \"많은 파트너와 함께 MI6는 AI가 생화학·자율 무기의 개발 또는 접근을 가속화하거나 핵심국가인프라(CNI)나 우리 경제의 바탕이 되는 암호화 체계를 공격하는 등 잠재적 재앙 위험을 추적하고 있다\"고 설명했습니다.\n\n또한 \"우리는 전례 없는 성능의 향상도 추적하고 있다\"며 \"우리는 AI 성능이 우리의 감독이나 통제 능력을 벗어난 수준으로 올라가는 것을 막기 위한 메커니즘을 갖춰야 한다\"고 강조했습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박준혁(baktoyou@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261205/AKR20261206003738BMq_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "박준혁",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261206003738BMq#comments",
+          "content": "[연합뉴스 자료사진. 재판매 및 DB 금지][연합뉴스 자료사진. 재판매 및 DB 금지] 영국 해외 담당 정보기관 비밀정보국(MI6)의 블레이즈 메트러웰리 국장이 현지시간 5일 인공지능(AI)을 둘러싼 위험은 실제라면서 전 세계가 광범위한 사이버 혼란의 시기에 대비해야 한다고 경고했습니다. AP 통신과 BBC 방송에 따르면 메트러웰리 국장은 이날 카타르에서 열리고 있는 외교 회의 '도하 포럼'에서 한 연설에서 \"우리는 글로벌 네트워크를 통해...",
+          "contentSnippet": "[연합뉴스 자료사진. 재판매 및 DB 금지][연합뉴스 자료사진. 재판매 및 DB 금지] 영국 해외 담당 정보기관 비밀정보국(MI6)의 블레이즈 메트러웰리 국장이 현지시간 5일 인공지능(AI)을 둘러싼 위험은 실제라면서 전 세계가 광범위한 사이버 혼란의 시기에 대비해야 한다고 경고했습니다. AP 통신과 BBC 방송에 따르면 메트러웰리 국장은 이날 카타르에서 열리고 있는 외교 회의 '도하 포럼'에서 한 연설에서 \"우리는 글로벌 네트워크를 통해...",
+          "guid": "AKR20261206003738BMq",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-05T15:37:40.000Z"
+        },
+        {
+          "creator": "박준혁",
+          "title": "대구서 빗길 교통사고 잇달아…신천대로 가로등 전도",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261205232355bbZ",
+          "pubDate": "Sat, 05 Dec 2026 23:23:56 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261205/AKR20261205232355bbZ_01_i.jpg\" alt=\"\"><span class=\"yna_title\">군위 교통사고 견인</span><span class=\"yna_caption\">[대구소방 제공]</span><span class=\"yna_description\">[대구소방 제공]</span></div>\n대구에서 비가 내리는 가운데 빗길 교통사고가 잇달았습니다.\n\n오늘(5일) 오후 9시 24분쯤 대구시 북대구 IC에서 신천대로로 합류하는 구간에서 차 사고로 가로등이 전도됐습니다.\n\n이에 따라 침산교 방향 차량 운행이 정체되면서 대구시가 우회도로를 안내하는 재난 문자를 보내기도 했습니다.\n\n앞서 이날 오후 6시 57분쯤에는 대구시 군위군 군위읍 중앙고속도로 춘천 방향에서 승용차가 중앙분리대를 들이받아 4명이 중경상을 입어 병원으로 이송됐고, 오후 3시 47분쯤에는 대구시 달성군 논공읍 도로에서 차량 6대가 추돌해 14명이 경상을 입었습니다.\n\n경찰은 대구에 오후 내내 비가 내리면서 차량이 빗길에 미끄러져 사고가 난 것으로 보고 경위를 조사 중입니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박준혁(baktoyou@yna.co.kr)",
+          "content:encodedSnippet": "군위 교통사고 견인[대구소방 제공][대구소방 제공]\n대구에서 비가 내리는 가운데 빗길 교통사고가 잇달았습니다.\n\n오늘(5일) 오후 9시 24분쯤 대구시 북대구 IC에서 신천대로로 합류하는 구간에서 차 사고로 가로등이 전도됐습니다.\n\n이에 따라 침산교 방향 차량 운행이 정체되면서 대구시가 우회도로를 안내하는 재난 문자를 보내기도 했습니다.\n\n앞서 이날 오후 6시 57분쯤에는 대구시 군위군 군위읍 중앙고속도로 춘천 방향에서 승용차가 중앙분리대를 들이받아 4명이 중경상을 입어 병원으로 이송됐고, 오후 3시 47분쯤에는 대구시 달성군 논공읍 도로에서 차량 6대가 추돌해 14명이 경상을 입었습니다.\n\n경찰은 대구에 오후 내내 비가 내리면서 차량이 빗길에 미끄러져 사고가 난 것으로 보고 경위를 조사 중입니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박준혁(baktoyou@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261205/AKR20261205232355bbZ_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "박준혁",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261205232355bbZ#comments",
+          "content": "군위 교통사고 견인[대구소방 제공][대구소방 제공] 대구에서 비가 내리는 가운데 빗길 교통사고가 잇달았습니다. 오늘(5일) 오후 9시 24분쯤 대구시 북대구 IC에서 신천대로로 합류하는 구간에서 차 사고로 가로등이 전도됐습니다. 이에 따라 침산교 방향 차량 운행이 정체되면서 대구시가 우회도로를 안내하는 재난 문자를 보내기도 했습니다. 앞서 이날 오후 6시 57분쯤에는 대구시 군위군 군위읍 중앙고속도로 춘천 방향에서 승용차가 중앙분리대를 들...",
+          "contentSnippet": "군위 교통사고 견인[대구소방 제공][대구소방 제공] 대구에서 비가 내리는 가운데 빗길 교통사고가 잇달았습니다. 오늘(5일) 오후 9시 24분쯤 대구시 북대구 IC에서 신천대로로 합류하는 구간에서 차 사고로 가로등이 전도됐습니다. 이에 따라 침산교 방향 차량 운행이 정체되면서 대구시가 우회도로를 안내하는 재난 문자를 보내기도 했습니다. 앞서 이날 오후 6시 57분쯤에는 대구시 군위군 군위읍 중앙고속도로 춘천 방향에서 승용차가 중앙분리대를 들...",
+          "guid": "AKR20261205232355bbZ",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-05T14:23:56.000Z"
+        },
+        {
+          "creator": "김재훈",
+          "title": "독도 시간당 89㎜?…관측 오류인데 기상청 호우특보·재난문자 발송",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261205232225Ekk",
+          "pubDate": "Sat, 05 Dec 2026 23:22:25 +0900",
+          "content:encoded": "\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261205/AKR20261205232225Ekk_01_i.jpg\" alt=\"\"><span class=\"yna_title\">종관기상관측장비</span><span class=\"yna_caption\">[연합뉴스 제공]</span><span class=\"yna_description\">[연합뉴스 제공]</span></div>\n기상청이 울릉도와 독도에 호우경보를 발령하고 재난성 호우문자까지 발송했지만, 실제 집중호우가 아닌 관측 오류에 따른 것으로 확인됐습니다.\n\n기상청은 5일 오후 8시 50분쯤 울릉도와 독도에 호우주의보를 발령했고, 9시 5분쯤에는 호우경보로 상향했습니다.\n\n오후 8시경부터 독도에 설치된 자동기상관측장비(AWS)에서 강수량이 급격히 상승하기 시작했고, 오후 9시 무렵에는 시간당 강수량이 89㎜까지 치솟은 것으로 관측됐습니다.\n\n시간당 90㎜는 여름철에도 흔치 않은 매우 강한 비입니다.\n\n최근 고온현상이 나타나고 있지만, 여름만큼 수증기량이 풍부하지 않은 겨울에 시간당 90㎜의 강수량이 관측될 가능성은 기상학적으로 극히 낮습니다.\n\n특히 당시 기상레이더와 위성 영상에서는 AWS 관측값과는 상당히 다른 모습도 관측됐습니다.\n\n기상청은 독도 지점의 강수량이 급상승하자 울릉도와 독도에 호우특보를 발령했고, 급기야 오후 9시에는 집중호우에 대비하라는 재난성 호우문자까지 발송했습니다.\n\n이후 기상청은 해당 강수 자료가 오류로 확인되면서 관련 호우특보도 하향 조정했습니다.\n\n기상청은 관측 오류에 따라 경보가 해제됐다는 내용을 별도로 공지하지는 않은 것으로 파악됐습니다.\n\n기상청 관계자는 \"독도경비대를 통해 현지에서 강한 비가 내리는 상황은 확인했지만, 관측된 강수량이 정상적인 값이 아닌 것으로 파악됐다\"고 밝혔습니다.\n\n이번 사례는 관측장비의 오류로 발생한 자료가 호우경보 발령은 물론 재난문자 발송으로까지 이어졌다는 점에서 문제로 지적됩니다.\n\n기상특보는 국민 안전과 직결되는 만큼 관측자료의 관리와 신속한 오류 판별 체계를 더욱 강화할 필요가 있어 보입니다.\n\n\n#기상청 #관측오류 #호우경보 #재난문자\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김재훈(kimjh0@yna.co.kr)",
+          "content:encodedSnippet": "종관기상관측장비[연합뉴스 제공][연합뉴스 제공]\n기상청이 울릉도와 독도에 호우경보를 발령하고 재난성 호우문자까지 발송했지만, 실제 집중호우가 아닌 관측 오류에 따른 것으로 확인됐습니다.\n\n기상청은 5일 오후 8시 50분쯤 울릉도와 독도에 호우주의보를 발령했고, 9시 5분쯤에는 호우경보로 상향했습니다.\n\n오후 8시경부터 독도에 설치된 자동기상관측장비(AWS)에서 강수량이 급격히 상승하기 시작했고, 오후 9시 무렵에는 시간당 강수량이 89㎜까지 치솟은 것으로 관측됐습니다.\n\n시간당 90㎜는 여름철에도 흔치 않은 매우 강한 비입니다.\n\n최근 고온현상이 나타나고 있지만, 여름만큼 수증기량이 풍부하지 않은 겨울에 시간당 90㎜의 강수량이 관측될 가능성은 기상학적으로 극히 낮습니다.\n\n특히 당시 기상레이더와 위성 영상에서는 AWS 관측값과는 상당히 다른 모습도 관측됐습니다.\n\n기상청은 독도 지점의 강수량이 급상승하자 울릉도와 독도에 호우특보를 발령했고, 급기야 오후 9시에는 집중호우에 대비하라는 재난성 호우문자까지 발송했습니다.\n\n이후 기상청은 해당 강수 자료가 오류로 확인되면서 관련 호우특보도 하향 조정했습니다.\n\n기상청은 관측 오류에 따라 경보가 해제됐다는 내용을 별도로 공지하지는 않은 것으로 파악됐습니다.\n\n기상청 관계자는 \"독도경비대를 통해 현지에서 강한 비가 내리는 상황은 확인했지만, 관측된 강수량이 정상적인 값이 아닌 것으로 파악됐다\"고 밝혔습니다.\n\n이번 사례는 관측장비의 오류로 발생한 자료가 호우경보 발령은 물론 재난문자 발송으로까지 이어졌다는 점에서 문제로 지적됩니다.\n\n기상특보는 국민 안전과 직결되는 만큼 관측자료의 관리와 신속한 오류 판별 체계를 더욱 강화할 필요가 있어 보입니다.\n\n\n#기상청 #관측오류 #호우경보 #재난문자\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김재훈(kimjh0@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261205/AKR20261205232225Ekk_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "김재훈",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261205232225Ekk#comments",
+          "content": "종관기상관측장비[연합뉴스 제공][연합뉴스 제공] 기상청이 울릉도와 독도에 호우경보를 발령하고 재난성 호우문자까지 발송했지만, 실제 집중호우가 아닌 관측 오류에 따른 것으로 확인됐습니다. 기상청은 5일 오후 8시 50분쯤 울릉도와 독도에 호우주의보를 발령했고, 9시 5분쯤에는 호우경보로 상향했습니다. 오후 8시경부터 독도에 설치된 자동기상관측장비(AWS)에서 강수량이 급격히 상승하기 시작했고, 오후 9시 무렵에는 시간당 강수량이 89㎜까지 ...",
+          "contentSnippet": "종관기상관측장비[연합뉴스 제공][연합뉴스 제공] 기상청이 울릉도와 독도에 호우경보를 발령하고 재난성 호우문자까지 발송했지만, 실제 집중호우가 아닌 관측 오류에 따른 것으로 확인됐습니다. 기상청은 5일 오후 8시 50분쯤 울릉도와 독도에 호우주의보를 발령했고, 9시 5분쯤에는 호우경보로 상향했습니다. 오후 8시경부터 독도에 설치된 자동기상관측장비(AWS)에서 강수량이 급격히 상승하기 시작했고, 오후 9시 무렵에는 시간당 강수량이 89㎜까지 ...",
+          "guid": "AKR20261205232225Ekk",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-05T14:22:25.000Z"
+        },
+        {
           "creator": "박현우",
           "title": "야 \"曺 탄핵, 개가 주인 무는 짓\"…여 \"성찰부터\"",
           "link": "https://www.yonhapnewstv.co.kr/news/MYH20261205202826XuK",
@@ -463,153 +610,6 @@
             "최신"
           ],
           "isoDate": "2026-12-05T11:24:54.000Z"
-        },
-        {
-          "creator": "박현우",
-          "title": "진중권 \"정치판, 먹을만한 음식 없어…'새 깃발' 나와야\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261205200026OKj",
-          "pubDate": "Sat, 05 Dec 2026 20:00:26 +0900",
-          "content:encoded": "정치권에서 여야 할 것 없이 내부 권력 투쟁이 이어지고 있는 가운데 \"새로운 깃발을 드는 인물이나 정치세력이 등장해야 한다\"는 목소리가 나왔습니다.\n\nTV조선에 따르면 진중권 동양대 교수는 오늘(5일) 방송되는 시사 프로그램에 출연해 \"지금의 정치판에는 먹을 만한 음식이 없고, 그 질마저 현저히 떨어진다\"며 이같이 지적했습니다.\n\n국민의힘에 대해서는 \"정당이라기보다 새로운 주인이 누가 될 것인지 서로 눈치만 보는 집단\"이라고 비판했습니다.\n\n여당의 조희대 대법원장 탄핵 추진과 관련해서는 \"법정보다 자신들의 정의가 위에 있다는 인민의 정의\"라고 날을 세운 것으로 전해졌습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박현우(hwp@yna.co.kr)",
-          "content:encodedSnippet": "정치권에서 여야 할 것 없이 내부 권력 투쟁이 이어지고 있는 가운데 \"새로운 깃발을 드는 인물이나 정치세력이 등장해야 한다\"는 목소리가 나왔습니다.\n\nTV조선에 따르면 진중권 동양대 교수는 오늘(5일) 방송되는 시사 프로그램에 출연해 \"지금의 정치판에는 먹을 만한 음식이 없고, 그 질마저 현저히 떨어진다\"며 이같이 지적했습니다.\n\n국민의힘에 대해서는 \"정당이라기보다 새로운 주인이 누가 될 것인지 서로 눈치만 보는 집단\"이라고 비판했습니다.\n\n여당의 조희대 대법원장 탄핵 추진과 관련해서는 \"법정보다 자신들의 정의가 위에 있다는 인민의 정의\"라고 날을 세운 것으로 전해졌습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박현우(hwp@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261205/MYH20261205200026OKj.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "박현우",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261205200026OKj#comments",
-          "content": "정치권에서 여야 할 것 없이 내부 권력 투쟁이 이어지고 있는 가운데 \"새로운 깃발을 드는 인물이나 정치세력이 등장해야 한다\"는 목소리가 나왔습니다. TV조선에 따르면 진중권 동양대 교수는 오늘(5일) 방송되는 시사 프로그램에 출연해 \"지금의 정치판에는 먹을 만한 음식이 없고, 그 질마저 현저히 떨어진다\"며 이같이 지적했습니다. 국민의힘에 대해서는 \"정당이라기보다 새로운 주인이 누가 될 것인지 서로 눈치만 보는 집단\"이라고 비판했습니다. 여...",
-          "contentSnippet": "정치권에서 여야 할 것 없이 내부 권력 투쟁이 이어지고 있는 가운데 \"새로운 깃발을 드는 인물이나 정치세력이 등장해야 한다\"는 목소리가 나왔습니다. TV조선에 따르면 진중권 동양대 교수는 오늘(5일) 방송되는 시사 프로그램에 출연해 \"지금의 정치판에는 먹을 만한 음식이 없고, 그 질마저 현저히 떨어진다\"며 이같이 지적했습니다. 국민의힘에 대해서는 \"정당이라기보다 새로운 주인이 누가 될 것인지 서로 눈치만 보는 집단\"이라고 비판했습니다. 여...",
-          "guid": "MYH20261205200026OKj",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-05T11:00:26.000Z"
-        },
-        {
-          "creator": "이초원",
-          "title": "FIFA 실사단 \"내년 2분기 내 대한축구협회장 선거\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261205195642FXB",
-          "pubDate": "Sat, 05 Dec 2026 19:56:43 +0900",
-          "content:encoded": "국제축구연맹, FIFA와 아시아축구연맹, AFC 실사단이 내년 2분기 안에 축구협회가 중심이 돼 차기 회장 선거를 치르는 구상을 내놨습니다.\n\n실사단 대표인 바히드 카르다니 AFC 회원국 협회 사무부총장은 오늘(5일) K-축구혁신위원회 박지성 공동위원장 등과 1시간가량 면담했습니다.\n\n이후 취재진에 \"내년 1분기까지 정관을 바꾸고, 축구협회가 회장 선거를 진행하기를 바란다\"며 \"우리는 축구협회가 스스로 결정하기를 원한다\"고 설명했습니다.\n\n실사단은 축구협회 대의원 대표단과 회의를 끝으로 공식 일정을 마치고 내일(6일) 출국합니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이초원(grass@yna.co.kr)",
-          "content:encodedSnippet": "국제축구연맹, FIFA와 아시아축구연맹, AFC 실사단이 내년 2분기 안에 축구협회가 중심이 돼 차기 회장 선거를 치르는 구상을 내놨습니다.\n\n실사단 대표인 바히드 카르다니 AFC 회원국 협회 사무부총장은 오늘(5일) K-축구혁신위원회 박지성 공동위원장 등과 1시간가량 면담했습니다.\n\n이후 취재진에 \"내년 1분기까지 정관을 바꾸고, 축구협회가 회장 선거를 진행하기를 바란다\"며 \"우리는 축구협회가 스스로 결정하기를 원한다\"고 설명했습니다.\n\n실사단은 축구협회 대의원 대표단과 회의를 끝으로 공식 일정을 마치고 내일(6일) 출국합니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이초원(grass@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261205/MYH20261205195642FXB.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "이초원",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261205195642FXB#comments",
-          "content": "국제축구연맹, FIFA와 아시아축구연맹, AFC 실사단이 내년 2분기 안에 축구협회가 중심이 돼 차기 회장 선거를 치르는 구상을 내놨습니다. 실사단 대표인 바히드 카르다니 AFC 회원국 협회 사무부총장은 오늘(5일) K-축구혁신위원회 박지성 공동위원장 등과 1시간가량 면담했습니다. 이후 취재진에 \"내년 1분기까지 정관을 바꾸고, 축구협회가 회장 선거를 진행하기를 바란다\"며 \"우리는 축구협회가 스스로 결정하기를 원한다\"고 설명했습니다. 실사...",
-          "contentSnippet": "국제축구연맹, FIFA와 아시아축구연맹, AFC 실사단이 내년 2분기 안에 축구협회가 중심이 돼 차기 회장 선거를 치르는 구상을 내놨습니다. 실사단 대표인 바히드 카르다니 AFC 회원국 협회 사무부총장은 오늘(5일) K-축구혁신위원회 박지성 공동위원장 등과 1시간가량 면담했습니다. 이후 취재진에 \"내년 1분기까지 정관을 바꾸고, 축구협회가 회장 선거를 진행하기를 바란다\"며 \"우리는 축구협회가 스스로 결정하기를 원한다\"고 설명했습니다. 실사...",
-          "guid": "MYH20261205195642FXB",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-05T10:56:43.000Z"
-        },
-        {
-          "creator": "한지이",
-          "title": "트럼프 \"김정은 만날 것\"…靑, 북미대화 주시",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261205195620wB5",
-          "pubDate": "Sat, 05 Dec 2026 19:56:21 +0900",
-          "content:encoded": "[앵커]\n\n도널드 트럼프 미국 대통령이 김정은 북한 국무위원장과 조만간 만나겠다는 뜻을 밝히면서 북미 대화 가능성이 다시 주목받고 있습니다.\n\n우리 정부는 대화의 불씨는 살리되 북한의 핵보유는 인정할 수 없다는 원칙 아래 한미 공조를 강화하겠다는 입장입니다.\n\n한지이 기자입니다.\n\n[기자]\n\n트럼프 미국 대통령이 현지 언론 인터뷰를 통해 김정은 북한 국무위원장과의 회동 의지를 재차 밝혔습니다.\n\n김 위원장의 중국 국빈방문 직후, 김 위원장과 좋은 관계를 유지하고 있다며 \"조만간, 어느 시점에는 만날 것\"이라고 말한 겁니다.\n\n트럼프 대통령은 중국 선전에서 열린 APEC 정상회의를 계기로 김 위원장과 만날 가능성을 시사했지만, 실제 회동으로 이어지지는 않았습니다.\n\n우리 정부는 북미 대화 가능성에 대한 불씨가 이어지고 있는 현 상황을 한반도 평화로 이어갈 기회로 보고 있습니다.\n\n이재명 대통령은 앞서 민족화해협력범국민협의회 축사를 통해 남북관계가 녹록지 않지만, 작은 평화의 불씨를 살려내겠다는 뜻을 밝혔습니다.\n\n정부는 북한의 핵과 미사일 고도화를 우선 중단시킨 뒤 감축을 거쳐 폐기에 도달하는 3단계 비핵화 구상을 추진하고 있습니다.\n\n청와대 고위관계자는 북한이 핵보유를 전제로 대화를 요구하고 있지만 미국은 이에 동의하지 않고 있으며, 북한의 핵보유를 인정할 가능성도 없다는 점을 미국 측으로부터 확인했다고 밝힌 바 있습니다.\n\n북미 대화 재개 여건은 조성하되 비핵화 원칙은 유지하겠다는 구상입니다.\n\n정부는 북·중 정상회담 이후 정세에 대한 평가를 미국과 공유하며 대북 정책을 조율하고 있습니다.\n\n&lt;강경화 / 주미대사(4일)&gt; \"북중 관계 강화가 북미 대화 등으로 이어질 가능성도 염두에 두면서, 한미 간 각급에서 수시 통화하여 관련 평가와 전망 등을 공유하는 한편, 대북 정책 관련 앞으로도 계속해서 긴밀히 공조해 나가겠습니다.\"\n\nG20 정상회의를 계기로 한미 정상간 만남이 점쳐지는 가운데, 정부는 북미 대화 재개 여건을 조성하기 위한 외교적 노력을 이어갈 방침입니다.\n\n연합뉴스TV 한지이입니다.\n\n[영상편집 김휘수]\n\n[그래픽 민승환]\n\n\n\n[뉴스리뷰]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n한지이(hanji@yna.co.kr)",
-          "content:encodedSnippet": "[앵커]\n\n도널드 트럼프 미국 대통령이 김정은 북한 국무위원장과 조만간 만나겠다는 뜻을 밝히면서 북미 대화 가능성이 다시 주목받고 있습니다.\n\n우리 정부는 대화의 불씨는 살리되 북한의 핵보유는 인정할 수 없다는 원칙 아래 한미 공조를 강화하겠다는 입장입니다.\n\n한지이 기자입니다.\n\n[기자]\n\n트럼프 미국 대통령이 현지 언론 인터뷰를 통해 김정은 북한 국무위원장과의 회동 의지를 재차 밝혔습니다.\n\n김 위원장의 중국 국빈방문 직후, 김 위원장과 좋은 관계를 유지하고 있다며 \"조만간, 어느 시점에는 만날 것\"이라고 말한 겁니다.\n\n트럼프 대통령은 중국 선전에서 열린 APEC 정상회의를 계기로 김 위원장과 만날 가능성을 시사했지만, 실제 회동으로 이어지지는 않았습니다.\n\n우리 정부는 북미 대화 가능성에 대한 불씨가 이어지고 있는 현 상황을 한반도 평화로 이어갈 기회로 보고 있습니다.\n\n이재명 대통령은 앞서 민족화해협력범국민협의회 축사를 통해 남북관계가 녹록지 않지만, 작은 평화의 불씨를 살려내겠다는 뜻을 밝혔습니다.\n\n정부는 북한의 핵과 미사일 고도화를 우선 중단시킨 뒤 감축을 거쳐 폐기에 도달하는 3단계 비핵화 구상을 추진하고 있습니다.\n\n청와대 고위관계자는 북한이 핵보유를 전제로 대화를 요구하고 있지만 미국은 이에 동의하지 않고 있으며, 북한의 핵보유를 인정할 가능성도 없다는 점을 미국 측으로부터 확인했다고 밝힌 바 있습니다.\n\n북미 대화 재개 여건은 조성하되 비핵화 원칙은 유지하겠다는 구상입니다.\n\n정부는 북·중 정상회담 이후 정세에 대한 평가를 미국과 공유하며 대북 정책을 조율하고 있습니다.\n\n<강경화 / 주미대사(4일)> \"북중 관계 강화가 북미 대화 등으로 이어질 가능성도 염두에 두면서, 한미 간 각급에서 수시 통화하여 관련 평가와 전망 등을 공유하는 한편, 대북 정책 관련 앞으로도 계속해서 긴밀히 공조해 나가겠습니다.\"\n\nG20 정상회의를 계기로 한미 정상간 만남이 점쳐지는 가운데, 정부는 북미 대화 재개 여건을 조성하기 위한 외교적 노력을 이어갈 방침입니다.\n\n연합뉴스TV 한지이입니다.\n\n[영상편집 김휘수]\n\n[그래픽 민승환]\n\n\n\n[뉴스리뷰]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n한지이(hanji@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261205/MYH20261205195620wB5.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "한지이",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261205195620wB5#comments",
-          "content": "[앵커] 도널드 트럼프 미국 대통령이 김정은 북한 국무위원장과 조만간 만나겠다는 뜻을 밝히면서 북미 대화 가능성이 다시 주목받고 있습니다. 우리 정부는 대화의 불씨는 살리되 북한의 핵보유는 인정할 수 없다는 원칙 아래 한미 공조를 강화하겠다는 입장입니다. 한지이 기자입니다. [기자] 트럼프 미국 대통령이 현지 언론 인터뷰를 통해 김정은 북한 국무위원장과의 회동 의지를 재차 밝혔습니다. 김 위원장의 중국 국빈방문 직후, 김 위원장과 좋은 관...",
-          "contentSnippet": "[앵커] 도널드 트럼프 미국 대통령이 김정은 북한 국무위원장과 조만간 만나겠다는 뜻을 밝히면서 북미 대화 가능성이 다시 주목받고 있습니다. 우리 정부는 대화의 불씨는 살리되 북한의 핵보유는 인정할 수 없다는 원칙 아래 한미 공조를 강화하겠다는 입장입니다. 한지이 기자입니다. [기자] 트럼프 미국 대통령이 현지 언론 인터뷰를 통해 김정은 북한 국무위원장과의 회동 의지를 재차 밝혔습니다. 김 위원장의 중국 국빈방문 직후, 김 위원장과 좋은 관...",
-          "guid": "MYH20261205195620wB5",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-05T10:56:21.000Z"
-        },
-        {
-          "creator": "윤솔",
-          "title": "잇따른 해킹…\"건수보다 '무엇' 털렸나 살펴야\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261205195551qbc",
-          "pubDate": "Sat, 05 Dec 2026 19:55:51 +0900",
-          "content:encoded": "[앵커]\n\n은행을 비롯한 곳곳에서 해킹과 개인정보 유출 사고가 잇따르고 있습니다.\n\n사고가 워낙 잦다 보니 '이미 다 털렸다'면서 정보 유출에 무뎌진 분들도 계실 텐데요.\n\n유출 여부뿐 아니라 어떤 정보가 유출됐는지도 함께 확인한 후 대처해야 한다고 전문가들은 조언합니다.\n\n윤솔 기자입니다.\n\n[기자]\n\n국책은행인 산업은행이 일부 고객 정보가 외부로 유출됐을 가능성을 밝히는 등 금융기관을 비롯한 곳곳에서 해킹 피해가 이어지고 있습니다.\n\n이에 대해 전문가들은 정보 유출 피해자의 경우, 유출 여부나 규모뿐만 아니라 어떤 항목이 빠져나갔는지까지 함께 파악하고 대처해야 한다고 조언합니다.\n\n이름과 주소 같은 단순 식별정보에다가 거래 내역, 쇼핑 정보, 프로그램 시청 기록 등 취향과 성향이 드러나는 민감 정보까지 더해지면 훨씬 범죄에 취약해지기 때문입니다.\n\n&lt;김명주 / 서울여대 지능정보보호학부 교수&gt; \"이 사람의 종교가 뭐고 보수냐 진보냐 이런 것들도 다 민감 정보인데…보이스피싱 같은 거 이런 스미싱 같은 것도 보면은 문자나 이메일이 날아왔을 때 자기하고 관련된 쪽은 클릭을 해요. 이른바 제2차 범죄에 엮일 가능성이 커지는 거죠.\"\n\n특히 인적사항을 넘어 피해자의 내밀한 금전 상황이나 취향까지 반영한 피싱 메일은 피해자가 더 속기 쉽다는 지적이 나옵니다.\n\n금융당국도 지난 10월 소비자경보를 내리면서, 사기범이 유출된 이름과 주소에 소득이나 대출 정보까지 결합해 실제 금융회사 직원처럼 접근할 수 있다고 경고했습니다.\n\n따라서 정보 유출 통지를 받았다면 내 정보 가운데 어떤 항목들이 나갔는지도 확인해야 합니다.\n\n금융이나 거래 정보가 포함됐다면 본인 명의의 대출이나 비대면 계좌 개설을 막아주는 '금융거래 안심차단서비스'에 가입해 두는 것이 좋습니다.\n\n또 스마트폰 문자 등을 받았을 때, 취향 등 사적인 정보를 담았다고 할지라도 문자 속 링크를 누르게 하거나 프로그램 설치를 요구한다면 스미싱 범죄를 의심해 볼 필요가 있습니다.\n\n연합뉴스TV 윤솔입니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n윤솔(solemio@yna.co.kr)",
-          "content:encodedSnippet": "[앵커]\n\n은행을 비롯한 곳곳에서 해킹과 개인정보 유출 사고가 잇따르고 있습니다.\n\n사고가 워낙 잦다 보니 '이미 다 털렸다'면서 정보 유출에 무뎌진 분들도 계실 텐데요.\n\n유출 여부뿐 아니라 어떤 정보가 유출됐는지도 함께 확인한 후 대처해야 한다고 전문가들은 조언합니다.\n\n윤솔 기자입니다.\n\n[기자]\n\n국책은행인 산업은행이 일부 고객 정보가 외부로 유출됐을 가능성을 밝히는 등 금융기관을 비롯한 곳곳에서 해킹 피해가 이어지고 있습니다.\n\n이에 대해 전문가들은 정보 유출 피해자의 경우, 유출 여부나 규모뿐만 아니라 어떤 항목이 빠져나갔는지까지 함께 파악하고 대처해야 한다고 조언합니다.\n\n이름과 주소 같은 단순 식별정보에다가 거래 내역, 쇼핑 정보, 프로그램 시청 기록 등 취향과 성향이 드러나는 민감 정보까지 더해지면 훨씬 범죄에 취약해지기 때문입니다.\n\n<김명주 / 서울여대 지능정보보호학부 교수> \"이 사람의 종교가 뭐고 보수냐 진보냐 이런 것들도 다 민감 정보인데…보이스피싱 같은 거 이런 스미싱 같은 것도 보면은 문자나 이메일이 날아왔을 때 자기하고 관련된 쪽은 클릭을 해요. 이른바 제2차 범죄에 엮일 가능성이 커지는 거죠.\"\n\n특히 인적사항을 넘어 피해자의 내밀한 금전 상황이나 취향까지 반영한 피싱 메일은 피해자가 더 속기 쉽다는 지적이 나옵니다.\n\n금융당국도 지난 10월 소비자경보를 내리면서, 사기범이 유출된 이름과 주소에 소득이나 대출 정보까지 결합해 실제 금융회사 직원처럼 접근할 수 있다고 경고했습니다.\n\n따라서 정보 유출 통지를 받았다면 내 정보 가운데 어떤 항목들이 나갔는지도 확인해야 합니다.\n\n금융이나 거래 정보가 포함됐다면 본인 명의의 대출이나 비대면 계좌 개설을 막아주는 '금융거래 안심차단서비스'에 가입해 두는 것이 좋습니다.\n\n또 스마트폰 문자 등을 받았을 때, 취향 등 사적인 정보를 담았다고 할지라도 문자 속 링크를 누르게 하거나 프로그램 설치를 요구한다면 스미싱 범죄를 의심해 볼 필요가 있습니다.\n\n연합뉴스TV 윤솔입니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n윤솔(solemio@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261205/MYH20261205195551qbc.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "윤솔",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261205195551qbc#comments",
-          "content": "[앵커] 은행을 비롯한 곳곳에서 해킹과 개인정보 유출 사고가 잇따르고 있습니다. 사고가 워낙 잦다 보니 '이미 다 털렸다'면서 정보 유출에 무뎌진 분들도 계실 텐데요. 유출 여부뿐 아니라 어떤 정보가 유출됐는지도 함께 확인한 후 대처해야 한다고 전문가들은 조언합니다. 윤솔 기자입니다. [기자] 국책은행인 산업은행이 일부 고객 정보가 외부로 유출됐을 가능성을 밝히는 등 금융기관을 비롯한 곳곳에서 해킹 피해가 이어지고 있습니다. 이에 대해 전...",
-          "contentSnippet": "[앵커] 은행을 비롯한 곳곳에서 해킹과 개인정보 유출 사고가 잇따르고 있습니다. 사고가 워낙 잦다 보니 '이미 다 털렸다'면서 정보 유출에 무뎌진 분들도 계실 텐데요. 유출 여부뿐 아니라 어떤 정보가 유출됐는지도 함께 확인한 후 대처해야 한다고 전문가들은 조언합니다. 윤솔 기자입니다. [기자] 국책은행인 산업은행이 일부 고객 정보가 외부로 유출됐을 가능성을 밝히는 등 금융기관을 비롯한 곳곳에서 해킹 피해가 이어지고 있습니다. 이에 대해 전...",
-          "guid": "MYH20261205195551qbc",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-05T10:55:51.000Z"
-        },
-        {
-          "creator": "이동훈",
-          "title": "전국 판사들 연쇄 집단행동 나서나…\"단호히 반대\" 높아진 수위",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261205195524eWH",
-          "pubDate": "Sat, 05 Dec 2026 19:55:27 +0900",
-          "content:encoded": "[앵커]\n\n여권의 조희대 대법원장 탄핵 추진을 두고 법원장회의는 \"부당한 탄핵에 '단호히' 반대한다\"는 입장을 냈죠.\n\n앞선 법관회의 보다 높아진 수위의 공동입장이 사실상 만장일치로 채택돼, 상당히 이례적이란 분석입니다.\n\n법원 안팎에 생길 파장이 주목되는데요.\n\n이동훈 기자입니다.\n\n[기자]\n\n전국법원장회의는 조희대 대법원장 탄핵 시도에 대한 메시지의 수위를 한층 더 끌어올렸습니다.\n\n법원장들은 \"재판 독립을 심대하게 침해하는 부당한 탄핵 등 정치적 시도에 '단호히' 반대한다\"고 밝혔습니다.\n\n\"재판을 이유로 한 사법 독립 위협 행위는 헌법 질서 아래 '결코 용인될 수 없음'을 분명히 밝힘\"이란 내용도 담았습니다.\n\n앞선 전국법관회의 공동 입장과 결이 같지만, '단호히'나 '결코 용인 안 됨' 등 더욱 강경한 표현이 더해졌습니다.\n\n재판소원 등 '사법 3법' 통과 당시 법원장들이 낸 입장에 들어간 '우려·유감' 등과 비교되는 대목입니다.\n\n특히 해당 문구들은 표결 없이, 사실상 만장일치로 채택된 걸로 파악됐습니다.\n\n참석자 46명 전원이 '탄핵 반대' 목소리를 내는 데 동의한 건데, 법원장들이 일치된 목소리로 이처럼 강경한 뜻을 밝힌 건 이례적입니다.\n\n이번 대법원장 탄핵 시도를 재판 독립이라는 사법의 핵심 영역에 대한 위협으로 보고, 판결을 이유로 한 법관 압박은 용납할 수 없다는 법관들의 엄중한 인식이 반영됐다는 평가입니다.\n\n아울러 이번 입장문에도 조 대법원장의 이름이나 대법원장이란 표현이 빠졌는데, 조 대법원장 개인이 아닌 사법부 전체에 영향이 가는 사법 독립 위협에 대응한다는 목적을 담기 위한 것으로 읽힙니다.\n\n이처럼 법원장들의 강경한 입장 표명에, 법관들이 연말까지 예정된 20여 개의 전국 법원 판사회의를 통해 연쇄적인 집단행동에 나설 거란 전망이 나옵니다.\n\n일각에선 조 대법원장에 대한 탄핵소추 추진이 지속되는 만큼, 과거 집단사직 등 '사법파동'에 준하는 움직임이 일 것이란 전망도 나옵니다.\n\n연합뉴스TV 이동훈입니다.\n\n[영상편집 김동현]\n\n[그래픽 민승환]\n\n[뉴스리뷰]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이동훈(yigiza@yna.co.kr)",
-          "content:encodedSnippet": "[앵커]\n\n여권의 조희대 대법원장 탄핵 추진을 두고 법원장회의는 \"부당한 탄핵에 '단호히' 반대한다\"는 입장을 냈죠.\n\n앞선 법관회의 보다 높아진 수위의 공동입장이 사실상 만장일치로 채택돼, 상당히 이례적이란 분석입니다.\n\n법원 안팎에 생길 파장이 주목되는데요.\n\n이동훈 기자입니다.\n\n[기자]\n\n전국법원장회의는 조희대 대법원장 탄핵 시도에 대한 메시지의 수위를 한층 더 끌어올렸습니다.\n\n법원장들은 \"재판 독립을 심대하게 침해하는 부당한 탄핵 등 정치적 시도에 '단호히' 반대한다\"고 밝혔습니다.\n\n\"재판을 이유로 한 사법 독립 위협 행위는 헌법 질서 아래 '결코 용인될 수 없음'을 분명히 밝힘\"이란 내용도 담았습니다.\n\n앞선 전국법관회의 공동 입장과 결이 같지만, '단호히'나 '결코 용인 안 됨' 등 더욱 강경한 표현이 더해졌습니다.\n\n재판소원 등 '사법 3법' 통과 당시 법원장들이 낸 입장에 들어간 '우려·유감' 등과 비교되는 대목입니다.\n\n특히 해당 문구들은 표결 없이, 사실상 만장일치로 채택된 걸로 파악됐습니다.\n\n참석자 46명 전원이 '탄핵 반대' 목소리를 내는 데 동의한 건데, 법원장들이 일치된 목소리로 이처럼 강경한 뜻을 밝힌 건 이례적입니다.\n\n이번 대법원장 탄핵 시도를 재판 독립이라는 사법의 핵심 영역에 대한 위협으로 보고, 판결을 이유로 한 법관 압박은 용납할 수 없다는 법관들의 엄중한 인식이 반영됐다는 평가입니다.\n\n아울러 이번 입장문에도 조 대법원장의 이름이나 대법원장이란 표현이 빠졌는데, 조 대법원장 개인이 아닌 사법부 전체에 영향이 가는 사법 독립 위협에 대응한다는 목적을 담기 위한 것으로 읽힙니다.\n\n이처럼 법원장들의 강경한 입장 표명에, 법관들이 연말까지 예정된 20여 개의 전국 법원 판사회의를 통해 연쇄적인 집단행동에 나설 거란 전망이 나옵니다.\n\n일각에선 조 대법원장에 대한 탄핵소추 추진이 지속되는 만큼, 과거 집단사직 등 '사법파동'에 준하는 움직임이 일 것이란 전망도 나옵니다.\n\n연합뉴스TV 이동훈입니다.\n\n[영상편집 김동현]\n\n[그래픽 민승환]\n\n[뉴스리뷰]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이동훈(yigiza@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261205/MYH20261205195524eWH.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "이동훈",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261205195524eWH#comments",
-          "content": "[앵커] 여권의 조희대 대법원장 탄핵 추진을 두고 법원장회의는 \"부당한 탄핵에 '단호히' 반대한다\"는 입장을 냈죠. 앞선 법관회의 보다 높아진 수위의 공동입장이 사실상 만장일치로 채택돼, 상당히 이례적이란 분석입니다. 법원 안팎에 생길 파장이 주목되는데요. 이동훈 기자입니다. [기자] 전국법원장회의는 조희대 대법원장 탄핵 시도에 대한 메시지의 수위를 한층 더 끌어올렸습니다. 법원장들은 \"재판 독립을 심대하게 침해하는 부당한 탄핵 등 정치적...",
-          "contentSnippet": "[앵커] 여권의 조희대 대법원장 탄핵 추진을 두고 법원장회의는 \"부당한 탄핵에 '단호히' 반대한다\"는 입장을 냈죠. 앞선 법관회의 보다 높아진 수위의 공동입장이 사실상 만장일치로 채택돼, 상당히 이례적이란 분석입니다. 법원 안팎에 생길 파장이 주목되는데요. 이동훈 기자입니다. [기자] 전국법원장회의는 조희대 대법원장 탄핵 시도에 대한 메시지의 수위를 한층 더 끌어올렸습니다. 법원장들은 \"재판 독립을 심대하게 침해하는 부당한 탄핵 등 정치적...",
-          "guid": "MYH20261205195524eWH",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-05T10:55:27.000Z"
-        },
-        {
-          "creator": "신선재",
-          "title": "'학력 누락' 한준호, 중수청 고발돼…싱가포르 비하 논란 외신 확산",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261205195310b07",
-          "pubDate": "Sat, 05 Dec 2026 19:53:11 +0900",
-          "content:encoded": "[앵커]\n\n국회 인사청문요청안에 연세대 학력만 기재하고 전문대 졸업 이력을 빠뜨린 한준호 행정안전부 장관 후보자가 중대범죄수사청에 고발됐습니다.\n\n인종 비하 발언 논란도 외신까지 보도되는 등 확산하고 있습니다.\n\n신선재 기자입니다.\n\n[앵커]\n\n한준호 행안부 장관 후보자가 중수청에 고발됐습니다.\n\n학력을 허위로 기재해 인사청문위원들에게 오인과 착각을 일으켜 인사청문 검증 업무를 방해했다는 혐의입니다.\n\n앞서 고등학교 졸업·군 복무 뒤 줄곧 일을 하다 수능을 쳐 대학에 간 것으로 알려진 한 후보자는 인사청문요청안에 연세대 학력만 기재했습니다.\n\n&lt;한준호 / 행정안전부 장관 후보자(지난 3월)&gt; \"신문 배달하고 회사에 들어가서 고졸 사원으로 뒤치다꺼리하고…공부를 좀 해야 되는구나. 대학을 다시 또 가야 되겠구나.\"\n\n전문대인 원광보건대를 졸업한 뒤 1997년 연세대 원주캠퍼스에 편입한 사실은 빠트린 건데, 애초 연세대에 입학해 다닌 것처럼 입학 연도를 1996년으로 잘못 기재한 점도 의혹을 키웠습니다.\n\n한 후보 측은 \"학부 최종학력만 기재하면 되는 줄 알았다\", \"편입 당시 96학번을 부여받아 헷갈렸다\"며 해명했지만, 논란은 수그러들지 않고 있습니다.\n\n이뿐이 아닙니다.\n\n싱가포르인을 두고 \"더러운 인종들\"이라거나 \"그다지 똑똑하지 않다\"고 발언한 건 결국 현지인들 귀에도 들어갔습니다.\n\n홍콩 사우스차이나모닝포스트에 이어 싱가포르 국영 계열 매체 '에이트월드'도 한 후보자의 각종 논란과 함께 해당 발언을 보도했습니다.\n\n21대 총선 전후 지인의 회사 법인카드로 자신의 보좌진 회식비 등을 결제했다는 의혹도 청문회 쟁점 중 하나로 떠오를 전망입니다.\n\n한 후보자 측은 \"법인카드를 받거나 쓴 적이 없다\"며 부인했지만, 관련 의혹이 제기되자 한 시민단체는 경찰에 고발장을 제출했습니다.\n\n연합뉴스TV 신선재입니다.\n\n[영상편집 이애련]\n\n[그래픽 성현아]\n\n[뉴스리뷰]\n\n#연세대 #경찰 #고발 #인사청문회 #싱가포르 #인종차별 #중대범죄수사청 #한준호 #원광보건대 #누락\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신선재(freshash@yna.co.kr)",
-          "content:encodedSnippet": "[앵커]\n\n국회 인사청문요청안에 연세대 학력만 기재하고 전문대 졸업 이력을 빠뜨린 한준호 행정안전부 장관 후보자가 중대범죄수사청에 고발됐습니다.\n\n인종 비하 발언 논란도 외신까지 보도되는 등 확산하고 있습니다.\n\n신선재 기자입니다.\n\n[앵커]\n\n한준호 행안부 장관 후보자가 중수청에 고발됐습니다.\n\n학력을 허위로 기재해 인사청문위원들에게 오인과 착각을 일으켜 인사청문 검증 업무를 방해했다는 혐의입니다.\n\n앞서 고등학교 졸업·군 복무 뒤 줄곧 일을 하다 수능을 쳐 대학에 간 것으로 알려진 한 후보자는 인사청문요청안에 연세대 학력만 기재했습니다.\n\n<한준호 / 행정안전부 장관 후보자(지난 3월)> \"신문 배달하고 회사에 들어가서 고졸 사원으로 뒤치다꺼리하고…공부를 좀 해야 되는구나. 대학을 다시 또 가야 되겠구나.\"\n\n전문대인 원광보건대를 졸업한 뒤 1997년 연세대 원주캠퍼스에 편입한 사실은 빠트린 건데, 애초 연세대에 입학해 다닌 것처럼 입학 연도를 1996년으로 잘못 기재한 점도 의혹을 키웠습니다.\n\n한 후보 측은 \"학부 최종학력만 기재하면 되는 줄 알았다\", \"편입 당시 96학번을 부여받아 헷갈렸다\"며 해명했지만, 논란은 수그러들지 않고 있습니다.\n\n이뿐이 아닙니다.\n\n싱가포르인을 두고 \"더러운 인종들\"이라거나 \"그다지 똑똑하지 않다\"고 발언한 건 결국 현지인들 귀에도 들어갔습니다.\n\n홍콩 사우스차이나모닝포스트에 이어 싱가포르 국영 계열 매체 '에이트월드'도 한 후보자의 각종 논란과 함께 해당 발언을 보도했습니다.\n\n21대 총선 전후 지인의 회사 법인카드로 자신의 보좌진 회식비 등을 결제했다는 의혹도 청문회 쟁점 중 하나로 떠오를 전망입니다.\n\n한 후보자 측은 \"법인카드를 받거나 쓴 적이 없다\"며 부인했지만, 관련 의혹이 제기되자 한 시민단체는 경찰에 고발장을 제출했습니다.\n\n연합뉴스TV 신선재입니다.\n\n[영상편집 이애련]\n\n[그래픽 성현아]\n\n[뉴스리뷰]\n\n#연세대 #경찰 #고발 #인사청문회 #싱가포르 #인종차별 #중대범죄수사청 #한준호 #원광보건대 #누락\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신선재(freshash@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261205/MYH20261205195310b07.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "신선재",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261205195310b07#comments",
-          "content": "[앵커] 국회 인사청문요청안에 연세대 학력만 기재하고 전문대 졸업 이력을 빠뜨린 한준호 행정안전부 장관 후보자가 중대범죄수사청에 고발됐습니다. 인종 비하 발언 논란도 외신까지 보도되는 등 확산하고 있습니다. 신선재 기자입니다. [앵커] 한준호 행안부 장관 후보자가 중수청에 고발됐습니다. 학력을 허위로 기재해 인사청문위원들에게 오인과 착각을 일으켜 인사청문 검증 업무를 방해했다는 혐의입니다. 앞서 고등학교 졸업·군 복무 뒤 줄곧 일을 하다 ...",
-          "contentSnippet": "[앵커] 국회 인사청문요청안에 연세대 학력만 기재하고 전문대 졸업 이력을 빠뜨린 한준호 행정안전부 장관 후보자가 중대범죄수사청에 고발됐습니다. 인종 비하 발언 논란도 외신까지 보도되는 등 확산하고 있습니다. 신선재 기자입니다. [앵커] 한준호 행안부 장관 후보자가 중수청에 고발됐습니다. 학력을 허위로 기재해 인사청문위원들에게 오인과 착각을 일으켜 인사청문 검증 업무를 방해했다는 혐의입니다. 앞서 고등학교 졸업·군 복무 뒤 줄곧 일을 하다 ...",
-          "guid": "MYH20261205195310b07",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-05T10:53:11.000Z"
-        },
-        {
-          "creator": "노수미",
-          "title": "[날씨] 주말 동안 거센 비바람…시간당 20㎜ 안팎",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261205195229BUk",
-          "pubDate": "Sat, 05 Dec 2026 19:52:32 +0900",
-          "content:encoded": "주말인 오늘은 전국에서 비가 내리고 있습니다.\n\n이 비는 다음 주 중반까지 내렸다 그치기를 반복하겠는데요.\n\n이때 시간당 20mm 안팎의 강한 비가 쏟아지는 곳도 있어 주의하셔야겠습니다.\n\n우선 내일까지 제주 산지에 최대 120mm 이상, 호남과 경남, 강원 동해안에 최대 100mm 이상의 많은 비가 쏟아지겠고, 서울에도 10~50mm의 비가 내리겠습니다.\n\n침수 피해가 발생하지 않도록 주변 배수 시설을 꼼꼼하게 살펴주셔야겠습니다.\n\n내일도 전국적으로 바람이 강하게 불겠습니다.\n\n특히 해안가를 중심으로는 순간 초속 20m 이상의 돌풍이 몰아치겠습니다.\n\n따라서 해상 날씨도 비상입니다.\n\n해상 곳곳에 풍랑특보가 내려진 가운데, 바다의 물결은 최고 4m까지 거세게 일겠습니다.\n\n비가 내려도 추위는 주춤하겠습니다.\n\n내일 아침 기온은 서울 9도, 대구 11도로 출발하겠고요.\n\n한낮에는 서울 15도, 부산 18도, 광주 20도까지 오르겠습니다.\n\n다음 주에는 전국 곳곳에 비가 내리겠지만, 평년보다 포근한 날씨는 계속되겠습니다.\n\n지금까지 날씨였습니다.\n\n(김수진 기상캐스터)\n\n#날씨 #강풍 #비 #겨울 #기온전망 #강수전망 #추위주춤 #겨울호우\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n노수미(luxiumei88@yna.co.kr)",
-          "content:encodedSnippet": "주말인 오늘은 전국에서 비가 내리고 있습니다.\n\n이 비는 다음 주 중반까지 내렸다 그치기를 반복하겠는데요.\n\n이때 시간당 20mm 안팎의 강한 비가 쏟아지는 곳도 있어 주의하셔야겠습니다.\n\n우선 내일까지 제주 산지에 최대 120mm 이상, 호남과 경남, 강원 동해안에 최대 100mm 이상의 많은 비가 쏟아지겠고, 서울에도 10~50mm의 비가 내리겠습니다.\n\n침수 피해가 발생하지 않도록 주변 배수 시설을 꼼꼼하게 살펴주셔야겠습니다.\n\n내일도 전국적으로 바람이 강하게 불겠습니다.\n\n특히 해안가를 중심으로는 순간 초속 20m 이상의 돌풍이 몰아치겠습니다.\n\n따라서 해상 날씨도 비상입니다.\n\n해상 곳곳에 풍랑특보가 내려진 가운데, 바다의 물결은 최고 4m까지 거세게 일겠습니다.\n\n비가 내려도 추위는 주춤하겠습니다.\n\n내일 아침 기온은 서울 9도, 대구 11도로 출발하겠고요.\n\n한낮에는 서울 15도, 부산 18도, 광주 20도까지 오르겠습니다.\n\n다음 주에는 전국 곳곳에 비가 내리겠지만, 평년보다 포근한 날씨는 계속되겠습니다.\n\n지금까지 날씨였습니다.\n\n(김수진 기상캐스터)\n\n#날씨 #강풍 #비 #겨울 #기온전망 #강수전망 #추위주춤 #겨울호우\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n노수미(luxiumei88@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261205/MYH20261205195229BUk.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "노수미",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261205195229BUk#comments",
-          "content": "주말인 오늘은 전국에서 비가 내리고 있습니다. 이 비는 다음 주 중반까지 내렸다 그치기를 반복하겠는데요. 이때 시간당 20mm 안팎의 강한 비가 쏟아지는 곳도 있어 주의하셔야겠습니다. 우선 내일까지 제주 산지에 최대 120mm 이상, 호남과 경남, 강원 동해안에 최대 100mm 이상의 많은 비가 쏟아지겠고, 서울에도 10~50mm의 비가 내리겠습니다. 침수 피해가 발생하지 않도록 주변 배수 시설을 꼼꼼하게 살펴주셔야겠습니다. 내일도 전국적...",
-          "contentSnippet": "주말인 오늘은 전국에서 비가 내리고 있습니다. 이 비는 다음 주 중반까지 내렸다 그치기를 반복하겠는데요. 이때 시간당 20mm 안팎의 강한 비가 쏟아지는 곳도 있어 주의하셔야겠습니다. 우선 내일까지 제주 산지에 최대 120mm 이상, 호남과 경남, 강원 동해안에 최대 100mm 이상의 많은 비가 쏟아지겠고, 서울에도 10~50mm의 비가 내리겠습니다. 침수 피해가 발생하지 않도록 주변 배수 시설을 꼼꼼하게 살펴주셔야겠습니다. 내일도 전국적...",
-          "guid": "MYH20261205195229BUk",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-05T10:52:32.000Z"
         }
       ]
     }
