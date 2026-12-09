@@ -7,6 +7,116 @@
       "priority": 1,
       "data": [
         {
+          "title": "Zig, C, Rust, Go: 어떤 작업에 어떤 언어를 쓸까",
+          "link": "https://news.hada.io/topic?id=38653&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-09T05:02:15.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>언어 선택은 <strong>기존 프로젝트, 하드웨어 제약, 보안 요구, 유지보수 기간</strong>에 따라 달라짐. Zig를 자주 선택하더라도 모든 작업의 답으로 삼지는 않음</li><li><strong>C</strong>는 기존 C 프로젝트에 코드를 추가하거나 대상 하드웨어가 C 컴파일러만 제공할 때 선택함. 언어 변화가 느려 오랫동안 손대지 않을 프로그램에도 고려함</li><li><strong>Rust</strong>는 신뢰할 수 없는 입력을 처리하고 메모리 버그가 보안 문제로 이어질 때 선택함. 가비지 컬렉터 없이도 해제 후 사용을 컴파일 시점에 막는 보장이 빌림 검사기의 추가 부담을 감수할 이유가 됨</li><li><strong>Go</strong>는 네트워크 서비스와 복잡한 </li></ul></div>…",
+          "contentSnippet": "언어 선택은 기존 프로젝트, 하드웨어 제약, 보안 요구, 유지보수 기간에 따라 달라짐. Zig를 자주 선택하더라도 모든 작업의 답으로 삼지는 않음\nC는 기존 C 프로젝트에 코드를 추가하거나 대상 하드웨어가 C 컴파일러만 제공할 때 선택함. 언어 변화가 느려 오랫동안 손대지 않을 프로그램에도 고려함\nRust는 신뢰할 수 없는 입력을 처리하고 메모리 버그가 보안 문제로 이어질 때 선택함. 가비지 컬렉터 없이도 해제 후 사용을 컴파일 시점에 막는 보장이 빌림 검사기의 추가 부담을 감수할 이유가 됨\nGo는 네트워크 서비스와 복잡한 \n\n…",
+          "id": "https://news.hada.io/topic?id=38653",
+          "isoDate": "2026-12-09T05:02:15.000Z"
+        },
+        {
+          "title": "GameStop, 매입가보다 낮은 가격에 비트코인 포지션 전량 정리",
+          "link": "https://news.hada.io/topic?id=38652&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-09T04:32:51.000Z",
+          "author": "neo",
+          "content": "<div><ul><li><strong>GameStop</strong>이 2026년 8~10월 분기에 비트코인 매각과 옵션 결제로 보유분을 모두 처분하며, <strong>5억 달러($500m) 규모의 투자</strong>를 2년도 안 돼 종료함</li><li>약 3,858개를 <strong>3억 2,870만 달러</strong>에 매각했으며, 역산한 평균 매각가는 개당 약 8만 5,200달러로 매입가보다 거의 20% 낮음</li><li>나머지 약 864개는 <strong>커버드콜 옵션 결제</strong>를 위해 인도했으며, 이 거래에서는 현금 수입이 발생하지 않음</li><li>해당 분기에 옵션 계약 손실과 디지털 자산 관련 이익을 각각 기록했지만, 이 회계 수치만으로는 <strong>최초 투자 전체 수익률</strong>을 확정할 수 없음</li><li>이번 공시로 잔여 비트코인 </li></ul></div>…",
+          "contentSnippet": "GameStop이 2026년 8~10월 분기에 비트코인 매각과 옵션 결제로 보유분을 모두 처분하며, 5억 달러($500m) 규모의 투자를 2년도 안 돼 종료함\n약 3,858개를 3억 2,870만 달러에 매각했으며, 역산한 평균 매각가는 개당 약 8만 5,200달러로 매입가보다 거의 20% 낮음\n나머지 약 864개는 커버드콜 옵션 결제를 위해 인도했으며, 이 거래에서는 현금 수입이 발생하지 않음\n해당 분기에 옵션 계약 손실과 디지털 자산 관련 이익을 각각 기록했지만, 이 회계 수치만으로는 최초 투자 전체 수익률을 확정할 수 없음\n이번 공시로 잔여 비트코인 \n\n…",
+          "id": "https://news.hada.io/topic?id=38652",
+          "isoDate": "2026-12-09T04:32:51.000Z"
+        },
+        {
+          "title": "Ask GN: ai 사용하실 때(특히 코딩 특화 모델) 가이드를 어떻게, 얼마나 활용하시는지 궁금합니다.",
+          "link": "https://news.hada.io/topic?id=38651&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-09T04:09:10.000Z",
+          "author": "aura01",
+          "content": "<div><p>이게...각 개인의 노하우를 묻는 거라서 좀 조심스럽긴 합니다만 다른 분들의 생각이나 대안이 궁금해서 질문 올립니다.</p><p>최근에 클로드 코드를 사용하면서 계속 제 머리속에 남는 고민 같은 게 생겼거든요.</p><p>'규칙을 더 빡빡하게 만들어서 모델의 행동에 더 강한 제약을 가하는 방식으로 예측 가능성을 높여야 하나,</p><p>아니면 확 풀어서 최대한 할 수 있는 걸 다 하게 만든 후에 결과물을 재조정하는 과정을 반복해야 하나'</p><p>하는 고민이요.</p><p>어설픈 제 생각에는 후자가 더 맞는 것 같은데...</p><p>이게 토큰 비용이 있다보니, 계속 고민만 하고 결</p></div>…",
+          "contentSnippet": "이게...각 개인의 노하우를 묻는 거라서 좀 조심스럽긴 합니다만 다른 분들의 생각이나 대안이 궁금해서 질문 올립니다.\n최근에 클로드 코드를 사용하면서 계속 제 머리속에 남는 고민 같은 게 생겼거든요.\n'규칙을 더 빡빡하게 만들어서 모델의 행동에 더 강한 제약을 가하는 방식으로 예측 가능성을 높여야 하나,\n아니면 확 풀어서 최대한 할 수 있는 걸 다 하게 만든 후에 결과물을 재조정하는 과정을 반복해야 하나'\n하는 고민이요.\n어설픈 제 생각에는 후자가 더 맞는 것 같은데...\n이게 토큰 비용이 있다보니, 계속 고민만 하고 결\n…",
+          "id": "https://news.hada.io/topic?id=38651",
+          "isoDate": "2026-12-09T04:09:10.000Z"
+        },
+        {
+          "title": "한국어권 Vim 사용자 모임 VIMRC 2026 발표자료 공유",
+          "link": "https://news.hada.io/topic?id=38649&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-09T03:21:36.000Z",
+          "author": "kodingwarrior",
+          "content": "<div><ul><li>한국어권 Vim 사용자 커뮤니티 vim.kr이 2026년 12월 5일 래블업 오피스에서 연 VIMRC 2026의 발표 영상 6편</li><li>올해 주제는 \"Vim 주변의 생태계 / CLI 특집\"으로, 터미널·셸·CLI 도구·코딩 에이전트를 다룸</li><li>재생목록: https://www.youtube.com/playlist?list=PLaXpx2Jn5O1g</li><li>채널: https://www.youtube.com/@vim-kr</li></ul><h3>GitHits로 모범사례 리서치하기 - @kecan0406</h3><ul><li>에이전트에게 웹 검색을 시키면 반복 호출로 시간과 컨텍스트가 소모되고, 버전이 맞지 않는 문서 위주의 결과가 돌아옴</li><li>GitHits는 코딩 에이전트를 오픈소스 생태계에 연결하는 </li></ul></div>…",
+          "contentSnippet": "한국어권 Vim 사용자 커뮤니티 vim.kr이 2026년 12월 5일 래블업 오피스에서 연 VIMRC 2026의 발표 영상 6편\n올해 주제는 \"Vim 주변의 생태계 / CLI 특집\"으로, 터미널·셸·CLI 도구·코딩 에이전트를 다룸\n재생목록: https://www.youtube.com/playlist?list=PLaXpx2Jn5O1g\n채널: https://www.youtube.com/@vim-kr\n\nGitHits로 모범사례 리서치하기 - @kecan0406\n\n에이전트에게 웹 검색을 시키면 반복 호출로 시간과 컨텍스트가 소모되고, 버전이 맞지 않는 문서 위주의 결과가 돌아옴\nGitHits는 코딩 에이전트를 오픈소스 생태계에 연결하는 \n\n…",
+          "id": "https://news.hada.io/topic?id=38649",
+          "isoDate": "2026-12-09T03:21:36.000Z"
+        },
+        {
+          "title": "오래 다니고 싶은 22살 개발자의 네 번째 회사",
+          "link": "https://news.hada.io/topic?id=38648&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-09T03:16:23.000Z",
+          "author": "panda",
+          "content": "<div><p>열아홉에 첫 회사에 들어갔을 때는 한 회사에 10년 넘게 다니고 싶었습니다. 스물두 살인 지금은 네 번째 회사의 첫 출근을 기다리고 있어요.</p><p>새 회사를 앞두고 그동안의 일을 돌아봤습니다. 고객사 DB를 옮기다 새벽에 퇴근한 일, 연구원들이 실제로 쓰는 도구를 만든 일, 마케팅 영상을 찍고 댓글에 답하다 다시 코드를 쓰게 된 일을 담았습니다.</p><p>재밌었던 경험과 함께, 일이 안 풀릴 때 다른 사람에게서 이유를 먼저 찾았던 제 모습도 돌아봤어요. 지금이라면 첫 회사에 더 오래 남았을 것 같다는 생각이 들더라고요.</p><p>회사를 옮긴 뒤에</p></div>…",
+          "contentSnippet": "열아홉에 첫 회사에 들어갔을 때는 한 회사에 10년 넘게 다니고 싶었습니다. 스물두 살인 지금은 네 번째 회사의 첫 출근을 기다리고 있어요.\n새 회사를 앞두고 그동안의 일을 돌아봤습니다. 고객사 DB를 옮기다 새벽에 퇴근한 일, 연구원들이 실제로 쓰는 도구를 만든 일, 마케팅 영상을 찍고 댓글에 답하다 다시 코드를 쓰게 된 일을 담았습니다.\n재밌었던 경험과 함께, 일이 안 풀릴 때 다른 사람에게서 이유를 먼저 찾았던 제 모습도 돌아봤어요. 지금이라면 첫 회사에 더 오래 남았을 것 같다는 생각이 들더라고요.\n회사를 옮긴 뒤에\n…",
+          "id": "https://news.hada.io/topic?id=38648",
+          "isoDate": "2026-12-09T03:16:23.000Z"
+        },
+        {
+          "title": "업스테이지 Solar Mini 4.5 (34B-A3B) AA 종합점수 24.45점, 150B 이하 최상위권",
+          "link": "https://news.hada.io/topic?id=38646&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-09T02:55:11.000Z",
+          "author": "riverjay616",
+          "content": "<div><ul><li>업스테이지의 34B MoE 모델로, 토큰마다 3B만 활성화해 A100 80GB 한 장(FP8)으로 구동 가능함</li><li>Artificial Analysis Intelligence Index v5.0.2에서 24.45점을 기록함. 같은 체급의 중국 모델 Qwen4-35B-A3B(24.7)와 0.25점 차이임</li><li>Qwen3.8-27B, Inkling 2 Mini(20.1)와 120B 규모의 Nemotron 3.5 Super(13.6)보다 높은 점수임</li></ul><p><strong>자체 설계한 하이브리드 어텐션 구조</strong></p><ul><li>linear attention 3층과 softmax attention 1층을 묶은 하이브리드 구조임</li><li>Solar Delta Attention: gate를 group 단위로 공유해 계산 전체를 GEMM으로 처리함. KDA 공개 커</li></ul></div>…",
+          "contentSnippet": "업스테이지의 34B MoE 모델로, 토큰마다 3B만 활성화해 A100 80GB 한 장(FP8)으로 구동 가능함\nArtificial Analysis Intelligence Index v5.0.2에서 24.45점을 기록함. 같은 체급의 중국 모델 Qwen4-35B-A3B(24.7)와 0.25점 차이임\nQwen3.8-27B, Inkling 2 Mini(20.1)와 120B 규모의 Nemotron 3.5 Super(13.6)보다 높은 점수임\n\n자체 설계한 하이브리드 어텐션 구조\n\nlinear attention 3층과 softmax attention 1층을 묶은 하이브리드 구조임\nSolar Delta Attention: gate를 group 단위로 공유해 계산 전체를 GEMM으로 처리함. KDA 공개 커\n\n…",
+          "id": "https://news.hada.io/topic?id=38646",
+          "isoDate": "2026-12-09T02:55:11.000Z"
+        },
+        {
+          "title": "OpenAI, AI로 Exchange·SharePoint 공통 취약점의 영향 범위를 분석하고 공동 대응한 사례 공개",
+          "link": "https://news.hada.io/topic?id=38645&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-09T02:02:47.000Z",
+          "author": "tedkim",
+          "content": "<div><ul><li>Searchlight Cyber 연구원 Adam Kues가 Codex와 OpenAI의 Daybreak 모델을 써서, Microsoft Exchange Server와 SharePoint Server가 함께 쓰는 Windows용 .NET 소프트웨어에서 여러 논리 결함이 이어진 취약점 체인을 발견함</li><li>같은 코드를 공유해도 제품마다 쓰는 방식이 달라, 한 제품이 취약하다는 확인만으로는 다른 제품의 위험을 거의 알 수 없었음 <ul><li>여러 버전 설치·설정, 버전별 동작 비교, 영향받는 버전과 설정 확인 같은 조사 작업을 AI가 맡을 수 있는 영역으로 제시</li></ul></li><li>OpenAI는 Codex로 두 제품의 바이너리를 분석하고, 자사 소유</li></ul></div>…",
+          "contentSnippet": "Searchlight Cyber 연구원 Adam Kues가 Codex와 OpenAI의 Daybreak 모델을 써서, Microsoft Exchange Server와 SharePoint Server가 함께 쓰는 Windows용 .NET 소프트웨어에서 여러 논리 결함이 이어진 취약점 체인을 발견함\n같은 코드를 공유해도 제품마다 쓰는 방식이 달라, 한 제품이 취약하다는 확인만으로는 다른 제품의 위험을 거의 알 수 없었음 \n여러 버전 설치·설정, 버전별 동작 비교, 영향받는 버전과 설정 확인 같은 조사 작업을 AI가 맡을 수 있는 영역으로 제시\n\nOpenAI는 Codex로 두 제품의 바이너리를 분석하고, 자사 소유\n\n…",
+          "id": "https://news.hada.io/topic?id=38645",
+          "isoDate": "2026-12-09T02:02:47.000Z"
+        },
+        {
+          "title": "암호학계의 절박한 호소: 암호 연구에서 LLM 사용을 제한하는 것은 해롭다",
+          "link": "https://news.hada.io/topic?id=38642&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-09T01:34:30.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>AI를 활용한 암호 분석 성과 이후 정부와 AI 기업이 <strong>암호 연구용 LLM 접근 제한</strong>을 확대하고 있음. 안전 우려는 정당하지만, 광범위한 제한은 독립적인 공개 암호 연구를 위축시킬 수 있음</li><li><strong>암호 설계와 암호 분석은 분리할 수 없음</strong>. 안전성 증명에도 공격 구성이 필요하므로, 암호 해독을 막는 보호 장치가 정상적인 수학 연구와 안전한 프로토콜 설계까지 차단할 수 있음</li><li>제한은 단기적으로 취약한 시스템 식별과 대체 암호 설계를 방해하고, 장기적으로 학계의 <strong>상대적 연구 생산성</strong>을 떨어뜨려 인력, 연구비, 교육 기반이 함께 줄어드는 악순환을 일으킬 수 있음</li></ul></div>…",
+          "contentSnippet": "AI를 활용한 암호 분석 성과 이후 정부와 AI 기업이 암호 연구용 LLM 접근 제한을 확대하고 있음. 안전 우려는 정당하지만, 광범위한 제한은 독립적인 공개 암호 연구를 위축시킬 수 있음\n암호 설계와 암호 분석은 분리할 수 없음. 안전성 증명에도 공격 구성이 필요하므로, 암호 해독을 막는 보호 장치가 정상적인 수학 연구와 안전한 프로토콜 설계까지 차단할 수 있음\n제한은 단기적으로 취약한 시스템 식별과 대체 암호 설계를 방해하고, 장기적으로 학계의 상대적 연구 생산성을 떨어뜨려 인력, 연구비, 교육 기반이 함께 줄어드는 악순환을 일으킬 수 있음\n\n…",
+          "id": "https://news.hada.io/topic?id=38642",
+          "isoDate": "2026-12-09T01:34:30.000Z"
+        },
+        {
+          "title": "KpqC 구현, &quot;어느 판&quot;인지부터 확인해야 합니다",
+          "link": "https://news.hada.io/topic?id=38641&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-09T01:10:06.000Z",
+          "author": "beebird",
+          "content": "<div><p>KpqC 최종 배포(2026년 1월) 뒤에 네 알고리즘 가운데 세 개의 참조 구현 KAT가 바뀌었습니다. 같은 이름의 'SMAUG-T 구현'이나 'AIMer 구현'이라도 판에 따라 키, 암호문, 서명 가운데 일부가 다르게 나옵니다. 라이브러리를 고르거나 직접 구현할 때 알고리즘 이름만 맞추면, 다른 판을 따르는 쪽과 결과가 어긋날 수 있습니다.</p><h3>바뀐 것</h3><p>아래 내용은 KAT 목록을 2026-11-19에 확인한 내용입니다. '최신 참조판'은 각 팀이 가장 나중에 낸 판이라는 뜻이고, 국내 표준화에서 어느 판을 채택할지는 이 글에서 다루지 않습니다.</p><ul><li><strong>SMAUG-T 1</strong></li></ul></div>…",
+          "contentSnippet": "KpqC 최종 배포(2026년 1월) 뒤에 네 알고리즘 가운데 세 개의 참조 구현 KAT가 바뀌었습니다. 같은 이름의 'SMAUG-T 구현'이나 'AIMer 구현'이라도 판에 따라 키, 암호문, 서명 가운데 일부가 다르게 나옵니다. 라이브러리를 고르거나 직접 구현할 때 알고리즘 이름만 맞추면, 다른 판을 따르는 쪽과 결과가 어긋날 수 있습니다.\n바뀐 것\n아래 내용은 KAT 목록을 2026-11-19에 확인한 내용입니다. '최신 참조판'은 각 팀이 가장 나중에 낸 판이라는 뜻이고, 국내 표준화에서 어느 판을 채택할지는 이 글에서 다루지 않습니다.\n\nSMAUG-T 1\n\n…",
+          "id": "https://news.hada.io/topic?id=38641",
+          "isoDate": "2026-12-09T01:10:06.000Z"
+        },
+        {
+          "title": "Node.js 2026년 12월 9일 이후 보안업데이트 예정",
+          "link": "https://news.hada.io/topic?id=38640&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-09T01:08:20.000Z",
+          "author": "hi098123",
+          "content": "<div><p>가장 심각한 문제는 HIGH 라고 하고<br> 2026년 12월 9일 수요일 또는 그 직후에 출시될 예정이라네요.<br> 내용은 아직없습니다.</p></div>…",
+          "contentSnippet": "가장 심각한 문제는 HIGH 라고 하고\n 2026년 12월 9일 수요일 또는 그 직후에 출시될 예정이라네요.\n 내용은 아직없습니다.\n…",
+          "id": "https://news.hada.io/topic?id=38640",
+          "isoDate": "2026-12-09T01:08:20.000Z"
+        },
+        {
+          "title": "AGI 이후 데이터 분석은 어떻게 될까?",
+          "link": "https://news.hada.io/topic?id=38639&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-09T01:00:04.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>AI가 대부분의 지식 업무를 사람보다 잘하게 된다고 가정하면, 데이터 분석에서 AI가 맡는 일은 <strong>분석 실행 → 실험과 의사결정 → 탐구할 질문 선택</strong>으로 넓어질 수 있음</li><li>에이전트가 쿼리와 대시보드를 만들면, 사람은 <strong>팀마다 다른 지표 정의와 집계 기준을 맞추고 분석을 검증</strong>하는 데 집중함. 가입자 수가 줄었을 때 실제 감소인지, 집계 방식이 바뀐 탓인지 구분할 수 있어야 함</li><li>두 번째 단계에서는 에이전트 팀이 가설과 실험을 운영하고 의사결정까지 맡음. 개별 정답 검사 대신 <strong>맥락의 일관성과 결론의 신뢰성</strong>을 검증하고, 위험에 따라 권한을 관리해야 함</li></ul></div>…",
+          "contentSnippet": "AI가 대부분의 지식 업무를 사람보다 잘하게 된다고 가정하면, 데이터 분석에서 AI가 맡는 일은 분석 실행 → 실험과 의사결정 → 탐구할 질문 선택으로 넓어질 수 있음\n에이전트가 쿼리와 대시보드를 만들면, 사람은 팀마다 다른 지표 정의와 집계 기준을 맞추고 분석을 검증하는 데 집중함. 가입자 수가 줄었을 때 실제 감소인지, 집계 방식이 바뀐 탓인지 구분할 수 있어야 함\n두 번째 단계에서는 에이전트 팀이 가설과 실험을 운영하고 의사결정까지 맡음. 개별 정답 검사 대신 맥락의 일관성과 결론의 신뢰성을 검증하고, 위험에 따라 권한을 관리해야 함\n\n…",
+          "id": "https://news.hada.io/topic?id=38639",
+          "isoDate": "2026-12-09T01:00:04.000Z"
+        },
+        {
           "title": "삶에는 일곱 가지 비밀이 있지만, 나는 한 번에 하나밖에 기억하지 못한다",
           "link": "https://news.hada.io/topic?id=38638&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
           "pubDate": "2026-12-09T00:34:18.000Z",
@@ -95,116 +205,6 @@
           "contentSnippet": "실제 프런트엔드/백엔드 작업에서 로컬 Qwen4 35B A3B와 GPT Terra 6.1의 응답 속도는 비슷했지만, Qwen4는 수정 요청이 더 많이 필요해 구현에 시간이 더 걸렸음\nGPT는 프롬프트에 명시하지 않은 요구사항을 더 잘 채웠음. Qwen4로 비슷한 결과를 내려면 당연하다고 여긴 조건까지 먼저 적어야 했음\nQwen4는 계획을 더 빨리 만들었지만 일부 보안 검사를 빠뜨렸음. Copilot Review는 Qwen4 코드에서 보안 문제 2건, GPT 코드에서 0건을 보고함\n이 작업에서 GPT 사용 비용은 약 2달러였고, 작성자는 구현 시간 약 30분을 아끼는 데 그 정\n\n…",
           "id": "https://news.hada.io/topic?id=38628",
           "isoDate": "2026-12-08T22:38:56.000Z"
-        },
-        {
-          "title": "Frank Miller 별세",
-          "link": "https://news.hada.io/topic?id=38627&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-08T22:35:56.000Z",
-          "author": "neo",
-          "content": "<div><ul><li><strong>Batman: The Dark Knight Returns</strong>, Sin City, 300의 창작자 Frank Miller가 <strong>69세로 사망함</strong>. 형 Steve Miller에 따르면 일요일 뉴욕의 병원에서 죽상경화성 심혈관 질환으로 숨짐</li><li><strong>Daredevil과 Batman</strong>에 하드보일드 범죄물, 무술, 성인 지향 서사와 영화적 미학을 접목해 1980년대 만화계를 넘어 대중문화와 미술계에 영향을 미침</li><li><strong>Sin City와 300</strong>은 만화에서의 성공에 이어 영화로도 흥행했으며, Batman 작품들은 21세기 만화와 Zack Snyder의 DC 영화에도 영향을 줌</li><li>사망 전까지 <strong>새 Sin City 만화</strong>를 작업했으며, 회고록 출간과 세계 순회 </li></ul></div>…",
-          "contentSnippet": "Batman: The Dark Knight Returns, Sin City, 300의 창작자 Frank Miller가 69세로 사망함. 형 Steve Miller에 따르면 일요일 뉴욕의 병원에서 죽상경화성 심혈관 질환으로 숨짐\nDaredevil과 Batman에 하드보일드 범죄물, 무술, 성인 지향 서사와 영화적 미학을 접목해 1980년대 만화계를 넘어 대중문화와 미술계에 영향을 미침\nSin City와 300은 만화에서의 성공에 이어 영화로도 흥행했으며, Batman 작품들은 21세기 만화와 Zack Snyder의 DC 영화에도 영향을 줌\n사망 전까지 새 Sin City 만화를 작업했으며, 회고록 출간과 세계 순회 \n\n…",
-          "id": "https://news.hada.io/topic?id=38627",
-          "isoDate": "2026-12-08T22:35:56.000Z"
-        },
-        {
-          "title": "Vega - 영상으로 3D 공간을 재구성하고 카메라 위치를 찾는 물리 AI 기반 모델",
-          "link": "https://news.hada.io/topic?id=38625&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-08T21:29:18.000Z",
-          "author": "xguru",
-          "content": "<div><ul><li>Niantic Spatial이 <strong>Vega</strong>를 공개함. 실제 현장을 실측 규모의 3D 공간으로 재구성하고, 같은 공간에서 기계의 위치와 방향을 정밀하게 추정하는 물리 AI 기반 모델임</li><li>일반 영상에서 공간을 재구성하는 속도는 기존 방식보다 <strong>평균 15배 빠름</strong>. 공간이 크고 세밀할수록 속도 향상 폭이 커져 360도 영상 1분 분량을 약 1분에 처리하며, 도시 규모에서는 <strong>500배 이상</strong> 속도가 향상됨</li><li>촬영 정보를 압축한 <strong>신경 지도(neural map)</strong> 를 수초 안에 만들고 위치 추정에 활용함. 공개 벤치마크 5개에서 평균 위치 오차가 가장 낮았으며, 야간이나 크게 달라진 시점, 시간이 지난 장소에서도 위치를 추정함</li></ul></div>…",
-          "contentSnippet": "Niantic Spatial이 Vega를 공개함. 실제 현장을 실측 규모의 3D 공간으로 재구성하고, 같은 공간에서 기계의 위치와 방향을 정밀하게 추정하는 물리 AI 기반 모델임\n일반 영상에서 공간을 재구성하는 속도는 기존 방식보다 평균 15배 빠름. 공간이 크고 세밀할수록 속도 향상 폭이 커져 360도 영상 1분 분량을 약 1분에 처리하며, 도시 규모에서는 500배 이상 속도가 향상됨\n촬영 정보를 압축한 신경 지도(neural map) 를 수초 안에 만들고 위치 추정에 활용함. 공개 벤치마크 5개에서 평균 위치 오차가 가장 낮았으며, 야간이나 크게 달라진 시점, 시간이 지난 장소에서도 위치를 추정함\n\n…",
-          "id": "https://news.hada.io/topic?id=38625",
-          "isoDate": "2026-12-08T21:29:18.000Z"
-        },
-        {
-          "title": "OpenRouter가 3,130조 토큰으로 본 2026년 AI 사용 현황",
-          "link": "https://news.hada.io/topic?id=38624&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-08T21:26:02.000Z",
-          "author": "xguru",
-          "content": "<div><ul><li>OpenRouter의 지난 1년간 처리량은 <strong>3,130조 토큰으로 전년 대비 약 25배</strong> 늘었고 지출은 약 9배 증가함. 요청 수 증가와 요청당 문맥 길이 확대가 함께 성장을 이끎</li><li>11월에 <strong>에이전트형 API 키</strong>는 <strong>요청의 21%였지만 토큰의 79%, 지출의 54%</strong> 를 차지함. 10월 기준 요청당 토큰은 인간형 키의 약 24배로, 이전 지시와 도구 결과를 반복해서 입력하는 사용 패턴이 두드러짐</li><li><strong>오픈 웨이트 모델</strong>의 토큰 점유율은 11월 23일 주간 78%에 도달했지만, 지출의 약 4분의 3은 여전히 비공개 모델에 집중됨. 저렴한 대량 처리와 고가의 최첨단 모델 활용이 공존함</li></ul></div>…",
-          "contentSnippet": "OpenRouter의 지난 1년간 처리량은 3,130조 토큰으로 전년 대비 약 25배 늘었고 지출은 약 9배 증가함. 요청 수 증가와 요청당 문맥 길이 확대가 함께 성장을 이끎\n11월에 에이전트형 API 키는 요청의 21%였지만 토큰의 79%, 지출의 54% 를 차지함. 10월 기준 요청당 토큰은 인간형 키의 약 24배로, 이전 지시와 도구 결과를 반복해서 입력하는 사용 패턴이 두드러짐\n오픈 웨이트 모델의 토큰 점유율은 11월 23일 주간 78%에 도달했지만, 지출의 약 4분의 3은 여전히 비공개 모델에 집중됨. 저렴한 대량 처리와 고가의 최첨단 모델 활용이 공존함\n\n…",
-          "id": "https://news.hada.io/topic?id=38624",
-          "isoDate": "2026-12-08T21:26:02.000Z"
-        },
-        {
-          "title": "Copilot Fusion - 매 턴 모델과 작업 흐름을 선택하는 코딩 에이전트",
-          "link": "https://news.hada.io/topic?id=38623&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-08T21:18:59.000Z",
-          "author": "xguru",
-          "content": "<div><ul><li>Copilot Fusion이 <strong>모든 Copilot 요금제에 정식 출시</strong>됨. 사용자는 Standard, High, Max 중 작업에 맞는 추론 수준을 고르고, Fusion은 매 턴 <strong>어떤 모델을 쓸지, 여러 모델을 함께 쓸지</strong> 결정함</li><li>독립 평가인 <strong>Artificial Analysis Coding Agent Index v2.1</strong>에서 Fusion Max가 17개 에이전트 중 1위를 기록함. 작업당 비용은 4.13달러로, Claude Opus 5.5 (max)를 쓰는 Claude Code보다 67% 낮음</li><li>대부분의 턴은 <strong>모델 하나</strong>가 처리함. 검토가 중요한 작업에서는 첫 결과를 평가해 필요할 때 더 강한 모델에 넘기거나, 다른 모델의 피드백을 받아 원래 모델이 수정함</li></ul></div>…",
-          "contentSnippet": "Copilot Fusion이 모든 Copilot 요금제에 정식 출시됨. 사용자는 Standard, High, Max 중 작업에 맞는 추론 수준을 고르고, Fusion은 매 턴 어떤 모델을 쓸지, 여러 모델을 함께 쓸지 결정함\n독립 평가인 Artificial Analysis Coding Agent Index v2.1에서 Fusion Max가 17개 에이전트 중 1위를 기록함. 작업당 비용은 4.13달러로, Claude Opus 5.5 (max)를 쓰는 Claude Code보다 67% 낮음\n대부분의 턴은 모델 하나가 처리함. 검토가 중요한 작업에서는 첫 결과를 평가해 필요할 때 더 강한 모델에 넘기거나, 다른 모델의 피드백을 받아 원래 모델이 수정함\n\n…",
-          "id": "https://news.hada.io/topic?id=38623",
-          "isoDate": "2026-12-08T21:18:59.000Z"
-        },
-        {
-          "title": "2027년 R2 요금 변경",
-          "link": "https://news.hada.io/topic?id=38622&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-08T20:31:46.000Z",
-          "author": "neo",
-          "content": "<div><ul><li><strong>R2 Standard 저장 요금</strong>이 GB-month당 0.015달러에서 0.0185달러로 인상됨</li><li><strong>신규 종량제 구독과 재구독</strong>에는 2027년 1월 1일부터 새 요금이 적용되며, 기존 종량제 구독에는 3월 15일부터 적용됨</li><li><strong>계약 고객</strong>은 계약 갱신 전까지 현재 계약 요금을 유지함</li><li><strong>데이터 반출 요금은 무료</strong>로 유지되며, Infrequent Access 저장 요금과 요청 처리 요금 등 다른 R2 요금도 바뀌지 않음</li><li>데이터 수집이나 전송 처리량을 높이기 위한 <strong>고대역폭 옵션</strong>이 추가되며, 기존 계정의 대역폭 한도는 변경되지 않음</li></ul><hr><h2>Standard 저장 요금과 적용 시점</h2><ul><li><a href=\"https://developers.cloudflare.com/r2/\">R2</a>의 <strong>Standard 저장</strong></li></ul></div>…",
-          "contentSnippet": "R2 Standard 저장 요금이 GB-month당 0.015달러에서 0.0185달러로 인상됨\n신규 종량제 구독과 재구독에는 2027년 1월 1일부터 새 요금이 적용되며, 기존 종량제 구독에는 3월 15일부터 적용됨\n계약 고객은 계약 갱신 전까지 현재 계약 요금을 유지함\n데이터 반출 요금은 무료로 유지되며, Infrequent Access 저장 요금과 요청 처리 요금 등 다른 R2 요금도 바뀌지 않음\n데이터 수집이나 전송 처리량을 높이기 위한 고대역폭 옵션이 추가되며, 기존 계정의 대역폭 한도는 변경되지 않음\n\nStandard 저장 요금과 적용 시점\n\nR2의 Standard 저장\n\n…",
-          "id": "https://news.hada.io/topic?id=38622",
-          "isoDate": "2026-12-08T20:31:46.000Z"
-        },
-        {
-          "title": "EU, Chat Control 대규모 감시를 우회적으로 도입하려 한다",
-          "link": "https://news.hada.io/topic?id=38620&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-08T19:37:57.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>EU 집행위원회와 이사회가 시민의 사적 통신을 대규모로 검사할 수 있는 <strong>Chat Control의 영구 법제화</strong>를 추진하고 있음. 기존 제도는 아동 성착취물 탐지를 명목으로 일부 통신의 자발적 검사를 허용한 임시 예외였음</li><li>유출된 합의 초안은 서비스 일부가 아동 성착취에 이용된 경우, <strong>독립 행정기관이 법원 명령 없이 전체 이용자의 메시지 검사를 명령</strong>할 수 있도록 하는 방안을 담고 있음</li><li><strong>종단간 암호화 통신은 제외</strong>되지만, 암호화 전 기기에서 메시지를 검사하는 <strong>클라이언트 측 검사</strong>는 유출 제안에서 배제하지 않음</li><li>유럽의회의 <strong>2023년 협상</strong></li></ul></div>…",
-          "contentSnippet": "EU 집행위원회와 이사회가 시민의 사적 통신을 대규모로 검사할 수 있는 Chat Control의 영구 법제화를 추진하고 있음. 기존 제도는 아동 성착취물 탐지를 명목으로 일부 통신의 자발적 검사를 허용한 임시 예외였음\n유출된 합의 초안은 서비스 일부가 아동 성착취에 이용된 경우, 독립 행정기관이 법원 명령 없이 전체 이용자의 메시지 검사를 명령할 수 있도록 하는 방안을 담고 있음\n종단간 암호화 통신은 제외되지만, 암호화 전 기기에서 메시지를 검사하는 클라이언트 측 검사는 유출 제안에서 배제하지 않음\n유럽의회의 2023년 협상\n\n…",
-          "id": "https://news.hada.io/topic?id=38620",
-          "isoDate": "2026-12-08T19:37:57.000Z"
-        },
-        {
-          "title": "Jensen Huang 청문회 참석 상원의원들, Anthropic 관련 기부금 120만 달러 받아",
-          "link": "https://news.hada.io/topic?id=38619&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-08T19:34:57.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>독립 연구자 <strong>Kevin Bass</strong>가 Jensen Huang 청문회에서 발언한 상원 은행위원회 위원 23명 중 <strong>19명</strong>과 연관된 Anthropic 관련 정치 기부금 120만 5,740달러를 확인함</li><li>해당 청문회는 <strong>12월 3일</strong> 열렸으며, NVIDIA 최고경영자 <strong>Jensen Huang</strong>이 출석함</li><li>Bass는 <strong>미 연방선거위원회(FEC)의 선거자금 기록</strong>과 <strong>연방 로비 공시</strong>를 대조해 기부금을 집계함</li><li>집계 대상은 <strong>Anthropic을 고용주로 기재한 개인</strong>, 회사 정치활동위원회 <strong>AnthroPAC</strong>, 회사의 연방 로비 공시에 이름이 올라간 로비스트의 기부금임</li><li>Bass에 따르면 기부금은 거의 모두 <strong>직전 12개월</strong> 동안 이</li></ul></div>…",
-          "contentSnippet": "독립 연구자 Kevin Bass가 Jensen Huang 청문회에서 발언한 상원 은행위원회 위원 23명 중 19명과 연관된 Anthropic 관련 정치 기부금 120만 5,740달러를 확인함\n해당 청문회는 12월 3일 열렸으며, NVIDIA 최고경영자 Jensen Huang이 출석함\nBass는 미 연방선거위원회(FEC)의 선거자금 기록과 연방 로비 공시를 대조해 기부금을 집계함\n집계 대상은 Anthropic을 고용주로 기재한 개인, 회사 정치활동위원회 AnthroPAC, 회사의 연방 로비 공시에 이름이 올라간 로비스트의 기부금임\nBass에 따르면 기부금은 거의 모두 직전 12개월 동안 이\n\n…",
-          "id": "https://news.hada.io/topic?id=38619",
-          "isoDate": "2026-12-08T19:34:57.000Z"
-        },
-        {
-          "title": "Ask HN: 번아웃이 왔습니다",
-          "link": "https://news.hada.io/topic?id=38618&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-08T18:39:11.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>AI 덕분에 아이디어를 훨씬 쉽게 구현할 수 있게 됐지만, <strong>따라가야 할 변화와 해보고 싶은 일이 너무 많아</strong> 경력 중 가장 심한 번아웃을 겪고 있음</li><li>새 프로젝트가 쏟아지면서 <strong>만든 것을 사람들에게 알리고 관심을 얻기는 오히려 더 어려워졌다고 느낌</strong>. 아무도 쓰지 않는다면 좋은 소프트웨어를 만드는 게 무슨 의미인지 회의가 듦</li><li>비슷한 피로를 느끼는 사람들은 <strong>무엇을 내려놓고, 어떤 방식으로 일하고 있는지</strong> 경험을 구함</li></ul><hr><h2>Hacker News 댓글에서 나온 대처법</h2><ul><li><strong>업계 소식은 지금 필요한 것만 따라가기.</strong> <a href=\"https://news.ycombinator.com/item?id=50809081\">정말 관심 있는 주제 두세 가지를 골</a></li></ul></div>…",
-          "contentSnippet": "AI 덕분에 아이디어를 훨씬 쉽게 구현할 수 있게 됐지만, 따라가야 할 변화와 해보고 싶은 일이 너무 많아 경력 중 가장 심한 번아웃을 겪고 있음\n새 프로젝트가 쏟아지면서 만든 것을 사람들에게 알리고 관심을 얻기는 오히려 더 어려워졌다고 느낌. 아무도 쓰지 않는다면 좋은 소프트웨어를 만드는 게 무슨 의미인지 회의가 듦\n비슷한 피로를 느끼는 사람들은 무엇을 내려놓고, 어떤 방식으로 일하고 있는지 경험을 구함\n\nHacker News 댓글에서 나온 대처법\n\n업계 소식은 지금 필요한 것만 따라가기. 정말 관심 있는 주제 두세 가지를 골\n\n…",
-          "id": "https://news.hada.io/topic?id=38618",
-          "isoDate": "2026-12-08T18:39:11.000Z"
-        },
-        {
-          "title": "Nano Banana 3 - 객체별 정밀 편집과 레이어 분리를 지원하는 이미지 모델",
-          "link": "https://news.hada.io/topic?id=38617&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-08T18:36:11.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Google이 이미지 속 <strong>개별 객체를 분리하고 편집</strong>하면서 나머지 장면을 유지할 수 있는 <strong>나노 바나나 3</strong>를 공개함</li><li>한 장의 이미지를 <strong>배경, 객체, 텍스트 레이어로 분리</strong>하고, 객체 뒤에 가려져 있던 부분도 채워 줌. 피사체를 떼어 <strong>투명 배경 이미지</strong>로 만들거나 색상 코드와 글꼴을 지정할 수 있음</li><li><strong>Gemini API와 Google Flow에서 SVG로 내보내면</strong> 파일 안에서 문구, 글꼴, 위치를 직접 바꿀 수 있음. 물체를 옮길 때 그림자나 반사가 장면에 맞춰 바뀌는 효과도 지원</li><li>여러 차례 편집할 때의 <strong>구도 유지와 피사체 일관성</strong>을 개선했으며, 네이티브 </li></ul></div>…",
-          "contentSnippet": "Google이 이미지 속 개별 객체를 분리하고 편집하면서 나머지 장면을 유지할 수 있는 나노 바나나 3를 공개함\n한 장의 이미지를 배경, 객체, 텍스트 레이어로 분리하고, 객체 뒤에 가려져 있던 부분도 채워 줌. 피사체를 떼어 투명 배경 이미지로 만들거나 색상 코드와 글꼴을 지정할 수 있음\nGemini API와 Google Flow에서 SVG로 내보내면 파일 안에서 문구, 글꼴, 위치를 직접 바꿀 수 있음. 물체를 옮길 때 그림자나 반사가 장면에 맞춰 바뀌는 효과도 지원\n여러 차례 편집할 때의 구도 유지와 피사체 일관성을 개선했으며, 네이티브 \n\n…",
-          "id": "https://news.hada.io/topic?id=38617",
-          "isoDate": "2026-12-08T18:36:11.000Z"
-        },
-        {
-          "title": "LibreOffice 다운로드와 기부 건수, 역대 최고 기록",
-          "link": "https://news.hada.io/topic?id=38616&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-08T17:31:34.000Z",
-          "author": "neo",
-          "content": "<div><ul><li><strong>LibreOffice 26.8 발표</strong>를 기점으로 수년간 완만하게 늘던 다운로드와 기부 건수가 급증함</li><li><strong>월간 다운로드</strong>는 2026년 10월과 11월 각각 550만 건을 넘었으며, 11월에는 600만 건에 근접함</li><li>2026년 9~11월 다운로드는 직전 3개월 대비 <strong>45.6%</strong>, 전년 동기 대비 <strong>61.6%</strong> 증가함</li><li>월간 <strong>기부 거래 건수</strong>는 11월 2만 2,000건을 넘어섰으며, 평균 기부액이 비교적 일정하게 유지돼 총기부액도 함께 늘어남</li><li><strong>오픈소스와 디지털 주권에 대한 관심 증가</strong>, 커뮤니티의 개발과 품질 개선 작업이 성장에 기여함</li></ul><hr><h2>LibreOffice 26.8을 기점으로 가속한 성장</h2><ul><li><strong>LibreOff</strong></li></ul></div>…",
-          "contentSnippet": "LibreOffice 26.8 발표를 기점으로 수년간 완만하게 늘던 다운로드와 기부 건수가 급증함\n월간 다운로드는 2026년 10월과 11월 각각 550만 건을 넘었으며, 11월에는 600만 건에 근접함\n2026년 9~11월 다운로드는 직전 3개월 대비 45.6%, 전년 동기 대비 61.6% 증가함\n월간 기부 거래 건수는 11월 2만 2,000건을 넘어섰으며, 평균 기부액이 비교적 일정하게 유지돼 총기부액도 함께 늘어남\n오픈소스와 디지털 주권에 대한 관심 증가, 커뮤니티의 개발과 품질 개선 작업이 성장에 기여함\n\nLibreOffice 26.8을 기점으로 가속한 성장\n\nLibreOff\n\n…",
-          "id": "https://news.hada.io/topic?id=38616",
-          "isoDate": "2026-12-08T17:31:34.000Z"
-        },
-        {
-          "title": "Neural Deformable Optimizer: 천 시뮬레이션을 위한 학습 기반 반복 솔버",
-          "link": "https://news.hada.io/topic?id=38615&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-08T16:44:35.000Z",
-          "author": "neo",
-          "content": "<div><ul><li><strong>NeDO</strong>는 암시적 Euler의 증분 포텐셜을 반복적으로 최소화하는 학습 기반 솔버로, 학습된 반복 연산 사이에 관통 방지 수치 기법을 결합함</li><li><strong>교사 솔버나 시뮬레이션 데이터 없이 비지도 학습</strong>하며, 증분 포텐셜 자체를 손실 함수로 사용함. 약 11만 개 파라미터로 구성되고 단일 일반 GPU에서 2시간 이내에 학습이 수렴함</li><li>연구진의 비교에서 같은 실행 시간에 <strong>VBD보다 100배, Newton보다 1만 배 낮은 잔차</strong>에 도달했으며, 삼각형 약 4만 5,000개로 구성된 2겹 의상을 단일 일반 GPU에서 실시간보다 빠르게 시뮬레이션함</li><li>반복 횟수로 <strong>속도와 정</strong></li></ul></div>…",
-          "contentSnippet": "NeDO는 암시적 Euler의 증분 포텐셜을 반복적으로 최소화하는 학습 기반 솔버로, 학습된 반복 연산 사이에 관통 방지 수치 기법을 결합함\n교사 솔버나 시뮬레이션 데이터 없이 비지도 학습하며, 증분 포텐셜 자체를 손실 함수로 사용함. 약 11만 개 파라미터로 구성되고 단일 일반 GPU에서 2시간 이내에 학습이 수렴함\n연구진의 비교에서 같은 실행 시간에 VBD보다 100배, Newton보다 1만 배 낮은 잔차에 도달했으며, 삼각형 약 4만 5,000개로 구성된 2겹 의상을 단일 일반 GPU에서 실시간보다 빠르게 시뮬레이션함\n반복 횟수로 속도와 정\n\n…",
-          "id": "https://news.hada.io/topic?id=38615",
-          "isoDate": "2026-12-08T16:44:35.000Z"
         }
       ]
     },
@@ -381,235 +381,235 @@
       "category": "news",
       "data": [
         {
-          "creator": "박현우",
-          "title": "[현장연결] 국힘·개혁신당 \"부당탄핵 시도 즉각 철회\" 공동성명",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261209101154jHu",
-          "pubDate": "Wed, 09 Dec 2026 10:11:56 +0900",
-          "content:encoded": "&lt;발표자 : 정점식 국민의힘 원내대표 · 이기인 개혁신당 비대위원장&gt;\n\n\"민주, 曺 탄핵안 금주 처리 선언…권력 남용\"\n\n\"헌법상 사법권과 법관 재판 독립 원칙 위협\"\n\n\"헌정질서 근간 삼권분립 흔들리는 엄중한 위기\"\n\n\"범여권 추진 曺탄핵 정당한 사유·근거 결여\"\n\n\"정치 보복…사법부를 정치권력의 하수인 취급\"\n\n\"탄핵소추 추진 부당…헌법 근간 뒤흔드는 행위\"\n\n\"반헌법적인 대법원장 부당탄핵 시도 즉각 철회\"\n\n\"이대통령, 입장 밝히고 여야지도부 회담 나서야\"\n\n\"전국 법관들, 소신껏 양심의 목소리 내야\"\n\n\"與, 사법부 판결 압박 중단하고 민생 전념해야\"\n\n\"법조계·학계·시민사회 저항 동참 강력히 호소\"\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박현우(hwp@yna.co.kr)",
-          "content:encodedSnippet": "<발표자 : 정점식 국민의힘 원내대표 · 이기인 개혁신당 비대위원장>\n\n\"민주, 曺 탄핵안 금주 처리 선언…권력 남용\"\n\n\"헌법상 사법권과 법관 재판 독립 원칙 위협\"\n\n\"헌정질서 근간 삼권분립 흔들리는 엄중한 위기\"\n\n\"범여권 추진 曺탄핵 정당한 사유·근거 결여\"\n\n\"정치 보복…사법부를 정치권력의 하수인 취급\"\n\n\"탄핵소추 추진 부당…헌법 근간 뒤흔드는 행위\"\n\n\"반헌법적인 대법원장 부당탄핵 시도 즉각 철회\"\n\n\"이대통령, 입장 밝히고 여야지도부 회담 나서야\"\n\n\"전국 법관들, 소신껏 양심의 목소리 내야\"\n\n\"與, 사법부 판결 압박 중단하고 민생 전념해야\"\n\n\"법조계·학계·시민사회 저항 동참 강력히 호소\"\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박현우(hwp@yna.co.kr)",
+          "creator": "안채원",
+          "title": "[단독] 서울중앙지법 부장판사 14일 2차 회의…성찰론 논의",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261209140447qez",
+          "pubDate": "Wed, 09 Dec 2026 14:04:48 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR20261209140447qez_01_i.jpg\" alt=\"\"><span class=\"yna_title\">취재진 방향 바라보는 조희대 대법원장</span><span class=\"yna_caption\">[연합뉴스 제공]</span><span class=\"yna_description\">[연합뉴스 제공]</span></div>\n\n조희대 대법원장 탄핵 규탄 안건을 채택한 서울중앙지법 부장판사들이 오는 14일 다시 회의를 열고 법원 불신에 대한 성찰론 등 추가 안건을 논의하기로 했습니다.\n\n오늘(9일) 법조계에 따르면 서울중앙지법 부장판사들은 14일 2차 판사회의를 열고 성찰 관련 문구를 입장문에 추가할지 여부 등을 논의할 예정입니다.\n\n앞서 서울중앙지법 부장판사들은 지난 7일 \"재판 독립을 뿌리째 흔드는 부당한 탄핵 등 정치적 시도를 반대한다\"는 내용의 안건을 채택했습니다.\n\n#조희대 #서울중앙지법 #판사회이\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n안채원(chae1@yna.co.kr)",
+          "content:encodedSnippet": "취재진 방향 바라보는 조희대 대법원장[연합뉴스 제공][연합뉴스 제공]\n\n조희대 대법원장 탄핵 규탄 안건을 채택한 서울중앙지법 부장판사들이 오는 14일 다시 회의를 열고 법원 불신에 대한 성찰론 등 추가 안건을 논의하기로 했습니다.\n\n오늘(9일) 법조계에 따르면 서울중앙지법 부장판사들은 14일 2차 판사회의를 열고 성찰 관련 문구를 입장문에 추가할지 여부 등을 논의할 예정입니다.\n\n앞서 서울중앙지법 부장판사들은 지난 7일 \"재판 독립을 뿌리째 흔드는 부당한 탄핵 등 정치적 시도를 반대한다\"는 내용의 안건을 채택했습니다.\n\n#조희대 #서울중앙지법 #판사회이\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n안채원(chae1@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261209/MYH20261209101154jHu.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR20261209140447qez_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "박현우",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261209101154jHu#comments",
-          "content": "&lt;발표자 : 정점식 국민의힘 원내대표 · 이기인 개혁신당 비대위원장&gt; \"민주, 曺 탄핵안 금주 처리 선언…권력 남용\" \"헌법상 사법권과 법관 재판 독립 원칙 위협\" \"헌정질서 근간 삼권분립 흔들리는 엄중한 위기\" \"범여권 추진 曺탄핵 정당한 사유·근거 결여\" \"정치 보복…사법부를 정치권력의 하수인 취급\" \"탄핵소추 추진 부당…헌법 근간 뒤흔드는 행위\" \"반헌법적인 대법원장 부당탄핵 시도 즉각 철회\" \"이대통령, 입장 밝히고 여야...",
-          "contentSnippet": "<발표자 : 정점식 국민의힘 원내대표 · 이기인 개혁신당 비대위원장> \"민주, 曺 탄핵안 금주 처리 선언…권력 남용\" \"헌법상 사법권과 법관 재판 독립 원칙 위협\" \"헌정질서 근간 삼권분립 흔들리는 엄중한 위기\" \"범여권 추진 曺탄핵 정당한 사유·근거 결여\" \"정치 보복…사법부를 정치권력의 하수인 취급\" \"탄핵소추 추진 부당…헌법 근간 뒤흔드는 행위\" \"반헌법적인 대법원장 부당탄핵 시도 즉각 철회\" \"이대통령, 입장 밝히고 여야...",
-          "guid": "MYH20261209101154jHu",
+          "dc:creator": "안채원",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261209140447qez#comments",
+          "content": "취재진 방향 바라보는 조희대 대법원장[연합뉴스 제공][연합뉴스 제공] 조희대 대법원장 탄핵 규탄 안건을 채택한 서울중앙지법 부장판사들이 오는 14일 다시 회의를 열고 법원 불신에 대한 성찰론 등 추가 안건을 논의하기로 했습니다. 오늘(9일) 법조계에 따르면 서울중앙지법 부장판사들은 14일 2차 판사회의를 열고 성찰 관련 문구를 입장문에 추가할지 여부 등을 논의할 예정입니다. 앞서 서울중앙지법 부장판사들은 지난 7일 \"재판 독립을 뿌리째 흔...",
+          "contentSnippet": "취재진 방향 바라보는 조희대 대법원장[연합뉴스 제공][연합뉴스 제공] 조희대 대법원장 탄핵 규탄 안건을 채택한 서울중앙지법 부장판사들이 오는 14일 다시 회의를 열고 법원 불신에 대한 성찰론 등 추가 안건을 논의하기로 했습니다. 오늘(9일) 법조계에 따르면 서울중앙지법 부장판사들은 14일 2차 판사회의를 열고 성찰 관련 문구를 입장문에 추가할지 여부 등을 논의할 예정입니다. 앞서 서울중앙지법 부장판사들은 지난 7일 \"재판 독립을 뿌리째 흔...",
+          "guid": "AKR20261209140447qez",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-09T01:11:56.000Z"
+          "isoDate": "2026-12-09T05:04:48.000Z"
         },
         {
-          "creator": "이동훈",
-          "title": "[현장연결] 법무부, 촉법연령 하향·가석방 없는 무기형 추진",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261209101055Y9I",
-          "pubDate": "Wed, 09 Dec 2026 10:10:56 +0900",
-          "content:encoded": "&lt;발표자 : 이용철 법무부 장관&gt;\n\n\"형사사법제도 범죄 현실 변화에 맞게 작동해야\"\n\n\"현재는 범죄 중대성 상응 책임·안전 확보 한계\"\n\n\"14세 미만 어떤 죄 저질러도 형사처벌 안돼\"\n\n\"어리단 이유만으로 형벌 원천 차단…형평성 문제\"\n\n\"형사 처벌 나이 14세→13세로 하향 추진\"\n\n\"보호처분 60% 13세…중학생부터는 상응 처벌\"\n\n\"무조건 처벌 의미 아냐…보호처분 내실화 병행\"\n\n\"살인 등 흉악범죄·반복 범행시 형사 책임\"\n\n\"사형제 유지되고 있지만 장기간 집행 안 돼\"\n\n\"무기형도 20년 이상 복역시 가석방 가능\"\n\n\"재판부 '영구 격리' 의견 밝혀도 제도적 한계\"\n\n\"흉악범 영구격리 위한 가석방 없는 무기형 도입\"\n\n\"판결 선고 시 '가석방 불허' 선택 가능하도록\"\n\n\"영구격리 필요한 중대범죄자 가석방 가능성 차단\"\n\n\"가정폭력범죄 반의사불벌 적용 배제도 추진\"\n\n\"피해자가 아닌 국가가 책임지고 가정폭력 대응\"\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이동훈(yigiza@yna.co.kr)",
-          "content:encodedSnippet": "<발표자 : 이용철 법무부 장관>\n\n\"형사사법제도 범죄 현실 변화에 맞게 작동해야\"\n\n\"현재는 범죄 중대성 상응 책임·안전 확보 한계\"\n\n\"14세 미만 어떤 죄 저질러도 형사처벌 안돼\"\n\n\"어리단 이유만으로 형벌 원천 차단…형평성 문제\"\n\n\"형사 처벌 나이 14세→13세로 하향 추진\"\n\n\"보호처분 60% 13세…중학생부터는 상응 처벌\"\n\n\"무조건 처벌 의미 아냐…보호처분 내실화 병행\"\n\n\"살인 등 흉악범죄·반복 범행시 형사 책임\"\n\n\"사형제 유지되고 있지만 장기간 집행 안 돼\"\n\n\"무기형도 20년 이상 복역시 가석방 가능\"\n\n\"재판부 '영구 격리' 의견 밝혀도 제도적 한계\"\n\n\"흉악범 영구격리 위한 가석방 없는 무기형 도입\"\n\n\"판결 선고 시 '가석방 불허' 선택 가능하도록\"\n\n\"영구격리 필요한 중대범죄자 가석방 가능성 차단\"\n\n\"가정폭력범죄 반의사불벌 적용 배제도 추진\"\n\n\"피해자가 아닌 국가가 책임지고 가정폭력 대응\"\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이동훈(yigiza@yna.co.kr)",
+          "creator": "최다훈",
+          "title": "김건학 \"일방적 파면에 화 치밀어 범행\"…피해자·교육청 탓",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261209135922xlV",
+          "pubDate": "Wed, 09 Dec 2026 13:59:24 +0900",
+          "content:encoded": "[앵커]\n\n세종 중학교 흉기살인 피의자 김건학의 구속적부심사가 오늘 대전지법에서 진행되고 있습니다.\n\n김건학은 법원에 출석하면서 사과하면서도 피해자와 교육청에 책임을 전가하는 듯한 모습도 보였는데요.\n\n취재기자 연결합니다.\n\n최다훈 기자, 전해주시죠.\n\n[기자]\n\n네, 김건학은 오늘 오전 대전지법에 도착해 구속적부심사에 출석했습니다.\n\n취재진의 질문에 피해자와 유가족에게 씻지 못할 상처를 줘 죄송하다고 말했습니다.\n\n하지만 범행 이유를 설명하면서는 스토킹 피해자와 교육청에 책임을 전가하는 듯한 모습을 보였습니다.\n\n김건학은 “객관적인 검토를 하지 않고 일방적으로 파면을 결정해 화가 치밀어 올랐다\"며 “1심 선고 이후에 판단을 보류해 줬으면 이런 상황이 발생하지 않았을 것”이라는 주장도 폈는데요.\n\n그러면서 \"스토킹 피해자에게 오히려 자신이 심리적 피해를 받았다\"고 주장하는 등 피해자에게 책임을 돌리는 발언도 이어갔습니다.\n\n김건학은 어제 경찰 조사에서 스토킹 피해 여성뿐 아니라 함께 일하던 행정실 직원들도 살해하려 했다는 취지로 진술했습니다.\n\n그동안 \"죄송하다\"거나 숨진 직원이 쳐다봐서 기분이 나빴다는 취지로 말해왔는데, 범행 대상을 구체적으로 밝힌 겁니다.\n\n경찰은 스토킹 고소와 그에 따른 기소, 파면에 앙심을 품고 범행한 것으로 보고 있습니다.\n\n김건학 측은 자해로 입은 상처를 치료하기 위해 병원에 가야 한다는 취지로 구속적부심사를 청구했습니다.\n\n경찰은 심사가 끝나는 대로 김건학을 공소청에 송치할 예정입니다.\n\n구속적부심 결과는 이르면 오늘 오후 나올 예정이며, 법원이 석방을 결정하면 불구속 상태로 수사를 받게 됩니다.\n\n지금까지 전국부에서 전해드렸습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n최다훈(hoon@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n세종 중학교 흉기살인 피의자 김건학의 구속적부심사가 오늘 대전지법에서 진행되고 있습니다.\n\n김건학은 법원에 출석하면서 사과하면서도 피해자와 교육청에 책임을 전가하는 듯한 모습도 보였는데요.\n\n취재기자 연결합니다.\n\n최다훈 기자, 전해주시죠.\n\n[기자]\n\n네, 김건학은 오늘 오전 대전지법에 도착해 구속적부심사에 출석했습니다.\n\n취재진의 질문에 피해자와 유가족에게 씻지 못할 상처를 줘 죄송하다고 말했습니다.\n\n하지만 범행 이유를 설명하면서는 스토킹 피해자와 교육청에 책임을 전가하는 듯한 모습을 보였습니다.\n\n김건학은 “객관적인 검토를 하지 않고 일방적으로 파면을 결정해 화가 치밀어 올랐다\"며 “1심 선고 이후에 판단을 보류해 줬으면 이런 상황이 발생하지 않았을 것”이라는 주장도 폈는데요.\n\n그러면서 \"스토킹 피해자에게 오히려 자신이 심리적 피해를 받았다\"고 주장하는 등 피해자에게 책임을 돌리는 발언도 이어갔습니다.\n\n김건학은 어제 경찰 조사에서 스토킹 피해 여성뿐 아니라 함께 일하던 행정실 직원들도 살해하려 했다는 취지로 진술했습니다.\n\n그동안 \"죄송하다\"거나 숨진 직원이 쳐다봐서 기분이 나빴다는 취지로 말해왔는데, 범행 대상을 구체적으로 밝힌 겁니다.\n\n경찰은 스토킹 고소와 그에 따른 기소, 파면에 앙심을 품고 범행한 것으로 보고 있습니다.\n\n김건학 측은 자해로 입은 상처를 치료하기 위해 병원에 가야 한다는 취지로 구속적부심사를 청구했습니다.\n\n경찰은 심사가 끝나는 대로 김건학을 공소청에 송치할 예정입니다.\n\n구속적부심 결과는 이르면 오늘 오후 나올 예정이며, 법원이 석방을 결정하면 불구속 상태로 수사를 받게 됩니다.\n\n지금까지 전국부에서 전해드렸습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n최다훈(hoon@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261209/MYH20261209101055Y9I.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261209/MYH20261209135922xlV.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "이동훈",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261209101055Y9I#comments",
-          "content": "&lt;발표자 : 이용철 법무부 장관&gt; \"형사사법제도 범죄 현실 변화에 맞게 작동해야\" \"현재는 범죄 중대성 상응 책임·안전 확보 한계\" \"14세 미만 어떤 죄 저질러도 형사처벌 안돼\" \"어리단 이유만으로 형벌 원천 차단…형평성 문제\" \"형사 처벌 나이 14세→13세로 하향 추진\" \"보호처분 60% 13세…중학생부터는 상응 처벌\" \"무조건 처벌 의미 아냐…보호처분 내실화 병행\" \"살인 등 흉악범죄·반복 범행시 형사 책임\" \"사형제 유...",
-          "contentSnippet": "<발표자 : 이용철 법무부 장관> \"형사사법제도 범죄 현실 변화에 맞게 작동해야\" \"현재는 범죄 중대성 상응 책임·안전 확보 한계\" \"14세 미만 어떤 죄 저질러도 형사처벌 안돼\" \"어리단 이유만으로 형벌 원천 차단…형평성 문제\" \"형사 처벌 나이 14세→13세로 하향 추진\" \"보호처분 60% 13세…중학생부터는 상응 처벌\" \"무조건 처벌 의미 아냐…보호처분 내실화 병행\" \"살인 등 흉악범죄·반복 범행시 형사 책임\" \"사형제 유...",
-          "guid": "MYH20261209101055Y9I",
+          "dc:creator": "최다훈",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261209135922xlV#comments",
+          "content": "[앵커] 세종 중학교 흉기살인 피의자 김건학의 구속적부심사가 오늘 대전지법에서 진행되고 있습니다. 김건학은 법원에 출석하면서 사과하면서도 피해자와 교육청에 책임을 전가하는 듯한 모습도 보였는데요. 취재기자 연결합니다. 최다훈 기자, 전해주시죠. [기자] 네, 김건학은 오늘 오전 대전지법에 도착해 구속적부심사에 출석했습니다. 취재진의 질문에 피해자와 유가족에게 씻지 못할 상처를 줘 죄송하다고 말했습니다. 하지만 범행 이유를 설명하면서는 스토...",
+          "contentSnippet": "[앵커] 세종 중학교 흉기살인 피의자 김건학의 구속적부심사가 오늘 대전지법에서 진행되고 있습니다. 김건학은 법원에 출석하면서 사과하면서도 피해자와 교육청에 책임을 전가하는 듯한 모습도 보였는데요. 취재기자 연결합니다. 최다훈 기자, 전해주시죠. [기자] 네, 김건학은 오늘 오전 대전지법에 도착해 구속적부심사에 출석했습니다. 취재진의 질문에 피해자와 유가족에게 씻지 못할 상처를 줘 죄송하다고 말했습니다. 하지만 범행 이유를 설명하면서는 스토...",
+          "guid": "MYH20261209135922xlV",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-09T01:10:56.000Z"
+          "isoDate": "2026-12-09T04:59:24.000Z"
         },
         {
-          "creator": "강지수",
-          "title": "한국 여자축구 FIFA 20위…최고 순위 찍고 3계단 하락",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261209100808od0",
-          "pubDate": "Wed, 09 Dec 2026 10:08:11 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR20261209100808od0_01_i.jpg\" alt=\"\"><span class=\"yna_title\">대한민국 여자축구 대표팀</span><span class=\"yna_caption\">[연합뉴스]</span><span class=\"yna_description\">[연합뉴스]</span></div>\n한국 여자축구가 국제축구연맹(FIFA) 세계랭킹 20위로 2026년을 마무리했습니다.\n\n한국은 8일 FIFA가 발표한 여자 축구 세계랭킹에서 20위에 자리했습니다.\n\n지난 10월 랭킹에서 2023년 6월 이후 3년 4개월 만에 최고 순위인 17위에 올랐지만, 두 달 만에 다시 뒷걸음질 쳤습니다.\n\n신상우 감독이 이끄는 한국 여자 대표팀은 지난달 말 카탈루냐와의 친선경기에서 2-2로 비겼고, 이달 2일 벨기에와의 평가전에서는 1-3으로 패했습니다.\n\n다만 카탈류냐는 FIFA 회원 협회 소식이 아니어서 해당 경기는 공식 A매치로 인정되지 않았습니다.\n\n세계랭킹 1위는 스페인이 유지한 가운데, 아시아축구연맹(AFC) 소속 국가 중에서는 일본이 5위로 가장 높은 순위를 기록했습니다.\n\n북한은 12위, 호주는 15위, 중국은 19위에 올랐고, 한국은 아시아에서 다섯번째로 높은 순위에 올랐습니다.\n\n다음 순위는 내년 3월 초 발표될 예정입니다.\n\n#여자축구 #국제축구연맹 #FIFA #신상우\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강지수(jisurimasuri@yna.co.kr)",
-          "content:encodedSnippet": "대한민국 여자축구 대표팀[연합뉴스][연합뉴스]\n한국 여자축구가 국제축구연맹(FIFA) 세계랭킹 20위로 2026년을 마무리했습니다.\n\n한국은 8일 FIFA가 발표한 여자 축구 세계랭킹에서 20위에 자리했습니다.\n\n지난 10월 랭킹에서 2023년 6월 이후 3년 4개월 만에 최고 순위인 17위에 올랐지만, 두 달 만에 다시 뒷걸음질 쳤습니다.\n\n신상우 감독이 이끄는 한국 여자 대표팀은 지난달 말 카탈루냐와의 친선경기에서 2-2로 비겼고, 이달 2일 벨기에와의 평가전에서는 1-3으로 패했습니다.\n\n다만 카탈류냐는 FIFA 회원 협회 소식이 아니어서 해당 경기는 공식 A매치로 인정되지 않았습니다.\n\n세계랭킹 1위는 스페인이 유지한 가운데, 아시아축구연맹(AFC) 소속 국가 중에서는 일본이 5위로 가장 높은 순위를 기록했습니다.\n\n북한은 12위, 호주는 15위, 중국은 19위에 올랐고, 한국은 아시아에서 다섯번째로 높은 순위에 올랐습니다.\n\n다음 순위는 내년 3월 초 발표될 예정입니다.\n\n#여자축구 #국제축구연맹 #FIFA #신상우\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강지수(jisurimasuri@yna.co.kr)",
+          "creator": "이재경",
+          "title": "잠정조치 어기고 또 황정민 스토킹…40대 여성 구속",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261209135716Zh0",
+          "pubDate": "Wed, 09 Dec 2026 13:57:18 +0900",
+          "content:encoded": "\n배우 황정민 씨를 스토킹한 혐의로 1심에서 벌금형을 선고받은 40대 여성이 잠정조치 기간에 다시 황 씨를 스토킹한 혐의로 구속됐습니다.\n\n경기 김포경찰서는 잠정조치를 위반한 혐의로 40대 여성 A씨를 구속했다고 밝혔습니다.\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR20261209135716Zh0_01_i.jpg\" alt=\"\"><span class=\"yna_title\">배우 황정민</span><span class=\"yna_caption\">[연합뉴스 자료사진]</span><span class=\"yna_description\">[연합뉴스 자료사진]</span></div>\n\nA씨는 법원으로부터 접근과 연락 등을 금지하는 잠정조치를 받은 상태에서 SNS에 황 씨를 지칭하는 협박성 글을 여러 차례 올린 혐의를 받습니다.\n\n앞서 A씨는 황 씨를 스토킹한 혐의로 1심에서 벌금 600만 원을 선고받았지만, 이에 불복해 항소했습니다.\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이재경(jack0@yna.co.kr)",
+          "content:encodedSnippet": "배우 황정민 씨를 스토킹한 혐의로 1심에서 벌금형을 선고받은 40대 여성이 잠정조치 기간에 다시 황 씨를 스토킹한 혐의로 구속됐습니다.\n\n경기 김포경찰서는 잠정조치를 위반한 혐의로 40대 여성 A씨를 구속했다고 밝혔습니다.\n\n배우 황정민[연합뉴스 자료사진][연합뉴스 자료사진]\n\nA씨는 법원으로부터 접근과 연락 등을 금지하는 잠정조치를 받은 상태에서 SNS에 황 씨를 지칭하는 협박성 글을 여러 차례 올린 혐의를 받습니다.\n\n앞서 A씨는 황 씨를 스토킹한 혐의로 1심에서 벌금 600만 원을 선고받았지만, 이에 불복해 항소했습니다.\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이재경(jack0@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR20261209100808od0_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR20261209135716Zh0_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "강지수",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261209100808od0#comments",
-          "content": "대한민국 여자축구 대표팀[연합뉴스][연합뉴스] 한국 여자축구가 국제축구연맹(FIFA) 세계랭킹 20위로 2026년을 마무리했습니다. 한국은 8일 FIFA가 발표한 여자 축구 세계랭킹에서 20위에 자리했습니다. 지난 10월 랭킹에서 2023년 6월 이후 3년 4개월 만에 최고 순위인 17위에 올랐지만, 두 달 만에 다시 뒷걸음질 쳤습니다. 신상우 감독이 이끄는 한국 여자 대표팀은 지난달 말 카탈루냐와의 친선경기에서 2-2로 비겼고, 이달 2...",
-          "contentSnippet": "대한민국 여자축구 대표팀[연합뉴스][연합뉴스] 한국 여자축구가 국제축구연맹(FIFA) 세계랭킹 20위로 2026년을 마무리했습니다. 한국은 8일 FIFA가 발표한 여자 축구 세계랭킹에서 20위에 자리했습니다. 지난 10월 랭킹에서 2023년 6월 이후 3년 4개월 만에 최고 순위인 17위에 올랐지만, 두 달 만에 다시 뒷걸음질 쳤습니다. 신상우 감독이 이끄는 한국 여자 대표팀은 지난달 말 카탈루냐와의 친선경기에서 2-2로 비겼고, 이달 2...",
-          "guid": "AKR20261209100808od0",
+          "dc:creator": "이재경",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261209135716Zh0#comments",
+          "content": "배우 황정민 씨를 스토킹한 혐의로 1심에서 벌금형을 선고받은 40대 여성이 잠정조치 기간에 다시 황 씨를 스토킹한 혐의로 구속됐습니다. 경기 김포경찰서는 잠정조치를 위반한 혐의로 40대 여성 A씨를 구속했다고 밝혔습니다. 배우 황정민[연합뉴스 자료사진][연합뉴스 자료사진] A씨는 법원으로부터 접근과 연락 등을 금지하는 잠정조치를 받은 상태에서 SNS에 황 씨를 지칭하는 협박성 글을 여러 차례 올린 혐의를 받습니다. 앞서 A씨는 황 씨를 스...",
+          "contentSnippet": "배우 황정민 씨를 스토킹한 혐의로 1심에서 벌금형을 선고받은 40대 여성이 잠정조치 기간에 다시 황 씨를 스토킹한 혐의로 구속됐습니다. 경기 김포경찰서는 잠정조치를 위반한 혐의로 40대 여성 A씨를 구속했다고 밝혔습니다. 배우 황정민[연합뉴스 자료사진][연합뉴스 자료사진] A씨는 법원으로부터 접근과 연락 등을 금지하는 잠정조치를 받은 상태에서 SNS에 황 씨를 지칭하는 협박성 글을 여러 차례 올린 혐의를 받습니다. 앞서 A씨는 황 씨를 스...",
+          "guid": "AKR20261209135716Zh0",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-09T01:08:11.000Z"
+          "isoDate": "2026-12-09T04:57:18.000Z"
         },
         {
-          "creator": "강서연",
-          "title": "팔순 잔치에 조폭 1,000여 명…'원로 주먹' 조창조 사망",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261209100742z37",
-          "pubDate": "Wed, 09 Dec 2026 10:07:43 +0900",
-          "content:encoded": "\n\n'전국 주먹들' 모일 가능성…빈소에 형사팀 투입\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR20261209100742z37_01_i.jpg\" alt=\"\"><span class=\"yna_title\">2018년 출판기념회 당시 조창조의 모습.</span><span class=\"yna_caption\">[사진=유튜브 갈무리]</span><span class=\"yna_description\">[사진=유튜브 갈무리]</span></div>\n1970년대부터 국내 조직폭력계에서 영향력을 행사한 조창조(88) 씨가 지병으로 숨졌습니다.\n\n조씨는 조직폭력계에서 시라소니(이성순)의 뒤를 잇는 '맨손 싸움의 1인자'로도 불렸던 인물입니다.\n\n경찰 등에 따르면 조 씨는 어제(8일) 지병으로 숨졌으며 빈소는 대구의 한 병원에 마련됐습니다.\n\n경찰은 조 씨의 빈소에 전국 조직폭력배들이 모일 가능성 등에 대비해 형사 등 3~4개 팀을 현장에 투입했습니다.\n\n1938년 평양에서 태어난 조 씨는 광복 후 월남했으며 국내 여러 지역을 거쳐 대구에 정착했습니다.\n\n중·고등학교 재학 당시 권투와 씨름, 유도 등을 익힌 조 씨는 대구에서 활동하다 서울로 활동 무대를 넓혀 무교동 일대에서 세력을 형성했습니다.\n\n1975년에는 조양은과 함께 서울 명동 사보이호텔에서 발생한 신상사파 습격 사건에 가담했습니다.\n\n과거 대선 후보의 사조직에서 활동하는 등 정치권과도 인연을 맺은 것으로 알려졌습니다.\n\n1990년에는 경북 김천의 한 관광호텔 오락실 관계자에게 보호 명목으로 지분 등을 요구하다 거절당하자 조직원을 시켜 살해한 혐의로 수감되기도 했습니다.\n\n조직폭력계에서 물러난 이후에도 2018년 서울 중구의 한 호텔에서 열린 팔순 잔치와 조씨의 일대기를 다룬 소설 출판기념회에는 전국 각지의 조직폭력배 등 1,000여 명이 참석해 조 씨의 영향력을 보여줬습니다.\n\n\n#조창조 #조직폭력계 #지병 #대구 #무교동\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강서연(yeon03@yna.co.kr)",
-          "content:encodedSnippet": "'전국 주먹들' 모일 가능성…빈소에 형사팀 투입\n\n2018년 출판기념회 당시 조창조의 모습.[사진=유튜브 갈무리][사진=유튜브 갈무리]\n1970년대부터 국내 조직폭력계에서 영향력을 행사한 조창조(88) 씨가 지병으로 숨졌습니다.\n\n조씨는 조직폭력계에서 시라소니(이성순)의 뒤를 잇는 '맨손 싸움의 1인자'로도 불렸던 인물입니다.\n\n경찰 등에 따르면 조 씨는 어제(8일) 지병으로 숨졌으며 빈소는 대구의 한 병원에 마련됐습니다.\n\n경찰은 조 씨의 빈소에 전국 조직폭력배들이 모일 가능성 등에 대비해 형사 등 3~4개 팀을 현장에 투입했습니다.\n\n1938년 평양에서 태어난 조 씨는 광복 후 월남했으며 국내 여러 지역을 거쳐 대구에 정착했습니다.\n\n중·고등학교 재학 당시 권투와 씨름, 유도 등을 익힌 조 씨는 대구에서 활동하다 서울로 활동 무대를 넓혀 무교동 일대에서 세력을 형성했습니다.\n\n1975년에는 조양은과 함께 서울 명동 사보이호텔에서 발생한 신상사파 습격 사건에 가담했습니다.\n\n과거 대선 후보의 사조직에서 활동하는 등 정치권과도 인연을 맺은 것으로 알려졌습니다.\n\n1990년에는 경북 김천의 한 관광호텔 오락실 관계자에게 보호 명목으로 지분 등을 요구하다 거절당하자 조직원을 시켜 살해한 혐의로 수감되기도 했습니다.\n\n조직폭력계에서 물러난 이후에도 2018년 서울 중구의 한 호텔에서 열린 팔순 잔치와 조씨의 일대기를 다룬 소설 출판기념회에는 전국 각지의 조직폭력배 등 1,000여 명이 참석해 조 씨의 영향력을 보여줬습니다.\n\n\n#조창조 #조직폭력계 #지병 #대구 #무교동\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강서연(yeon03@yna.co.kr)",
+          "creator": "고휘훈",
+          "title": "\"대검 검사입니다\"…사회초년생 노려 11억 가로채",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261209135716k25",
+          "pubDate": "Wed, 09 Dec 2026 13:57:17 +0900",
+          "content:encoded": "대검찰청 검사와 수사관으로 속여 10억 원 넘게 뜯어낸 보이스피싱 일당이 경찰에 덜미를 잡혔습니다.\n\n부산경찰청 사이버수사과는 중국 타이위안과 청두 등에 사무실을 차리고 보이스피싱을 벌인 17명을 붙잡아, 이 가운데 11명을 구속 송치했다고 오늘(9일) 밝혔습니다.\n\n이들은 지난해 2월부터 올해 8월까지 미리 확보한 개인정보를 이용해 전화를 걸고, 검사나 수사관 행세를 하며 29명으로부터 11억 원을 가로챈 혐의를 받고 있습니다.\n\n피해자 대부분은 사회초년생으로 파악됐습니다.\n\n[화면제공 부산경찰청]\n\n#보이스피싱 #검사 #수사관\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n고휘훈(take5@yna.co.kr)",
+          "content:encodedSnippet": "대검찰청 검사와 수사관으로 속여 10억 원 넘게 뜯어낸 보이스피싱 일당이 경찰에 덜미를 잡혔습니다.\n\n부산경찰청 사이버수사과는 중국 타이위안과 청두 등에 사무실을 차리고 보이스피싱을 벌인 17명을 붙잡아, 이 가운데 11명을 구속 송치했다고 오늘(9일) 밝혔습니다.\n\n이들은 지난해 2월부터 올해 8월까지 미리 확보한 개인정보를 이용해 전화를 걸고, 검사나 수사관 행세를 하며 29명으로부터 11억 원을 가로챈 혐의를 받고 있습니다.\n\n피해자 대부분은 사회초년생으로 파악됐습니다.\n\n[화면제공 부산경찰청]\n\n#보이스피싱 #검사 #수사관\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n고휘훈(take5@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR20261209100742z37_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261209/MYH20261209135716k25.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "강서연",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261209100742z37#comments",
-          "content": "'전국 주먹들' 모일 가능성…빈소에 형사팀 투입 2018년 출판기념회 당시 조창조의 모습.[사진=유튜브 갈무리][사진=유튜브 갈무리] 1970년대부터 국내 조직폭력계에서 영향력을 행사한 조창조(88) 씨가 지병으로 숨졌습니다. 조씨는 조직폭력계에서 시라소니(이성순)의 뒤를 잇는 '맨손 싸움의 1인자'로도 불렸던 인물입니다. 경찰 등에 따르면 조 씨는 어제(8일) 지병으로 숨졌으며 빈소는 대구의 한 병원에 마련됐습니다. 경찰은 조 씨의 빈소...",
-          "contentSnippet": "'전국 주먹들' 모일 가능성…빈소에 형사팀 투입 2018년 출판기념회 당시 조창조의 모습.[사진=유튜브 갈무리][사진=유튜브 갈무리] 1970년대부터 국내 조직폭력계에서 영향력을 행사한 조창조(88) 씨가 지병으로 숨졌습니다. 조씨는 조직폭력계에서 시라소니(이성순)의 뒤를 잇는 '맨손 싸움의 1인자'로도 불렸던 인물입니다. 경찰 등에 따르면 조 씨는 어제(8일) 지병으로 숨졌으며 빈소는 대구의 한 병원에 마련됐습니다. 경찰은 조 씨의 빈소...",
-          "guid": "AKR20261209100742z37",
+          "dc:creator": "고휘훈",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261209135716k25#comments",
+          "content": "대검찰청 검사와 수사관으로 속여 10억 원 넘게 뜯어낸 보이스피싱 일당이 경찰에 덜미를 잡혔습니다. 부산경찰청 사이버수사과는 중국 타이위안과 청두 등에 사무실을 차리고 보이스피싱을 벌인 17명을 붙잡아, 이 가운데 11명을 구속 송치했다고 오늘(9일) 밝혔습니다. 이들은 지난해 2월부터 올해 8월까지 미리 확보한 개인정보를 이용해 전화를 걸고, 검사나 수사관 행세를 하며 29명으로부터 11억 원을 가로챈 혐의를 받고 있습니다. 피해자 대부...",
+          "contentSnippet": "대검찰청 검사와 수사관으로 속여 10억 원 넘게 뜯어낸 보이스피싱 일당이 경찰에 덜미를 잡혔습니다. 부산경찰청 사이버수사과는 중국 타이위안과 청두 등에 사무실을 차리고 보이스피싱을 벌인 17명을 붙잡아, 이 가운데 11명을 구속 송치했다고 오늘(9일) 밝혔습니다. 이들은 지난해 2월부터 올해 8월까지 미리 확보한 개인정보를 이용해 전화를 걸고, 검사나 수사관 행세를 하며 29명으로부터 11억 원을 가로챈 혐의를 받고 있습니다. 피해자 대부...",
+          "guid": "MYH20261209135716k25",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-09T01:07:43.000Z"
+          "isoDate": "2026-12-09T04:57:17.000Z"
         },
         {
-          "creator": "이채연",
-          "title": "정청래, 김민석 '반·분·신· 해명에 \"소도 웃을 일\"…공개 사과 요구",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR2026120910074191X",
-          "pubDate": "Wed, 09 Dec 2026 10:07:43 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR2026120910074191X_01_i.jpg\" alt=\"\"><span class=\"yna_title\">더불어민주당 정청래 전 대표</span><span class=\"yna_caption\">[연합뉴스 자료사진]</span><span class=\"yna_description\">[연합뉴스 자료사진]</span></div>\n더불어민주당 정청래 전 대표가 '반명·분열주의·신천지 3자 비밀연합' 의혹이 자신을 지목한 게 아니라는 김민석 당 대표의 해명과 관련해 \"소도 웃을 일\"이라고 비판했습니다.\n\n정 전 대표는 오늘(9일) 김어준 씨의 유튜브에 출연해 \"'반·분·신 3자 비밀연합'은 그냥 독백이었나 아니면 송영길 후보를 공격한 것인가\"라며 \"정청래를 지지하는 당원과 지지자들이 피해를 봤기 때문에 정청래를 지목하지 않았다는 것으로 빠져나갈 수는 없는 일\"이라 주장했습니다.\n\n정 전 대표는 김 대표가 취임 후 꾸린 당원정비 TF 조사에서 자신과 신천지의 접점 및 부당개입 의혹이 별도 항목으로 있었다며 김 대표의 해명을 반박했습니다.\n\n그러면서 사과의 3원칙이란 게 있다며, 무엇을 잘못했는지 피해자에게 공개적으로 말하고 재발방지책도 분명히 말하라고 했습니다.\n\n정 전 대표는 \"전당대회 때 저를 그렇게 공격하고 이후에도 정치적인 타격을 끝까지 쫓아가면서, 추적하면서 가하려고 했던 건 아닌가 하는 의심을 가질 수밖에 없는 것\"이라며 고 김 대표의 책임론을 거듭 꺼냈습니다.\n\n전날 김 대표와 청와대 만찬 때 웃으며 찍은 사진이 공개된 데 유감을 표한 걸 두고도 \"지금도 3자 비밀 연합으로 피해를 보고 있는 당원과 지지자들의 심정이라는 게 있다\"고 비판했습니다.\n\n당내 갈등 일단락 뒤 김 대표와 함께 풀어야 할 첫 과제로는 조국혁신당과의 합당 문제를 꼽으며, 내년 1월 안에 합당하는 것이 바람직하고 전 당원들에게 한번 물어봤으면 좋겠다고 했습니다.\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이채연(touche@yna.co.kr)",
-          "content:encodedSnippet": "더불어민주당 정청래 전 대표[연합뉴스 자료사진][연합뉴스 자료사진]\n더불어민주당 정청래 전 대표가 '반명·분열주의·신천지 3자 비밀연합' 의혹이 자신을 지목한 게 아니라는 김민석 당 대표의 해명과 관련해 \"소도 웃을 일\"이라고 비판했습니다.\n\n정 전 대표는 오늘(9일) 김어준 씨의 유튜브에 출연해 \"'반·분·신 3자 비밀연합'은 그냥 독백이었나 아니면 송영길 후보를 공격한 것인가\"라며 \"정청래를 지지하는 당원과 지지자들이 피해를 봤기 때문에 정청래를 지목하지 않았다는 것으로 빠져나갈 수는 없는 일\"이라 주장했습니다.\n\n정 전 대표는 김 대표가 취임 후 꾸린 당원정비 TF 조사에서 자신과 신천지의 접점 및 부당개입 의혹이 별도 항목으로 있었다며 김 대표의 해명을 반박했습니다.\n\n그러면서 사과의 3원칙이란 게 있다며, 무엇을 잘못했는지 피해자에게 공개적으로 말하고 재발방지책도 분명히 말하라고 했습니다.\n\n정 전 대표는 \"전당대회 때 저를 그렇게 공격하고 이후에도 정치적인 타격을 끝까지 쫓아가면서, 추적하면서 가하려고 했던 건 아닌가 하는 의심을 가질 수밖에 없는 것\"이라며 고 김 대표의 책임론을 거듭 꺼냈습니다.\n\n전날 김 대표와 청와대 만찬 때 웃으며 찍은 사진이 공개된 데 유감을 표한 걸 두고도 \"지금도 3자 비밀 연합으로 피해를 보고 있는 당원과 지지자들의 심정이라는 게 있다\"고 비판했습니다.\n\n당내 갈등 일단락 뒤 김 대표와 함께 풀어야 할 첫 과제로는 조국혁신당과의 합당 문제를 꼽으며, 내년 1월 안에 합당하는 것이 바람직하고 전 당원들에게 한번 물어봤으면 좋겠다고 했습니다.\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이채연(touche@yna.co.kr)",
+          "creator": "조성흠",
+          "title": "사망사건 가해자에 고작 18개월형…미국판 촉법소년 논란",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261209135436pzc",
+          "pubDate": "Wed, 09 Dec 2026 13:54:38 +0900",
+          "content:encoded": "[앵커]\n\n미국 뉴욕의 지하철역에서 중국계 이민자가 10대들의 집단폭행으로 사망한 사건을 두고 미국판 '촉법소년' 논란이 커지고 있습니다.\n\n가해자 중 한 명이 나이 덕에 솜방망이 처벌을 받을 것이 알려졌기 때문입니다.\n\n조성흠 기자입니다.\n\n[기자]\n\n온몸에 의료 장치를 달고 누워 있는 한 남성.\n\n지난달 미국 브루클린 지하철역에서 집단폭행을 당한 뒤 숨진 중국 출신 요리사 량 제 차이입니다.\n\n폭행 가해자인 10대들이 재판으로 넘겨지면서, 미국에서도 청소년 범죄 처벌 기준과 형사책임 연령을 둘러싼 '촉법소년' 논란이 불거졌습니다.\n\n폭행을 주도한 17살 소년은 성인 법원 대배심에 기소돼 2급 살인 등의 혐의로 최대 종신형을 받게 됩니다\n\n하지만 또 다른 가해자인 13살 소년은 다릅니다.\n\n범행 당시 12살이었던 소년은 뉴욕주법상 가정법원 관할의 '비행소년'으로 분류돼, 성인 교도소에 수감되지 않고 전과 기록도 남지 않으며 최대 18개월의 소년시설 수감 등의 처분에 그치게 됩니다.\n\n며칠만 더 늦게 태어났더라면 최대 종신형에 처해질 잔혹한 행위를 저지르고도 중형을 면제 받게 되자 비판의 목소리가 나오고 있습니다.\n\n&lt;자노 리버 / 뉴욕시 광역교통국 회장&gt; \"여기서 12살짜리가 벌인 일은 끔찍합니다. 이런 상황에서 솜방망이 처벌이 이뤄지는 건 인간적으로 누구도 납득하기 어려울 겁니다.\"\n\n트럼프 미국 대통령은 가해자들을 향해 \"짐승\"이라며, 죗값을 치뤄야 한다고 강조했습니다.\n\n&lt;도널드 트럼프 / 미국 대통령&gt; \"이런 짓에는 반드시 응징이 있어야 합니다. 그냥 넘어갈 수는 없습니다.\"\n\n이번 사건 이후 뉴욕 지하철 안전에 대한 우려가 커지자, 뉴욕시 당국과 주 정부는 순찰 인력을 늘리며 대응에 나섰습니다.\n\n지하철에 경찰관 100명을 추가 배치했고, 주 방위군의 지하철 순찰 범위는 이번 연말까지 뉴욕시 내 200개 역으로 확대됩니다.\n\n연합뉴스TV 조성흠입니다.\n\n[영상편집 심지미]\n\n[그래픽 남진희]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n조성흠(makehmm@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n미국 뉴욕의 지하철역에서 중국계 이민자가 10대들의 집단폭행으로 사망한 사건을 두고 미국판 '촉법소년' 논란이 커지고 있습니다.\n\n가해자 중 한 명이 나이 덕에 솜방망이 처벌을 받을 것이 알려졌기 때문입니다.\n\n조성흠 기자입니다.\n\n[기자]\n\n온몸에 의료 장치를 달고 누워 있는 한 남성.\n\n지난달 미국 브루클린 지하철역에서 집단폭행을 당한 뒤 숨진 중국 출신 요리사 량 제 차이입니다.\n\n폭행 가해자인 10대들이 재판으로 넘겨지면서, 미국에서도 청소년 범죄 처벌 기준과 형사책임 연령을 둘러싼 '촉법소년' 논란이 불거졌습니다.\n\n폭행을 주도한 17살 소년은 성인 법원 대배심에 기소돼 2급 살인 등의 혐의로 최대 종신형을 받게 됩니다\n\n하지만 또 다른 가해자인 13살 소년은 다릅니다.\n\n범행 당시 12살이었던 소년은 뉴욕주법상 가정법원 관할의 '비행소년'으로 분류돼, 성인 교도소에 수감되지 않고 전과 기록도 남지 않으며 최대 18개월의 소년시설 수감 등의 처분에 그치게 됩니다.\n\n며칠만 더 늦게 태어났더라면 최대 종신형에 처해질 잔혹한 행위를 저지르고도 중형을 면제 받게 되자 비판의 목소리가 나오고 있습니다.\n\n<자노 리버 / 뉴욕시 광역교통국 회장> \"여기서 12살짜리가 벌인 일은 끔찍합니다. 이런 상황에서 솜방망이 처벌이 이뤄지는 건 인간적으로 누구도 납득하기 어려울 겁니다.\"\n\n트럼프 미국 대통령은 가해자들을 향해 \"짐승\"이라며, 죗값을 치뤄야 한다고 강조했습니다.\n\n<도널드 트럼프 / 미국 대통령> \"이런 짓에는 반드시 응징이 있어야 합니다. 그냥 넘어갈 수는 없습니다.\"\n\n이번 사건 이후 뉴욕 지하철 안전에 대한 우려가 커지자, 뉴욕시 당국과 주 정부는 순찰 인력을 늘리며 대응에 나섰습니다.\n\n지하철에 경찰관 100명을 추가 배치했고, 주 방위군의 지하철 순찰 범위는 이번 연말까지 뉴욕시 내 200개 역으로 확대됩니다.\n\n연합뉴스TV 조성흠입니다.\n\n[영상편집 심지미]\n\n[그래픽 남진희]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n조성흠(makehmm@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR2026120910074191X_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261209/MYH20261209135436pzc.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "이채연",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR2026120910074191X#comments",
-          "content": "더불어민주당 정청래 전 대표[연합뉴스 자료사진][연합뉴스 자료사진] 더불어민주당 정청래 전 대표가 '반명·분열주의·신천지 3자 비밀연합' 의혹이 자신을 지목한 게 아니라는 김민석 당 대표의 해명과 관련해 \"소도 웃을 일\"이라고 비판했습니다. 정 전 대표는 오늘(9일) 김어준 씨의 유튜브에 출연해 \"'반·분·신 3자 비밀연합'은 그냥 독백이었나 아니면 송영길 후보를 공격한 것인가\"라며 \"정청래를 지지하는 당원과 지지자들이 피해를 봤기 때문에...",
-          "contentSnippet": "더불어민주당 정청래 전 대표[연합뉴스 자료사진][연합뉴스 자료사진] 더불어민주당 정청래 전 대표가 '반명·분열주의·신천지 3자 비밀연합' 의혹이 자신을 지목한 게 아니라는 김민석 당 대표의 해명과 관련해 \"소도 웃을 일\"이라고 비판했습니다. 정 전 대표는 오늘(9일) 김어준 씨의 유튜브에 출연해 \"'반·분·신 3자 비밀연합'은 그냥 독백이었나 아니면 송영길 후보를 공격한 것인가\"라며 \"정청래를 지지하는 당원과 지지자들이 피해를 봤기 때문에...",
-          "guid": "AKR2026120910074191X",
+          "dc:creator": "조성흠",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261209135436pzc#comments",
+          "content": "[앵커] 미국 뉴욕의 지하철역에서 중국계 이민자가 10대들의 집단폭행으로 사망한 사건을 두고 미국판 '촉법소년' 논란이 커지고 있습니다. 가해자 중 한 명이 나이 덕에 솜방망이 처벌을 받을 것이 알려졌기 때문입니다. 조성흠 기자입니다. [기자] 온몸에 의료 장치를 달고 누워 있는 한 남성. 지난달 미국 브루클린 지하철역에서 집단폭행을 당한 뒤 숨진 중국 출신 요리사 량 제 차이입니다. 폭행 가해자인 10대들이 재판으로 넘겨지면서, 미국에서...",
+          "contentSnippet": "[앵커] 미국 뉴욕의 지하철역에서 중국계 이민자가 10대들의 집단폭행으로 사망한 사건을 두고 미국판 '촉법소년' 논란이 커지고 있습니다. 가해자 중 한 명이 나이 덕에 솜방망이 처벌을 받을 것이 알려졌기 때문입니다. 조성흠 기자입니다. [기자] 온몸에 의료 장치를 달고 누워 있는 한 남성. 지난달 미국 브루클린 지하철역에서 집단폭행을 당한 뒤 숨진 중국 출신 요리사 량 제 차이입니다. 폭행 가해자인 10대들이 재판으로 넘겨지면서, 미국에서...",
+          "guid": "MYH20261209135436pzc",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-09T01:07:43.000Z"
+          "isoDate": "2026-12-09T04:54:38.000Z"
         },
         {
-          "creator": "정영빈",
-          "title": "G20 앞두고 위성락 방미…북한·핵잠 등 논의할 듯",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261209095925biX",
-          "pubDate": "Wed, 09 Dec 2026 09:59:27 +0900",
-          "content:encoded": "[앵커]\n\n오는 14일부터 마이애미에서 열리는 주요 20개국 정상회의를 앞두고 위성락 국가안보실장이 미국을 찾았습니다.\n\n위 실장은 방미기간 미국 행정부 고위 관계자들과 잇따라 만날 예정인데요.\n\n북한 문제를 비롯해 핵추진잠수함과 전시작전통제권 전환 등 여러 안보현안이 논의될 전망입니다.\n\n워싱턴에서 정영빈 특파원이 보도합니다.\n\n[기자]\n\n위성락 국가안보실장이, G20 정상회의를 앞두고 1년 만에 미국을 다시 찾았습니다.\n\n위 실장은 입국 직후 기자들과 만나 \"핵추진 잠수함 건조와 핵연료 농축·재처리 문제가 1년간 별다른 진전없이 지체됐다\"고 말했습니다.\n\n이어 \"여러 현안에서 진전을 보일 수 있는 추동력을 만들어 보려고 한다\"며 \"전시작전통제권 전환도 논의 이슈 중 하나\"라고 설명했습니다.\n\n한미간 안보 협의가 속도를 내지 못한 이유로는 대북 정보공유 문제가 꼽힙니다.\n\n미국은 지난 3월 정동영 전 통일부장관이 북한 우라늄 농축시설 소재지로 평안북도 구성을 지목한 이후 대북 정보공유를 제한했고, 이 여파로 한미 간 안보협의는 사실상 멈춰섰습니다.\n\n다만 청와대는 최근 미국의 대북 정보 공유 제한 조치가 상당 부분 해제됐다고 밝혔습니다.\n\n위 실장도 \"진전이 꽤 있는 건 맞다\"며 \"미진한 부분이 있다면 또 협의를 해 풀면 된다\"고 설명했습니다.\n\n앞서 로이터통신은 북한 재래식 전력과 지도부 관련 정보는 다시 공유되고 있고 북한 핵시설 위성정보만 제한이 남았다고 보도했습니다.\n\n외교안보라인에서 '자주파'가 동반 퇴진한 개각과 미국의 이번 조치를 연관짓는 관측에는 선을 그었습니다.\n\n김정은 국무위원장의 국빈 방중과 북미정상회담 재개 가능성 등도 주요 논의 대상으로 꼽힙니다.\n\n위 실장은 북핵이나 북한 문제 관련 한미간 공조가 빈틈없이 이뤄지게 할 것이라고 강조했습니다.\n\nG20 정상회의 기간 한미정상회담 추진에 대해서는 \"그런 논의도 할 수 있을 것\"이라며 가능성을 열어뒀습니다.\n\n위성락 실장은 오는 10일까지 미국에 머무르며 마코 루비오 국무장관 등 행정부 고위 관계들과 잇따라 만남을 가진 뒤 귀국할 예정입니다.\n\n워싱턴에서 연합뉴스TV 정영빈입니다.\n\n[영상취재 유미선]\n\n[영상편집 김세나]\n\n[그래픽 천진원]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정영빈(jyb21@yna.co.kr)",
-          "content:encodedSnippet": "[앵커]\n\n오는 14일부터 마이애미에서 열리는 주요 20개국 정상회의를 앞두고 위성락 국가안보실장이 미국을 찾았습니다.\n\n위 실장은 방미기간 미국 행정부 고위 관계자들과 잇따라 만날 예정인데요.\n\n북한 문제를 비롯해 핵추진잠수함과 전시작전통제권 전환 등 여러 안보현안이 논의될 전망입니다.\n\n워싱턴에서 정영빈 특파원이 보도합니다.\n\n[기자]\n\n위성락 국가안보실장이, G20 정상회의를 앞두고 1년 만에 미국을 다시 찾았습니다.\n\n위 실장은 입국 직후 기자들과 만나 \"핵추진 잠수함 건조와 핵연료 농축·재처리 문제가 1년간 별다른 진전없이 지체됐다\"고 말했습니다.\n\n이어 \"여러 현안에서 진전을 보일 수 있는 추동력을 만들어 보려고 한다\"며 \"전시작전통제권 전환도 논의 이슈 중 하나\"라고 설명했습니다.\n\n한미간 안보 협의가 속도를 내지 못한 이유로는 대북 정보공유 문제가 꼽힙니다.\n\n미국은 지난 3월 정동영 전 통일부장관이 북한 우라늄 농축시설 소재지로 평안북도 구성을 지목한 이후 대북 정보공유를 제한했고, 이 여파로 한미 간 안보협의는 사실상 멈춰섰습니다.\n\n다만 청와대는 최근 미국의 대북 정보 공유 제한 조치가 상당 부분 해제됐다고 밝혔습니다.\n\n위 실장도 \"진전이 꽤 있는 건 맞다\"며 \"미진한 부분이 있다면 또 협의를 해 풀면 된다\"고 설명했습니다.\n\n앞서 로이터통신은 북한 재래식 전력과 지도부 관련 정보는 다시 공유되고 있고 북한 핵시설 위성정보만 제한이 남았다고 보도했습니다.\n\n외교안보라인에서 '자주파'가 동반 퇴진한 개각과 미국의 이번 조치를 연관짓는 관측에는 선을 그었습니다.\n\n김정은 국무위원장의 국빈 방중과 북미정상회담 재개 가능성 등도 주요 논의 대상으로 꼽힙니다.\n\n위 실장은 북핵이나 북한 문제 관련 한미간 공조가 빈틈없이 이뤄지게 할 것이라고 강조했습니다.\n\nG20 정상회의 기간 한미정상회담 추진에 대해서는 \"그런 논의도 할 수 있을 것\"이라며 가능성을 열어뒀습니다.\n\n위성락 실장은 오는 10일까지 미국에 머무르며 마코 루비오 국무장관 등 행정부 고위 관계들과 잇따라 만남을 가진 뒤 귀국할 예정입니다.\n\n워싱턴에서 연합뉴스TV 정영빈입니다.\n\n[영상취재 유미선]\n\n[영상편집 김세나]\n\n[그래픽 천진원]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정영빈(jyb21@yna.co.kr)",
+          "creator": "김동욱",
+          "title": "구글 나노바나나3 직접 써보니…경쟁사 대비 아쉬운 결과물?",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261209135335923",
+          "pubDate": "Wed, 09 Dec 2026 13:53:37 +0900",
+          "content:encoded": "구글이 차세대 인공지능(AI) 이미지 생성 모델 '나노바나나3(Nano Banana 3)'를 공개했지만, 이미지 생성을 직접 해보니 경쟁사 모델에 비해 다소 아쉬운 결과물을 보여줬습니다.\n\n이미지 생성 AI 시장의 주도권을 놓고 구글과 오픈AI, 중국 바이트댄스 간 기술 경쟁이 치열해지는 가운데, 최신 모델이라는 이름에 걸맞은 차별화된 경쟁력을 보여줄 수 있을지 여부에 관심이 쏠립니다.\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR20261209135335923_01_i.jpg\" alt=\"\"><span class=\"yna_title\">구글 나노바나나3로 K팝 걸그룹 멤버의 출근길 모습을 생성한 결과. 걸그룹 아이브의 장원영을 너무 닮은데다 사진 찍는 사람들이 다른 쪽을 바라보고 있는 등 부자연스러운 장면이 연출됐다.</span><span class=\"yna_caption\"></span><span class=\"yna_description\"></span></div>\n◇ 구글 나노바나나3, 화질 정교해졌지만 아쉬운 표현력\n\n구글은 8일(현지시간) 나노바나나3를 공개하며 이미지 생성 품질과 정밀한 편집 기능, 피사체의 일관성 등을 개선했다고 밝혔습니다. 최대 8K 해상도 업스케일링도 지원합니다.\n\n하지만 직접 생성한 이미지를 비교한 결과, 높은 수준의 화질에도 불구하고 인물 표현과 시각적 완성도 측면에서는 기대에 미치지 못하는 부분도 있었습니다.\n\n'K팝 걸그룹 멤버의 출근길 모습'을 이미지로 만들어달라고 해봤습니다.\n\n구글의 나노바나나3는 공항과 방송국 주변의 취재진, 경호원, 팬들의 모습 등 복잡한 배경을 비교적 충실하게 구현했습니다.\n\n다만 이미지의 정교함은 개선됐지만, 원하는 인물의 모습과 장면을 구현하기 위해 여러 차례 이미지를 다시 생성해야 했습니다.\n\n무엇보다 특정 연예인의 이름을 입력하지 않았는데도 실제 유명 걸그룹 멤버를 연상시키는 이미지가 생성됐습니다.\n\n또 일부 취재진의 카메라와 시선이 중심인물이 아닌 다른 방향을 향하는 등 부자연스러운 장면도 연출됐습니다.\n\n추가로 생성한 이미지에서도 기존 유명 아이돌을 연상시키는 외모가 반복돼 가상의 캐릭터를 창작한다는 측면에서는 아쉬움을 남겼습니다.\n\n프롬프트를 정교하게 넣지 않아서 그랬을까 싶지만, 경쟁사 모델들은 간단한 프롬프트만으로도 만족스러운 이미지들이 나왔습니다.\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR20261209135335923_03_i.jpg\" alt=\"\"><span class=\"yna_title\">바이트댄스의 시드림5.5로 K팝 걸그룹 멤버의 출근길 모습을 생성한 모습</span><span class=\"yna_caption\"></span><span class=\"yna_description\"></span></div>\n◇ 오픈AI·바이트댄스, 실사 구현 경쟁력 돋보여\n\n중국 바이트댄스의 '시드림 5.5(Seedream 5.5)'은 피부 질감과 머리카락, 얼굴의 미세한 명암 표현 등에서 높은 수준의 실사 구현 능력을 보여줬습니다.\n\n특히 무대 조명이나 자연광에 따른 인물의 분위기 변화, 자연스러운 표정과 시선 처리 등에서 실제 카메라로 촬영한 사진에 가까운 결과물을 만들어냈습니다.\n\n오픈AI의 'GPT 이미지 2.6' 역시 인물의 얼굴과 전체적인 색감, 의상 질감, 배경의 원근감 등이 비교적 자연스럽게 어우러졌습니다.\n\n공항을 걷는 아이돌의 모습을 패션 화보에 가까운 구도로 연출하는 등 시각적 완성도에서도 강점을 보였습니다.\n\n오픈AI와 바이트댄스는 각각 지난달 4일과 9일 해당 모델을 공개했습니다. 구글이 약 한 달 뒤 신형 모델을 내놓았지만, 이번 인물 이미지 비교에서는 뚜렷한 우위를 보여주지 못하고 있는 모습입니다.\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR20261209135335923_02_i.jpg\" alt=\"\"><span class=\"yna_title\">챗GPT 이미지2.6으로 K팝 걸그룹 멤버의 공항 모습을 생성한 결과</span><span class=\"yna_caption\"></span><span class=\"yna_description\"></span></div>\n◇ 이미지 생성 AI 경쟁, 기술력 넘어 미적 완성도로\n\n이미지 생성 AI 시장의 경쟁은 단순히 사용자의 명령을 정확히 수행하는 것을 넘어 결과물의 미적 완성도와 콘텐츠 제작 활용성을 높이는 방향으로 진화하고 있습니다.\n\n특히 AI 영화와 드라마, 가상 아이돌, 광고 등 인물 중심의 콘텐츠 제작 분야에서는 해상도나 생성 속도 못지않게 자연스러운 얼굴 표현과 감각적인 연출 능력이 중요합니다.\n\n구글은 한때 나노바나나 시리즈로 이미지 생성 AI 시장에서 돌풍을 일으켰지만, 오픈AI와 중국 AI 기업들의 기술력이 빠르게 향상되는 가운데 경쟁사와의 차별화된 우위를 확보하기가 한층 어려워지는 모습입니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김동욱(DK1@yna.co.kr)",
+          "content:encodedSnippet": "구글이 차세대 인공지능(AI) 이미지 생성 모델 '나노바나나3(Nano Banana 3)'를 공개했지만, 이미지 생성을 직접 해보니 경쟁사 모델에 비해 다소 아쉬운 결과물을 보여줬습니다.\n\n이미지 생성 AI 시장의 주도권을 놓고 구글과 오픈AI, 중국 바이트댄스 간 기술 경쟁이 치열해지는 가운데, 최신 모델이라는 이름에 걸맞은 차별화된 경쟁력을 보여줄 수 있을지 여부에 관심이 쏠립니다.\n\n구글 나노바나나3로 K팝 걸그룹 멤버의 출근길 모습을 생성한 결과. 걸그룹 아이브의 장원영을 너무 닮은데다 사진 찍는 사람들이 다른 쪽을 바라보고 있는 등 부자연스러운 장면이 연출됐다.\n바이트댄스의 시드림5.5로 K팝 걸그룹 멤버의 출근길 모습을 생성한 모습\n챗GPT 이미지2.6으로 K팝 걸그룹 멤버의 공항 모습을 생성한 결과\n◇ 이미지 생성 AI 경쟁, 기술력 넘어 미적 완성도로\n\n이미지 생성 AI 시장의 경쟁은 단순히 사용자의 명령을 정확히 수행하는 것을 넘어 결과물의 미적 완성도와 콘텐츠 제작 활용성을 높이는 방향으로 진화하고 있습니다.\n\n특히 AI 영화와 드라마, 가상 아이돌, 광고 등 인물 중심의 콘텐츠 제작 분야에서는 해상도나 생성 속도 못지않게 자연스러운 얼굴 표현과 감각적인 연출 능력이 중요합니다.\n\n구글은 한때 나노바나나 시리즈로 이미지 생성 AI 시장에서 돌풍을 일으켰지만, 오픈AI와 중국 AI 기업들의 기술력이 빠르게 향상되는 가운데 경쟁사와의 차별화된 우위를 확보하기가 한층 어려워지는 모습입니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김동욱(DK1@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261209/MYH20261209095925biX.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR20261209135335923_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "정영빈",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261209095925biX#comments",
-          "content": "[앵커] 오는 14일부터 마이애미에서 열리는 주요 20개국 정상회의를 앞두고 위성락 국가안보실장이 미국을 찾았습니다. 위 실장은 방미기간 미국 행정부 고위 관계자들과 잇따라 만날 예정인데요. 북한 문제를 비롯해 핵추진잠수함과 전시작전통제권 전환 등 여러 안보현안이 논의될 전망입니다. 워싱턴에서 정영빈 특파원이 보도합니다. [기자] 위성락 국가안보실장이, G20 정상회의를 앞두고 1년 만에 미국을 다시 찾았습니다. 위 실장은 입국 직후 기자...",
-          "contentSnippet": "[앵커] 오는 14일부터 마이애미에서 열리는 주요 20개국 정상회의를 앞두고 위성락 국가안보실장이 미국을 찾았습니다. 위 실장은 방미기간 미국 행정부 고위 관계자들과 잇따라 만날 예정인데요. 북한 문제를 비롯해 핵추진잠수함과 전시작전통제권 전환 등 여러 안보현안이 논의될 전망입니다. 워싱턴에서 정영빈 특파원이 보도합니다. [기자] 위성락 국가안보실장이, G20 정상회의를 앞두고 1년 만에 미국을 다시 찾았습니다. 위 실장은 입국 직후 기자...",
-          "guid": "MYH20261209095925biX",
+          "dc:creator": "김동욱",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261209135335923#comments",
+          "content": "구글이 차세대 인공지능(AI) 이미지 생성 모델 '나노바나나3(Nano Banana 3)'를 공개했지만, 이미지 생성을 직접 해보니 경쟁사 모델에 비해 다소 아쉬운 결과물을 보여줬습니다. 이미지 생성 AI 시장의 주도권을 놓고 구글과 오픈AI, 중국 바이트댄스 간 기술 경쟁이 치열해지는 가운데, 최신 모델이라는 이름에 걸맞은 차별화된 경쟁력을 보여줄 수 있을지 여부에 관심이 쏠립니다. 구글 나노바나나3로 K팝 걸그룹 멤버의 출근길 모습을 ...",
+          "contentSnippet": "구글이 차세대 인공지능(AI) 이미지 생성 모델 '나노바나나3(Nano Banana 3)'를 공개했지만, 이미지 생성을 직접 해보니 경쟁사 모델에 비해 다소 아쉬운 결과물을 보여줬습니다. 이미지 생성 AI 시장의 주도권을 놓고 구글과 오픈AI, 중국 바이트댄스 간 기술 경쟁이 치열해지는 가운데, 최신 모델이라는 이름에 걸맞은 차별화된 경쟁력을 보여줄 수 있을지 여부에 관심이 쏠립니다. 구글 나노바나나3로 K팝 걸그룹 멤버의 출근길 모습을 ...",
+          "guid": "AKR20261209135335923",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-09T00:59:27.000Z"
+          "isoDate": "2026-12-09T04:53:37.000Z"
         },
         {
-          "creator": "오주현",
-          "title": "디지털 온누리상품권 내일부터 10% 특별할인…31일까지",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261209095521w92",
-          "pubDate": "Wed, 09 Dec 2026 09:55:21 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR20261209095521w92_01_i.jpg\" alt=\"\"><span class=\"yna_title\">디지털 온누리상품권 QR코드</span><span class=\"yna_caption\">[연합뉴스 자료사진]</span><span class=\"yna_description\">[연합뉴스 자료사진]</span></div>\n\n중소벤처기업부가 연말 소비 활성화를 위해 내일(10일)부터 디지털 온누리상품권의 할인율을 기존 7%에서 10%로 높여 특별 판매합니다.\n\n기존 일반 할인 구매 한도와 별도로 1인당 100만원까지 추가 구매할 수 있어, 이달 한도를 모두 활용하면 최대 17만원의 할인 혜택을 받을 수 있습니다.\n\n중기부는 오늘(9일) 이 같은 내용의 디지털 온누리상품권 특별 할인 계획을 밝혔습니다.\n\n특별 할인 판매는 10일 오전 0시 30분부터 31일 오후 11시 30분까지 진행되며, 예산이 소진되면 조기 종료되고 기존 7% 일반 할인으로 전환됩니다.\n\n특별 할인 구매 한도는 1인당 누적 100만원으로, 이달 일반 할인(7%) 구매 한도인 100만원과 별도로 운영됩니다.\n\n이에 따라 이달 이미 일반 할인으로 100만원어치를 구매한 소비자도 10% 할인된 가격으로 100만원어치를 추가로 살 수 있으며, 일반 할인과 특별 할인 한도를 모두 활용하면 상품권 총 200만원어치를 183만원에 구매해 최대 17만원을 절약할 수 있습니다.\n\n별도 신청 절차는 없으며 행사 기간 디지털온누리 앱에서 상품권을 구매하면 10% 할인율이 자동으로 우선 적용됩니다.\n\n특별 할인 한도 100만원을 모두 소진하면 이달 일반 할인 구매 한도의 잔여분에 대해 기존 7% 할인율이 적용됩니다. 다만 상품권 최대 보유 한도는 기존과 동일한 200만원이어서 이미 200만원어치를 보유한 소비자는 기존 잔액을 사용해야 한도 범위 내에서 추가 구매가 가능합니다.\n\n또한 자동충전 기능을 이용하는 소비자는 설정된 충전 금액이 특별 할인 잔여 구매 한도를 초과할 경우 자동충전이 제한될 수 있으므로 구매 전 자동충전 설정을 확인해야 합니다.\n\n중기부는 소비자심리지수가 두 달 연속 하락하고 전통시장 체감경기도 부진한 상황에서 연말 소비자의 구매 부담을 낮추고 전통시장과 골목상권의 매출 증대를 지원하기 위해 이번 행사를 마련했다고 설명했습니다.\n\n이소영 중기부 장관은 \"많은 국민께서 디지털 온누리상품권을 활용해 알뜰하게 소비하고 지역 상권에도 힘을 보태주시길 바란다\"고 말했습니다.\n\n\n\n\n#중소벤처기업부 #온누리상품권 #특별할인\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n오주현(viva5@yna.co.kr)",
-          "content:encodedSnippet": "디지털 온누리상품권 QR코드[연합뉴스 자료사진][연합뉴스 자료사진]\n\n중소벤처기업부가 연말 소비 활성화를 위해 내일(10일)부터 디지털 온누리상품권의 할인율을 기존 7%에서 10%로 높여 특별 판매합니다.\n\n기존 일반 할인 구매 한도와 별도로 1인당 100만원까지 추가 구매할 수 있어, 이달 한도를 모두 활용하면 최대 17만원의 할인 혜택을 받을 수 있습니다.\n\n중기부는 오늘(9일) 이 같은 내용의 디지털 온누리상품권 특별 할인 계획을 밝혔습니다.\n\n특별 할인 판매는 10일 오전 0시 30분부터 31일 오후 11시 30분까지 진행되며, 예산이 소진되면 조기 종료되고 기존 7% 일반 할인으로 전환됩니다.\n\n특별 할인 구매 한도는 1인당 누적 100만원으로, 이달 일반 할인(7%) 구매 한도인 100만원과 별도로 운영됩니다.\n\n이에 따라 이달 이미 일반 할인으로 100만원어치를 구매한 소비자도 10% 할인된 가격으로 100만원어치를 추가로 살 수 있으며, 일반 할인과 특별 할인 한도를 모두 활용하면 상품권 총 200만원어치를 183만원에 구매해 최대 17만원을 절약할 수 있습니다.\n\n별도 신청 절차는 없으며 행사 기간 디지털온누리 앱에서 상품권을 구매하면 10% 할인율이 자동으로 우선 적용됩니다.\n\n특별 할인 한도 100만원을 모두 소진하면 이달 일반 할인 구매 한도의 잔여분에 대해 기존 7% 할인율이 적용됩니다. 다만 상품권 최대 보유 한도는 기존과 동일한 200만원이어서 이미 200만원어치를 보유한 소비자는 기존 잔액을 사용해야 한도 범위 내에서 추가 구매가 가능합니다.\n\n또한 자동충전 기능을 이용하는 소비자는 설정된 충전 금액이 특별 할인 잔여 구매 한도를 초과할 경우 자동충전이 제한될 수 있으므로 구매 전 자동충전 설정을 확인해야 합니다.\n\n중기부는 소비자심리지수가 두 달 연속 하락하고 전통시장 체감경기도 부진한 상황에서 연말 소비자의 구매 부담을 낮추고 전통시장과 골목상권의 매출 증대를 지원하기 위해 이번 행사를 마련했다고 설명했습니다.\n\n이소영 중기부 장관은 \"많은 국민께서 디지털 온누리상품권을 활용해 알뜰하게 소비하고 지역 상권에도 힘을 보태주시길 바란다\"고 말했습니다.\n\n\n\n\n#중소벤처기업부 #온누리상품권 #특별할인\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n오주현(viva5@yna.co.kr)",
+          "creator": "한채희",
+          "title": "중1도 중범죄면 형사처벌…가석방 없는 무기형도",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261209135304kyd",
+          "pubDate": "Wed, 09 Dec 2026 13:53:04 +0900",
+          "content:encoded": "[앵커]\n\n법무부가 '촉법소년' 연령을 기존 14세에서 13세로 하향하기로 결정했습니다.\n\n'가석방 없는 무기형' 도입을 핵심으로 하는 형법 개정도 함께 추진하기로 했는데요.\n\n법무부는 중대한 범죄에 상응하는 책임을 묻고, 국민의 안전을 확보하기 위한 개정이라고 설명했습니다.\n\n한채희 기자입니다.\n\n[기자]\n\n정부가 형사처벌이 가능한 연령을 14세에서 13세로 낮추는 입법을 추진합니다.\n\n이용철 법무부 장관은 오늘(9일) 브리핑을 열고 \"현행 형사법제에는 범죄의 중대성에 상응하는 책임을 묻거나 국민의 안전을 확보하기에 한계가 있는 부분들이 있다\"며 이같이 밝혔습니다.\n\n법 개정이 이뤄지면 생일이 지난 중학교 1학년 학생도 형사처벌이 가능해집니다.\n\n법무부는 보호처분을 받은 촉법소년 가운데 13세가 60% 이상을 차지하는 점을 언급하며 초등학생까지는 미처벌 기조를 유지하되 중학생부터는 범죄에 상응하는 처벌을 받도록 하겠다는 취지라고 설명했습니다.\n\n다만 법 개정으로 연령이 낮아져도 무조건 처벌받게 되는 것은 아니라고 강조했습니다.\n\n대부분은 전처럼 보호사건으로 분류돼 교화나 선도 대상이 되고, 살인과 같은 흉악범죄나 반복적인 범죄 등 극히 예외적인 경우에만 형사책임을 물을 걸로 보입니다.\n\n법무부는 또 흉악범죄자들을 영구적으로 사회에서 격리하는, '가석방 없는 무기형' 도입도 추진하기로 했습니다.\n\n현재 우리나라에서는 사형제가 유지되고 있지만 장기간 집행되지 않고 있고 무기형 역시 20년 이상 복역하면 가석방이 가능합니다.\n\n이때문에 재판부가 사회적 영구 격리가 필요하다고 판단해도 20년 복역 후 사회 복귀 가능성을 차단할 수 있는 방법이 사실상 없습니다.\n\n정부는 형법 개정을 통해 무기형을 '가석방이 허용되는 무기형'과 '가석방이 허용되지 않는 무기형'으로 구분할 방침입니다.\n\n이렇게 되면 법원이 중대한 흉악범죄에 대해 양형 조건을 고려해 가석방 없는 무기형을 선고할 수 있고 중대범죄자의 경우에는 영구 격리가 가능해집니다.\n\n정부는 또 가정폭력범죄에 한해서는 반의사불벌 규정을 적용하지 않는 방안도 추진하기로 했습니다.\n\n관련 법안들이 이미 국회에 계류돼 있는 만큼, 국회와 협의를 통해 빠른 시일 내에 처리할 방침입니다.\n\n연합뉴스TV 한채희입니다.\n\n[영상취재 김성수]\n\n[영상편집 안윤선]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n한채희(1ch@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n법무부가 '촉법소년' 연령을 기존 14세에서 13세로 하향하기로 결정했습니다.\n\n'가석방 없는 무기형' 도입을 핵심으로 하는 형법 개정도 함께 추진하기로 했는데요.\n\n법무부는 중대한 범죄에 상응하는 책임을 묻고, 국민의 안전을 확보하기 위한 개정이라고 설명했습니다.\n\n한채희 기자입니다.\n\n[기자]\n\n정부가 형사처벌이 가능한 연령을 14세에서 13세로 낮추는 입법을 추진합니다.\n\n이용철 법무부 장관은 오늘(9일) 브리핑을 열고 \"현행 형사법제에는 범죄의 중대성에 상응하는 책임을 묻거나 국민의 안전을 확보하기에 한계가 있는 부분들이 있다\"며 이같이 밝혔습니다.\n\n법 개정이 이뤄지면 생일이 지난 중학교 1학년 학생도 형사처벌이 가능해집니다.\n\n법무부는 보호처분을 받은 촉법소년 가운데 13세가 60% 이상을 차지하는 점을 언급하며 초등학생까지는 미처벌 기조를 유지하되 중학생부터는 범죄에 상응하는 처벌을 받도록 하겠다는 취지라고 설명했습니다.\n\n다만 법 개정으로 연령이 낮아져도 무조건 처벌받게 되는 것은 아니라고 강조했습니다.\n\n대부분은 전처럼 보호사건으로 분류돼 교화나 선도 대상이 되고, 살인과 같은 흉악범죄나 반복적인 범죄 등 극히 예외적인 경우에만 형사책임을 물을 걸로 보입니다.\n\n법무부는 또 흉악범죄자들을 영구적으로 사회에서 격리하는, '가석방 없는 무기형' 도입도 추진하기로 했습니다.\n\n현재 우리나라에서는 사형제가 유지되고 있지만 장기간 집행되지 않고 있고 무기형 역시 20년 이상 복역하면 가석방이 가능합니다.\n\n이때문에 재판부가 사회적 영구 격리가 필요하다고 판단해도 20년 복역 후 사회 복귀 가능성을 차단할 수 있는 방법이 사실상 없습니다.\n\n정부는 형법 개정을 통해 무기형을 '가석방이 허용되는 무기형'과 '가석방이 허용되지 않는 무기형'으로 구분할 방침입니다.\n\n이렇게 되면 법원이 중대한 흉악범죄에 대해 양형 조건을 고려해 가석방 없는 무기형을 선고할 수 있고 중대범죄자의 경우에는 영구 격리가 가능해집니다.\n\n정부는 또 가정폭력범죄에 한해서는 반의사불벌 규정을 적용하지 않는 방안도 추진하기로 했습니다.\n\n관련 법안들이 이미 국회에 계류돼 있는 만큼, 국회와 협의를 통해 빠른 시일 내에 처리할 방침입니다.\n\n연합뉴스TV 한채희입니다.\n\n[영상취재 김성수]\n\n[영상편집 안윤선]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n한채희(1ch@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR20261209095521w92_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261209/MYH20261209135304kyd.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "오주현",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261209095521w92#comments",
-          "content": "디지털 온누리상품권 QR코드[연합뉴스 자료사진][연합뉴스 자료사진] 중소벤처기업부가 연말 소비 활성화를 위해 내일(10일)부터 디지털 온누리상품권의 할인율을 기존 7%에서 10%로 높여 특별 판매합니다. 기존 일반 할인 구매 한도와 별도로 1인당 100만원까지 추가 구매할 수 있어, 이달 한도를 모두 활용하면 최대 17만원의 할인 혜택을 받을 수 있습니다. 중기부는 오늘(9일) 이 같은 내용의 디지털 온누리상품권 특별 할인 계획을 밝혔습니...",
-          "contentSnippet": "디지털 온누리상품권 QR코드[연합뉴스 자료사진][연합뉴스 자료사진] 중소벤처기업부가 연말 소비 활성화를 위해 내일(10일)부터 디지털 온누리상품권의 할인율을 기존 7%에서 10%로 높여 특별 판매합니다. 기존 일반 할인 구매 한도와 별도로 1인당 100만원까지 추가 구매할 수 있어, 이달 한도를 모두 활용하면 최대 17만원의 할인 혜택을 받을 수 있습니다. 중기부는 오늘(9일) 이 같은 내용의 디지털 온누리상품권 특별 할인 계획을 밝혔습니...",
-          "guid": "AKR20261209095521w92",
+          "dc:creator": "한채희",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261209135304kyd#comments",
+          "content": "[앵커] 법무부가 '촉법소년' 연령을 기존 14세에서 13세로 하향하기로 결정했습니다. '가석방 없는 무기형' 도입을 핵심으로 하는 형법 개정도 함께 추진하기로 했는데요. 법무부는 중대한 범죄에 상응하는 책임을 묻고, 국민의 안전을 확보하기 위한 개정이라고 설명했습니다. 한채희 기자입니다. [기자] 정부가 형사처벌이 가능한 연령을 14세에서 13세로 낮추는 입법을 추진합니다. 이용철 법무부 장관은 오늘(9일) 브리핑을 열고 \"현행 형사법제...",
+          "contentSnippet": "[앵커] 법무부가 '촉법소년' 연령을 기존 14세에서 13세로 하향하기로 결정했습니다. '가석방 없는 무기형' 도입을 핵심으로 하는 형법 개정도 함께 추진하기로 했는데요. 법무부는 중대한 범죄에 상응하는 책임을 묻고, 국민의 안전을 확보하기 위한 개정이라고 설명했습니다. 한채희 기자입니다. [기자] 정부가 형사처벌이 가능한 연령을 14세에서 13세로 낮추는 입법을 추진합니다. 이용철 법무부 장관은 오늘(9일) 브리핑을 열고 \"현행 형사법제...",
+          "guid": "MYH20261209135304kyd",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-09T00:55:21.000Z"
+          "isoDate": "2026-12-09T04:53:04.000Z"
         },
         {
-          "creator": "이초원",
-          "title": "'안녕 잠실학생체육관' KBL 올스타전, 다음 달 30~31일 개최…팬 투표는 14일부터",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261209095123UqQ",
-          "pubDate": "Wed, 09 Dec 2026 09:51:24 +0900",
-          "content:encoded": "\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR20261209095123UqQ_01_i.jpg\" alt=\"\"><span class=\"yna_title\">2026-2027 KCC 프로농구 올스타전, 내년 1월 잠실학생체육관 개최</span><span class=\"yna_caption\">[KBL 제공]</span><span class=\"yna_description\">[KBL 제공]</span></div>\nKBL 올스타전이 다음 달 30일과 31일, 이틀간 서울 잠실학생체육관에서 열립니다.\n\n이번 올스타전은 잠실 스포츠·마이스(MICE) 복합공간 조성 사업으로 인해 철거를 앞둔 잠실학생체육관에서 열리는 마지막 올스타전입니다.\n\n올스타전 첫날인 30일에는 이벤트 매치와 각종 콘테스트 예선이 펼쳐지고, 31일에는 올스타 본경기가 열립니다.\n\n한편, 올스타 출전 선수들을 뽑는 팬 투표는 오는 14일부터 진행됩니다. 팬 투표 후보 명단과 자세한 참여 방법은 추후 공개될 예정입니다.\n\n#KBL #올스타전\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이초원(grass@yna.co.kr)",
-          "content:encodedSnippet": "2026-2027 KCC 프로농구 올스타전, 내년 1월 잠실학생체육관 개최[KBL 제공][KBL 제공]\nKBL 올스타전이 다음 달 30일과 31일, 이틀간 서울 잠실학생체육관에서 열립니다.\n\n이번 올스타전은 잠실 스포츠·마이스(MICE) 복합공간 조성 사업으로 인해 철거를 앞둔 잠실학생체육관에서 열리는 마지막 올스타전입니다.\n\n올스타전 첫날인 30일에는 이벤트 매치와 각종 콘테스트 예선이 펼쳐지고, 31일에는 올스타 본경기가 열립니다.\n\n한편, 올스타 출전 선수들을 뽑는 팬 투표는 오는 14일부터 진행됩니다. 팬 투표 후보 명단과 자세한 참여 방법은 추후 공개될 예정입니다.\n\n#KBL #올스타전\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이초원(grass@yna.co.kr)",
+          "creator": "이상현",
+          "title": "강원 산지 '습설'…모레까지 50cm 더 내린다",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261209135151ho5",
+          "pubDate": "Wed, 09 Dec 2026 13:51:52 +0900",
+          "content:encoded": "[앵커]\n\n며칠째 이어지던 겨울비가 강원 산지에서는 눈으로 바뀌어 내리고 있습니다.\n\n모레까지 많은 곳은 50㎝ 이상의 눈이 예보돼 시설물 피해도 우려되는데요.\n\n현장에 나가 있는 취재기자 연결해보겠습니다.\n\n이상현 기자.\n\n[기자]\n\n해발 천m 높이의 홍천 구룡령에 나와 있습니다.\n\n지금 화면을 통해 보시는 것처럼 이 주변이 온통 새하얗게 변했습니다.\n\n제 옆으로 나무 한 그루가 있는데, 눈이 어찌나 많이 쌓였는지 가지가 축 쳐져 있고, 털어보면 눈이 제대로 떨어지지도 않습니다.\n\n현재 강원 산지에는 대설경보가 내려져 있습니다.\n\n오늘 정오 기준 이곳 구룡령에는 26㎝의 눈이 내려 쌓였습니다.\n\n고성 향로봉은 55㎝, 설악산은 38㎝의 누적 적설량을 기록하고 있습니다.\n\n강원 산지를 중심으로 시간당 1~4㎝의 눈이 내리는 곳도 있습니다.\n\n다행히 이번 눈으로 이렇다 할 피해는 발생하지 않았습니다.\n\n특히 이번에 내리는 눈은 수분을 많이 머금은 습설인데요.\n\n일반적인 마른 눈보다 무겁고 잘 뭉쳐지는 특징이 있습니다.\n\n같은 양의 눈이 쌓이더라도 시설물이 받는 하중이 더 큰 만큼 피해 위험도 높습니다.\n\n문제는 앞으로 내릴 눈의 양입니다.\n\n모레까지 강원 북부 산지에는 10~30㎝, 많은 곳은 50㎝ 이상의 눈이 더 내리겠습니다.\n\n강원 내륙에도 3~8㎝의 눈이 예보됐습니다.\n\n비닐하우스와 축사 등 적설에 취약한 시설물은 사전에 점검하고 쌓인 눈은 수시로 치워야 합니다.\n\n산간도로에서는 가급적 차량 운행을 자제하고 부득이하게 이동할 경우 월동장비를 갖추고 충분한 안전거리를 확보해야 합니다.\n\n지금까지 강원도 홍천 구룡령에서 연합뉴스TV 이상현입니다.\n\n[현장연결 박종성]\n\n#눈 #폭설 #강원도 #설악산 #산지 #향로봉 #구룡령\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이상현(idealtype@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n며칠째 이어지던 겨울비가 강원 산지에서는 눈으로 바뀌어 내리고 있습니다.\n\n모레까지 많은 곳은 50㎝ 이상의 눈이 예보돼 시설물 피해도 우려되는데요.\n\n현장에 나가 있는 취재기자 연결해보겠습니다.\n\n이상현 기자.\n\n[기자]\n\n해발 천m 높이의 홍천 구룡령에 나와 있습니다.\n\n지금 화면을 통해 보시는 것처럼 이 주변이 온통 새하얗게 변했습니다.\n\n제 옆으로 나무 한 그루가 있는데, 눈이 어찌나 많이 쌓였는지 가지가 축 쳐져 있고, 털어보면 눈이 제대로 떨어지지도 않습니다.\n\n현재 강원 산지에는 대설경보가 내려져 있습니다.\n\n오늘 정오 기준 이곳 구룡령에는 26㎝의 눈이 내려 쌓였습니다.\n\n고성 향로봉은 55㎝, 설악산은 38㎝의 누적 적설량을 기록하고 있습니다.\n\n강원 산지를 중심으로 시간당 1~4㎝의 눈이 내리는 곳도 있습니다.\n\n다행히 이번 눈으로 이렇다 할 피해는 발생하지 않았습니다.\n\n특히 이번에 내리는 눈은 수분을 많이 머금은 습설인데요.\n\n일반적인 마른 눈보다 무겁고 잘 뭉쳐지는 특징이 있습니다.\n\n같은 양의 눈이 쌓이더라도 시설물이 받는 하중이 더 큰 만큼 피해 위험도 높습니다.\n\n문제는 앞으로 내릴 눈의 양입니다.\n\n모레까지 강원 북부 산지에는 10~30㎝, 많은 곳은 50㎝ 이상의 눈이 더 내리겠습니다.\n\n강원 내륙에도 3~8㎝의 눈이 예보됐습니다.\n\n비닐하우스와 축사 등 적설에 취약한 시설물은 사전에 점검하고 쌓인 눈은 수시로 치워야 합니다.\n\n산간도로에서는 가급적 차량 운행을 자제하고 부득이하게 이동할 경우 월동장비를 갖추고 충분한 안전거리를 확보해야 합니다.\n\n지금까지 강원도 홍천 구룡령에서 연합뉴스TV 이상현입니다.\n\n[현장연결 박종성]\n\n#눈 #폭설 #강원도 #설악산 #산지 #향로봉 #구룡령\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이상현(idealtype@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR20261209095123UqQ_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261209/MYH20261209135151ho5.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "이초원",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261209095123UqQ#comments",
-          "content": "2026-2027 KCC 프로농구 올스타전, 내년 1월 잠실학생체육관 개최[KBL 제공][KBL 제공] KBL 올스타전이 다음 달 30일과 31일, 이틀간 서울 잠실학생체육관에서 열립니다. 이번 올스타전은 잠실 스포츠·마이스(MICE) 복합공간 조성 사업으로 인해 철거를 앞둔 잠실학생체육관에서 열리는 마지막 올스타전입니다. 올스타전 첫날인 30일에는 이벤트 매치와 각종 콘테스트 예선이 펼쳐지고, 31일에는 올스타 본경기가 열립니다. 한편,...",
-          "contentSnippet": "2026-2027 KCC 프로농구 올스타전, 내년 1월 잠실학생체육관 개최[KBL 제공][KBL 제공] KBL 올스타전이 다음 달 30일과 31일, 이틀간 서울 잠실학생체육관에서 열립니다. 이번 올스타전은 잠실 스포츠·마이스(MICE) 복합공간 조성 사업으로 인해 철거를 앞둔 잠실학생체육관에서 열리는 마지막 올스타전입니다. 올스타전 첫날인 30일에는 이벤트 매치와 각종 콘테스트 예선이 펼쳐지고, 31일에는 올스타 본경기가 열립니다. 한편,...",
-          "guid": "AKR20261209095123UqQ",
+          "dc:creator": "이상현",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261209135151ho5#comments",
+          "content": "[앵커] 며칠째 이어지던 겨울비가 강원 산지에서는 눈으로 바뀌어 내리고 있습니다. 모레까지 많은 곳은 50㎝ 이상의 눈이 예보돼 시설물 피해도 우려되는데요. 현장에 나가 있는 취재기자 연결해보겠습니다. 이상현 기자. [기자] 해발 천m 높이의 홍천 구룡령에 나와 있습니다. 지금 화면을 통해 보시는 것처럼 이 주변이 온통 새하얗게 변했습니다. 제 옆으로 나무 한 그루가 있는데, 눈이 어찌나 많이 쌓였는지 가지가 축 쳐져 있고, 털어보면 눈이...",
+          "contentSnippet": "[앵커] 며칠째 이어지던 겨울비가 강원 산지에서는 눈으로 바뀌어 내리고 있습니다. 모레까지 많은 곳은 50㎝ 이상의 눈이 예보돼 시설물 피해도 우려되는데요. 현장에 나가 있는 취재기자 연결해보겠습니다. 이상현 기자. [기자] 해발 천m 높이의 홍천 구룡령에 나와 있습니다. 지금 화면을 통해 보시는 것처럼 이 주변이 온통 새하얗게 변했습니다. 제 옆으로 나무 한 그루가 있는데, 눈이 어찌나 많이 쌓였는지 가지가 축 쳐져 있고, 털어보면 눈이...",
+          "guid": "MYH20261209135151ho5",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-09T00:51:24.000Z"
+          "isoDate": "2026-12-09T04:51:52.000Z"
         },
         {
-          "creator": "정지훈",
-          "title": "500번 껐다 켜도 성능 99% 유지…포스텍, 수소 생산 촉매 개발",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261209094846fOH",
-          "pubDate": "Wed, 09 Dec 2026 09:48:47 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR20261209094846fOH_01_i.jpg\" alt=\"\"><span class=\"yna_title\">수소생산장치 촉매 모식도</span><span class=\"yna_caption\">수소 생산 장치를 껐다 켤 때 발생하는 역전류에도 쉽게 손상되지 않도록 설계한 촉매 모식도. [화면=포스텍 제공]</span><span class=\"yna_description\">수소 생산 장치를 껐다 켤 때 발생하는 역전류에도 쉽게 손상되지 않도록 설계한 촉매 모식도. [화면=포스텍 제공]</span></div>\n반복해서 껐다 켜도 성능이 거의 떨어지지 않는 수소 생산용 촉매를 국내 연구진이 개발했습니다.\n\n날씨에 따라 전력 생산량이 달라지는 태양광·풍력과 연계해 수소를 생산하는 데 활용할 수 있을 것으로 기대됩니다.\n\n포스텍은 오늘(9일) 신소재공학과·친환경소재학과·배터리공학과 김용태 교수 연구팀이 장치 가동이 멈출 때 발생하는 역전류에 잘 견디는 수소 생산용 촉매를 개발했다고 밝혔습니다.\n\n물에 전기를 흘려 수소와 산소로 나누는 수전해는 이산화탄소 없이 '그린수소'를 만드는 핵심기술로, 이 장치에서는 화학반응을 돕는 촉매가 쓰입니다.\n\n하지만 장치를 끄면 전극에 남은 물질 때문에 전류가 평소와 반대 방향(역전류)으로 흐르면서 촉매를 산화시키고 성능을 떨어뜨립니다.\n\n기존에는 별도의 보호 부품을 달거나 촉매에 보호막을 씌우는 방법을 사용했지만, 장치가 커지고 비용이 늘거나, 보호막이 반응을 방해하는 한계가 있었습니다.\n\n연구팀은 발상을 바꿔, 촉매가 처음부터 산화되지 않도록 만들었습니다.\n\n촉매 재료인 루테늄을 원자 하나씩 흩어 놓고 질소와 단단하게 결합시켜 쉽게 산화되지 않도록 하고, 여기에 백금을 더해 실제 수소 생산 장치에 쓸 수 있는 촉매(단원자 촉매2,Ru/N-C)를 만들었습니다.\n\n전극을 여러 장 겹친 운전 환경을 재현해 장치를 500번 껐다 켠 결과, 새 촉매는 처음 성능의 99.3%를 유지했습니다.\n\n같은 조건에서 상용 백금 촉매는 19.4%, 백금-루테늄 촉매는 16.7%의 성능 만 남았습니다.\n\n같은 속도로 수소를 생산하는 데 필요한 전압도 상용 촉매보다 낮아, 전기를 덜 쓰고도 수소를 만들 수 있어 오래 버티는 힘과 성능을 모두 잡았다는 평가입니다.\n\n연구팀은 별도 보호 장치 없이 촉매 설계를 개선하는 방식으로 내구성을 높였다며, 재생에너지와 연계한 수소 생산 장치의 수명을 늘리고 생산 비용을 낮추는 데 도움이 될 것으로 전망했습니다.\n\n김용태 교수는 \"그동안 수전해 내구성 논의는 장치를 계속 켜 둔 상태를 전재로 이뤄져 왔는데 재생에너지와 연결된 실제 현장에서는 오히려 껐다 켜는 순간이 촉매 수명을 좌우한다는 점을 확인했고, 이를 촉매 설계 자체로 해결했다는 데 의미가 있다\"고 말했습니다.\n\n이번 연구 결과는 국제학술지 'Applied Catalysis B: Environment and Energy'에 게재됐습니다.\n\n#재생에너지 #포스텍 #그린수소 #촉매\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정지훈(daegurain@yna.co.kr)",
-          "content:encodedSnippet": "수소생산장치 촉매 모식도수소 생산 장치를 껐다 켤 때 발생하는 역전류에도 쉽게 손상되지 않도록 설계한 촉매 모식도. [화면=포스텍 제공]수소 생산 장치를 껐다 켤 때 발생하는 역전류에도 쉽게 손상되지 않도록 설계한 촉매 모식도. [화면=포스텍 제공]\n반복해서 껐다 켜도 성능이 거의 떨어지지 않는 수소 생산용 촉매를 국내 연구진이 개발했습니다.\n\n날씨에 따라 전력 생산량이 달라지는 태양광·풍력과 연계해 수소를 생산하는 데 활용할 수 있을 것으로 기대됩니다.\n\n포스텍은 오늘(9일) 신소재공학과·친환경소재학과·배터리공학과 김용태 교수 연구팀이 장치 가동이 멈출 때 발생하는 역전류에 잘 견디는 수소 생산용 촉매를 개발했다고 밝혔습니다.\n\n물에 전기를 흘려 수소와 산소로 나누는 수전해는 이산화탄소 없이 '그린수소'를 만드는 핵심기술로, 이 장치에서는 화학반응을 돕는 촉매가 쓰입니다.\n\n하지만 장치를 끄면 전극에 남은 물질 때문에 전류가 평소와 반대 방향(역전류)으로 흐르면서 촉매를 산화시키고 성능을 떨어뜨립니다.\n\n기존에는 별도의 보호 부품을 달거나 촉매에 보호막을 씌우는 방법을 사용했지만, 장치가 커지고 비용이 늘거나, 보호막이 반응을 방해하는 한계가 있었습니다.\n\n연구팀은 발상을 바꿔, 촉매가 처음부터 산화되지 않도록 만들었습니다.\n\n촉매 재료인 루테늄을 원자 하나씩 흩어 놓고 질소와 단단하게 결합시켜 쉽게 산화되지 않도록 하고, 여기에 백금을 더해 실제 수소 생산 장치에 쓸 수 있는 촉매(단원자 촉매2,Ru/N-C)를 만들었습니다.\n\n전극을 여러 장 겹친 운전 환경을 재현해 장치를 500번 껐다 켠 결과, 새 촉매는 처음 성능의 99.3%를 유지했습니다.\n\n같은 조건에서 상용 백금 촉매는 19.4%, 백금-루테늄 촉매는 16.7%의 성능 만 남았습니다.\n\n같은 속도로 수소를 생산하는 데 필요한 전압도 상용 촉매보다 낮아, 전기를 덜 쓰고도 수소를 만들 수 있어 오래 버티는 힘과 성능을 모두 잡았다는 평가입니다.\n\n연구팀은 별도 보호 장치 없이 촉매 설계를 개선하는 방식으로 내구성을 높였다며, 재생에너지와 연계한 수소 생산 장치의 수명을 늘리고 생산 비용을 낮추는 데 도움이 될 것으로 전망했습니다.\n\n김용태 교수는 \"그동안 수전해 내구성 논의는 장치를 계속 켜 둔 상태를 전재로 이뤄져 왔는데 재생에너지와 연결된 실제 현장에서는 오히려 껐다 켜는 순간이 촉매 수명을 좌우한다는 점을 확인했고, 이를 촉매 설계 자체로 해결했다는 데 의미가 있다\"고 말했습니다.\n\n이번 연구 결과는 국제학술지 'Applied Catalysis B: Environment and Energy'에 게재됐습니다.\n\n#재생에너지 #포스텍 #그린수소 #촉매\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정지훈(daegurain@yna.co.kr)",
+          "creator": "소재형",
+          "title": "이 대통령, 먹는 임신중지약 허가에 \"현실과 이상 사이 가야할 지점 있어\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261209135145p24",
+          "pubDate": "Wed, 09 Dec 2026 13:51:46 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR20261209135145p24_01_i.jpg\" alt=\"\"><span class=\"yna_title\">이재명 대통령 국무회의 발언</span><span class=\"yna_caption\">(서울=연합뉴스) 황광모 기자 = 이재명 대통령이 8일 청와대에서 열린 국무회의에서 발언을 하고 있다. 2026.12.8 [청와대통신사진기자단] hkpooh@yna.co.kr</span><span class=\"yna_description\">(서울=연합뉴스) 황광모 기자 = 이재명 대통령이 8일 청와대에서 열린 국무회의에서 발언을 하고 있다. 2026.12.8 [청와대통신사진기자단] hkpooh@yna.co.kr</span></div>\n이재명 대통령이 먹는 임신중지약 정식 허가 소식에 \"현실과 이상 그 사이 어디쯤인가 우리가 가야할 지점이 있을 것\"이라고 밝혔습니다.\n\n이 대통령은 오늘(9일) 자신의 SNS에 낙태죄에 대한 헌법불합치 결정이 난 지 7년 만에 먹는 임신중지약 정식 허가됐다는 내용을 담은 기사를 공유하며 이같이 밝혔습니다.\n\n이어 \"대화와 타협 없이 주장과 고집만으로는 다다르기 어려운 지점일 것\"이라고 적었습니다.\n\n앞서 식품의약품안전처는 오늘 열린 브리핑에서 먹는 임신중지약인 '미프진미소정'을 정식 허가했다고 밝힌 바 있습니다.\n\n\n#이재명 #대통령 #임신중지 #낙태\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n소재형(sojay@yna.co.kr)",
+          "content:encodedSnippet": "이재명 대통령 국무회의 발언(서울=연합뉴스) 황광모 기자 = 이재명 대통령이 8일 청와대에서 열린 국무회의에서 발언을 하고 있다. 2026.12.8 [청와대통신사진기자단] hkpooh@yna.co.kr(서울=연합뉴스) 황광모 기자 = 이재명 대통령이 8일 청와대에서 열린 국무회의에서 발언을 하고 있다. 2026.12.8 [청와대통신사진기자단] hkpooh@yna.co.kr\n이재명 대통령이 먹는 임신중지약 정식 허가 소식에 \"현실과 이상 그 사이 어디쯤인가 우리가 가야할 지점이 있을 것\"이라고 밝혔습니다.\n\n이 대통령은 오늘(9일) 자신의 SNS에 낙태죄에 대한 헌법불합치 결정이 난 지 7년 만에 먹는 임신중지약 정식 허가됐다는 내용을 담은 기사를 공유하며 이같이 밝혔습니다.\n\n이어 \"대화와 타협 없이 주장과 고집만으로는 다다르기 어려운 지점일 것\"이라고 적었습니다.\n\n앞서 식품의약품안전처는 오늘 열린 브리핑에서 먹는 임신중지약인 '미프진미소정'을 정식 허가했다고 밝힌 바 있습니다.\n\n\n#이재명 #대통령 #임신중지 #낙태\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n소재형(sojay@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR20261209094846fOH_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR20261209135145p24_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "정지훈",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261209094846fOH#comments",
-          "content": "수소생산장치 촉매 모식도수소 생산 장치를 껐다 켤 때 발생하는 역전류에도 쉽게 손상되지 않도록 설계한 촉매 모식도. [화면=포스텍 제공]수소 생산 장치를 껐다 켤 때 발생하는 역전류에도 쉽게 손상되지 않도록 설계한 촉매 모식도. [화면=포스텍 제공] 반복해서 껐다 켜도 성능이 거의 떨어지지 않는 수소 생산용 촉매를 국내 연구진이 개발했습니다. 날씨에 따라 전력 생산량이 달라지는 태양광·풍력과 연계해 수소를 생산하는 데 활용할 수 있을 것으...",
-          "contentSnippet": "수소생산장치 촉매 모식도수소 생산 장치를 껐다 켤 때 발생하는 역전류에도 쉽게 손상되지 않도록 설계한 촉매 모식도. [화면=포스텍 제공]수소 생산 장치를 껐다 켤 때 발생하는 역전류에도 쉽게 손상되지 않도록 설계한 촉매 모식도. [화면=포스텍 제공] 반복해서 껐다 켜도 성능이 거의 떨어지지 않는 수소 생산용 촉매를 국내 연구진이 개발했습니다. 날씨에 따라 전력 생산량이 달라지는 태양광·풍력과 연계해 수소를 생산하는 데 활용할 수 있을 것으...",
-          "guid": "AKR20261209094846fOH",
+          "dc:creator": "소재형",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261209135145p24#comments",
+          "content": "이재명 대통령 국무회의 발언(서울=연합뉴스) 황광모 기자 = 이재명 대통령이 8일 청와대에서 열린 국무회의에서 발언을 하고 있다. 2026.12.8 [청와대통신사진기자단] hkpooh@yna.co.kr(서울=연합뉴스) 황광모 기자 = 이재명 대통령이 8일 청와대에서 열린 국무회의에서 발언을 하고 있다. 2026.12.8 [청와대통신사진기자단] hkpooh@yna.co.kr 이재명 대통령이 먹는 임신중지약 정식 허가 소식에 \"현실과 이상 그...",
+          "contentSnippet": "이재명 대통령 국무회의 발언(서울=연합뉴스) 황광모 기자 = 이재명 대통령이 8일 청와대에서 열린 국무회의에서 발언을 하고 있다. 2026.12.8 [청와대통신사진기자단] hkpooh@yna.co.kr(서울=연합뉴스) 황광모 기자 = 이재명 대통령이 8일 청와대에서 열린 국무회의에서 발언을 하고 있다. 2026.12.8 [청와대통신사진기자단] hkpooh@yna.co.kr 이재명 대통령이 먹는 임신중지약 정식 허가 소식에 \"현실과 이상 그...",
+          "guid": "AKR20261209135145p24",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-09T00:48:47.000Z"
+          "isoDate": "2026-12-09T04:51:46.000Z"
         },
         {
-          "creator": "김지수",
-          "title": "한준호 '육아휴직 중 유학' 사과…\"급여 반납 등 신속 조치\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261209094725wh4",
-          "pubDate": "Wed, 09 Dec 2026 09:47:25 +0900",
-          "content:encoded": "한준호 행정안전부 후보자가 과거 육아휴직 기간 중 홀로 싱가포르 유학을 다녀왔다는 의혹을 인정하고 사과했습니다.\n\n한 후보자 측은 \"육아휴직 일부 기간을 본래 취지와 다르게 사용한 점에 대해 국민 여러분께 사과드린다\"고 밝혔습니다.\n\n한 후보자 측은 MBC에 재직하던 2010년 5월 17일부터 11월 26일까지 6개월의 육아휴직기간 동안 약 4개월은 가족의 동의를 얻어 싱가포르 경영대학교 교환학생 프로그램에 참여했고, 출국 전 72일과 해외 체류 도중 귀국했던 일주일간은 자녀들을 돌봤다고 설명했습니다.\n\n그러면서 \"육아휴직 급여 수급과 관련해 반납 등 필요한 조치는 관련 규정에 따라 신속하게 진행하겠다\"고 밝혔습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김지수(goodman@yna.co.kr)",
-          "content:encodedSnippet": "한준호 행정안전부 후보자가 과거 육아휴직 기간 중 홀로 싱가포르 유학을 다녀왔다는 의혹을 인정하고 사과했습니다.\n\n한 후보자 측은 \"육아휴직 일부 기간을 본래 취지와 다르게 사용한 점에 대해 국민 여러분께 사과드린다\"고 밝혔습니다.\n\n한 후보자 측은 MBC에 재직하던 2010년 5월 17일부터 11월 26일까지 6개월의 육아휴직기간 동안 약 4개월은 가족의 동의를 얻어 싱가포르 경영대학교 교환학생 프로그램에 참여했고, 출국 전 72일과 해외 체류 도중 귀국했던 일주일간은 자녀들을 돌봤다고 설명했습니다.\n\n그러면서 \"육아휴직 급여 수급과 관련해 반납 등 필요한 조치는 관련 규정에 따라 신속하게 진행하겠다\"고 밝혔습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김지수(goodman@yna.co.kr)",
+          "creator": "이재경",
+          "title": "한준호, 농지에 FTA 협상 논란까지…육아휴직중 유학은 사과",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261209134705UsN",
+          "pubDate": "Wed, 09 Dec 2026 13:47:06 +0900",
+          "content:encoded": "[앵커]\n\n국회 인사청문회를 앞두고 한준호 행정안전부 장관 후보자를 둘러싼 각종 의혹은 연일 꼬리를 물고 있습니다.\n\n일부 의혹에는 사과했지만 연일 새로운 의혹이 나오고 있는 건데요.\n\n자세한 내용 취재기자 연결해 알아보겠습니다.\n\n이재경 기자, 전해주시죠.\n\n[기자]\n\n네. 먼저, 한 후보자 배우자 소유의 제주 농지를 둘러싼 의혹이 불거졌습니다.\n\n아내가 제주도 농지를 소유하고 있는데 경기 고양시에 거주하는 배우자가 실제 경작을 해왔는지가 논란이 된 겁니다.\n\n한 후보자는 국회에 제출한 인사청문 답변서에서 \"장모님이 고령으로 농업 경영이 어려워 배우자와 자매가 3분의 1씩 증여받았다\"며 \"배우자가 감귤을 직접 경작하고 있고 평균 30일 영농에 참여했다\"고 밝혔습니다.\n\n한 후보자가 국회에서 한·중 FTA 때 직접 협상을 했다고 한 발언에 대해서도 진위 논란이 커지고 있는데요.\n\n한·중 FTA 협상이 진행된 2014년 당시 한 후보자는 MBC 아나운서로 재직 중이었기 때문입니다.\n\n이에 대해 한 후보자는 협상단이나 자문단에 공식적으로 위촉된 사실은 없다면서도 당시 방송통신위원장으로부터 받은 표창장을 국회에 제출했는데요.\n\n다만 표창장에도 방송 분야 통상협력 업무 발전에 이바지했다는 내용만 있을 뿐, 한·중 FTA 협상에 직접 참여했다는 내용은 나와 있지 않습니다.\n\n[앵커]\n\n과거 육아휴직 기간, 유학을 다녀온 사실에 대해선 인정하고 사과했죠?\n\n[기자]\n\n네, 그렇습니다.\n\n한 후보자는 MBC에 근무하던 지난 2010년, 6개월여 동안 육아휴직에 들어갔는데, 이때 약 4개월 동안 싱가포르 경영대학교 교환학생 프로그램에 참여했는데요.\n\n한 후보자는 이에 대해선 인정하고 사과했습니다.\n\n그러면서 가족의 동의를 얻어 유학을 다녀왔다면서도 육아휴직 급여 반납 등 필요한 조치는 신속하게 진행하겠다고 밝혔습니다.\n\n한 후보자가 장관 후보자로 지명된 뒤에도 교통법규를 위반한 사실도 확인됐습니다.\n\n지난달 23일 장관 후보자로 지명된 지 불과 닷새 만에 서울에서 버스전용차로 통행 규정을 위반해 과태료 5만 원을 부과받은 건데요.\n\n이를 포함해 지난 2021년 4월부터 최근까지 한 후보자가 교통법규 위반으로 과태료를 부과받은 건 모두 14건으로 드러났습니다.\n\n연일 새로운 의혹이 꼬리를 무는 가운데 내일 예정된 국회 인사청문회에서 관련 질의가 집중될 것으로 보입니다.\n\n지금까지 보도국에서 전해드렸습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이재경(jack0@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n국회 인사청문회를 앞두고 한준호 행정안전부 장관 후보자를 둘러싼 각종 의혹은 연일 꼬리를 물고 있습니다.\n\n일부 의혹에는 사과했지만 연일 새로운 의혹이 나오고 있는 건데요.\n\n자세한 내용 취재기자 연결해 알아보겠습니다.\n\n이재경 기자, 전해주시죠.\n\n[기자]\n\n네. 먼저, 한 후보자 배우자 소유의 제주 농지를 둘러싼 의혹이 불거졌습니다.\n\n아내가 제주도 농지를 소유하고 있는데 경기 고양시에 거주하는 배우자가 실제 경작을 해왔는지가 논란이 된 겁니다.\n\n한 후보자는 국회에 제출한 인사청문 답변서에서 \"장모님이 고령으로 농업 경영이 어려워 배우자와 자매가 3분의 1씩 증여받았다\"며 \"배우자가 감귤을 직접 경작하고 있고 평균 30일 영농에 참여했다\"고 밝혔습니다.\n\n한 후보자가 국회에서 한·중 FTA 때 직접 협상을 했다고 한 발언에 대해서도 진위 논란이 커지고 있는데요.\n\n한·중 FTA 협상이 진행된 2014년 당시 한 후보자는 MBC 아나운서로 재직 중이었기 때문입니다.\n\n이에 대해 한 후보자는 협상단이나 자문단에 공식적으로 위촉된 사실은 없다면서도 당시 방송통신위원장으로부터 받은 표창장을 국회에 제출했는데요.\n\n다만 표창장에도 방송 분야 통상협력 업무 발전에 이바지했다는 내용만 있을 뿐, 한·중 FTA 협상에 직접 참여했다는 내용은 나와 있지 않습니다.\n\n[앵커]\n\n과거 육아휴직 기간, 유학을 다녀온 사실에 대해선 인정하고 사과했죠?\n\n[기자]\n\n네, 그렇습니다.\n\n한 후보자는 MBC에 근무하던 지난 2010년, 6개월여 동안 육아휴직에 들어갔는데, 이때 약 4개월 동안 싱가포르 경영대학교 교환학생 프로그램에 참여했는데요.\n\n한 후보자는 이에 대해선 인정하고 사과했습니다.\n\n그러면서 가족의 동의를 얻어 유학을 다녀왔다면서도 육아휴직 급여 반납 등 필요한 조치는 신속하게 진행하겠다고 밝혔습니다.\n\n한 후보자가 장관 후보자로 지명된 뒤에도 교통법규를 위반한 사실도 확인됐습니다.\n\n지난달 23일 장관 후보자로 지명된 지 불과 닷새 만에 서울에서 버스전용차로 통행 규정을 위반해 과태료 5만 원을 부과받은 건데요.\n\n이를 포함해 지난 2021년 4월부터 최근까지 한 후보자가 교통법규 위반으로 과태료를 부과받은 건 모두 14건으로 드러났습니다.\n\n연일 새로운 의혹이 꼬리를 무는 가운데 내일 예정된 국회 인사청문회에서 관련 질의가 집중될 것으로 보입니다.\n\n지금까지 보도국에서 전해드렸습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이재경(jack0@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261209/MYH20261209094725wh4.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261209/MYH20261209134705UsN.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "김지수",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261209094725wh4#comments",
-          "content": "한준호 행정안전부 후보자가 과거 육아휴직 기간 중 홀로 싱가포르 유학을 다녀왔다는 의혹을 인정하고 사과했습니다. 한 후보자 측은 \"육아휴직 일부 기간을 본래 취지와 다르게 사용한 점에 대해 국민 여러분께 사과드린다\"고 밝혔습니다. 한 후보자 측은 MBC에 재직하던 2010년 5월 17일부터 11월 26일까지 6개월의 육아휴직기간 동안 약 4개월은 가족의 동의를 얻어 싱가포르 경영대학교 교환학생 프로그램에 참여했고, 출국 전 72일과 해외 ...",
-          "contentSnippet": "한준호 행정안전부 후보자가 과거 육아휴직 기간 중 홀로 싱가포르 유학을 다녀왔다는 의혹을 인정하고 사과했습니다. 한 후보자 측은 \"육아휴직 일부 기간을 본래 취지와 다르게 사용한 점에 대해 국민 여러분께 사과드린다\"고 밝혔습니다. 한 후보자 측은 MBC에 재직하던 2010년 5월 17일부터 11월 26일까지 6개월의 육아휴직기간 동안 약 4개월은 가족의 동의를 얻어 싱가포르 경영대학교 교환학생 프로그램에 참여했고, 출국 전 72일과 해외 ...",
-          "guid": "MYH20261209094725wh4",
+          "dc:creator": "이재경",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261209134705UsN#comments",
+          "content": "[앵커] 국회 인사청문회를 앞두고 한준호 행정안전부 장관 후보자를 둘러싼 각종 의혹은 연일 꼬리를 물고 있습니다. 일부 의혹에는 사과했지만 연일 새로운 의혹이 나오고 있는 건데요. 자세한 내용 취재기자 연결해 알아보겠습니다. 이재경 기자, 전해주시죠. [기자] 네. 먼저, 한 후보자 배우자 소유의 제주 농지를 둘러싼 의혹이 불거졌습니다. 아내가 제주도 농지를 소유하고 있는데 경기 고양시에 거주하는 배우자가 실제 경작을 해왔는지가 논란이 된...",
+          "contentSnippet": "[앵커] 국회 인사청문회를 앞두고 한준호 행정안전부 장관 후보자를 둘러싼 각종 의혹은 연일 꼬리를 물고 있습니다. 일부 의혹에는 사과했지만 연일 새로운 의혹이 나오고 있는 건데요. 자세한 내용 취재기자 연결해 알아보겠습니다. 이재경 기자, 전해주시죠. [기자] 네. 먼저, 한 후보자 배우자 소유의 제주 농지를 둘러싼 의혹이 불거졌습니다. 아내가 제주도 농지를 소유하고 있는데 경기 고양시에 거주하는 배우자가 실제 경작을 해왔는지가 논란이 된...",
+          "guid": "MYH20261209134705UsN",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-09T00:47:25.000Z"
+          "isoDate": "2026-12-09T04:47:06.000Z"
         },
         {
-          "creator": "이성섭",
-          "title": "\"김치는 중국 농촌 음식?\"…중국 인플루언서 또 '김치 도발'",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261209094339BoU",
-          "pubDate": "Wed, 09 Dec 2026 09:43:39 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR20261209094339BoU_01_i.jpg\" alt=\"\"><span class=\"yna_title\">농촌에서 김치를 담그는 영상을 올린 중국 인플루언서.</span><span class=\"yna_caption\">[서경덕 교수 인스타그램 캡처]</span><span class=\"yna_description\">[서경덕 교수 인스타그램 캡처]</span></div>\n한동안 잠잠했던 중국 인플루언서들이 또 농촌을 배경으로 '김치는 중국음식'이라는 억지 주장을 펼쳐 논란이 일고 있습니다.\n\n서경덕 성신여대 교수는 오늘(9일) 자신의 사회관계망서비스(SNS)를 통해 \"누리꾼 제보를 확인해 보니, 인스타그램 릴스 영상 2편이 조회수 38만 회를 돌파했다\"고 전했습니다.\n\n중국 시골 모습을 보여주는 계정에 올라온 이 영상들에는 김치를 손수 만드는 과정이 담겼습니다.\n\n해당 프로필에는 중국 국기와 함께 '중국에서의 일상생활'(Daily Life in China)이라는 소개 글이 적혀 있습니다.\n\n서 교수는 지난 2021년 김치를 담그는 동영상에 '중국 음식'이라는 해시태그를 달아 물의를 빚었던 중국 스타 유튜버 리쯔치 사례도 언급했습니다.\n\n당시 구독자 1,400만 명을 보유했던 그 역시 농촌에서 배추를 소금에 절이고, 고춧가루 등으로 만든 빨간 양념을 묻혀 버무리는 장면을 영상에 실었습니다.\n\n지난해에는 인스타그램 팔로워 37만 명을 거느리고 '중국 시골 청년'을 자처한 남성이 김치 제작 3부작 영상에 '중국 문화', '중국 전통요리'라는 해시태그를 달아 조회수 3,000만 회를 넘기기도 했습니다.\n\n해당 계정은 국내 누리꾼들의 지속적인 항의로 삭제된 것으로 알려졌습니다.\n\n서 교수는 \"중국의 '김치 공정' 영상들의 공통점은 농촌 풍경을 활용해 김치가 마치 '오래전부터 중국 시골에서 만들어 먹던 전통 음식'인 것처럼 대외적으로 강조한다는 점\"이라고 지적했습니다.\n\n그는 \"단순히 이들을 비난하는 데 그치지 않고 전 세계를 향한 김치 홍보를 한층 강화해 나가야 한다\"고 말했습니다.\n\n\n#김치 #중국 #인플루언서\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이성섭(leess@yna.co.kr)",
-          "content:encodedSnippet": "농촌에서 김치를 담그는 영상을 올린 중국 인플루언서.[서경덕 교수 인스타그램 캡처][서경덕 교수 인스타그램 캡처]\n한동안 잠잠했던 중국 인플루언서들이 또 농촌을 배경으로 '김치는 중국음식'이라는 억지 주장을 펼쳐 논란이 일고 있습니다.\n\n서경덕 성신여대 교수는 오늘(9일) 자신의 사회관계망서비스(SNS)를 통해 \"누리꾼 제보를 확인해 보니, 인스타그램 릴스 영상 2편이 조회수 38만 회를 돌파했다\"고 전했습니다.\n\n중국 시골 모습을 보여주는 계정에 올라온 이 영상들에는 김치를 손수 만드는 과정이 담겼습니다.\n\n해당 프로필에는 중국 국기와 함께 '중국에서의 일상생활'(Daily Life in China)이라는 소개 글이 적혀 있습니다.\n\n서 교수는 지난 2021년 김치를 담그는 동영상에 '중국 음식'이라는 해시태그를 달아 물의를 빚었던 중국 스타 유튜버 리쯔치 사례도 언급했습니다.\n\n당시 구독자 1,400만 명을 보유했던 그 역시 농촌에서 배추를 소금에 절이고, 고춧가루 등으로 만든 빨간 양념을 묻혀 버무리는 장면을 영상에 실었습니다.\n\n지난해에는 인스타그램 팔로워 37만 명을 거느리고 '중국 시골 청년'을 자처한 남성이 김치 제작 3부작 영상에 '중국 문화', '중국 전통요리'라는 해시태그를 달아 조회수 3,000만 회를 넘기기도 했습니다.\n\n해당 계정은 국내 누리꾼들의 지속적인 항의로 삭제된 것으로 알려졌습니다.\n\n서 교수는 \"중국의 '김치 공정' 영상들의 공통점은 농촌 풍경을 활용해 김치가 마치 '오래전부터 중국 시골에서 만들어 먹던 전통 음식'인 것처럼 대외적으로 강조한다는 점\"이라고 지적했습니다.\n\n그는 \"단순히 이들을 비난하는 데 그치지 않고 전 세계를 향한 김치 홍보를 한층 강화해 나가야 한다\"고 말했습니다.\n\n\n#김치 #중국 #인플루언서\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이성섭(leess@yna.co.kr)",
+          "creator": "김준하",
+          "title": "與, 조희대 탄핵안 발의…野 \"입법부 폭동\" 필버 맞불",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261209134530QsL",
+          "pubDate": "Wed, 09 Dec 2026 13:45:33 +0900",
+          "content:encoded": "[앵커]\n\n국회로 가보겠습니다.\n\n더불어민주당이 조국혁신당과 진보당 등 범여권 정당들과 조희대 대법원장 탄핵소추안을 발의했습니다.\n\n이번 주 내로 본회의 표결에 부친다는 계획입니다.\n\n국민의힘은 입법부의 폭동이라며 강하게 맞서고 있습니다.\n\n국회 취재기자 연결합니다.\n\n김준하 기자.\n\n[기자]\n\n네, 오늘 오전 민주당은 범여권 정당들과 함께 조희대 대법원장에 대한 탄핵소추안을 공동 발의했습니다.\n\n발의에는 무소속 의원까지 모두 180명이 이름을 올렸는데요.\n\n민주당 탄핵소추 추진단장인 양부남 의원은 \"탄핵밖에 없다는 결론에 도달했다\"고 말했는데, 현장 발언 직접 들어보시죠.\n\n&lt;양부남 / 더불어민주당 탄핵소추 추진단장&gt; \"더 이상 다른 대안이 없다, 사법부 수장의 책임을 추궁할 수 있는 방법, 이런 위헌위법적인 상태를 해소할 수 있는 방법은 탄핵밖에 없다는 결론에 도달했습니다.\"\n\n제출된 탄핵소추안은 오후 3시 열리는 본회의에 보고될 예정인데요.\n\n대법원장을 대상으로 한 탄핵소추안 발의는 1985년 이후 헌정사상 이번이 두 번째입니다.\n\n민주당은 이번 주 안에 표결까지 마무리하는 것으로 최종 방침을 정했는데요.\n\n오늘 본회의에서 소추안이 보고되면 국회법상 표결은 보고 후 24시간 이후 72시간 이내에 이뤄져야 합니다.\n\n국회의장이 내일 임시회를 소집한 만큼, 내일부터 오는 12일 사이에 처리될 전망입니다.\n\n민주당은 본회의 전 의원총회에서 탄핵안의 세부적인 처리 계획을 조율할 것으로 보이는데요.\n\n반면 국민의힘은 근거 없는 탄핵이라며 반발을 이어가고 있습니다.\n\n범여권의 탄핵 속도전에 보수 야권은 총력 저지에 나선단 방침인데요.\n\n정점식 원내대표는 \"사법부를 향한 입법부의 폭동\"이라고 날을 세웠습니다.\n\n정 원내대표 발언 듣고 오겠습니다.\n\n&lt;정점식 / 국민의힘 원내대표&gt; \"이 쓰레기 탄핵소추안은 100% 기각입니다. 자신 있으면 국민 앞에 약속부터 하십시오. 탄핵이 기각된다면 ‘민주당 의원 전원 사퇴’와 ‘민주당 자진 해산’을 약속하십시오.\"\n\n국민의힘은 열흘째 단식 중인 개혁신당 이기인 비대위원장과 공동성명을 내고, 이번 탄핵이 이재명 대통령 사건 파기환송 판결에 대한 정치보복이라며 즉각 철회를 촉구했습니다.\n\n또 오늘 본회의에 상정되는 모든 법안에 대해 필리버스터에 나서기로 했고, 철야 농성과 장외투쟁 등도 검토하고 있습니다.\n\n다만 오늘 자정 정기국회가 끝나면 필리버스터도 자동 종료되는 만큼, 탄핵안 표결 일정에 미칠 영향은 제한적일 거란 관측입니다.\n\n[앵커]\n\n한준호 행정안전부 장관 후보자 논란이 끊이지 않는 가운데, 청문회가 하루 앞으로 다가왔는데요.\n\n이 소식도 전해주시죠.\n\n[기자]\n\n네, 한준호 행안부 장관 후보자의 인사청문회가 당장 내일로 예정돼 있지만 연일 논란은 더해지고 있습니다.\n\n학력 허위 기재와 육아휴직 중 해외유학, FTA 협상 관련 발언 등에 더해 과거 저서도 도마에 올랐는데요.\n\n과거 펴낸 임신 출산 관련 저서에 비과학적 속설과 노골적인 경험담을 다수 담아 논란이 일고 있습니다.\n\n국민의힘 주진우 의원은 한 후보자에게 490만원을 후원한 인사가 넉 달 뒤 의원실 보좌진으로 채용됐다며 채용 대가 의혹을 제기했는데, 한 후보자 측은 후원금은 채용 전 이미 전액 반환했다고 반박했습니다.\n\n행안위 국민의힘 위원들은 기자회견을 열고 \"인사청문회를 여는 것 자체가 시간 낭비\"라며 한 후보자가 의원직까지 내려놔야 한다고 압박했습니다.\n\n국민의힘은 청문회 전날 탄핵안 발의가 보이콧을 유도해 검증을 피하려는 의도라고 보고, 청문회는 예정대로 참여해 검증에 나선다는 방침입니다.\n\n이런 가운데 아직까지 민주당은 위법은 없었다며 엄호 기조를 이어가고 있는데요.\n\n박지원 의원도 \"결정적 한방은 없다\"며 결격 사유까진 아니라고 내다봤습니다.\n\n다만, 의혹들이 국민 정서에 민감한 학력·공정 문제와 맞닿아 있는 만큼, 민주당 내에서도 청문회 이후 여론 흐름을 주시하는 분위기입니다.\n\n[앵커]\n\n당 소식도 보겠습니다.\n\n민주당은 내홍 불씨가 꺼지지 않는 모습이라고요.\n\n[기자]\n\n네, 청와대 중진 만찬 이후에도 민주당은 내홍의 불씨가 여전합니다.\n\n김민석 대표는 어제 당직자들에게 정청래 전 대표 측을 자극하는 언사를 삼가라고 당부하며 갈등 봉합에 나섰지만, 여전히 극명한 온도차가 감지되는데요.\n\n오늘 오전 유튜브 방송에 출연한 정청래 전 대표는 자신을 겨냥한 게 아니었다는 김 대표의 해명을 두고 \"소도 웃을 일\"이라고 날을 세웠습니다.\n\n이 대통령이 중재에 나선 지 이틀 만에 다시 갈등이 공개 노출된 건데요.\n\n정 전 대표는 또 김 대표가 SNS가 아닌 직접 공개적으로 사과해야 한다고 요구했고, 조국혁신당과의 합당을 내년 1월 안에 마무리해야 한다며 지도부 결단도 압박했습니다.\n\n당 상황을 놓고 중진들은 연일 수습에 힘을 보태는 모습인데요.\n\n박범계 의원은 갈등이 수습 국면에 있다며 극복되는 과정이라고 평가했고, 박지원 의원은 \"토를 다는 사람이 패자\"라며 통합을 강조했습니다.\n\n지금까지 국회에서 전해드렸습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김준하(jjuna@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n국회로 가보겠습니다.\n\n더불어민주당이 조국혁신당과 진보당 등 범여권 정당들과 조희대 대법원장 탄핵소추안을 발의했습니다.\n\n이번 주 내로 본회의 표결에 부친다는 계획입니다.\n\n국민의힘은 입법부의 폭동이라며 강하게 맞서고 있습니다.\n\n국회 취재기자 연결합니다.\n\n김준하 기자.\n\n[기자]\n\n네, 오늘 오전 민주당은 범여권 정당들과 함께 조희대 대법원장에 대한 탄핵소추안을 공동 발의했습니다.\n\n발의에는 무소속 의원까지 모두 180명이 이름을 올렸는데요.\n\n민주당 탄핵소추 추진단장인 양부남 의원은 \"탄핵밖에 없다는 결론에 도달했다\"고 말했는데, 현장 발언 직접 들어보시죠.\n\n<양부남 / 더불어민주당 탄핵소추 추진단장> \"더 이상 다른 대안이 없다, 사법부 수장의 책임을 추궁할 수 있는 방법, 이런 위헌위법적인 상태를 해소할 수 있는 방법은 탄핵밖에 없다는 결론에 도달했습니다.\"\n\n제출된 탄핵소추안은 오후 3시 열리는 본회의에 보고될 예정인데요.\n\n대법원장을 대상으로 한 탄핵소추안 발의는 1985년 이후 헌정사상 이번이 두 번째입니다.\n\n민주당은 이번 주 안에 표결까지 마무리하는 것으로 최종 방침을 정했는데요.\n\n오늘 본회의에서 소추안이 보고되면 국회법상 표결은 보고 후 24시간 이후 72시간 이내에 이뤄져야 합니다.\n\n국회의장이 내일 임시회를 소집한 만큼, 내일부터 오는 12일 사이에 처리될 전망입니다.\n\n민주당은 본회의 전 의원총회에서 탄핵안의 세부적인 처리 계획을 조율할 것으로 보이는데요.\n\n반면 국민의힘은 근거 없는 탄핵이라며 반발을 이어가고 있습니다.\n\n범여권의 탄핵 속도전에 보수 야권은 총력 저지에 나선단 방침인데요.\n\n정점식 원내대표는 \"사법부를 향한 입법부의 폭동\"이라고 날을 세웠습니다.\n\n정 원내대표 발언 듣고 오겠습니다.\n\n<정점식 / 국민의힘 원내대표> \"이 쓰레기 탄핵소추안은 100% 기각입니다. 자신 있으면 국민 앞에 약속부터 하십시오. 탄핵이 기각된다면 ‘민주당 의원 전원 사퇴’와 ‘민주당 자진 해산’을 약속하십시오.\"\n\n국민의힘은 열흘째 단식 중인 개혁신당 이기인 비대위원장과 공동성명을 내고, 이번 탄핵이 이재명 대통령 사건 파기환송 판결에 대한 정치보복이라며 즉각 철회를 촉구했습니다.\n\n또 오늘 본회의에 상정되는 모든 법안에 대해 필리버스터에 나서기로 했고, 철야 농성과 장외투쟁 등도 검토하고 있습니다.\n\n다만 오늘 자정 정기국회가 끝나면 필리버스터도 자동 종료되는 만큼, 탄핵안 표결 일정에 미칠 영향은 제한적일 거란 관측입니다.\n\n[앵커]\n\n한준호 행정안전부 장관 후보자 논란이 끊이지 않는 가운데, 청문회가 하루 앞으로 다가왔는데요.\n\n이 소식도 전해주시죠.\n\n[기자]\n\n네, 한준호 행안부 장관 후보자의 인사청문회가 당장 내일로 예정돼 있지만 연일 논란은 더해지고 있습니다.\n\n학력 허위 기재와 육아휴직 중 해외유학, FTA 협상 관련 발언 등에 더해 과거 저서도 도마에 올랐는데요.\n\n과거 펴낸 임신 출산 관련 저서에 비과학적 속설과 노골적인 경험담을 다수 담아 논란이 일고 있습니다.\n\n국민의힘 주진우 의원은 한 후보자에게 490만원을 후원한 인사가 넉 달 뒤 의원실 보좌진으로 채용됐다며 채용 대가 의혹을 제기했는데, 한 후보자 측은 후원금은 채용 전 이미 전액 반환했다고 반박했습니다.\n\n행안위 국민의힘 위원들은 기자회견을 열고 \"인사청문회를 여는 것 자체가 시간 낭비\"라며 한 후보자가 의원직까지 내려놔야 한다고 압박했습니다.\n\n국민의힘은 청문회 전날 탄핵안 발의가 보이콧을 유도해 검증을 피하려는 의도라고 보고, 청문회는 예정대로 참여해 검증에 나선다는 방침입니다.\n\n이런 가운데 아직까지 민주당은 위법은 없었다며 엄호 기조를 이어가고 있는데요.\n\n박지원 의원도 \"결정적 한방은 없다\"며 결격 사유까진 아니라고 내다봤습니다.\n\n다만, 의혹들이 국민 정서에 민감한 학력·공정 문제와 맞닿아 있는 만큼, 민주당 내에서도 청문회 이후 여론 흐름을 주시하는 분위기입니다.\n\n[앵커]\n\n당 소식도 보겠습니다.\n\n민주당은 내홍 불씨가 꺼지지 않는 모습이라고요.\n\n[기자]\n\n네, 청와대 중진 만찬 이후에도 민주당은 내홍의 불씨가 여전합니다.\n\n김민석 대표는 어제 당직자들에게 정청래 전 대표 측을 자극하는 언사를 삼가라고 당부하며 갈등 봉합에 나섰지만, 여전히 극명한 온도차가 감지되는데요.\n\n오늘 오전 유튜브 방송에 출연한 정청래 전 대표는 자신을 겨냥한 게 아니었다는 김 대표의 해명을 두고 \"소도 웃을 일\"이라고 날을 세웠습니다.\n\n이 대통령이 중재에 나선 지 이틀 만에 다시 갈등이 공개 노출된 건데요.\n\n정 전 대표는 또 김 대표가 SNS가 아닌 직접 공개적으로 사과해야 한다고 요구했고, 조국혁신당과의 합당을 내년 1월 안에 마무리해야 한다며 지도부 결단도 압박했습니다.\n\n당 상황을 놓고 중진들은 연일 수습에 힘을 보태는 모습인데요.\n\n박범계 의원은 갈등이 수습 국면에 있다며 극복되는 과정이라고 평가했고, 박지원 의원은 \"토를 다는 사람이 패자\"라며 통합을 강조했습니다.\n\n지금까지 국회에서 전해드렸습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김준하(jjuna@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261209/AKR20261209094339BoU_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261209/MYH20261209134530QsL.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "이성섭",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261209094339BoU#comments",
-          "content": "농촌에서 김치를 담그는 영상을 올린 중국 인플루언서.[서경덕 교수 인스타그램 캡처][서경덕 교수 인스타그램 캡처] 한동안 잠잠했던 중국 인플루언서들이 또 농촌을 배경으로 '김치는 중국음식'이라는 억지 주장을 펼쳐 논란이 일고 있습니다. 서경덕 성신여대 교수는 오늘(9일) 자신의 사회관계망서비스(SNS)를 통해 \"누리꾼 제보를 확인해 보니, 인스타그램 릴스 영상 2편이 조회수 38만 회를 돌파했다\"고 전했습니다. 중국 시골 모습을 보여주는 ...",
-          "contentSnippet": "농촌에서 김치를 담그는 영상을 올린 중국 인플루언서.[서경덕 교수 인스타그램 캡처][서경덕 교수 인스타그램 캡처] 한동안 잠잠했던 중국 인플루언서들이 또 농촌을 배경으로 '김치는 중국음식'이라는 억지 주장을 펼쳐 논란이 일고 있습니다. 서경덕 성신여대 교수는 오늘(9일) 자신의 사회관계망서비스(SNS)를 통해 \"누리꾼 제보를 확인해 보니, 인스타그램 릴스 영상 2편이 조회수 38만 회를 돌파했다\"고 전했습니다. 중국 시골 모습을 보여주는 ...",
-          "guid": "AKR20261209094339BoU",
+          "dc:creator": "김준하",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261209134530QsL#comments",
+          "content": "[앵커] 국회로 가보겠습니다. 더불어민주당이 조국혁신당과 진보당 등 범여권 정당들과 조희대 대법원장 탄핵소추안을 발의했습니다. 이번 주 내로 본회의 표결에 부친다는 계획입니다. 국민의힘은 입법부의 폭동이라며 강하게 맞서고 있습니다. 국회 취재기자 연결합니다. 김준하 기자. [기자] 네, 오늘 오전 민주당은 범여권 정당들과 함께 조희대 대법원장에 대한 탄핵소추안을 공동 발의했습니다. 발의에는 무소속 의원까지 모두 180명이 이름을 올렸는데요...",
+          "contentSnippet": "[앵커] 국회로 가보겠습니다. 더불어민주당이 조국혁신당과 진보당 등 범여권 정당들과 조희대 대법원장 탄핵소추안을 발의했습니다. 이번 주 내로 본회의 표결에 부친다는 계획입니다. 국민의힘은 입법부의 폭동이라며 강하게 맞서고 있습니다. 국회 취재기자 연결합니다. 김준하 기자. [기자] 네, 오늘 오전 민주당은 범여권 정당들과 함께 조희대 대법원장에 대한 탄핵소추안을 공동 발의했습니다. 발의에는 무소속 의원까지 모두 180명이 이름을 올렸는데요...",
+          "guid": "MYH20261209134530QsL",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-09T00:43:39.000Z"
+          "isoDate": "2026-12-09T04:45:33.000Z"
         }
       ]
     }
