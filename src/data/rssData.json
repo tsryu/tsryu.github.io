@@ -7,204 +7,204 @@
       "priority": 1,
       "data": [
         {
-          "title": "전자기 결함 주입으로 스마트 홈 기기 펌웨어 추출하기",
-          "link": "https://news.hada.io/topic?id=38914&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T15:37:29.000Z",
+          "title": "Show GN: CodeVibe 2.0 - 여러 AI 코딩 에이전트가 함께 개발하고 서로의 코드를 리뷰하는 도구",
+          "link": "https://news.hada.io/topic?id=38936&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-13T22:47:46.000Z",
+          "author": "quantiya",
+          "content": "<div><p>작업 인계가 작동하지 않았던 날</p><p>7월 2일, Codex의 사용량 한도가 소진됐습니다.</p><p>그날만큼은 그게 바로 저희가 바라던 일이었습니다.</p><p>당시 저희는 CodeVibe 2.0의 초기 버전을 테스트하고 있었습니다. Codex가 사용량 한도에 도달하는 순간, Claude Code가 작업을 이어받도록 만들어 놓았습니다.</p><p>그런데 아무 일도 일어나지 않았습니다.</p><p>저는 Claude Code, Codex CLI, Antigravity를 함께 사용해 CodeVibe를 개발하고 있습니다. 이 중 하나가 사용량 한도에 도달하면, 다른 터미널을 열고 작업을 계속할 수 있습니다. 하지만 그때마다 가</p></div>…",
+          "contentSnippet": "작업 인계가 작동하지 않았던 날\n7월 2일, Codex의 사용량 한도가 소진됐습니다.\n그날만큼은 그게 바로 저희가 바라던 일이었습니다.\n당시 저희는 CodeVibe 2.0의 초기 버전을 테스트하고 있었습니다. Codex가 사용량 한도에 도달하는 순간, Claude Code가 작업을 이어받도록 만들어 놓았습니다.\n그런데 아무 일도 일어나지 않았습니다.\n저는 Claude Code, Codex CLI, Antigravity를 함께 사용해 CodeVibe를 개발하고 있습니다. 이 중 하나가 사용량 한도에 도달하면, 다른 터미널을 열고 작업을 계속할 수 있습니다. 하지만 그때마다 가\n…",
+          "id": "https://news.hada.io/topic?id=38936",
+          "isoDate": "2026-12-13T22:47:46.000Z"
+        },
+        {
+          "title": "Rust에는 탈중앙화가 필요하다",
+          "link": "https://news.hada.io/topic?id=38935&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-13T22:42:14.000Z",
           "author": "neo",
-          "content": "<div><ul><li>Bosch 스마트 홈 기기에 탑재된 <strong>EFM32 마이크로컨트롤러</strong>의 디버그 잠금을 우회해 펌웨어 전체를 추출하는 데 성공함</li><li>정상적인 절차로 잠금을 해제하면 <strong>플래시 메모리와 SRAM의 내용이 삭제</strong>되므로 기존 펌웨어를 보존할 수 없음</li><li><strong>전자기 결함 주입</strong>(EM-FI)은 국소적으로 발생시킨 순간적인 자기장으로 집적회로 내부에 비트 반전 등의 오류를 유발하는 기법임</li><li><strong>전자기 적합성(EMC) 시험 장비</strong>를 활용했으나 실험 변수가 많고 온도에 따라 동작 주파수가 달라져 결함을 재현하기 어려웠음</li><li>결함 주입으로 디버그 잠금이 일시적으로 풀렸지만, 기</li></ul></div>…",
-          "contentSnippet": "Bosch 스마트 홈 기기에 탑재된 EFM32 마이크로컨트롤러의 디버그 잠금을 우회해 펌웨어 전체를 추출하는 데 성공함\n정상적인 절차로 잠금을 해제하면 플래시 메모리와 SRAM의 내용이 삭제되므로 기존 펌웨어를 보존할 수 없음\n전자기 결함 주입(EM-FI)은 국소적으로 발생시킨 순간적인 자기장으로 집적회로 내부에 비트 반전 등의 오류를 유발하는 기법임\n전자기 적합성(EMC) 시험 장비를 활용했으나 실험 변수가 많고 온도에 따라 동작 주파수가 달라져 결함을 재현하기 어려웠음\n결함 주입으로 디버그 잠금이 일시적으로 풀렸지만, 기\n\n…",
-          "id": "https://news.hada.io/topic?id=38914",
-          "isoDate": "2026-12-13T15:37:29.000Z"
+          "content": "<div><ul><li>Rust 언어의 상호운용성은 유지하되, 공식 컴파일러에 변경을 반영하지 않고도 새 기능을 실험할 수 있도록 <strong>툴체인 포크</strong>를 장려해야 함</li><li>소수에게 의사결정이 집중돼 있으며, 2023년에 제출된 Rust 언어 RFC의 <strong>절반 가까이가 3년 넘게</strong> 결정을 기다리고 있음</li><li><strong>LLM으로 컴파일러를 재구현하는 비용</strong>이 낮아지면서 빌드 속도나 핫 리로드 등에 불만을 가진 개발자들이 직접 대체 구현을 만들기 시작함</li><li>컴파일러 구성 요소를 <strong>재사용 가능한 라이브러리</strong>로 분리하면 외부에서 독립적으로 설계를 실험하고 그 결과를 공식 툴체인에 반영할 수 있음</li></ul></div>…",
+          "contentSnippet": "Rust 언어의 상호운용성은 유지하되, 공식 컴파일러에 변경을 반영하지 않고도 새 기능을 실험할 수 있도록 툴체인 포크를 장려해야 함\n소수에게 의사결정이 집중돼 있으며, 2023년에 제출된 Rust 언어 RFC의 절반 가까이가 3년 넘게 결정을 기다리고 있음\nLLM으로 컴파일러를 재구현하는 비용이 낮아지면서 빌드 속도나 핫 리로드 등에 불만을 가진 개발자들이 직접 대체 구현을 만들기 시작함\n컴파일러 구성 요소를 재사용 가능한 라이브러리로 분리하면 외부에서 독립적으로 설계를 실험하고 그 결과를 공식 툴체인에 반영할 수 있음\n\n…",
+          "id": "https://news.hada.io/topic?id=38935",
+          "isoDate": "2026-12-13T22:42:14.000Z"
         },
         {
-          "title": "사라져 가는 화이트 크리스마스",
-          "link": "https://news.hada.io/topic?id=38913&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T15:34:29.000Z",
+          "title": "Ask HN: 2026년 최고의 팟캐스트는 무엇인가요?",
+          "link": "https://news.hada.io/topic?id=38934&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-13T22:39:14.000Z",
           "author": "neo",
-          "content": "<div><ul><li>2021~2025년 화이트 크리스마스를 맞은 도시 비율은 연평균 <strong>미국 16%</strong>, <strong>독일, 오스트리아, 스위스 3개국 5%</strong> 에 그침</li><li>미국 28개 대도시권과 유럽 3개국 22개 도시의 <strong>1951년 이후 적설 기록</strong>을 바탕으로 해마다 화이트 크리스마스를 맞은 도시 비율을 비교함</li><li>유럽 조사 대상 22개 도시 중 2010년에는 <strong>18곳</strong>이 화이트 크리스마스를 맞았지만, 2012~2016년에는 <strong>5년 연속 한 곳도 없었음</strong></li><li>화이트 크리스마스의 기준은 당일 강설 여부가 아니라 <strong>크리스마스 아침에 쌓인 눈의 깊이</strong>로, 미국은 1인치 이상, 유럽은 3cm 이상임</li><li>1996~2025년 화이트 크리</li></ul></div>…",
-          "contentSnippet": "2021~2025년 화이트 크리스마스를 맞은 도시 비율은 연평균 미국 16%, 독일, 오스트리아, 스위스 3개국 5% 에 그침\n미국 28개 대도시권과 유럽 3개국 22개 도시의 1951년 이후 적설 기록을 바탕으로 해마다 화이트 크리스마스를 맞은 도시 비율을 비교함\n유럽 조사 대상 22개 도시 중 2010년에는 18곳이 화이트 크리스마스를 맞았지만, 2012~2016년에는 5년 연속 한 곳도 없었음\n화이트 크리스마스의 기준은 당일 강설 여부가 아니라 크리스마스 아침에 쌓인 눈의 깊이로, 미국은 1인치 이상, 유럽은 3cm 이상임\n1996~2025년 화이트 크리\n\n…",
-          "id": "https://news.hada.io/topic?id=38913",
-          "isoDate": "2026-12-13T15:34:29.000Z"
+          "content": "<div><ul><li>개인적으로 <strong>2026년 최고의 팟캐스트</strong>로 8개를 꼽음</li><li><strong>TBPN</strong>과 <strong>World War II with Tom Hanks</strong>가 목록에 있음</li><li><strong>Bear Hunt</strong>와 <strong>Prof G Markets</strong>도 선정함</li><li><strong>Philosphize This!</strong> 와 <strong>Stratechery</strong>도 포함됨</li><li><strong>Sean Carroll’s Mindscape</strong>와 <strong>Cheeky Pint</strong>도 꼽음</li></ul><hr><h2>개인적으로 꼽은 2026년 최고의 팟캐스트 8개</h2><ul><li>TBPN</li><li>World War II with Tom Hanks</li><li>Bear Hunt</li><li>Prof G Markets</li><li>Philosphize This!</li><li>Stratechery</li><li>Sean Carroll’s Mindscape</li><li>Cheeky Pint</li></ul></div>",
+          "contentSnippet": "개인적으로 2026년 최고의 팟캐스트로 8개를 꼽음\nTBPN과 World War II with Tom Hanks가 목록에 있음\nBear Hunt와 Prof G Markets도 선정함\nPhilosphize This! 와 Stratechery도 포함됨\nSean Carroll’s Mindscape와 Cheeky Pint도 꼽음\n\n개인적으로 꼽은 2026년 최고의 팟캐스트 8개\n\nTBPN\nWorld War II with Tom Hanks\nBear Hunt\nProf G Markets\nPhilosphize This!\nStratechery\nSean Carroll’s Mindscape\nCheeky Pint",
+          "id": "https://news.hada.io/topic?id=38934",
+          "isoDate": "2026-12-13T22:39:14.000Z"
         },
         {
-          "title": "미국인들은 의료비에 짓눌리는데, 헬스케어 기업 CEO들은 43억 달러 챙겨",
-          "link": "https://news.hada.io/topic?id=38912&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T14:32:33.000Z",
+          "title": "Vulkan 1.4를 지원하는 M4 Mac용 Gravity Linux 출시, M5용 알파도 출시 임박",
+          "link": "https://news.hada.io/topic?id=38932&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-13T21:46:17.000Z",
           "author": "neo",
-          "content": "<div><ul><li>2025 회계연도 미국 주요 헬스케어 기업 237곳의 CEO 평균 보수는 <strong>1,700만 달러</strong>로 전년 대비 <strong>19% 증가</strong>함</li><li>미국 헬스케어 기업 CEO 350명이 넘는 인원이 받은 보수는 총 <strong>43억 달러</strong>로, 1억 달러 이상을 받은 CEO도 6명에 달함</li><li>STAT은 미국 증권거래위원회(SEC) 공시 자료에서 기업의 임원 보수표 대신 과거에 부여받은 주식 보상까지 반영한 <strong>실현 이익</strong>을 기준으로 보수를 산정함</li><li>Regeneron Pharmaceuticals 공동 창업자 겸 CEO인 Leonard Schleifer가 <strong>5억 1,400만 달러</strong>로 1위를 차지했으며, 보수의 거의 전부가 주식 보상과 스톡옵션에서 나</li></ul></div>…",
-          "contentSnippet": "2025 회계연도 미국 주요 헬스케어 기업 237곳의 CEO 평균 보수는 1,700만 달러로 전년 대비 19% 증가함\n미국 헬스케어 기업 CEO 350명이 넘는 인원이 받은 보수는 총 43억 달러로, 1억 달러 이상을 받은 CEO도 6명에 달함\nSTAT은 미국 증권거래위원회(SEC) 공시 자료에서 기업의 임원 보수표 대신 과거에 부여받은 주식 보상까지 반영한 실현 이익을 기준으로 보수를 산정함\nRegeneron Pharmaceuticals 공동 창업자 겸 CEO인 Leonard Schleifer가 5억 1,400만 달러로 1위를 차지했으며, 보수의 거의 전부가 주식 보상과 스톡옵션에서 나\n\n…",
-          "id": "https://news.hada.io/topic?id=38912",
-          "isoDate": "2026-12-13T14:32:33.000Z"
+          "content": "<div><ul><li>Apple Silicon Mac용 Fedora 리믹스인 <strong>Gravity Linux</strong>가 모든 M4 계열 Mac과 MacBook Neo용 알파 버전을 출시했으며, 데스크톱 환경은 KDE, GNOME, Sway 중 선택할 수 있음</li><li>GPU 드라이버에 <strong>Vulkan 1.4와 D3D12</strong> 지원을 추가해 최신 AAA 게임 대부분을 원활하게 실행할 수 있으며, 자체 테스트에서 M4 Mac mini로 Elden Ring을 1080p에서 40~45fps로 구동함</li><li>모든 기기에서 <strong>USB-C 외부 모니터 출력</strong>을 지원하지만, 핵심 개발팀이 직접 테스트하지 않은 모델은 설치 프로그램에서 개발자 모드를 켜야 설치할 수 있음</li><li>macOS 오디오 스택을 역공학</li></ul></div>…",
+          "contentSnippet": "Apple Silicon Mac용 Fedora 리믹스인 Gravity Linux가 모든 M4 계열 Mac과 MacBook Neo용 알파 버전을 출시했으며, 데스크톱 환경은 KDE, GNOME, Sway 중 선택할 수 있음\nGPU 드라이버에 Vulkan 1.4와 D3D12 지원을 추가해 최신 AAA 게임 대부분을 원활하게 실행할 수 있으며, 자체 테스트에서 M4 Mac mini로 Elden Ring을 1080p에서 40~45fps로 구동함\n모든 기기에서 USB-C 외부 모니터 출력을 지원하지만, 핵심 개발팀이 직접 테스트하지 않은 모델은 설치 프로그램에서 개발자 모드를 켜야 설치할 수 있음\nmacOS 오디오 스택을 역공학\n\n…",
+          "id": "https://news.hada.io/topic?id=38932",
+          "isoDate": "2026-12-13T21:46:17.000Z"
         },
         {
-          "title": "텍사스주에서 건설이 제안된 데이터센터 중 과반은 고객 없어",
-          "link": "https://news.hada.io/topic?id=38911&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T13:32:07.000Z",
+          "title": "AI 에이전트, 모니터 303개 모델의 펌웨어에서 추출한 키로 HDMI의 HDCP 2.x 암호화 해제",
+          "link": "https://news.hada.io/topic?id=38931&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-13T21:43:16.000Z",
           "author": "neo",
-          "content": "텍사스주에서 건설이 제안된 데이터센터 중 과반은 고객 없어",
-          "contentSnippet": "텍사스주에서 건설이 제안된 데이터센터 중 과반은 고객 없어",
-          "id": "https://news.hada.io/topic?id=38911",
-          "isoDate": "2026-12-13T13:32:07.000Z"
+          "content": "<div><ul><li>Vector 35 연구원 Xusheng Li가 AI 에이전트로 공개 모니터 펌웨어 814개를 분석해 <strong>HDCP 2.x 개인 키 12개</strong>를 추출함</li><li>AI 에이전트는 중고 스마트폰을 루팅해 <strong>16바이트 공통 비밀값 LC128</strong>을 복구했으며, 이후 모니터 펌웨어 627개에서도 같은 값을 발견함</li><li>AI 에이전트가 FPGA에 직접 구현한 <strong>HDCP 2.x 수신기</strong>에서 개인 키 12개 모두 인증을 통과했고, Netflix의 4K 영상까지 복호화하는 데 성공함</li><li>Samsung과 Pixio의 시판 모니터에서도 <strong>노출된 키를 실제로 사용</strong>하고 있음이 확인됐으며, Pixio는 펌웨어 다운로드를 중단함</li><li>HDCP 라이선스 관리</li></ul></div>…",
+          "contentSnippet": "Vector 35 연구원 Xusheng Li가 AI 에이전트로 공개 모니터 펌웨어 814개를 분석해 HDCP 2.x 개인 키 12개를 추출함\nAI 에이전트는 중고 스마트폰을 루팅해 16바이트 공통 비밀값 LC128을 복구했으며, 이후 모니터 펌웨어 627개에서도 같은 값을 발견함\nAI 에이전트가 FPGA에 직접 구현한 HDCP 2.x 수신기에서 개인 키 12개 모두 인증을 통과했고, Netflix의 4K 영상까지 복호화하는 데 성공함\nSamsung과 Pixio의 시판 모니터에서도 노출된 키를 실제로 사용하고 있음이 확인됐으며, Pixio는 펌웨어 다운로드를 중단함\nHDCP 라이선스 관리\n\n…",
+          "id": "https://news.hada.io/topic?id=38931",
+          "isoDate": "2026-12-13T21:43:16.000Z"
         },
         {
-          "title": "Show GN: BitChord - 아이폰·아이패드용 오픈소스 YouTube Music 클라이언트",
-          "link": "https://news.hada.io/topic?id=38910&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T13:21:24.000Z",
-          "author": "flyingsquirrel",
-          "content": "<div><p>안녕하세요. Bitchord 라는 안드로이드 유튜브 뮤직 클라이언트가 무척 탐나서 , 아이폰에서 쓰기 편하도록 개선한 포크를 만들어보았습니다.</p><p>YouTube Music에서 곡을 검색하고 재생할 수 있고, 재생 위치에 맞춰 가사가 표시됩니다. 곡을 내려받아 오프라인에서 듣거나, 같은 앱에서 로컬 파일과 WebDAV에 있는 음악을 재생할 수도 있습니다. 이미 여러 IOS용 포크가 있지만 버그가 무척 많아서 직접 만들어보기로 결정하였습니다. 이 앱은 안드로이드 버전과 마찬가지로 애드온 기능 무손실 음악 등 여러 소스를 재생 할 수도 있습니다. 또한 싱크 가사 , AutoMix , 이퀄라이저 등 여러 기능들이 있습니다.</p><p>iOS·iPadOS 18 이상에서 .IPA 파일을 받아 써볼 수 있습니다. 앱스토어 배포는 아니고, IPA라 서명 후 사이드로딩이 필요합니다.</p></div>…",
-          "contentSnippet": "안녕하세요. Bitchord 라는 안드로이드 유튜브 뮤직 클라이언트가 무척 탐나서 , 아이폰에서 쓰기 편하도록 개선한 포크를 만들어보았습니다.\nYouTube Music에서 곡을 검색하고 재생할 수 있고, 재생 위치에 맞춰 가사가 표시됩니다. 곡을 내려받아 오프라인에서 듣거나, 같은 앱에서 로컬 파일과 WebDAV에 있는 음악을 재생할 수도 있습니다. 이미 여러 IOS용 포크가 있지만 버그가 무척 많아서 직접 만들어보기로 결정하였습니다. 이 앱은 안드로이드 버전과 마찬가지로 애드온 기능 무손실 음악 등 여러 소스를 재생 할 수도 있습니다. 또한 싱크 가사 , AutoMix , 이퀄라이저 등 여러 기능들이 있습니다.\niOS·iPadOS 18 이상에서 .IPA 파일을 받아 써볼 수 있습니다. 앱스토어 배포는 아니고, IPA라 서명 후 사이드로딩이 필요합니다.\n…",
-          "id": "https://news.hada.io/topic?id=38910",
-          "isoDate": "2026-12-13T13:21:24.000Z"
-        },
-        {
-          "title": "Ask HN: 여러분은 무엇에 대해 낙관하고 있나요?",
-          "link": "https://news.hada.io/topic?id=38909&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T12:36:33.000Z",
+          "title": "AI는 15일마다 공개 인터넷 전체 분량의 텍스트를 쓰고 있다",
+          "link": "https://news.hada.io/topic?id=38930&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-13T21:40:16.000Z",
           "author": "neo",
-          "content": "<div><ul><li>HN에서 <strong>연례 질문 시리즈</strong>를 시작해 보려 함</li><li><strong>Brockman과 edge.org</strong>의 연례 질문 형식을 본보기로 삼음</li><li>이번 질문의 주제는 각자 <strong>무엇을 낙관하는지</strong>임</li><li>edge.org에서 역대 연례 질문 목록을 확인할 수 있음</li><li>같은 질문의 원문도 edge.org에 공개돼 있음</li></ul><hr><h2>연례 질문 시리즈와 원문</h2><ul><li><a href=\"https://www.edge.org/annual-questions\">edge.org 연례 질문 목록</a>: HN에서 시도하려는 질문 시리즈의 본보기</li><li><a href=\"https://www.edge.org/annual-question/what-are-you-optimistic-about\">What Are You Optimistic About?</a>: 이번 질문의 원문</li></ul></div>",
-          "contentSnippet": "HN에서 연례 질문 시리즈를 시작해 보려 함\nBrockman과 edge.org의 연례 질문 형식을 본보기로 삼음\n이번 질문의 주제는 각자 무엇을 낙관하는지임\nedge.org에서 역대 연례 질문 목록을 확인할 수 있음\n같은 질문의 원문도 edge.org에 공개돼 있음\n\n연례 질문 시리즈와 원문\n\nedge.org 연례 질문 목록: HN에서 시도하려는 질문 시리즈의 본보기\nWhat Are You Optimistic About?: 이번 질문의 원문",
-          "id": "https://news.hada.io/topic?id=38909",
-          "isoDate": "2026-12-13T12:36:33.000Z"
+          "content": "<div><ul><li>2026년 한 해 동안 LLM이 생성하는 <strong>출력 토큰은 약 1경 4,650조 개</strong>로, 인류가 지금까지 축적한 디지털 텍스트 전체 추정량인 8,700조 개를 넘어설 전망임</li><li>전 세계 토큰 지출액, 주요 사업자의 처리량 공개 자료, 외부 기관 추정치를 교차 검토한 결과, 입력과 캐시된 토큰을 제외한 <strong>출력 토큰 비중</strong>은 전체 처리량의 약 6.5%로 추정됨</li><li>검색엔진에 색인된 공개 웹의 텍스트는 약 <strong>602조 토큰</strong>으로, LLM이 평균 15일마다 이만큼의 텍스트를 생성한다는 뜻이지 실제로 웹에 게시한다는 뜻은 아님</li><li>가장 큰 불확실성은 <strong>중국의 토큰 사용량과 공개</strong></li></ul></div>…",
+          "contentSnippet": "2026년 한 해 동안 LLM이 생성하는 출력 토큰은 약 1경 4,650조 개로, 인류가 지금까지 축적한 디지털 텍스트 전체 추정량인 8,700조 개를 넘어설 전망임\n전 세계 토큰 지출액, 주요 사업자의 처리량 공개 자료, 외부 기관 추정치를 교차 검토한 결과, 입력과 캐시된 토큰을 제외한 출력 토큰 비중은 전체 처리량의 약 6.5%로 추정됨\n검색엔진에 색인된 공개 웹의 텍스트는 약 602조 토큰으로, LLM이 평균 15일마다 이만큼의 텍스트를 생성한다는 뜻이지 실제로 웹에 게시한다는 뜻은 아님\n가장 큰 불확실성은 중국의 토큰 사용량과 공개\n\n…",
+          "id": "https://news.hada.io/topic?id=38930",
+          "isoDate": "2026-12-13T21:40:16.000Z"
         },
         {
-          "title": "컴파일 시점에 메모리 안전성을 검사하는 C와 C++",
-          "link": "https://news.hada.io/topic?id=38906&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T11:32:37.000Z",
+          "title": "Ptolemy - Apple Silicon용 3D 가속 Mac OS 9 및 Mac OS X 에뮬레이터",
+          "link": "https://news.hada.io/topic?id=38929&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-13T20:44:58.000Z",
           "author": "neo",
-          "content": "<div><ul><li>Safe C와 Safe C++는 <strong>Clang에 내장된 정적 분석기</strong>로, ISO C와 C++에서 메모리 안전성을 검증할 수 있는 하위 집합만 허용함</li><li>포인터 연산, 검사 없는 형 변환, 이동 후 사용 등을 금지하고, <strong>안전성을 증명할 수 없는 코드</strong>는 오류로 처리하면서 수정 방법도 함께 안내함</li><li>수명, 이동, 스레드는 컴파일 시점에 검사하며, 런타임에는 컴파일러가 제거하지 못한 <strong>경계 검사</strong>와 일부 미정의 동작을 차단하는 트랩만 남음</li><li>프로젝트 자체 검증에서 <strong>Lean으로 규칙 46개를 모두 증명</strong>했으며, 실제 CVE 21건을 모두 차단하고 NIST Juliet 테스트 8,330건</li></ul></div>…",
-          "contentSnippet": "Safe C와 Safe C++는 Clang에 내장된 정적 분석기로, ISO C와 C++에서 메모리 안전성을 검증할 수 있는 하위 집합만 허용함\n포인터 연산, 검사 없는 형 변환, 이동 후 사용 등을 금지하고, 안전성을 증명할 수 없는 코드는 오류로 처리하면서 수정 방법도 함께 안내함\n수명, 이동, 스레드는 컴파일 시점에 검사하며, 런타임에는 컴파일러가 제거하지 못한 경계 검사와 일부 미정의 동작을 차단하는 트랩만 남음\n프로젝트 자체 검증에서 Lean으로 규칙 46개를 모두 증명했으며, 실제 CVE 21건을 모두 차단하고 NIST Juliet 테스트 8,330건\n\n…",
-          "id": "https://news.hada.io/topic?id=38906",
-          "isoDate": "2026-12-13T11:32:37.000Z"
+          "content": "<div><ul><li><strong>Ptolemy 1.0 베타 6</strong>에서 Mac OS 9.2.2의 독립 부팅을 지원하며, PowerPC용 Mac OS X 10.0부터 Leopard 10.5까지 원본 시스템을 수정하지 않고 실행 가능</li><li>자체 개발한 <strong>Epicycle</strong>이 커널과 드라이버를 포함한 PowerPC 코드를 ARM64로 변환하고, Hypervisor.framework를 통해 Mac의 CPU 코어에서 실행함</li><li>ATI Radeon 9700/9000과 3dfx Voodoo 5를 에뮬레이션하고, 기존 그래픽 드라이버의 2D/3D 작업을 <strong>Metal 기반 GPU 가속</strong>으로 처리함</li><li>프로젝트 측의 M4 MacBook Air 테스트에서 Geekbench 2.2 점수는 단일 G4 약 <strong>6,400점</strong>, 듀얼 G4 약 7,200점</li></ul></div>…",
+          "contentSnippet": "Ptolemy 1.0 베타 6에서 Mac OS 9.2.2의 독립 부팅을 지원하며, PowerPC용 Mac OS X 10.0부터 Leopard 10.5까지 원본 시스템을 수정하지 않고 실행 가능\n자체 개발한 Epicycle이 커널과 드라이버를 포함한 PowerPC 코드를 ARM64로 변환하고, Hypervisor.framework를 통해 Mac의 CPU 코어에서 실행함\nATI Radeon 9700/9000과 3dfx Voodoo 5를 에뮬레이션하고, 기존 그래픽 드라이버의 2D/3D 작업을 Metal 기반 GPU 가속으로 처리함\n프로젝트 측의 M4 MacBook Air 테스트에서 Geekbench 2.2 점수는 단일 G4 약 6,400점, 듀얼 G4 약 7,200점\n\n…",
+          "id": "https://news.hada.io/topic?id=38929",
+          "isoDate": "2026-12-13T20:44:58.000Z"
         },
         {
-          "title": "네이버의 물류 투자는 주주 입장에서도 일자리 측면에서도 좋지 않습니다",
-          "link": "https://news.hada.io/topic?id=38903&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T10:17:42.000Z",
-          "author": "spp00",
-          "content": "<div><p>네이버가 물류에 결국 손을 대는 듯 하더니 결국은 물류 자회사를 세웠음. 문제는 이게 주주 입장에서도 일자리 측면에서도 좋지 않다는 것입니다.</p><p>일단 주주 입장에서 보자면, 기업의 주가가 오르려면 아래의 조건 중 하나를 만족한다는 것을 시장에 보여야 합니다.</p><p>1 .사업해서 최대한 돈을 남기고, 남긴 돈으로 배당하거나, 혹은 자사주 매입 후 자사주 소각해서 주주 환원이 되고 그 액수도 꾸준히 늘 것이다.<br> 2. 당장 1은 안되지만 회사의 성장성이 커서 언젠가는 1이 될 것이다.</p><p>쿠팡과 달리 내제화 수준이 느슨하지만, 어찌됬건 </p></div>…",
-          "contentSnippet": "네이버가 물류에 결국 손을 대는 듯 하더니 결국은 물류 자회사를 세웠음. 문제는 이게 주주 입장에서도 일자리 측면에서도 좋지 않다는 것입니다.\n일단 주주 입장에서 보자면, 기업의 주가가 오르려면 아래의 조건 중 하나를 만족한다는 것을 시장에 보여야 합니다.\n1 .사업해서 최대한 돈을 남기고, 남긴 돈으로 배당하거나, 혹은 자사주 매입 후 자사주 소각해서 주주 환원이 되고 그 액수도 꾸준히 늘 것이다.\n 2. 당장 1은 안되지만 회사의 성장성이 커서 언젠가는 1이 될 것이다.\n쿠팡과 달리 내제화 수준이 느슨하지만, 어찌됬건 \n…",
-          "id": "https://news.hada.io/topic?id=38903",
-          "isoDate": "2026-12-13T10:17:42.000Z"
-        },
-        {
-          "title": "OpenAI, 11월 매출 성장률 3%로 둔화… 주요 고객 3사의 신규 모델 지출은 전작 대비 95% 감소",
-          "link": "https://news.hada.io/topic?id=38902&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T09:32:53.000Z",
+          "title": "Show HN: 보정 설정이 잠긴 IKEA 공기질 측정기, 센서의 I²C 버스에 직접 값을 써서 고치기",
+          "link": "https://news.hada.io/topic?id=38928&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-13T20:41:58.000Z",
           "author": "neo",
-          "content": "<div><ul><li>WSJ가 입수한 내부 자료에 따르면 OpenAI의 11월 매출은 전월 대비 <strong>3% 증가</strong>에 그쳤으며, 기업 고객 매출은 1%, 소비자 매출은 6% 증가함</li><li>GitHub, Jane Street, OpenRouter 3개사의 <strong>GPT-6.2 Astra 지출액은 전작 출시 초기 대비 95% 감소</strong>했으며, 이들만으로 Astra 매출 목표 미달분의 약 절반을 차지함</li><li>Google의 Gemini 4 Neon 출시 이후 OpenAI가 여름 동안 확보한 시장 점유율 일부를 잃으면서, <strong>대형 고객이 AI 모델 공급업체를 얼마나 쉽게 바꿀 수 있는지</strong> 드러남</li><li>소비자 구독부터 기업 대상 판매까지 거의 모든 사업 부문이 4분기 목표</li></ul></div>…",
-          "contentSnippet": "WSJ가 입수한 내부 자료에 따르면 OpenAI의 11월 매출은 전월 대비 3% 증가에 그쳤으며, 기업 고객 매출은 1%, 소비자 매출은 6% 증가함\nGitHub, Jane Street, OpenRouter 3개사의 GPT-6.2 Astra 지출액은 전작 출시 초기 대비 95% 감소했으며, 이들만으로 Astra 매출 목표 미달분의 약 절반을 차지함\nGoogle의 Gemini 4 Neon 출시 이후 OpenAI가 여름 동안 확보한 시장 점유율 일부를 잃으면서, 대형 고객이 AI 모델 공급업체를 얼마나 쉽게 바꿀 수 있는지 드러남\n소비자 구독부터 기업 대상 판매까지 거의 모든 사업 부문이 4분기 목표\n\n…",
-          "id": "https://news.hada.io/topic?id=38902",
-          "isoDate": "2026-12-13T09:32:53.000Z"
+          "content": "<div><ul><li><strong>ALPSTUGA ESPHome</strong>은 IKEA 공기질 측정기에 ESP32-C3 보드를 추가해 Home Assistant에서 온도 오차를 보정하고 CO₂ 센서를 재교정할 수 있는 프로젝트</li><li>IKEA 펌웨어가 사용하지 않는 <strong>온도 보정 슬롯</strong>에 값을 기록해 기기 화면과 Matter, Home Assistant에 모두 보정된 온도가 표시됨</li><li>기존 마이크로컨트롤러의 센서 읽기 통신을 해석해 별도 조회 트래픽 없이 미세먼지, 습도, 온도, CO₂ 측정값을 <strong>Wi-Fi로 전송</strong>함</li><li>ESP32-C3 자체 발열로 온도 오차가 커지는 단점이 있으며, 테스트 기기에서는 기존 1.7°C 오차에 3.3°C가 더해져 <strong>−5°C 보정</strong>이</li></ul></div>…",
+          "contentSnippet": "ALPSTUGA ESPHome은 IKEA 공기질 측정기에 ESP32-C3 보드를 추가해 Home Assistant에서 온도 오차를 보정하고 CO₂ 센서를 재교정할 수 있는 프로젝트\nIKEA 펌웨어가 사용하지 않는 온도 보정 슬롯에 값을 기록해 기기 화면과 Matter, Home Assistant에 모두 보정된 온도가 표시됨\n기존 마이크로컨트롤러의 센서 읽기 통신을 해석해 별도 조회 트래픽 없이 미세먼지, 습도, 온도, CO₂ 측정값을 Wi-Fi로 전송함\nESP32-C3 자체 발열로 온도 오차가 커지는 단점이 있으며, 테스트 기기에서는 기존 1.7°C 오차에 3.3°C가 더해져 −5°C 보정이\n\n…",
+          "id": "https://news.hada.io/topic?id=38928",
+          "isoDate": "2026-12-13T20:41:58.000Z"
         },
         {
-          "title": "Chrome과 Edge, HTML `&lt;install&gt;` 태그로 PWA 설치 지원",
-          "link": "https://news.hada.io/topic?id=38900&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T08:33:38.000Z",
+          "title": "샤누엘 추측을 증명했다는 OpenAI의 주장 [PDF]",
+          "link": "https://news.hada.io/topic?id=38927&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-13T20:38:58.000Z",
           "author": "neo",
-          "content": "<div><ul><li>Chrome과 Edge 158부터 <strong>Web Install API</strong>를 기본 지원해 웹사이트에 PWA 설치 버튼을 손쉽게 추가할 수 있음</li><li>HTML에 <strong><code>&lt;install&gt;&lt;/install&gt;</code> 한 줄</strong>만 추가하면 브라우저가 제공하는 설치 버튼이 표시되며, <code>navigator.install()</code>으로 직접 UI를 구현하는 것도 가능</li><li><strong>다른 출처의 웹 앱 설치</strong>도 지원해 앱스토어나 추천 사이트에서 페이지를 떠나지 않고 여러 웹 앱을 설치할 수 있음</li><li>설치 절차는 브라우저가 통제하므로 사용자 모르게 앱을 설치할 수 없으며, 설치된 앱은 독립된 창과 아이콘을 갖게 됨</li><li>Windows, macOS, Linux, ChromeOS에서 지원</li></ul></div>…",
-          "contentSnippet": "Chrome과 Edge 158부터 Web Install API를 기본 지원해 웹사이트에 PWA 설치 버튼을 손쉽게 추가할 수 있음\nHTML에 <install></install> 한 줄만 추가하면 브라우저가 제공하는 설치 버튼이 표시되며, navigator.install()으로 직접 UI를 구현하는 것도 가능\n다른 출처의 웹 앱 설치도 지원해 앱스토어나 추천 사이트에서 페이지를 떠나지 않고 여러 웹 앱을 설치할 수 있음\n설치 절차는 브라우저가 통제하므로 사용자 모르게 앱을 설치할 수 없으며, 설치된 앱은 독립된 창과 아이콘을 갖게 됨\nWindows, macOS, Linux, ChromeOS에서 지원\n\n…",
-          "id": "https://news.hada.io/topic?id=38900",
-          "isoDate": "2026-12-13T08:33:38.000Z"
+          "content": "샤누엘 추측을 증명했다는 OpenAI의 주장 [PDF]",
+          "contentSnippet": "샤누엘 추측을 증명했다는 OpenAI의 주장 [PDF]",
+          "id": "https://news.hada.io/topic?id=38927",
+          "isoDate": "2026-12-13T20:38:58.000Z"
         },
         {
-          "title": "Seagate, 내년 HDD 생산분 전량 판매… 가격을 계속 올려도 아직 상한선 못 찾아",
-          "link": "https://news.hada.io/topic?id=38898&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T07:32:37.000Z",
+          "title": "realloc보다 나은 방법이 있다",
+          "link": "https://news.hada.io/topic?id=38926&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-13T20:02:12.000Z",
           "author": "neo",
-          "content": "<div><ul><li>Seagate는 <strong>2027년 HDD 예상 생산량 전량</strong>에 대한 공급 계약을 마쳤으며, 납품 일정과 가격까지 확정함</li><li>추가 생산 물량은 고객이 어디까지 지불할 의향이 있는지 확인하기 위해 가격을 조금씩 올려 판매하지만, <strong>아직 가격 상한선을 찾지 못함</strong></li><li>HDD 업계의 공급 부족이 <strong>14분기 연속</strong> 이어지면서 Seagate의 매출총이익률은 약 <strong>20%에서 60%로 상승</strong></li><li>열 보조 자기 기록(HAMR) 기술과 제조 효율 개선으로 향후 2~3년간 저장 용량 기준 출하량 증가율을 20%대 중반으로 전망하며, 내년 말 <strong>50TB HDD</strong>의 적격성 검증을 시작할 예정</li><li>HAMR 기반 HDD는 제조</li></ul></div>…",
-          "contentSnippet": "Seagate는 2027년 HDD 예상 생산량 전량에 대한 공급 계약을 마쳤으며, 납품 일정과 가격까지 확정함\n추가 생산 물량은 고객이 어디까지 지불할 의향이 있는지 확인하기 위해 가격을 조금씩 올려 판매하지만, 아직 가격 상한선을 찾지 못함\nHDD 업계의 공급 부족이 14분기 연속 이어지면서 Seagate의 매출총이익률은 약 20%에서 60%로 상승\n열 보조 자기 기록(HAMR) 기술과 제조 효율 개선으로 향후 2~3년간 저장 용량 기준 출하량 증가율을 20%대 중반으로 전망하며, 내년 말 50TB HDD의 적격성 검증을 시작할 예정\nHAMR 기반 HDD는 제조\n\n…",
-          "id": "https://news.hada.io/topic?id=38898",
-          "isoDate": "2026-12-13T07:32:37.000Z"
+          "content": "<div><ul><li><code>realloc</code>처럼 메모리를 옮길 때 데이터까지 복사하는 대신, <strong>제자리 크기 조절만 시도하는 API</strong>를 두면 실패 시 처리 방식을 호출자가 선택할 수 있음</li><li>해시 테이블은 확장할 때 항목을 다시 배치해야 하므로, 새 메모리에 직접 재해싱하면 <code>realloc</code>의 <strong>불필요한 메모리 복사</strong>를 피할 수 있음</li><li>제자리 확장에 성공하면 <strong>기존 포인터의 유효성</strong>을 보장할 수 있어, 단순 복사로 옮길 수 없는 C++ 객체에도 이 최적화를 적용할 수 있음</li><li>Windows, mimalloc, jemalloc, Zig는 이미 비슷한 기능을 제공하지만 <strong>C 표준과 POSIX</strong>, Rust의 <code>Allocator</code> API에는 아</li></ul></div>…",
+          "contentSnippet": "realloc처럼 메모리를 옮길 때 데이터까지 복사하는 대신, 제자리 크기 조절만 시도하는 API를 두면 실패 시 처리 방식을 호출자가 선택할 수 있음\n해시 테이블은 확장할 때 항목을 다시 배치해야 하므로, 새 메모리에 직접 재해싱하면 realloc의 불필요한 메모리 복사를 피할 수 있음\n제자리 확장에 성공하면 기존 포인터의 유효성을 보장할 수 있어, 단순 복사로 옮길 수 없는 C++ 객체에도 이 최적화를 적용할 수 있음\nWindows, mimalloc, jemalloc, Zig는 이미 비슷한 기능을 제공하지만 C 표준과 POSIX, Rust의 Allocator API에는 아\n\n…",
+          "id": "https://news.hada.io/topic?id=38926",
+          "isoDate": "2026-12-13T20:02:12.000Z"
         },
         {
-          "title": "Show HN: No Slop UI - Claude Code와 Codex용 무료 UI 디자인 스킬",
-          "link": "https://news.hada.io/topic?id=38895&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T06:32:29.000Z",
+          "title": "옛 인터넷은 어떤 모습이었고 왜 더 나았을까?",
+          "link": "https://news.hada.io/topic?id=38925&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-13T19:43:21.000Z",
           "author": "neo",
-          "content": "<div><ul><li>프로젝트나 에이전트를 바꿀 때마다 반복하던 <strong>UI 수정 요청</strong>을 에이전트가 읽고 재사용할 수 있는 스킬 파일로 만듦</li><li>사용자가 화면에서 찾으려는 정보를 먼저 파악하고, 기존 기능을 유지하면서 <strong>최소한의 변경</strong>으로 필요한 정보가 보이도록 UI를 개선함</li><li>릴리스 관리 화면에서는 카드 목록에서 찾기 어려웠던 <strong>진행이 막힌 릴리스와 담당자</strong>를 한눈에 확인할 수 있도록 개선함</li><li>기존 화면 수정뿐 아니라 초대장을 보내기 전에 상대방의 편집 권한을 확인할 수 있도록 하는 등 <strong>UI 초안 설계</strong>에도 활용함</li><li>별도 설치 없이 사용할 수 있는 <strong>화면 검토</strong></li></ul></div>…",
-          "contentSnippet": "프로젝트나 에이전트를 바꿀 때마다 반복하던 UI 수정 요청을 에이전트가 읽고 재사용할 수 있는 스킬 파일로 만듦\n사용자가 화면에서 찾으려는 정보를 먼저 파악하고, 기존 기능을 유지하면서 최소한의 변경으로 필요한 정보가 보이도록 UI를 개선함\n릴리스 관리 화면에서는 카드 목록에서 찾기 어려웠던 진행이 막힌 릴리스와 담당자를 한눈에 확인할 수 있도록 개선함\n기존 화면 수정뿐 아니라 초대장을 보내기 전에 상대방의 편집 권한을 확인할 수 있도록 하는 등 UI 초안 설계에도 활용함\n별도 설치 없이 사용할 수 있는 화면 검토\n\n…",
-          "id": "https://news.hada.io/topic?id=38895",
-          "isoDate": "2026-12-13T06:32:29.000Z"
+          "content": "<div><ul><li>1990년대 후반부터 2000년대까지의 웹에는 독립 게시판과 개인 홈페이지가 넘쳐났고, <strong>다른 블로그를 통해 새로운 블로그를 발견했으며, 검색 엔진의 목적은 사용자를 다른 사이트로 보내는 것</strong>이었음</li><li>자신의 도메인으로 온라인 정체성을 소유하고 데이터를 경쟁 서비스로 자유롭게 옮길 수 있어 <strong>특정 서비스를 떠나는 비용이 낮았음</strong></li><li>상위 150개 콘텐츠 및 서비스 제공업체의 인터넷 트래픽 비중은 2007년 26%에서 2009년 52%로 불과 2년 만에 두 배로 증가함</li><li>소셜 플랫폼의 <strong>추천 알고리듬</strong>이 사용자의 직접적인 탐색을 대체하고, 소수 기업</li></ul></div>…",
+          "contentSnippet": "1990년대 후반부터 2000년대까지의 웹에는 독립 게시판과 개인 홈페이지가 넘쳐났고, 다른 블로그를 통해 새로운 블로그를 발견했으며, 검색 엔진의 목적은 사용자를 다른 사이트로 보내는 것이었음\n자신의 도메인으로 온라인 정체성을 소유하고 데이터를 경쟁 서비스로 자유롭게 옮길 수 있어 특정 서비스를 떠나는 비용이 낮았음\n상위 150개 콘텐츠 및 서비스 제공업체의 인터넷 트래픽 비중은 2007년 26%에서 2009년 52%로 불과 2년 만에 두 배로 증가함\n소셜 플랫폼의 추천 알고리듬이 사용자의 직접적인 탐색을 대체하고, 소수 기업\n\n…",
+          "id": "https://news.hada.io/topic?id=38925",
+          "isoDate": "2026-12-13T19:43:21.000Z"
         },
         {
-          "title": "Show GN: a&#039;log(에이로그) - 정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그 서비스",
-          "link": "https://news.hada.io/topic?id=38893&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T04:55:17.000Z",
-          "author": "ho4121e",
-          "content": "<div><p>정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그를 만들었습니다.</p><p>평소 내 생각을 글로 남기고 싶은 욕구는 있지만, 정제된 글로 정리하는 것에 피로를 느껴 글 쓰기를 미루게 되는 점,<br> 사람들의 이야기를 보고 싶지만 인스타나 유튜브 같은 플랫폼에 피로를 느꼈던 점에서 이 서비스를 만들게 되었습니다.</p><p>사람들이 생각을 공유할 때 부가적으로 생기는 비효율적인 요소가 최소화되기를 바라며 만들었습니다.</p></div>",
-          "contentSnippet": "정리되지 않은 글을 AI가 다듬어주는 텍스트 기반 블로그를 만들었습니다.\n평소 내 생각을 글로 남기고 싶은 욕구는 있지만, 정제된 글로 정리하는 것에 피로를 느껴 글 쓰기를 미루게 되는 점,\n 사람들의 이야기를 보고 싶지만 인스타나 유튜브 같은 플랫폼에 피로를 느꼈던 점에서 이 서비스를 만들게 되었습니다.\n사람들이 생각을 공유할 때 부가적으로 생기는 비효율적인 요소가 최소화되기를 바라며 만들었습니다.",
-          "id": "https://news.hada.io/topic?id=38893",
-          "isoDate": "2026-12-13T04:55:17.000Z"
-        },
-        {
-          "title": "고양이 쓰다듬기 시뮬레이터",
-          "link": "https://news.hada.io/topic?id=38891&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T04:31:08.000Z",
+          "title": "S-Transistors, 그래핀 트랜지스터 파일럿 라인 웨이퍼 수율 99.86% 발표",
+          "link": "https://news.hada.io/topic?id=38924&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-13T19:40:21.000Z",
           "author": "neo",
-          "content": "<div><ul><li>고양이의 <strong>머리나 등</strong>을 따라 쓸면 해당 부위를 쓰다듬을 수 있음</li><li>꼬리에서 바깥쪽으로 쓸면 <strong>꼬리가 늘어남</strong></li><li>꼬리 밑동보다 왼쪽으로 돌아오면 <strong>등을 쓰다듬는 동작</strong>으로 전환됨</li><li>키보드의 <strong>스페이스 키</strong>로 등을 쓰다듬을 수 있음</li><li><strong>T 키</strong>로 꼬리를 쓰다듬을 수 있음</li></ul><hr><h2>고양이 쓰다듬기 조작법</h2><ul><li><a href=\"https://pet-the-cat.pages.dev/\">고양이 쓰다듬기 시뮬레이터</a>에서는 쓰다듬는 부위와 움직이는 방향에 따라 동작이 달라짐 <ul><li><strong>머리나 등</strong>을 따라 쓸면 해당 부위를 쓰다듬음</li><li>꼬리에서 바깥쪽으로 쓸면 <strong>꼬리가 늘어나고</strong>, 꼬리 밑동보다 왼쪽으로 돌아오면 등을 쓰다듬음</li></ul></li><li>키보드에서 <strong>스페이스 키</strong>를</li></ul></div>…",
-          "contentSnippet": "고양이의 머리나 등을 따라 쓸면 해당 부위를 쓰다듬을 수 있음\n꼬리에서 바깥쪽으로 쓸면 꼬리가 늘어남\n꼬리 밑동보다 왼쪽으로 돌아오면 등을 쓰다듬는 동작으로 전환됨\n키보드의 스페이스 키로 등을 쓰다듬을 수 있음\nT 키로 꼬리를 쓰다듬을 수 있음\n\n고양이 쓰다듬기 조작법\n\n고양이 쓰다듬기 시뮬레이터에서는 쓰다듬는 부위와 움직이는 방향에 따라 동작이 달라짐 \n머리나 등을 따라 쓸면 해당 부위를 쓰다듬음\n꼬리에서 바깥쪽으로 쓸면 꼬리가 늘어나고, 꼬리 밑동보다 왼쪽으로 돌아오면 등을 쓰다듬음\n\n키보드에서 스페이스 키를\n\n…",
-          "id": "https://news.hada.io/topic?id=38891",
-          "isoDate": "2026-12-13T04:31:08.000Z"
+          "content": "<div><ul><li>S-Transistors가 150mm 웨이퍼에 제조한 <strong>그래핀 기반 조셉슨 전계효과 트랜지스터(JoFET)</strong> 2,178개 중 2,175개가 상온 전기 검사를 통과함</li><li><strong>99.86% 수율</strong>은 상온 웨이퍼 프로빙 결과로, 밀리켈빈 온도에서 초전도 특성을 검증한 결과는 아님</li><li><strong>CMOS 호환 공정</strong>으로 제조한 초전도 트랜지스터로, 표준 CMOS 수준의 게이트 전압으로 동작을 조절할 수 있도록 설계됨</li><li>희석냉동기 내부에서 저전력 스위칭, 다중화, 신호 라우팅을 수행해 큐비트 수 확장을 제한하는 <strong>동축 케이블 배선 병목</strong>을 줄이는 것이 목표임</li><li>웨이퍼 전체에서 <strong>균일한 소자 특성</strong>을</li></ul></div>…",
+          "contentSnippet": "S-Transistors가 150mm 웨이퍼에 제조한 그래핀 기반 조셉슨 전계효과 트랜지스터(JoFET) 2,178개 중 2,175개가 상온 전기 검사를 통과함\n99.86% 수율은 상온 웨이퍼 프로빙 결과로, 밀리켈빈 온도에서 초전도 특성을 검증한 결과는 아님\nCMOS 호환 공정으로 제조한 초전도 트랜지스터로, 표준 CMOS 수준의 게이트 전압으로 동작을 조절할 수 있도록 설계됨\n희석냉동기 내부에서 저전력 스위칭, 다중화, 신호 라우팅을 수행해 큐비트 수 확장을 제한하는 동축 케이블 배선 병목을 줄이는 것이 목표임\n웨이퍼 전체에서 균일한 소자 특성을\n\n…",
+          "id": "https://news.hada.io/topic?id=38924",
+          "isoDate": "2026-12-13T19:40:21.000Z"
         },
         {
-          "title": "QEMU가 당신의 시간을 낭비하고 있다",
-          "link": "https://news.hada.io/topic?id=38890&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T03:32:26.000Z",
+          "title": "오픈 웨이트 모델을 위한 결정론적 BitTorrent 인포해시",
+          "link": "https://news.hada.io/topic?id=38923&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-13T19:37:20.000Z",
           "author": "neo",
-          "content": "<div><ul><li>결정론적 가상 머신 <strong>Rewind</strong>는 NixOS 테스트에서 게스트가 유휴 상태에 들어가면 가상 시계를 다음 타이머 시점으로 앞당겨 실행 시간을 단축함</li><li>NixOS 테스트 디렉터리의 파일 1,662개 중 <strong>1,424개</strong>에 대기 작업이 있으며, 기존 QEMU 환경에서는 지정한 시간만큼 실제로 기다려야 함</li><li>90초의 대기 시간이 포함된 <code>atd</code> 테스트는 Rewind에서 가상 시간으로 91.143초가 흘렀지만 <strong>실제 실행 시간은 2.057초</strong>에 불과함</li><li>QEMU도 <code>-icount sleep=off</code>로 유휴 시간을 건너뛸 수 있지만, <strong>KVM 없이</strong> 모든 명령어를 직접 에뮬레이션해야 해 오히려 더 느림</li><li>Rew</li></ul></div>…",
-          "contentSnippet": "결정론적 가상 머신 Rewind는 NixOS 테스트에서 게스트가 유휴 상태에 들어가면 가상 시계를 다음 타이머 시점으로 앞당겨 실행 시간을 단축함\nNixOS 테스트 디렉터리의 파일 1,662개 중 1,424개에 대기 작업이 있으며, 기존 QEMU 환경에서는 지정한 시간만큼 실제로 기다려야 함\n90초의 대기 시간이 포함된 atd 테스트는 Rewind에서 가상 시간으로 91.143초가 흘렀지만 실제 실행 시간은 2.057초에 불과함\nQEMU도 -icount sleep=off로 유휴 시간을 건너뛸 수 있지만, KVM 없이 모든 명령어를 직접 에뮬레이션해야 해 오히려 더 느림\nRew\n\n…",
-          "id": "https://news.hada.io/topic?id=38890",
-          "isoDate": "2026-12-13T03:32:26.000Z"
+          "content": "<div><ul><li><strong>Canonical Packing Standard v1</strong>은 서로 다른 도구가 동일한 모델 폴더에서 같은 토렌트를 생성할 수 있도록 패키징 규칙을 표준화함</li><li>기존 BitTorrent 명세는 조각 크기, 파일 순서, 패딩 방식 등에 선택의 여지를 남겨 같은 파일도 <strong>인포해시가 달라지고 스웜이 분리</strong>될 수 있음</li><li>항상 <strong>v1과 v2를 결합한 하이브리드 토렌트</strong>를 사용하고, 경로 구성요소별 UTF-8 바이트 정렬 순서와 전체 파일 크기에 따른 조각 크기 계산법을 고정함</li><li>v1은 패딩을 포함한 파일 스트림을 조각별로 SHA-1으로 해싱하고, v2는 파일별로 16 KiB 블록 기반의 <strong>SHA-25</strong></li></ul></div>…",
+          "contentSnippet": "Canonical Packing Standard v1은 서로 다른 도구가 동일한 모델 폴더에서 같은 토렌트를 생성할 수 있도록 패키징 규칙을 표준화함\n기존 BitTorrent 명세는 조각 크기, 파일 순서, 패딩 방식 등에 선택의 여지를 남겨 같은 파일도 인포해시가 달라지고 스웜이 분리될 수 있음\n항상 v1과 v2를 결합한 하이브리드 토렌트를 사용하고, 경로 구성요소별 UTF-8 바이트 정렬 순서와 전체 파일 크기에 따른 조각 크기 계산법을 고정함\nv1은 패딩을 포함한 파일 스트림을 조각별로 SHA-1으로 해싱하고, v2는 파일별로 16 KiB 블록 기반의 SHA-25\n\n…",
+          "id": "https://news.hada.io/topic?id=38923",
+          "isoDate": "2026-12-13T19:37:20.000Z"
         },
         {
-          "title": "Acorn Computers 공동 창업자 Chris Curry, 향년 80세로 별세",
-          "link": "https://news.hada.io/topic?id=38885&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T02:39:38.000Z",
+          "title": "A12Z SoC를 탑재한 2020년형 iPad Pro에서 Debian Linux 구동",
+          "link": "https://news.hada.io/topic?id=38922&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-13T18:52:09.000Z",
           "author": "neo",
-          "content": "<div><ul><li><strong>BBC Micro</strong>를 개발해 영국 학생 한 세대가 IT를 처음 접하는 데 기여한 Chris Curry가 80세로 별세함</li><li>Curry는 1978년 12월 영국 케임브리지에서 Hermann Hauser, Andy Hopper와 함께 <strong>Acorn Computers</strong>를 설립함</li><li>1980~1990년대 영국 교실에서는 <strong>BBC Micro</strong>와 <strong>Archimedes</strong> 등 Acorn 컴퓨터가 널리 쓰임</li><li>Acorn이 개발한 <strong>최초의 Arm 프로세서</strong>는 BBC Micro에서 처음 상용화됨</li><li><strong>Arm</strong>은 최초의 Arm 프로세서가 탄생할 토대를 마련한 Curry를 <strong>컴퓨팅 선구자</strong>로 기림</li></ul><hr><h2>Chris Curry와 Acorn Computers의 창업</h2><ul><li>영국 컴퓨터 과학계의 주요 인물인 <strong>Chris Curry</strong></li></ul></div>…",
-          "contentSnippet": "BBC Micro를 개발해 영국 학생 한 세대가 IT를 처음 접하는 데 기여한 Chris Curry가 80세로 별세함\nCurry는 1978년 12월 영국 케임브리지에서 Hermann Hauser, Andy Hopper와 함께 Acorn Computers를 설립함\n1980~1990년대 영국 교실에서는 BBC Micro와 Archimedes 등 Acorn 컴퓨터가 널리 쓰임\nAcorn이 개발한 최초의 Arm 프로세서는 BBC Micro에서 처음 상용화됨\nArm은 최초의 Arm 프로세서가 탄생할 토대를 마련한 Curry를 컴퓨팅 선구자로 기림\n\nChris Curry와 Acorn Computers의 창업\n\n영국 컴퓨터 과학계의 주요 인물인 Chris Curry\n\n…",
-          "id": "https://news.hada.io/topic?id=38885",
-          "isoDate": "2026-12-13T02:39:38.000Z"
+          "content": "<div><ul><li>11인치 iPad Pro 2세대에서 iPadOS를 그대로 유지하면서 내부 저장장치의 이미지 파일로 <strong>Debian 13과 GNOME</strong>을 구동함</li><li>Linux로 부팅할 때마다 외부 <strong>RP2350 보드</strong>와 부트 ROM 익스플로잇이 필요하며, 개발자 환경에서 시도당 성공률은 약 60%임</li><li><strong>120Hz 디스플레이</strong>, 멀티터치, GPU 가속, 하드웨어 동영상 디코딩, Wi-Fi, Bluetooth, 외부 디스플레이 등이 동작함</li><li>카메라, Face ID, Apple Pencil, 깊은 절전 모드 등은 지원하지 않으며, 스피커는 <strong>보호 기능 부재</strong>로 기본 비활성화됨</li><li><strong>기기 한 대에서 테스트</strong>한 개발용 환경으로, GPU 드라이버의 커</li></ul></div>…",
+          "contentSnippet": "11인치 iPad Pro 2세대에서 iPadOS를 그대로 유지하면서 내부 저장장치의 이미지 파일로 Debian 13과 GNOME을 구동함\nLinux로 부팅할 때마다 외부 RP2350 보드와 부트 ROM 익스플로잇이 필요하며, 개발자 환경에서 시도당 성공률은 약 60%임\n120Hz 디스플레이, 멀티터치, GPU 가속, 하드웨어 동영상 디코딩, Wi-Fi, Bluetooth, 외부 디스플레이 등이 동작함\n카메라, Face ID, Apple Pencil, 깊은 절전 모드 등은 지원하지 않으며, 스피커는 보호 기능 부재로 기본 비활성화됨\n기기 한 대에서 테스트한 개발용 환경으로, GPU 드라이버의 커\n\n…",
+          "id": "https://news.hada.io/topic?id=38922",
+          "isoDate": "2026-12-13T18:52:09.000Z"
         },
         {
-          "title": "OpenAI의 확장 리만 가설 증명, Lean 검증 통과",
-          "link": "https://news.hada.io/topic?id=38884&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T02:36:38.000Z",
+          "title": "J. R. R. 톨킨의 작품이 세월이 흘러도 빛바래지 않는 이유",
+          "link": "https://news.hada.io/topic?id=38921&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-13T18:49:09.000Z",
           "author": "neo",
-          "content": "<div><ul><li>OpenAI가 제출한 <strong>리만 가설(RH), 일반화 리만 가설(GRH), 확장 리만 가설(ERH)</strong> 과 헤케 및 아르틴 L-함수에 관한 정리까지 총 5개가 형식 검증을 통과함</li><li>Mathlib 위에 작성된 <strong>1,081개 모듈, 199,784줄의 Lean 코드</strong>를 네트워크가 차단된 샌드박스에서 빌드하고 검증함</li><li>정리 5개 모두 <strong>Lean의 기본 공리 3개</strong>에만 의존하며, 증명에 사용된 Mathlib와 의존성 패키지는 별도로 준비한 원본과 바이트 단위로 일치함</li><li>Lean 기본 커널과 강화된 검증용 커널을 비롯해 <strong>con-leche, con-ron, nanoda, lean4lean</strong> 등 여러 검증기에서 증명을 확인함</li><li>검증</li></ul></div>…",
-          "contentSnippet": "OpenAI가 제출한 리만 가설(RH), 일반화 리만 가설(GRH), 확장 리만 가설(ERH) 과 헤케 및 아르틴 L-함수에 관한 정리까지 총 5개가 형식 검증을 통과함\nMathlib 위에 작성된 1,081개 모듈, 199,784줄의 Lean 코드를 네트워크가 차단된 샌드박스에서 빌드하고 검증함\n정리 5개 모두 Lean의 기본 공리 3개에만 의존하며, 증명에 사용된 Mathlib와 의존성 패키지는 별도로 준비한 원본과 바이트 단위로 일치함\nLean 기본 커널과 강화된 검증용 커널을 비롯해 con-leche, con-ron, nanoda, lean4lean 등 여러 검증기에서 증명을 확인함\n검증\n\n…",
-          "id": "https://news.hada.io/topic?id=38884",
-          "isoDate": "2026-12-13T02:36:38.000Z"
+          "content": "<div><ul><li>『반지의 제왕』은 40개 이상의 언어로 <strong>1억 5천만 부</strong>가 판매됐으며, Dungeons &amp; Dragons부터 왕좌의 게임까지 이후 등장한 판타지 작품에 지대한 영향을 미침</li><li>톨킨의 독창성은 세계관의 모든 것을 설명하는 대신, 곳곳에 암시적인 디테일을 배치해 <strong>독자의 상상력이 빈틈을 채우도록 한 것</strong>에 있음</li><li>권력이 인간을 타락시키는 과정을 그린 『반지의 제왕』은 오늘날에도 유효하며, 전직 Anthropic 직원은 <strong>초지능 AI를 절대반지에 비유</strong>하기도 함</li><li>실리콘밸리 창업자들은 자신을 영웅의 여정에 나선 인물로 여기고, <strong>Anduril과 Palantir</strong>처럼 톨킨</li></ul></div>…",
+          "contentSnippet": "『반지의 제왕』은 40개 이상의 언어로 1억 5천만 부가 판매됐으며, Dungeons & Dragons부터 왕좌의 게임까지 이후 등장한 판타지 작품에 지대한 영향을 미침\n톨킨의 독창성은 세계관의 모든 것을 설명하는 대신, 곳곳에 암시적인 디테일을 배치해 독자의 상상력이 빈틈을 채우도록 한 것에 있음\n권력이 인간을 타락시키는 과정을 그린 『반지의 제왕』은 오늘날에도 유효하며, 전직 Anthropic 직원은 초지능 AI를 절대반지에 비유하기도 함\n실리콘밸리 창업자들은 자신을 영웅의 여정에 나선 인물로 여기고, Anduril과 Palantir처럼 톨킨\n\n…",
+          "id": "https://news.hada.io/topic?id=38921",
+          "isoDate": "2026-12-13T18:49:09.000Z"
         },
         {
-          "title": "Home Assistant 2026.12.2 긴급 보안 업데이트",
-          "link": "https://news.hada.io/topic?id=38882&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T01:32:37.000Z",
+          "title": "극심한 더위 속에서 모의 피부 온도를 면 원단보다 최대 12°C 낮춘 기능성 원단",
+          "link": "https://news.hada.io/topic?id=38920&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-13T18:46:08.000Z",
           "author": "neo",
-          "content": "<div><ul><li>Home Assistant는 JSON 처리에 사용하는 Python 라이브러리 <strong>orjson</strong>에서 심각한 보안 취약점이 발견돼 <strong>2026.12.2</strong>로 즉시 업데이트할 것을 권고함</li><li>신뢰할 수 없는 데이터를 직렬화할 때 <strong>임의 코드 실행</strong>이 가능하며, 신뢰할 수 없는 JSON을 파싱할 때 공격자가 <strong>애플리케이션이 읽는 내용을 조작</strong>할 수 있음</li><li>현재까지 Home Assistant 인스턴스에서 해당 취약점이 <strong>실제로 악용됐다는 증거는 없음</strong></li><li>Nabu Casa는 예방 조치로 <strong>2026.12.1 이하</strong> 버전의 Home Assistant Link 원격 접속을 차단했으며, 업데이트하면 정상적으로 이용할 수 있음</li><li>Home Ass</li></ul></div>…",
-          "contentSnippet": "Home Assistant는 JSON 처리에 사용하는 Python 라이브러리 orjson에서 심각한 보안 취약점이 발견돼 2026.12.2로 즉시 업데이트할 것을 권고함\n신뢰할 수 없는 데이터를 직렬화할 때 임의 코드 실행이 가능하며, 신뢰할 수 없는 JSON을 파싱할 때 공격자가 애플리케이션이 읽는 내용을 조작할 수 있음\n현재까지 Home Assistant 인스턴스에서 해당 취약점이 실제로 악용됐다는 증거는 없음\nNabu Casa는 예방 조치로 2026.12.1 이하 버전의 Home Assistant Link 원격 접속을 차단했으며, 업데이트하면 정상적으로 이용할 수 있음\nHome Ass\n\n…",
-          "id": "https://news.hada.io/topic?id=38882",
-          "isoDate": "2026-12-13T01:32:37.000Z"
+          "content": "<div><ul><li>킹압둘라과학기술대학교(KAUST) 연구진이 전기 없이 피부 온도를 낮추면서 땀에 젖은 옷에서 세균 증식을 억제하는 <strong>Anti-B 원단</strong>을 개발함</li><li>천연 항균 소재인 <strong>키토산</strong>과 발수성 플라스틱인 <strong>폴리옥시메틸렌</strong> 사이의 수소 결합을 이용해 고분자 광섬유 자체에 항균 기능을 구현함</li><li>고온다습한 야외 실험에서 <strong>모의 피부 온도</strong>가 면 원단보다 최대 <strong>12.3°C</strong> 낮았으며, 땀을 모사한 조건에서도 냉각 성능이 유지됨</li><li><strong>자원자 1명</strong>이 티셔츠를 입고 비교한 결과, Anti-B 쪽 피부 온도가 시판 냉감 원단 쪽보다 <strong>최대 5.1°C</strong> 낮았음</li><li>4개 균주를 대상으로 한 실</li></ul></div>…",
+          "contentSnippet": "킹압둘라과학기술대학교(KAUST) 연구진이 전기 없이 피부 온도를 낮추면서 땀에 젖은 옷에서 세균 증식을 억제하는 Anti-B 원단을 개발함\n천연 항균 소재인 키토산과 발수성 플라스틱인 폴리옥시메틸렌 사이의 수소 결합을 이용해 고분자 광섬유 자체에 항균 기능을 구현함\n고온다습한 야외 실험에서 모의 피부 온도가 면 원단보다 최대 12.3°C 낮았으며, 땀을 모사한 조건에서도 냉각 성능이 유지됨\n자원자 1명이 티셔츠를 입고 비교한 결과, Anti-B 쪽 피부 온도가 시판 냉감 원단 쪽보다 최대 5.1°C 낮았음\n4개 균주를 대상으로 한 실\n\n…",
+          "id": "https://news.hada.io/topic?id=38920",
+          "isoDate": "2026-12-13T18:46:08.000Z"
         },
         {
-          "title": "Mason - Postgres의 집계 쿼리를 빠르게 처리하는 컬럼형 읽기 복제본",
-          "link": "https://news.hada.io/topic?id=38881&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T00:30:02.000Z",
-          "author": "xguru",
-          "content": "<div><ul><li>Postgres에서 필요한 데이터만 복제해 <strong>DuckDB의 컬럼형 저장소</strong>에 담고, 대시보드와 리포트의 집계 쿼리를 복제본에서 처리함</li><li>월별 매출처럼 많은 행을 집계할 때 <strong>쿼리에 필요한 열만 읽어</strong> 처리 속도를 높임</li><li><strong>기존 Postgres 드라이버와 SQL을 그대로 사용</strong>해 Metabase, Grafana 같은 BI 도구를 연결할 수 있음. 지원하지 않는 쿼리는 오류와 함께 대안을 안내함</li><li>테이블마다 <strong>수동 갱신, 주기적 조회, 논리 복제</strong> 중 선택 가능. 주기적 조회는 매번 테이블 전체를 읽고, 논리 복제는 변경분을 반영</li><li><a href=\"https://github.com/embeddable-hq/mason-data#speed\">프로젝트 벤치마크</a>에서 <strong>주문 1억 건의 월별 매</strong></li></ul></div>…",
-          "contentSnippet": "Postgres에서 필요한 데이터만 복제해 DuckDB의 컬럼형 저장소에 담고, 대시보드와 리포트의 집계 쿼리를 복제본에서 처리함\n월별 매출처럼 많은 행을 집계할 때 쿼리에 필요한 열만 읽어 처리 속도를 높임\n기존 Postgres 드라이버와 SQL을 그대로 사용해 Metabase, Grafana 같은 BI 도구를 연결할 수 있음. 지원하지 않는 쿼리는 오류와 함께 대안을 안내함\n테이블마다 수동 갱신, 주기적 조회, 논리 복제 중 선택 가능. 주기적 조회는 매번 테이블 전체를 읽고, 논리 복제는 변경분을 반영\n프로젝트 벤치마크에서 주문 1억 건의 월별 매\n\n…",
-          "id": "https://news.hada.io/topic?id=38881",
-          "isoDate": "2026-12-13T00:30:02.000Z"
-        },
-        {
-          "title": "하드웨어 비용 급등이 2027년 이후 Wikimedia 커뮤니티에 미칠 영향",
-          "link": "https://news.hada.io/topic?id=38880&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T00:09:06.000Z",
+          "title": "게임 개발 경험 없이 AI로 3주 만에 고향을 144km² 오픈 월드로 만들었다",
+          "link": "https://news.hada.io/topic?id=38919&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-13T18:43:08.000Z",
           "author": "neo",
-          "content": "<div><ul><li>AI 데이터센터 확산으로 주요 부품의 공급 부족이 이어지면서 Wikimedia 재단의 <strong>하드웨어 비용이 2025년 12월 이후 3배</strong>로 늘었으며, 단기간에 완화될 조짐이 없음</li><li>자체 서버 약 2,500대를 운영하는 재단의 연간 하드웨어 구매 비용은 기존 400만~500만 달러에서 <strong>이번 회계연도 1,300만 달러</strong>로 늘어남</li><li><strong>AI 봇과 스크래퍼 트래픽</strong>이 급증하면 직원이 직접 대응해야 하는 경우가 많고, 서비스 안정성을 유지하려면 여분의 서버 용량도 확보해야 함</li><li>자원봉사자와 신규 독자를 위한 기능을 개발하고 커뮤니티 개발자에게 <strong>자체 호스팅 LLM</strong>을 제공</li></ul></div>…",
-          "contentSnippet": "AI 데이터센터 확산으로 주요 부품의 공급 부족이 이어지면서 Wikimedia 재단의 하드웨어 비용이 2025년 12월 이후 3배로 늘었으며, 단기간에 완화될 조짐이 없음\n자체 서버 약 2,500대를 운영하는 재단의 연간 하드웨어 구매 비용은 기존 400만~500만 달러에서 이번 회계연도 1,300만 달러로 늘어남\nAI 봇과 스크래퍼 트래픽이 급증하면 직원이 직접 대응해야 하는 경우가 많고, 서비스 안정성을 유지하려면 여분의 서버 용량도 확보해야 함\n자원봉사자와 신규 독자를 위한 기능을 개발하고 커뮤니티 개발자에게 자체 호스팅 LLM을 제공\n\n…",
-          "id": "https://news.hada.io/topic?id=38880",
-          "isoDate": "2026-12-13T00:09:06.000Z"
+          "content": "<div><ul><li>게임이나 3D 모델을 만들어 본 적 없는 개발자가 폴란드의 고향 마을을 <strong>3주 만에 144km² 규모의 <a href=\"https://kudowa-zdroj.kotrys.dev/?lang=en\">오픈 월드 게임</a></strong> 으로 구현함</li><li>처음에는 관광 안내용 가상 지도를 만들려 했지만, 딸들이 게임 안에서 할아버지 할머니 댁까지 걸어갈 수 있느냐고 묻자 체코 국경 너머까지 탐험할 수 있는 게임으로 확장함</li><li><strong>10년 된 Echo Dot과 Mac Studio</strong>를 연결한 음성 비서 Jarvis로 게임 대부분을 제작했으며, OpenClaw가 대화를 관리하고 Codex가 구현을 맡음</li><li>OpenStreetMap과 라이다 데이터를 결합하고 Blender와 Three.js로 3D 세계를 구현했으며, 지도</li></ul></div>…",
+          "contentSnippet": "게임이나 3D 모델을 만들어 본 적 없는 개발자가 폴란드의 고향 마을을 3주 만에 144km² 규모의 오픈 월드 게임 으로 구현함\n처음에는 관광 안내용 가상 지도를 만들려 했지만, 딸들이 게임 안에서 할아버지 할머니 댁까지 걸어갈 수 있느냐고 묻자 체코 국경 너머까지 탐험할 수 있는 게임으로 확장함\n10년 된 Echo Dot과 Mac Studio를 연결한 음성 비서 Jarvis로 게임 대부분을 제작했으며, OpenClaw가 대화를 관리하고 Codex가 구현을 맡음\nOpenStreetMap과 라이다 데이터를 결합하고 Blender와 Three.js로 3D 세계를 구현했으며, 지도\n\n…",
+          "id": "https://news.hada.io/topic?id=38919",
+          "isoDate": "2026-12-13T18:43:08.000Z"
+        },
+        {
+          "title": "Zinc: FPGA에 구현한 OCaml 바이트코드 CPU",
+          "link": "https://news.hada.io/topic?id=38918&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-13T17:46:36.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>Digilent Nexys A7-100T 보드에 OCaml 바이트코드를 직접 실행하는 CPU를 구현해, 개발 12일 만에 <strong>OCaml 5.5.2 대화형 환경</strong>(톱레벨)을 수정 없이 구동함</li><li>CPU 자체를 OCaml 기반 하드웨어 설계 라이브러리 <strong>Hardcaml</strong>로 작성하고, <code>ocamlrund</code>의 실행 상태와 시뮬레이션 결과를 명령어마다 비교해 검증함</li><li>가비지 컬렉션, 클로저, 효과 처리기 등을 하드웨어로 구현하고 입출력 등 나머지 런타임 기능은 <strong>Raspberry Pi 5</strong>에 위임해 OCaml 공식 테스트 215개 중 142개를 통과함</li><li>50MHz에서 바이트코드 명령어당 평균 <strong>4.5사이클</strong>이 걸려 Xeon에서 실행</li></ul></div>…",
+          "contentSnippet": "Digilent Nexys A7-100T 보드에 OCaml 바이트코드를 직접 실행하는 CPU를 구현해, 개발 12일 만에 OCaml 5.5.2 대화형 환경(톱레벨)을 수정 없이 구동함\nCPU 자체를 OCaml 기반 하드웨어 설계 라이브러리 Hardcaml로 작성하고, ocamlrund의 실행 상태와 시뮬레이션 결과를 명령어마다 비교해 검증함\n가비지 컬렉션, 클로저, 효과 처리기 등을 하드웨어로 구현하고 입출력 등 나머지 런타임 기능은 Raspberry Pi 5에 위임해 OCaml 공식 테스트 215개 중 142개를 통과함\n50MHz에서 바이트코드 명령어당 평균 4.5사이클이 걸려 Xeon에서 실행\n\n…",
+          "id": "https://news.hada.io/topic?id=38918",
+          "isoDate": "2026-12-13T17:46:36.000Z"
+        },
+        {
+          "title": "RSCode - AI 에이전트가 Rust로 재구현한 VS Code",
+          "link": "https://news.hada.io/topic?id=38917&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-13T17:43:36.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>VS Code의 워크벤치, 편집기, 서비스를 <strong>Rust와 GPUI 기반 네이티브 앱</strong>으로 재구현하고 기존 UI, 단축키, 설정과 확장 API를 유지함</li><li>기존 VS Code 확장 프로그램은 <strong>Bun에서 구동하는 VS Code 자체 확장 호스트</strong>를 통해 수정 없이 실행할 수 있으며, Open VSX에서 설치 가능</li><li>자체 벤치마크에서 파일 21,627개가 포함된 VS Code 소스 폴더를 열었을 때 CPU 안정화까지 <strong>1.9초</strong>, 최대 메모리 점유량은 <strong>199MiB</strong>로, VS Code의 12.6초, 1,153MiB보다 낮았음</li><li>이식 대상으로 선정한 442개 구성 요소가 모두 자체 검증을 통과했으며, AI 기능, Microsof</li></ul></div>…",
+          "contentSnippet": "VS Code의 워크벤치, 편집기, 서비스를 Rust와 GPUI 기반 네이티브 앱으로 재구현하고 기존 UI, 단축키, 설정과 확장 API를 유지함\n기존 VS Code 확장 프로그램은 Bun에서 구동하는 VS Code 자체 확장 호스트를 통해 수정 없이 실행할 수 있으며, Open VSX에서 설치 가능\n자체 벤치마크에서 파일 21,627개가 포함된 VS Code 소스 폴더를 열었을 때 CPU 안정화까지 1.9초, 최대 메모리 점유량은 199MiB로, VS Code의 12.6초, 1,153MiB보다 낮았음\n이식 대상으로 선정한 442개 구성 요소가 모두 자체 검증을 통과했으며, AI 기능, Microsof\n\n…",
+          "id": "https://news.hada.io/topic?id=38917",
+          "isoDate": "2026-12-13T17:43:36.000Z"
+        },
+        {
+          "title": "새 리눅스 서버에서 가장 먼저 할 일 - 초기 설정 체크리스트",
+          "link": "https://news.hada.io/topic?id=38916&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-13T17:40:36.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>지난 10년간 여러 업체의 서버 수십 대를 사용하며 다듬은 <strong>개인용 서버 초기 설정 체크리스트</strong>로, Debian 설치부터 HTTPS 접속 확인까지 단계별 명령어와 함께 정리</li><li>VPS, Raspberry Pi, 전용 서버 등에 적용할 수 있으며 DNS 설정, 시스템 업데이트, 사용자 계정 생성, 셸 환경과 dotfiles 구성까지 포함</li><li>첫 로그인 후에는 sudo 권한이 있는 일반 계정으로 전환하고, <strong>SSH 키 인증</strong>이 정상적으로 작동하는지 확인한 뒤 최소한 root 계정의 비밀번호 인증은 비활성화함</li><li><strong>UFW</strong>로 필요한 포트만 허용하고, <code>unattended-upgrades</code>로 보안 업데이트를</li></ul></div>…",
+          "contentSnippet": "지난 10년간 여러 업체의 서버 수십 대를 사용하며 다듬은 개인용 서버 초기 설정 체크리스트로, Debian 설치부터 HTTPS 접속 확인까지 단계별 명령어와 함께 정리\nVPS, Raspberry Pi, 전용 서버 등에 적용할 수 있으며 DNS 설정, 시스템 업데이트, 사용자 계정 생성, 셸 환경과 dotfiles 구성까지 포함\n첫 로그인 후에는 sudo 권한이 있는 일반 계정으로 전환하고, SSH 키 인증이 정상적으로 작동하는지 확인한 뒤 최소한 root 계정의 비밀번호 인증은 비활성화함\nUFW로 필요한 포트만 허용하고, unattended-upgrades로 보안 업데이트를\n\n…",
+          "id": "https://news.hada.io/topic?id=38916",
+          "isoDate": "2026-12-13T17:40:36.000Z"
         }
       ]
     },
@@ -381,235 +381,235 @@
       "category": "news",
       "data": [
         {
-          "creator": "이화영",
-          "title": "경북 안동서 둔기로 아내 숨지게 한 남편 체포",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214020604m3Q",
-          "pubDate": "Mon, 14 Dec 2026 02:06:06 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214020604m3Q_01_i.jpg\" alt=\"\"><span class=\"yna_title\">경찰 로고</span><span class=\"yna_caption\">[연합뉴스 자료. 촬영 정종호]</span><span class=\"yna_description\">[연합뉴스 자료. 촬영 정종호]</span></div>\n경북 안동에서 40대 남성이 둔기를 휘둘러 아내를 숨지게 한 혐의로 경찰에 붙잡혔습니다.\n\nA씨는 어젯밤(13일) 8시 40분쯤 안동시 안기동의 아파트에서 아내 B씨를 살해한 혐의를 받습니다.\n\n현장에 출동한 경찰에 의해 A씨는 살인 혐의로 체포됐습니다.\n\n경찰은 A씨를 상대로 정확한 사건 경위를 조사하고 있습니다.\n\n#안동 #살인\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이화영(hwa@yna.co.kr)",
-          "content:encodedSnippet": "경찰 로고[연합뉴스 자료. 촬영 정종호][연합뉴스 자료. 촬영 정종호]\n경북 안동에서 40대 남성이 둔기를 휘둘러 아내를 숨지게 한 혐의로 경찰에 붙잡혔습니다.\n\nA씨는 어젯밤(13일) 8시 40분쯤 안동시 안기동의 아파트에서 아내 B씨를 살해한 혐의를 받습니다.\n\n현장에 출동한 경찰에 의해 A씨는 살인 혐의로 체포됐습니다.\n\n경찰은 A씨를 상대로 정확한 사건 경위를 조사하고 있습니다.\n\n#안동 #살인\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이화영(hwa@yna.co.kr)",
+          "creator": "김채영",
+          "title": "코스피, 1.95% 상승한 5,163.16 출발…코스닥도 2%대 상승",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214091203rUg",
+          "pubDate": "Mon, 14 Dec 2026 09:12:04 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214091203rUg_01_i.jpg\" alt=\"\"><span class=\"yna_title\">[코스피] 98.84p(1.95%) 오른 5,163.16(개장) - 2026년 12월 14일</span><span class=\"yna_caption\">[연합뉴스 제공]</span><span class=\"yna_description\">[연합뉴스 제공]</span></div>\n코스피가 5,100선에서 상승 출발했습니다.\n\n오늘(14일) 코스피는 전 거래일(11일)보다 1.95% 상승한 5,163.16에 거래를 시작했습니다.\n\n오전 9시 10분 현재 5,157.71에 거래되고 있습니다.\n\n코스닥 지수도 전 거래일보다 2.04% 오른 722.30에 출발했습니다.\n\n한편 서울 외환시장에서 원·달러 환율은 1,320원 중반대를 보이고 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김채영(chaechae@yna.co.kr)",
+          "content:encodedSnippet": "[코스피] 98.84p(1.95%) 오른 5,163.16(개장) - 2026년 12월 14일[연합뉴스 제공][연합뉴스 제공]\n코스피가 5,100선에서 상승 출발했습니다.\n\n오늘(14일) 코스피는 전 거래일(11일)보다 1.95% 상승한 5,163.16에 거래를 시작했습니다.\n\n오전 9시 10분 현재 5,157.71에 거래되고 있습니다.\n\n코스닥 지수도 전 거래일보다 2.04% 오른 722.30에 출발했습니다.\n\n한편 서울 외환시장에서 원·달러 환율은 1,320원 중반대를 보이고 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김채영(chaechae@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214020604m3Q_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214091203rUg_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "이화영",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214020604m3Q#comments",
-          "content": "경찰 로고[연합뉴스 자료. 촬영 정종호][연합뉴스 자료. 촬영 정종호] 경북 안동에서 40대 남성이 둔기를 휘둘러 아내를 숨지게 한 혐의로 경찰에 붙잡혔습니다. A씨는 어젯밤(13일) 8시 40분쯤 안동시 안기동의 아파트에서 아내 B씨를 살해한 혐의를 받습니다. 현장에 출동한 경찰에 의해 A씨는 살인 혐의로 체포됐습니다. 경찰은 A씨를 상대로 정확한 사건 경위를 조사하고 있습니다. #안동 #살인 연합뉴스TV 기사문의 및 제보 : 카톡/라인...",
-          "contentSnippet": "경찰 로고[연합뉴스 자료. 촬영 정종호][연합뉴스 자료. 촬영 정종호] 경북 안동에서 40대 남성이 둔기를 휘둘러 아내를 숨지게 한 혐의로 경찰에 붙잡혔습니다. A씨는 어젯밤(13일) 8시 40분쯤 안동시 안기동의 아파트에서 아내 B씨를 살해한 혐의를 받습니다. 현장에 출동한 경찰에 의해 A씨는 살인 혐의로 체포됐습니다. 경찰은 A씨를 상대로 정확한 사건 경위를 조사하고 있습니다. #안동 #살인 연합뉴스TV 기사문의 및 제보 : 카톡/라인...",
-          "guid": "AKR20261214020604m3Q",
+          "dc:creator": "김채영",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214091203rUg#comments",
+          "content": "[코스피] 98.84p(1.95%) 오른 5,163.16(개장) - 2026년 12월 14일[연합뉴스 제공][연합뉴스 제공] 코스피가 5,100선에서 상승 출발했습니다. 오늘(14일) 코스피는 전 거래일(11일)보다 1.95% 상승한 5,163.16에 거래를 시작했습니다. 오전 9시 10분 현재 5,157.71에 거래되고 있습니다. 코스닥 지수도 전 거래일보다 2.04% 오른 722.30에 출발했습니다. 한편 서울 외환시장에서 원·달러 환...",
+          "contentSnippet": "[코스피] 98.84p(1.95%) 오른 5,163.16(개장) - 2026년 12월 14일[연합뉴스 제공][연합뉴스 제공] 코스피가 5,100선에서 상승 출발했습니다. 오늘(14일) 코스피는 전 거래일(11일)보다 1.95% 상승한 5,163.16에 거래를 시작했습니다. 오전 9시 10분 현재 5,157.71에 거래되고 있습니다. 코스닥 지수도 전 거래일보다 2.04% 오른 722.30에 출발했습니다. 한편 서울 외환시장에서 원·달러 환...",
+          "guid": "AKR20261214091203rUg",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-13T17:06:06.000Z"
+          "isoDate": "2026-12-14T00:12:04.000Z"
         },
         {
-          "creator": "정호진",
-          "title": "美무역대표 \"바이든 정부, 중국서 韓기업의 칩생산 확충 방치\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214012043D8L",
-          "pubDate": "Mon, 14 Dec 2026 01:20:43 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214012043D8L_01_i.jpg\" alt=\"\"><span class=\"yna_title\">제이미슨 그리어 미 USTR 대표</span><span class=\"yna_caption\">[AP=연합뉴스 자료사진. 재판매 및 DB 금지]</span><span class=\"yna_description\">[AP=연합뉴스 자료사진. 재판매 및 DB 금지]</span></div>\n제이미슨 그리어 미국 무역대표부(USTR) 대표가 조 바이든 전 행정부의 대중국 반도체 수출통제 정책을 비판하면서 한국 기업들의 중국 내 대규모 생산능력 확충을 방치한 점을 지적했습니다.\n\n그리어 대표는 현지시간 13일 ABC 방송 '디스 위크' 인터뷰에서 바이든 행정부가 수출통제를 잘했다는 취지의 지나 러몬도 전 상무장관의 주장에 동의하지 않는다며 이같이 밝혔습니다.\n\n그는 \"그들은 언제든 (첨단 반도체에 대한 중국의) 간접적 또는 원격 접근이나 밀수를 차단할 수 있었다\"며 \"그들은 한국 기업들이 중국에서 대규모 생산능력을 확충하도록 놔뒀다\"고 말했습니다.\n\n이어 \"그들이 마치 정의의 사도라도 되는 것처럼 생각하는 것은 내게 터무니없게 느껴진다\"고 덧붙였습니다.\n\n구체적인 기업명이나 생산 품목을 언급하지 않았으나, 발언의 맥락상 삼성전자와 SK하이닉스의 중국 내 반도체 생산시설에 대한 바이든 행정부의 수출통제 예외 조치를 염두에 둔 것이란 해석이 나옵니다.\n\n그리어 대표는 지난 10일에도 파이낸셜타임스(FT) 기고에서 한국 자동차 기업들이 중국산 부품으로 만든 차량을 한미 자유무역협정(FTA)을 활용해 미국에 수출하는 행태를 비판한 바 있습니다.\n\n#그리어 #USTR\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정호진(hojeans@yna.co.kr)",
-          "content:encodedSnippet": "제이미슨 그리어 미 USTR 대표[AP=연합뉴스 자료사진. 재판매 및 DB 금지][AP=연합뉴스 자료사진. 재판매 및 DB 금지]\n제이미슨 그리어 미국 무역대표부(USTR) 대표가 조 바이든 전 행정부의 대중국 반도체 수출통제 정책을 비판하면서 한국 기업들의 중국 내 대규모 생산능력 확충을 방치한 점을 지적했습니다.\n\n그리어 대표는 현지시간 13일 ABC 방송 '디스 위크' 인터뷰에서 바이든 행정부가 수출통제를 잘했다는 취지의 지나 러몬도 전 상무장관의 주장에 동의하지 않는다며 이같이 밝혔습니다.\n\n그는 \"그들은 언제든 (첨단 반도체에 대한 중국의) 간접적 또는 원격 접근이나 밀수를 차단할 수 있었다\"며 \"그들은 한국 기업들이 중국에서 대규모 생산능력을 확충하도록 놔뒀다\"고 말했습니다.\n\n이어 \"그들이 마치 정의의 사도라도 되는 것처럼 생각하는 것은 내게 터무니없게 느껴진다\"고 덧붙였습니다.\n\n구체적인 기업명이나 생산 품목을 언급하지 않았으나, 발언의 맥락상 삼성전자와 SK하이닉스의 중국 내 반도체 생산시설에 대한 바이든 행정부의 수출통제 예외 조치를 염두에 둔 것이란 해석이 나옵니다.\n\n그리어 대표는 지난 10일에도 파이낸셜타임스(FT) 기고에서 한국 자동차 기업들이 중국산 부품으로 만든 차량을 한미 자유무역협정(FTA)을 활용해 미국에 수출하는 행태를 비판한 바 있습니다.\n\n#그리어 #USTR\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정호진(hojeans@yna.co.kr)",
+          "creator": "장한별",
+          "title": "유승민 \"딸 교수채용 청탁, 결코 한 적 없어…기획된 정치보복\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214091153Cya",
+          "pubDate": "Mon, 14 Dec 2026 09:11:55 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214091153Cya_01_i.jpg\" alt=\"\"><span class=\"yna_title\">국민의힘 유승민 전 의원</span><span class=\"yna_caption\">[연합뉴스 자료사진]</span><span class=\"yna_description\">[연합뉴스 자료사진]</span></div>\n국민의힘 유승민 전 의원은 감사원이 지난해 국립 인천대학교가 자신의 딸 유담 씨를 교수로 채용하는 과정에서 부정 청탁이 있었다는 취지의 감사 결과를 발표하자 \"기획된 정치 보복\"이라고 반발했습니다.\n\n유 전 의원은 오늘(14일) 페이스북에 게시한 입장문에서 \"저는 부정 청탁이든 업무 방해든 결코 한 적이 없다\"며 이같이 밝혔습니다.\n\n유 전 의원은 \"감사원의 주장대로 만약 제가 부정 청탁을 했고 인천대가 부정 심사, 부정 채용을 했다면 제 딸의 임용은 취소돼야 마땅하지 않겠나. 그러나 감사원은 임용 취소를 요구할 근거가 없다고 한다\"며 \"감사원 스스로 앞뒤가 맞지 않는 억지 주장을 하는 것\"이라고 강조했습니다.\n\n교수임용 1차 심사에서 '순위가 6위에서 2위로 바뀌었다'는 감사원 발표에 대해서도 \"저와 무관할 뿐 아니라 감사원의 일방적이고 왜곡된 주장일 뿐\"이라며 \"학교 측이 채용공고에서 '박사학위 논문은 일부만 인정한다'는 점을 미리 밝히지 않아 제 딸이 1차 심사에서 억울한 감점을 당한 사실을 감사원은 고의로 감추고 있다\"고 지적했습니다.\n\n또, \"인천대에서 수년 전 퇴직한 교수 친구에게 '정치인의 딸이라고 불이익을 주지는 않느냐'고 물어봤고 '공정하게 심사할 거다'라는 답을 들은 것, 이것이 사실관계의 전부\"라고 밝혔습니다.\n\n그러면서 \"이걸 두고 경찰은 업무방해죄로 저를 공소청에 송치했고, 오늘 감사원은 부정 청탁이라며 과태료 부과 대상이라 한다\"며 \"심사 위원도 아닌 퇴직 교수에게 이 간단한 질문을 한 것이 무슨 업무방해이며 부정 청탁이라는 말인가\"라고 항변했습니다.\n\n유 전 의원은 \"권력의 지시를 받아 제게 모욕을 주고 탄압하려는 정치 감사이고 정치 수사일 뿐\"이라며 \"앞으로 어떤 어려움이 있더라도 저의 결백과 무죄를 반드시 입증해낼 것\"이라고 목소리를 높였습니다.\n\n#유승민 #감사원\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장한별(good_star@yna.co.kr)",
+          "content:encodedSnippet": "국민의힘 유승민 전 의원[연합뉴스 자료사진][연합뉴스 자료사진]\n국민의힘 유승민 전 의원은 감사원이 지난해 국립 인천대학교가 자신의 딸 유담 씨를 교수로 채용하는 과정에서 부정 청탁이 있었다는 취지의 감사 결과를 발표하자 \"기획된 정치 보복\"이라고 반발했습니다.\n\n유 전 의원은 오늘(14일) 페이스북에 게시한 입장문에서 \"저는 부정 청탁이든 업무 방해든 결코 한 적이 없다\"며 이같이 밝혔습니다.\n\n유 전 의원은 \"감사원의 주장대로 만약 제가 부정 청탁을 했고 인천대가 부정 심사, 부정 채용을 했다면 제 딸의 임용은 취소돼야 마땅하지 않겠나. 그러나 감사원은 임용 취소를 요구할 근거가 없다고 한다\"며 \"감사원 스스로 앞뒤가 맞지 않는 억지 주장을 하는 것\"이라고 강조했습니다.\n\n교수임용 1차 심사에서 '순위가 6위에서 2위로 바뀌었다'는 감사원 발표에 대해서도 \"저와 무관할 뿐 아니라 감사원의 일방적이고 왜곡된 주장일 뿐\"이라며 \"학교 측이 채용공고에서 '박사학위 논문은 일부만 인정한다'는 점을 미리 밝히지 않아 제 딸이 1차 심사에서 억울한 감점을 당한 사실을 감사원은 고의로 감추고 있다\"고 지적했습니다.\n\n또, \"인천대에서 수년 전 퇴직한 교수 친구에게 '정치인의 딸이라고 불이익을 주지는 않느냐'고 물어봤고 '공정하게 심사할 거다'라는 답을 들은 것, 이것이 사실관계의 전부\"라고 밝혔습니다.\n\n그러면서 \"이걸 두고 경찰은 업무방해죄로 저를 공소청에 송치했고, 오늘 감사원은 부정 청탁이라며 과태료 부과 대상이라 한다\"며 \"심사 위원도 아닌 퇴직 교수에게 이 간단한 질문을 한 것이 무슨 업무방해이며 부정 청탁이라는 말인가\"라고 항변했습니다.\n\n유 전 의원은 \"권력의 지시를 받아 제게 모욕을 주고 탄압하려는 정치 감사이고 정치 수사일 뿐\"이라며 \"앞으로 어떤 어려움이 있더라도 저의 결백과 무죄를 반드시 입증해낼 것\"이라고 목소리를 높였습니다.\n\n#유승민 #감사원\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장한별(good_star@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214012043D8L_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214091153Cya_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "정호진",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214012043D8L#comments",
-          "content": "제이미슨 그리어 미 USTR 대표[AP=연합뉴스 자료사진. 재판매 및 DB 금지][AP=연합뉴스 자료사진. 재판매 및 DB 금지] 제이미슨 그리어 미국 무역대표부(USTR) 대표가 조 바이든 전 행정부의 대중국 반도체 수출통제 정책을 비판하면서 한국 기업들의 중국 내 대규모 생산능력 확충을 방치한 점을 지적했습니다. 그리어 대표는 현지시간 13일 ABC 방송 '디스 위크' 인터뷰에서 바이든 행정부가 수출통제를 잘했다는 취지의 지나 러몬도 ...",
-          "contentSnippet": "제이미슨 그리어 미 USTR 대표[AP=연합뉴스 자료사진. 재판매 및 DB 금지][AP=연합뉴스 자료사진. 재판매 및 DB 금지] 제이미슨 그리어 미국 무역대표부(USTR) 대표가 조 바이든 전 행정부의 대중국 반도체 수출통제 정책을 비판하면서 한국 기업들의 중국 내 대규모 생산능력 확충을 방치한 점을 지적했습니다. 그리어 대표는 현지시간 13일 ABC 방송 '디스 위크' 인터뷰에서 바이든 행정부가 수출통제를 잘했다는 취지의 지나 러몬도 ...",
-          "guid": "AKR20261214012043D8L",
+          "dc:creator": "장한별",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214091153Cya#comments",
+          "content": "국민의힘 유승민 전 의원[연합뉴스 자료사진][연합뉴스 자료사진] 국민의힘 유승민 전 의원은 감사원이 지난해 국립 인천대학교가 자신의 딸 유담 씨를 교수로 채용하는 과정에서 부정 청탁이 있었다는 취지의 감사 결과를 발표하자 \"기획된 정치 보복\"이라고 반발했습니다. 유 전 의원은 오늘(14일) 페이스북에 게시한 입장문에서 \"저는 부정 청탁이든 업무 방해든 결코 한 적이 없다\"며 이같이 밝혔습니다. 유 전 의원은 \"감사원의 주장대로 만약 제가 ...",
+          "contentSnippet": "국민의힘 유승민 전 의원[연합뉴스 자료사진][연합뉴스 자료사진] 국민의힘 유승민 전 의원은 감사원이 지난해 국립 인천대학교가 자신의 딸 유담 씨를 교수로 채용하는 과정에서 부정 청탁이 있었다는 취지의 감사 결과를 발표하자 \"기획된 정치 보복\"이라고 반발했습니다. 유 전 의원은 오늘(14일) 페이스북에 게시한 입장문에서 \"저는 부정 청탁이든 업무 방해든 결코 한 적이 없다\"며 이같이 밝혔습니다. 유 전 의원은 \"감사원의 주장대로 만약 제가 ...",
+          "guid": "AKR20261214091153Cya",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-13T16:20:43.000Z"
+          "isoDate": "2026-12-14T00:11:55.000Z"
         },
         {
-          "creator": "이화영",
-          "title": "프랑스 시위 재확산 움직임…'12월 19일에 모이자'",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261213221649hEu",
-          "pubDate": "Sun, 13 Dec 2026 22:16:49 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261213221649hEu_01_i.jpg\" alt=\"\"><span class=\"yna_title\">프랑스 파리 거리로 몰려나온 시위대</span><span class=\"yna_caption\">[AP 연합뉴스. 재판매 및 DB 금지]</span><span class=\"yna_description\">[AP 연합뉴스. 재판매 및 DB 금지]</span></div>\n프랑스에서 크리스마스 방학 첫날인 19일 시위를 촉구하는 움직임이 일면서 당국이 예의주시하고 있습니다.\n\n현지 시간 13일 프랑스 일간지 르피가로 등에 따르면, 최근 SNS에서 19일 전국 곳곳에서 집회를 열자는 목소리가 커지고 있습니다.\n\n지난달 말 틱톡에 올라온 시위 촉구 영상은 조회수 100만 회를 넘겼고, 파리 일부 건물에는 '12월 19일에 모이자'는 낙서도 나타났습니다.\n\n이 같은 움직임은 최근 몇 주 사이 규모가 축소된 시위를 되살리자는 취지로, '제2의 10월 17일'이 되게 하자는 주장까지 나오고 있습니다.\n\n프랑스전국대학생연합과 전국고교생연대 등 일부 학생 단체는 오는 19일 시위에 참여 의사를 밝혔습니다.\n\n프랑스 시위는 지난 9월 교육 환경에 대한 불만으로 시작된 뒤 10월 17일약탈과 방화 등으로 번지며 파장을 일으켰습니다.\n\n이후 시위 규모는 줄어 프랑스 내무부에 따르면, 10월 17일에서 지난 1일 사이 전국적으로 시위 규모는 55만 명에서 4만8천 명으로 91% 넘게 급감했습니다.\n\n지난 시위 당시 약탈과 기물 파손 등으로 피해를 입은 상인들은 우려를 표했습니다.\n\n프랑스 상공회의소 네트워크는 AFP에 \"지난 10월 이후 이미 타격을 입은 도심 상점들은 더 이상 여력이 없다\"고 털어놨습니다.\n\n#프랑스 #시위\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이화영(hwa@yna.co.kr)",
-          "content:encodedSnippet": "프랑스 파리 거리로 몰려나온 시위대[AP 연합뉴스. 재판매 및 DB 금지][AP 연합뉴스. 재판매 및 DB 금지]\n프랑스에서 크리스마스 방학 첫날인 19일 시위를 촉구하는 움직임이 일면서 당국이 예의주시하고 있습니다.\n\n현지 시간 13일 프랑스 일간지 르피가로 등에 따르면, 최근 SNS에서 19일 전국 곳곳에서 집회를 열자는 목소리가 커지고 있습니다.\n\n지난달 말 틱톡에 올라온 시위 촉구 영상은 조회수 100만 회를 넘겼고, 파리 일부 건물에는 '12월 19일에 모이자'는 낙서도 나타났습니다.\n\n이 같은 움직임은 최근 몇 주 사이 규모가 축소된 시위를 되살리자는 취지로, '제2의 10월 17일'이 되게 하자는 주장까지 나오고 있습니다.\n\n프랑스전국대학생연합과 전국고교생연대 등 일부 학생 단체는 오는 19일 시위에 참여 의사를 밝혔습니다.\n\n프랑스 시위는 지난 9월 교육 환경에 대한 불만으로 시작된 뒤 10월 17일약탈과 방화 등으로 번지며 파장을 일으켰습니다.\n\n이후 시위 규모는 줄어 프랑스 내무부에 따르면, 10월 17일에서 지난 1일 사이 전국적으로 시위 규모는 55만 명에서 4만8천 명으로 91% 넘게 급감했습니다.\n\n지난 시위 당시 약탈과 기물 파손 등으로 피해를 입은 상인들은 우려를 표했습니다.\n\n프랑스 상공회의소 네트워크는 AFP에 \"지난 10월 이후 이미 타격을 입은 도심 상점들은 더 이상 여력이 없다\"고 털어놨습니다.\n\n#프랑스 #시위\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이화영(hwa@yna.co.kr)",
+          "creator": "신주원",
+          "title": "[사건사고] 술자리서 연인·지인에 흉기 휘둘러 2명 사망 등 外",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261214091018LG8",
+          "pubDate": "Mon, 14 Dec 2026 09:10:18 +0900",
+          "content:encoded": "사건사고입니다.\n\n▶ 술자리서 연인·지인에 흉기 휘둘러 2명 사망…곳곳 교통사고·화재\n\n폴리스라인이 쳐져 있는 이곳은 전남광주시의 한 아파트입니다.\n\n어제 새벽, 50대 남성이 이곳에서 함께 술을 마시던 여성들에게 흉기를 휘둘러 2명이 숨지고 1명이 크게 다쳤습니다.\n\n전북 장수에서는 승용차 두 대가 정면으로 충돌해 1명이 숨지고 1명이 크게 다치는 사고가 있었는데요.\n\n이 밖에도 고시원 화재와 만취 운전자의 역주행 사고까지, 주말사이 발생한 사건사고 소식, 하준 기자가 정리했습니다.\n\n▶ '3명 사상' 약수역 돌진 60대 운전자 구속…\"도주 우려\"\n\n서울 약수역 인근에서 승용차를 몰다 3명의 사상자를 낸 60대 운전자 박 모씨입니다.\n\n당초 차량 급발진을 주장했던 박 씨는 입장을 바꿨는데요.\n\n어제 영장실질심사에 출석하면서 여전히 급발진을 주장하느냐는 취재진의 질문에 '아닌 것 같다며' 며 '죄송하다'고 답했습니다.\n\n그러면서 거듭 고개를 숙이고 피해자와 유가족에게 '정말 죄송하다'고 말했는데요.\n\n서울중앙지법은 교통사고처리특례법상 치사 등 혐의를 받는 박 모씨에 대해 '도망할 염려가 있다'며 구속영장을 발부했습니다.\n\n▶ \"사람 죽였다\" 술 취해 허위 신고한 50대 구속 송치\n\n순찰차와 함께 경찰관들이 출동한 모습입니다.\n\n사람을 죽였다는 신고가 접수됐기 때문인데요.\n\n그런데 정작 신고자는 어디에 있었을까요?\n\n자신의 집에서 잠을 자고 있었습니다.\n\n지난 10월 28일, 오전 8시쯤 경기 의정부의 한 오피스텔에서 술에 취한 50대 남성이 112에 전화를 걸어 사람을 죽였다며 거짓신고를 한 건데요.\n\n이 신고에 경찰과 소방 등 40여명이 현장에 출동했고, 남성은 신고 4시간 만에 경찰에 붙잡혀 범행을 자백했습니다.\n\n자신을 알아주는 사람이 없고, 평소 112에 신고해도 경찰이 출동하지 않는다는 불만에 이런 일을 벌였다고 진술했는데요.\n\n경찰은 이 남성을 위계에 의한 공무집행방해 혐의로 구속 송치했습니다.\n\n▶ 어린이대공원 앞 승용차 건물 돌진…일대 한때 정전\n\n차량 앞부분이 처참하게 찌그러져 있고요.\n\n무너진 벽돌 잔해들이 주변에 널브러져 있습니다.\n\n어제 오후 5시쯤, 서울 광진구 어린이대공원 앞 도로에서 승용차 한 대가 인도를 넘어 건물 외벽을 들이받는 아찔한 사고가 발생했습니다.\n\n이 사고로 다친 사람은 없었지만, 차량이 변압기까지 들이받으면서 일대 전력 공급이 한때 끊겼다가 복구됐는데요.\n\n70대 남성 운전자는 차량이 급발진 했다고 주장했습니다.\n\n경찰은 운전자의 진술을 토대로 정확한 사고 경위를 조사하고 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신주원(nanjuhee@yna.co.kr)",
+          "content:encodedSnippet": "사건사고입니다.\n\n▶ 술자리서 연인·지인에 흉기 휘둘러 2명 사망…곳곳 교통사고·화재\n\n폴리스라인이 쳐져 있는 이곳은 전남광주시의 한 아파트입니다.\n\n어제 새벽, 50대 남성이 이곳에서 함께 술을 마시던 여성들에게 흉기를 휘둘러 2명이 숨지고 1명이 크게 다쳤습니다.\n\n전북 장수에서는 승용차 두 대가 정면으로 충돌해 1명이 숨지고 1명이 크게 다치는 사고가 있었는데요.\n\n이 밖에도 고시원 화재와 만취 운전자의 역주행 사고까지, 주말사이 발생한 사건사고 소식, 하준 기자가 정리했습니다.\n\n▶ '3명 사상' 약수역 돌진 60대 운전자 구속…\"도주 우려\"\n\n서울 약수역 인근에서 승용차를 몰다 3명의 사상자를 낸 60대 운전자 박 모씨입니다.\n\n당초 차량 급발진을 주장했던 박 씨는 입장을 바꿨는데요.\n\n어제 영장실질심사에 출석하면서 여전히 급발진을 주장하느냐는 취재진의 질문에 '아닌 것 같다며' 며 '죄송하다'고 답했습니다.\n\n그러면서 거듭 고개를 숙이고 피해자와 유가족에게 '정말 죄송하다'고 말했는데요.\n\n서울중앙지법은 교통사고처리특례법상 치사 등 혐의를 받는 박 모씨에 대해 '도망할 염려가 있다'며 구속영장을 발부했습니다.\n\n▶ \"사람 죽였다\" 술 취해 허위 신고한 50대 구속 송치\n\n순찰차와 함께 경찰관들이 출동한 모습입니다.\n\n사람을 죽였다는 신고가 접수됐기 때문인데요.\n\n그런데 정작 신고자는 어디에 있었을까요?\n\n자신의 집에서 잠을 자고 있었습니다.\n\n지난 10월 28일, 오전 8시쯤 경기 의정부의 한 오피스텔에서 술에 취한 50대 남성이 112에 전화를 걸어 사람을 죽였다며 거짓신고를 한 건데요.\n\n이 신고에 경찰과 소방 등 40여명이 현장에 출동했고, 남성은 신고 4시간 만에 경찰에 붙잡혀 범행을 자백했습니다.\n\n자신을 알아주는 사람이 없고, 평소 112에 신고해도 경찰이 출동하지 않는다는 불만에 이런 일을 벌였다고 진술했는데요.\n\n경찰은 이 남성을 위계에 의한 공무집행방해 혐의로 구속 송치했습니다.\n\n▶ 어린이대공원 앞 승용차 건물 돌진…일대 한때 정전\n\n차량 앞부분이 처참하게 찌그러져 있고요.\n\n무너진 벽돌 잔해들이 주변에 널브러져 있습니다.\n\n어제 오후 5시쯤, 서울 광진구 어린이대공원 앞 도로에서 승용차 한 대가 인도를 넘어 건물 외벽을 들이받는 아찔한 사고가 발생했습니다.\n\n이 사고로 다친 사람은 없었지만, 차량이 변압기까지 들이받으면서 일대 전력 공급이 한때 끊겼다가 복구됐는데요.\n\n70대 남성 운전자는 차량이 급발진 했다고 주장했습니다.\n\n경찰은 운전자의 진술을 토대로 정확한 사고 경위를 조사하고 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신주원(nanjuhee@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261213221649hEu_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261214/MYH20261214091018LG8.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "이화영",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261213221649hEu#comments",
-          "content": "프랑스 파리 거리로 몰려나온 시위대[AP 연합뉴스. 재판매 및 DB 금지][AP 연합뉴스. 재판매 및 DB 금지] 프랑스에서 크리스마스 방학 첫날인 19일 시위를 촉구하는 움직임이 일면서 당국이 예의주시하고 있습니다. 현지 시간 13일 프랑스 일간지 르피가로 등에 따르면, 최근 SNS에서 19일 전국 곳곳에서 집회를 열자는 목소리가 커지고 있습니다. 지난달 말 틱톡에 올라온 시위 촉구 영상은 조회수 100만 회를 넘겼고, 파리 일부 건물에...",
-          "contentSnippet": "프랑스 파리 거리로 몰려나온 시위대[AP 연합뉴스. 재판매 및 DB 금지][AP 연합뉴스. 재판매 및 DB 금지] 프랑스에서 크리스마스 방학 첫날인 19일 시위를 촉구하는 움직임이 일면서 당국이 예의주시하고 있습니다. 현지 시간 13일 프랑스 일간지 르피가로 등에 따르면, 최근 SNS에서 19일 전국 곳곳에서 집회를 열자는 목소리가 커지고 있습니다. 지난달 말 틱톡에 올라온 시위 촉구 영상은 조회수 100만 회를 넘겼고, 파리 일부 건물에...",
-          "guid": "AKR20261213221649hEu",
+          "dc:creator": "신주원",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261214091018LG8#comments",
+          "content": "사건사고입니다. ▶ 술자리서 연인·지인에 흉기 휘둘러 2명 사망…곳곳 교통사고·화재 폴리스라인이 쳐져 있는 이곳은 전남광주시의 한 아파트입니다. 어제 새벽, 50대 남성이 이곳에서 함께 술을 마시던 여성들에게 흉기를 휘둘러 2명이 숨지고 1명이 크게 다쳤습니다. 전북 장수에서는 승용차 두 대가 정면으로 충돌해 1명이 숨지고 1명이 크게 다치는 사고가 있었는데요. 이 밖에도 고시원 화재와 만취 운전자의 역주행 사고까지, 주말사이 발생한 사건...",
+          "contentSnippet": "사건사고입니다. ▶ 술자리서 연인·지인에 흉기 휘둘러 2명 사망…곳곳 교통사고·화재 폴리스라인이 쳐져 있는 이곳은 전남광주시의 한 아파트입니다. 어제 새벽, 50대 남성이 이곳에서 함께 술을 마시던 여성들에게 흉기를 휘둘러 2명이 숨지고 1명이 크게 다쳤습니다. 전북 장수에서는 승용차 두 대가 정면으로 충돌해 1명이 숨지고 1명이 크게 다치는 사고가 있었는데요. 이 밖에도 고시원 화재와 만취 운전자의 역주행 사고까지, 주말사이 발생한 사건...",
+          "guid": "MYH20261214091018LG8",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-13T13:16:49.000Z"
+          "isoDate": "2026-12-14T00:10:18.000Z"
         },
         {
-          "creator": "정호진",
-          "title": "김민석, 최고위원들과 만찬 회동…\"긴밀한 소통, 자주 마련\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261213221628I8q",
-          "pubDate": "Sun, 13 Dec 2026 22:16:28 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261213221628I8q_01_i.jpg\" alt=\"\"><span class=\"yna_title\">더불어민주당 지도부</span><span class=\"yna_caption\">[연합뉴스 자료사진]</span><span class=\"yna_description\">[연합뉴스 자료사진]</span></div>\n더불어민주당 김민석 대표와 최고위원들이 만찬 간담회를 열고 정국 현안을 논의했습니다.\n\n민주당은 오늘(13일) 저녁 서울 종로구 모처에서 조희대 대법원장 탄핵을 비롯한 정국 현안과 향후 당 운영 방안을 논의했다고 밝혔습니다.\n\n그러면서 \"예산 성과 홍보와 지역 민생 현안 점검을 위해 현장 최고위원회 등 지역 일정을 적극 추진하기로 했다\"고 전했습니다.\n\n또 최근 당내 계파 갈등이 이어지는 가운데, \"긴밀한 소통으로 공감대를 넓히고, 상호 이해를 높이기 위해 이 같은 자리를 자주 마련하기로 했다\"고 덧붙였습니다.\n\n앞서 김 대표는 지난 7일 이재명 대통령 주재 만찬에서 정청래 전 대표 등을 비롯한 중진들과 함께 여당 내부 갈등에 대해 의견을 교환했습니다.\n\n이 자리에서 김 대표는 이른바 '반·분·신'(반명, 분열주의, 신천지) 논란에 피해를 본 당원에게 사과해야 한다는 정 전 대표의 요구에 수용하겠다는 의사를 밝히기도 했습니다.\n\n그러나 만찬 이튿날 정 전 대표가 청와대 만찬에서 김 대표와 나란히 서서 웃는 사진이 유출된 것에 유감을 표하며 불쾌감을 드러내는 등, 당 내부 계파 간 갈등의 앙금은 쉽게 해소되지 않는 모습입니다.\n\n#더불어민주당 #김민석 #최고위원\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정호진(hojeans@yna.co.kr)",
-          "content:encodedSnippet": "더불어민주당 지도부[연합뉴스 자료사진][연합뉴스 자료사진]\n더불어민주당 김민석 대표와 최고위원들이 만찬 간담회를 열고 정국 현안을 논의했습니다.\n\n민주당은 오늘(13일) 저녁 서울 종로구 모처에서 조희대 대법원장 탄핵을 비롯한 정국 현안과 향후 당 운영 방안을 논의했다고 밝혔습니다.\n\n그러면서 \"예산 성과 홍보와 지역 민생 현안 점검을 위해 현장 최고위원회 등 지역 일정을 적극 추진하기로 했다\"고 전했습니다.\n\n또 최근 당내 계파 갈등이 이어지는 가운데, \"긴밀한 소통으로 공감대를 넓히고, 상호 이해를 높이기 위해 이 같은 자리를 자주 마련하기로 했다\"고 덧붙였습니다.\n\n앞서 김 대표는 지난 7일 이재명 대통령 주재 만찬에서 정청래 전 대표 등을 비롯한 중진들과 함께 여당 내부 갈등에 대해 의견을 교환했습니다.\n\n이 자리에서 김 대표는 이른바 '반·분·신'(반명, 분열주의, 신천지) 논란에 피해를 본 당원에게 사과해야 한다는 정 전 대표의 요구에 수용하겠다는 의사를 밝히기도 했습니다.\n\n그러나 만찬 이튿날 정 전 대표가 청와대 만찬에서 김 대표와 나란히 서서 웃는 사진이 유출된 것에 유감을 표하며 불쾌감을 드러내는 등, 당 내부 계파 간 갈등의 앙금은 쉽게 해소되지 않는 모습입니다.\n\n#더불어민주당 #김민석 #최고위원\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정호진(hojeans@yna.co.kr)",
+          "creator": "신주원",
+          "title": "[월드앤이슈] 트럼프 호화리조트서 열리는 G20…사익추구 논란",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH202612140906201TV",
+          "pubDate": "Mon, 14 Dec 2026 09:06:22 +0900",
+          "content:encoded": "&lt;출연 : 조윤주 외신캐스터&gt;\n\n다양한 국제뉴스를 깊이있게 전해드리는 &lt;월드앤이슈&gt;입니다.\n\n조윤주 외신캐스터와 함께합니다.\n\n&lt;질문 1&gt; 앞서 보신 것처럼 곧 미국에서 G20 정상회의가 열립니다. 이재명 대통령도 참석하는데, 이번 회의가 열리는 장소와 관련해서 사익 추구 논란이 벌어졌다는데 무슨 일인가요?\n\n&lt;질문 2&gt; 이번 G20 정상회의 기간 동안 미중 정상의 만남도 예정돼 있는데요. 올해만 네 번째 마주 앉는 두 정상, 무역 전쟁을 벌이고 있는 상황인지라 벌써부터 신경전이 치열하다고요?\n\n&lt;질문 3&gt; 젠슨 황 엔비디아 CEO의 불륜 상대이자 중국 스파이로 의심받는 앨리스 황의 스파이 정황이 더 뚜렷해지고 있습니다. 이번엔 메가스피드를 퇴사한 후에도 중국 기업을 통해 회사를 좌지우지 해왔다는 보도가 나왔죠?\n\n&lt;질문 4&gt; 트럼프 행정부의 후반기를 좌우할 중간선거 결과 하원에서 민주당의 견제가 거세질 수밖에 없는 구조인데요. 공화당의 중간선거 패배 이후 백악관에서도 최소 8명의 고위직이 줄사임하면서 트럼프 대통령 곤란한 상황이 됐다죠?\n\n&lt;질문 5&gt; 세르비아 수도 인근의 폭약 공장에서 연쇄 폭발이 일어나 천 명이 넘는 사상자가 발생했는데요, 주민 전체에 대비령이 내려지고 비상사태까지 선포됐다고 하는데, 피해가 어느 정도인가요?\n\n&lt;질문 6&gt; 이스라엘에서는 과반 의석을 확보하지 못한 채 아이젠코트 정부가 출범했습니다만 시작부터 순탄치 않은 것 같습니다. 주말 동안 새 총리를 지지하는 쪽과 반대하는 쪽이 나란히 맞불 시위를 벌였다고요?\n\n&lt;질문 7&gt; 어미에게 버려진 뒤 자신보다 큰 오랑우탄 인형을 품고 다녀 안타까움을 자아냈던 일본원숭이 '펀치', 많은 이들의 응원을 받아왔죠. 그런 원숭이 펀치가 16개월 만에 세상을 떠났다고요?\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신주원(nanjuhee@yna.co.kr)",
+          "content:encodedSnippet": "<출연 : 조윤주 외신캐스터>\n\n다양한 국제뉴스를 깊이있게 전해드리는 <월드앤이슈>입니다.\n\n조윤주 외신캐스터와 함께합니다.\n\n<질문 1> 앞서 보신 것처럼 곧 미국에서 G20 정상회의가 열립니다. 이재명 대통령도 참석하는데, 이번 회의가 열리는 장소와 관련해서 사익 추구 논란이 벌어졌다는데 무슨 일인가요?\n\n<질문 2> 이번 G20 정상회의 기간 동안 미중 정상의 만남도 예정돼 있는데요. 올해만 네 번째 마주 앉는 두 정상, 무역 전쟁을 벌이고 있는 상황인지라 벌써부터 신경전이 치열하다고요?\n\n<질문 3> 젠슨 황 엔비디아 CEO의 불륜 상대이자 중국 스파이로 의심받는 앨리스 황의 스파이 정황이 더 뚜렷해지고 있습니다. 이번엔 메가스피드를 퇴사한 후에도 중국 기업을 통해 회사를 좌지우지 해왔다는 보도가 나왔죠?\n\n<질문 4> 트럼프 행정부의 후반기를 좌우할 중간선거 결과 하원에서 민주당의 견제가 거세질 수밖에 없는 구조인데요. 공화당의 중간선거 패배 이후 백악관에서도 최소 8명의 고위직이 줄사임하면서 트럼프 대통령 곤란한 상황이 됐다죠?\n\n<질문 5> 세르비아 수도 인근의 폭약 공장에서 연쇄 폭발이 일어나 천 명이 넘는 사상자가 발생했는데요, 주민 전체에 대비령이 내려지고 비상사태까지 선포됐다고 하는데, 피해가 어느 정도인가요?\n\n<질문 6> 이스라엘에서는 과반 의석을 확보하지 못한 채 아이젠코트 정부가 출범했습니다만 시작부터 순탄치 않은 것 같습니다. 주말 동안 새 총리를 지지하는 쪽과 반대하는 쪽이 나란히 맞불 시위를 벌였다고요?\n\n<질문 7> 어미에게 버려진 뒤 자신보다 큰 오랑우탄 인형을 품고 다녀 안타까움을 자아냈던 일본원숭이 '펀치', 많은 이들의 응원을 받아왔죠. 그런 원숭이 펀치가 16개월 만에 세상을 떠났다고요?\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신주원(nanjuhee@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261213221628I8q_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261214/MYH202612140906201TV.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "정호진",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261213221628I8q#comments",
-          "content": "더불어민주당 지도부[연합뉴스 자료사진][연합뉴스 자료사진] 더불어민주당 김민석 대표와 최고위원들이 만찬 간담회를 열고 정국 현안을 논의했습니다. 민주당은 오늘(13일) 저녁 서울 종로구 모처에서 조희대 대법원장 탄핵을 비롯한 정국 현안과 향후 당 운영 방안을 논의했다고 밝혔습니다. 그러면서 \"예산 성과 홍보와 지역 민생 현안 점검을 위해 현장 최고위원회 등 지역 일정을 적극 추진하기로 했다\"고 전했습니다. 또 최근 당내 계파 갈등이 이어지...",
-          "contentSnippet": "더불어민주당 지도부[연합뉴스 자료사진][연합뉴스 자료사진] 더불어민주당 김민석 대표와 최고위원들이 만찬 간담회를 열고 정국 현안을 논의했습니다. 민주당은 오늘(13일) 저녁 서울 종로구 모처에서 조희대 대법원장 탄핵을 비롯한 정국 현안과 향후 당 운영 방안을 논의했다고 밝혔습니다. 그러면서 \"예산 성과 홍보와 지역 민생 현안 점검을 위해 현장 최고위원회 등 지역 일정을 적극 추진하기로 했다\"고 전했습니다. 또 최근 당내 계파 갈등이 이어지...",
-          "guid": "AKR20261213221628I8q",
+          "dc:creator": "신주원",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH202612140906201TV#comments",
+          "content": "&lt;출연 : 조윤주 외신캐스터&gt; 다양한 국제뉴스를 깊이있게 전해드리는 &lt;월드앤이슈&gt;입니다. 조윤주 외신캐스터와 함께합니다. &lt;질문 1&gt; 앞서 보신 것처럼 곧 미국에서 G20 정상회의가 열립니다. 이재명 대통령도 참석하는데, 이번 회의가 열리는 장소와 관련해서 사익 추구 논란이 벌어졌다는데 무슨 일인가요? &lt;질문 2&gt; 이번 G20 정상회의 기간 동안 미중 정상의 만남도 예정돼 있는데요. 올해만 네 번...",
+          "contentSnippet": "<출연 : 조윤주 외신캐스터> 다양한 국제뉴스를 깊이있게 전해드리는 <월드앤이슈>입니다. 조윤주 외신캐스터와 함께합니다. <질문 1> 앞서 보신 것처럼 곧 미국에서 G20 정상회의가 열립니다. 이재명 대통령도 참석하는데, 이번 회의가 열리는 장소와 관련해서 사익 추구 논란이 벌어졌다는데 무슨 일인가요? <질문 2> 이번 G20 정상회의 기간 동안 미중 정상의 만남도 예정돼 있는데요. 올해만 네 번...",
+          "guid": "MYH202612140906201TV",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-13T13:16:28.000Z"
+          "isoDate": "2026-12-14T00:06:22.000Z"
         },
         {
-          "creator": "이화영",
-          "title": "푸틴 \"신형 ICBM 사르마트 전투 임무 투입\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261213205714Yf5",
-          "pubDate": "Sun, 13 Dec 2026 20:57:16 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261213205714Yf5_01_i.jpg\" alt=\"\"><span class=\"yna_title\">푸틴 러시아 대통령</span><span class=\"yna_caption\">[로이터=연합뉴스. 재판매 및 DB 금지]</span><span class=\"yna_description\">[로이터=연합뉴스. 재판매 및 DB 금지]</span></div>\n블라디미르 푸틴 러시아 대통령이 신형 대륙간탄도미사일, ICBM '사르마트'를 실전 배치했다고 밝혔습니다.\n\n현지 시간 13일 러시아 관영 매체 등에 따르면, 푸틴 대통령은 국영방송 기자와 진행한 인터뷰에서 \"몇 달 전 러시아군과 방산업체들이 임무를 완수해 최신 전략미사일 시스템 사르마트를 전투 임무에 투입했다\"고 말했습니다.\n\n푸틴 대통령은 이 같은 내용은 지난 10일 연례 기자회견에서 하지 않은 이야기라고 언급하며 이번에 처음 공개한 사실이라고 강조했습니다.\n\n이어 사르마트가 세계에서 가장 강력한 미사일 시스템이라고 전했으며, 탑재물의 위력은 서방의 어떤 유사 무기보다 4배 넘게 크다고 주장했습니다.\n\n유럽이 러시아와의 전쟁을 결정한다면 격퇴할 준비가 돼 있냐는 질문이 나오자 \"물론\"이라며 \"전략 부대를 포함해 모든 분야에서 전투 능력이 향상되고 있다\"고 답했습니다.\n\n사르마트는 북대서양조약기구, 나토가 '사탄2'라고 부르는 ICBM으로, 사거리는 1만8천km로 미국 뉴욕이나 워싱턴까지 타격할 수 있는 핵무기로 꼽힙니다.\n\n앞서 푸틴 대통령은 올해 연말까지 사르마트의 실전 배치를 마치겠다고 밝혔습니다.\n\n#러시아 #푸틴 #사르마트 #ICBM\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이화영(hwa@yna.co.kr)",
-          "content:encodedSnippet": "푸틴 러시아 대통령[로이터=연합뉴스. 재판매 및 DB 금지][로이터=연합뉴스. 재판매 및 DB 금지]\n블라디미르 푸틴 러시아 대통령이 신형 대륙간탄도미사일, ICBM '사르마트'를 실전 배치했다고 밝혔습니다.\n\n현지 시간 13일 러시아 관영 매체 등에 따르면, 푸틴 대통령은 국영방송 기자와 진행한 인터뷰에서 \"몇 달 전 러시아군과 방산업체들이 임무를 완수해 최신 전략미사일 시스템 사르마트를 전투 임무에 투입했다\"고 말했습니다.\n\n푸틴 대통령은 이 같은 내용은 지난 10일 연례 기자회견에서 하지 않은 이야기라고 언급하며 이번에 처음 공개한 사실이라고 강조했습니다.\n\n이어 사르마트가 세계에서 가장 강력한 미사일 시스템이라고 전했으며, 탑재물의 위력은 서방의 어떤 유사 무기보다 4배 넘게 크다고 주장했습니다.\n\n유럽이 러시아와의 전쟁을 결정한다면 격퇴할 준비가 돼 있냐는 질문이 나오자 \"물론\"이라며 \"전략 부대를 포함해 모든 분야에서 전투 능력이 향상되고 있다\"고 답했습니다.\n\n사르마트는 북대서양조약기구, 나토가 '사탄2'라고 부르는 ICBM으로, 사거리는 1만8천km로 미국 뉴욕이나 워싱턴까지 타격할 수 있는 핵무기로 꼽힙니다.\n\n앞서 푸틴 대통령은 올해 연말까지 사르마트의 실전 배치를 마치겠다고 밝혔습니다.\n\n#러시아 #푸틴 #사르마트 #ICBM\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이화영(hwa@yna.co.kr)",
+          "creator": "송채은",
+          "title": "중국 서북부 간쑤성서 규모 5.8 지진…4급 비상대응 발령",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214090405T2N",
+          "pubDate": "Mon, 14 Dec 2026 09:04:05 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214090405T2N_01_i.jpg\" alt=\"\"><span class=\"yna_title\">중국 간쑤성 규모 5.8 지진</span><span class=\"yna_caption\">[CCTV 캡처=연합뉴스 제공]</span><span class=\"yna_description\">[CCTV 캡처=연합뉴스 제공]</span></div>\n14일 오전 중국 서북부 간쑤성에서 규모 5.8의 지진이 발생해 주택의 벽체가 무너지는 등 피해가 잇따랐습니다.\n\n중국 관영 CCTV 등에 따르면 중국 지진대망은 현지시간으로 이날 오전 5시 13분쯤 간쑤성 바이인시 후이닝현에서 규모 5.8의 지진이 발생했다고 밝혔습니다.\n\n진앙은 북위 35.79도, 동경 105.38도로 진원의 깊이는 10㎞입니다.\n\n진앙에서 143㎞ 떨어진 간쑤성 성도 란저우에서도 강한 진동이 감지된 것으로 전해졌습니다.\n\n주민들이 SNS에 올린 영상에서는 일부 주택의 벽채가 무너지거나 균열이 생긴 모습이 담겼습니다.\n\n인명 피해는 아직 보고되지 않은 가운데 당국은 구체적인 피해 규모를 파악하고 있습니다.\n\n중국 지진국은 지진 발생 직후 비상대응 단계 중 가장 낮은 수준인 4급을 발령했습니다.\n\n#중국 #지진 #간쑤성\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n송채은(chaeun@yna.co.kr)",
+          "content:encodedSnippet": "중국 간쑤성 규모 5.8 지진[CCTV 캡처=연합뉴스 제공][CCTV 캡처=연합뉴스 제공]\n14일 오전 중국 서북부 간쑤성에서 규모 5.8의 지진이 발생해 주택의 벽체가 무너지는 등 피해가 잇따랐습니다.\n\n중국 관영 CCTV 등에 따르면 중국 지진대망은 현지시간으로 이날 오전 5시 13분쯤 간쑤성 바이인시 후이닝현에서 규모 5.8의 지진이 발생했다고 밝혔습니다.\n\n진앙은 북위 35.79도, 동경 105.38도로 진원의 깊이는 10㎞입니다.\n\n진앙에서 143㎞ 떨어진 간쑤성 성도 란저우에서도 강한 진동이 감지된 것으로 전해졌습니다.\n\n주민들이 SNS에 올린 영상에서는 일부 주택의 벽채가 무너지거나 균열이 생긴 모습이 담겼습니다.\n\n인명 피해는 아직 보고되지 않은 가운데 당국은 구체적인 피해 규모를 파악하고 있습니다.\n\n중국 지진국은 지진 발생 직후 비상대응 단계 중 가장 낮은 수준인 4급을 발령했습니다.\n\n#중국 #지진 #간쑤성\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n송채은(chaeun@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261213205714Yf5_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214090405T2N_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "이화영",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261213205714Yf5#comments",
-          "content": "푸틴 러시아 대통령[로이터=연합뉴스. 재판매 및 DB 금지][로이터=연합뉴스. 재판매 및 DB 금지] 블라디미르 푸틴 러시아 대통령이 신형 대륙간탄도미사일, ICBM '사르마트'를 실전 배치했다고 밝혔습니다. 현지 시간 13일 러시아 관영 매체 등에 따르면, 푸틴 대통령은 국영방송 기자와 진행한 인터뷰에서 \"몇 달 전 러시아군과 방산업체들이 임무를 완수해 최신 전략미사일 시스템 사르마트를 전투 임무에 투입했다\"고 말했습니다. 푸틴 대통령은...",
-          "contentSnippet": "푸틴 러시아 대통령[로이터=연합뉴스. 재판매 및 DB 금지][로이터=연합뉴스. 재판매 및 DB 금지] 블라디미르 푸틴 러시아 대통령이 신형 대륙간탄도미사일, ICBM '사르마트'를 실전 배치했다고 밝혔습니다. 현지 시간 13일 러시아 관영 매체 등에 따르면, 푸틴 대통령은 국영방송 기자와 진행한 인터뷰에서 \"몇 달 전 러시아군과 방산업체들이 임무를 완수해 최신 전략미사일 시스템 사르마트를 전투 임무에 투입했다\"고 말했습니다. 푸틴 대통령은...",
-          "guid": "AKR20261213205714Yf5",
+          "dc:creator": "송채은",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214090405T2N#comments",
+          "content": "중국 간쑤성 규모 5.8 지진[CCTV 캡처=연합뉴스 제공][CCTV 캡처=연합뉴스 제공] 14일 오전 중국 서북부 간쑤성에서 규모 5.8의 지진이 발생해 주택의 벽체가 무너지는 등 피해가 잇따랐습니다. 중국 관영 CCTV 등에 따르면 중국 지진대망은 현지시간으로 이날 오전 5시 13분쯤 간쑤성 바이인시 후이닝현에서 규모 5.8의 지진이 발생했다고 밝혔습니다. 진앙은 북위 35.79도, 동경 105.38도로 진원의 깊이는 10㎞입니다. 진...",
+          "contentSnippet": "중국 간쑤성 규모 5.8 지진[CCTV 캡처=연합뉴스 제공][CCTV 캡처=연합뉴스 제공] 14일 오전 중국 서북부 간쑤성에서 규모 5.8의 지진이 발생해 주택의 벽체가 무너지는 등 피해가 잇따랐습니다. 중국 관영 CCTV 등에 따르면 중국 지진대망은 현지시간으로 이날 오전 5시 13분쯤 간쑤성 바이인시 후이닝현에서 규모 5.8의 지진이 발생했다고 밝혔습니다. 진앙은 북위 35.79도, 동경 105.38도로 진원의 깊이는 10㎞입니다. 진...",
+          "guid": "AKR20261214090405T2N",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-13T11:57:16.000Z"
-        },
-        {
-          "creator": "소재형",
-          "title": "靑 \"한준호와 '청문회날 문자' 오간 상대방, 청와대관계자 아냐\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH2026121320333217R",
-          "pubDate": "Sun, 13 Dec 2026 20:33:33 +0900",
-          "content:encoded": "\n청와대는 한준호 행정안전부 장관 후보자와 청와대 관계자가 인사청문회 당일 문자메시지를 주고받았다는 의혹을 부인했습니다.\n\n청와대는 오늘(13일) 언론공지를 통해 \"청와대 대변인실은 인사청문회 당시 한준호 행정안전부 장관 후보자와 문자메시지를 주고받은 적이 없다\"며 \"문자메시지 상대방은 청와대 대변인실을 포함해 청와대 관계자 어느 누구도 아니\"라고 강조했습니다.\n\n이어 \"추측성 주장과 보도에 유감을 표하며, 향후 이같은 주장이나 보도를 자제해주기를 당부 드린다\"고 덧붙였습니다.\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n소재형(sojay@yna.co.kr)",
-          "content:encodedSnippet": "청와대는 한준호 행정안전부 장관 후보자와 청와대 관계자가 인사청문회 당일 문자메시지를 주고받았다는 의혹을 부인했습니다.\n\n청와대는 오늘(13일) 언론공지를 통해 \"청와대 대변인실은 인사청문회 당시 한준호 행정안전부 장관 후보자와 문자메시지를 주고받은 적이 없다\"며 \"문자메시지 상대방은 청와대 대변인실을 포함해 청와대 관계자 어느 누구도 아니\"라고 강조했습니다.\n\n이어 \"추측성 주장과 보도에 유감을 표하며, 향후 이같은 주장이나 보도를 자제해주기를 당부 드린다\"고 덧붙였습니다.\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n소재형(sojay@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261213/MYH2026121320333217R.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "소재형",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH2026121320333217R#comments",
-          "content": "청와대는 한준호 행정안전부 장관 후보자와 청와대 관계자가 인사청문회 당일 문자메시지를 주고받았다는 의혹을 부인했습니다. 청와대는 오늘(13일) 언론공지를 통해 \"청와대 대변인실은 인사청문회 당시 한준호 행정안전부 장관 후보자와 문자메시지를 주고받은 적이 없다\"며 \"문자메시지 상대방은 청와대 대변인실을 포함해 청와대 관계자 어느 누구도 아니\"라고 강조했습니다. 이어 \"추측성 주장과 보도에 유감을 표하며, 향후 이같은 주장이나 보도를 자제해주...",
-          "contentSnippet": "청와대는 한준호 행정안전부 장관 후보자와 청와대 관계자가 인사청문회 당일 문자메시지를 주고받았다는 의혹을 부인했습니다. 청와대는 오늘(13일) 언론공지를 통해 \"청와대 대변인실은 인사청문회 당시 한준호 행정안전부 장관 후보자와 문자메시지를 주고받은 적이 없다\"며 \"문자메시지 상대방은 청와대 대변인실을 포함해 청와대 관계자 어느 누구도 아니\"라고 강조했습니다. 이어 \"추측성 주장과 보도에 유감을 표하며, 향후 이같은 주장이나 보도를 자제해주...",
-          "guid": "MYH2026121320333217R",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-13T11:33:33.000Z"
-        },
-        {
-          "creator": "이화영",
-          "title": "세계 최고령자 바뀌었다…미국 116세 여성 등극",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR2026121320272883O",
-          "pubDate": "Sun, 13 Dec 2026 20:27:29 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR2026121320272883O_01_i.jpg\" alt=\"\"><span class=\"yna_title\">세계 최고령자 나오미 화이트헤드</span><span class=\"yna_caption\">[연합뉴스 자료. 사진= 세인트 폴스 시니어 리빙 커뮤니티. 재판매 및 DB 금지]</span><span class=\"yna_description\">[연합뉴스 자료. 사진= 세인트 폴스 시니어 리빙 커뮤니티. 재판매 및 DB 금지]</span></div>\n세계 최고령자였던 영국인 여성이 117세로 숨진 뒤 미국인 여성이 '최고령자'로 새롭게 올랐습니다.\n\n미국 CBS 방송 등에 따르면, 현지 시간 12일 펜실베이니아주 그린빌에 사는 나오미 화이트헤드가 세계 최고령자로 기네스 세계기록에 이름을 올렸습니다.\n\n화이트헤드의 나이는 116세 76일입니다.\n\n미국인이 세계 최고령자 타이틀을 거머쥔 건 10년 만으로, 화이트헤드는 아프리카계 미국인 가운데 최고령자 타이틀도 함께 얻었습니다.\n\n1910년 9월 26일에 태어난 화이트헤드는 조지아주의 농장에서 가족과 함께 목화와 담배를 키우며 자랐습니다.\n\n1930년 결혼해 세 아들을 뒀으며, 현재 증손주 28명, 고손주 50여 명이 있습니다.\n\n화이트헤드는 기네스 측과의 인터뷰에서 평생 술을 마시거나 담배를 피우지 않았다며 건강한 생활 방식을 장수 비결로 전했습니다.\n\n앞서 세계 최고령자였던 영국인 여성 에설 케이터럼은 지난 10일 117세 111일의 나이로 세상을 떠났습니다.\n\n#기네스 #장수\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이화영(hwa@yna.co.kr)",
-          "content:encodedSnippet": "세계 최고령자 나오미 화이트헤드[연합뉴스 자료. 사진= 세인트 폴스 시니어 리빙 커뮤니티. 재판매 및 DB 금지][연합뉴스 자료. 사진= 세인트 폴스 시니어 리빙 커뮤니티. 재판매 및 DB 금지]\n세계 최고령자였던 영국인 여성이 117세로 숨진 뒤 미국인 여성이 '최고령자'로 새롭게 올랐습니다.\n\n미국 CBS 방송 등에 따르면, 현지 시간 12일 펜실베이니아주 그린빌에 사는 나오미 화이트헤드가 세계 최고령자로 기네스 세계기록에 이름을 올렸습니다.\n\n화이트헤드의 나이는 116세 76일입니다.\n\n미국인이 세계 최고령자 타이틀을 거머쥔 건 10년 만으로, 화이트헤드는 아프리카계 미국인 가운데 최고령자 타이틀도 함께 얻었습니다.\n\n1910년 9월 26일에 태어난 화이트헤드는 조지아주의 농장에서 가족과 함께 목화와 담배를 키우며 자랐습니다.\n\n1930년 결혼해 세 아들을 뒀으며, 현재 증손주 28명, 고손주 50여 명이 있습니다.\n\n화이트헤드는 기네스 측과의 인터뷰에서 평생 술을 마시거나 담배를 피우지 않았다며 건강한 생활 방식을 장수 비결로 전했습니다.\n\n앞서 세계 최고령자였던 영국인 여성 에설 케이터럼은 지난 10일 117세 111일의 나이로 세상을 떠났습니다.\n\n#기네스 #장수\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이화영(hwa@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR2026121320272883O_01_i.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "이화영",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR2026121320272883O#comments",
-          "content": "세계 최고령자 나오미 화이트헤드[연합뉴스 자료. 사진= 세인트 폴스 시니어 리빙 커뮤니티. 재판매 및 DB 금지][연합뉴스 자료. 사진= 세인트 폴스 시니어 리빙 커뮤니티. 재판매 및 DB 금지] 세계 최고령자였던 영국인 여성이 117세로 숨진 뒤 미국인 여성이 '최고령자'로 새롭게 올랐습니다. 미국 CBS 방송 등에 따르면, 현지 시간 12일 펜실베이니아주 그린빌에 사는 나오미 화이트헤드가 세계 최고령자로 기네스 세계기록에 이름을 올렸습...",
-          "contentSnippet": "세계 최고령자 나오미 화이트헤드[연합뉴스 자료. 사진= 세인트 폴스 시니어 리빙 커뮤니티. 재판매 및 DB 금지][연합뉴스 자료. 사진= 세인트 폴스 시니어 리빙 커뮤니티. 재판매 및 DB 금지] 세계 최고령자였던 영국인 여성이 117세로 숨진 뒤 미국인 여성이 '최고령자'로 새롭게 올랐습니다. 미국 CBS 방송 등에 따르면, 현지 시간 12일 펜실베이니아주 그린빌에 사는 나오미 화이트헤드가 세계 최고령자로 기네스 세계기록에 이름을 올렸습...",
-          "guid": "AKR2026121320272883O",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-13T11:27:29.000Z"
-        },
-        {
-          "creator": "노수미",
-          "title": "[날씨] 내일 전국 흐리고 강한 바람…강원 산지 최대 40㎝ 눈",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261213192756H1R",
-          "pubDate": "Sun, 13 Dec 2026 19:27:57 +0900",
-          "content:encoded": "\n어제 맑았던 하늘도 잠시, 오늘은 다시 곳곳에 비구름이 지나고 있습니다.\n\n이 비는 내일 오전까지 내리겠는데요.\n\n내륙의 비는 5에서 20mm로 많지 않겠지만, 지난 번에 폭설이 내린 강원 영동에는 화요일까지 또다시 많은 눈이 예보됐습니다.\n\n강원 산지에 많게는 40cm, 경북 북동 산지에 최대 8cm의 눈이 내려 쌓이겠습니다.\n\n특히 밤사이 시간당 최대 3cm의 습하고 무거운 눈이 집중되겠는데요.\n\n최근 80cm가 넘는 폭설이 내린 가운데, 또다시 강한 눈이 예상되는 만큼, 시설물 안전사고에 각별히 유의하셔야겠습니다.\n\n내일까지 전국적으로 바람이 강하게 불겠습니다.\n\n밤부터 경북 동해안에는 초속 20m 안팎의 순간 돌풍이 몰아칠 것으로 예상돼 강풍예비특보가 내려졌습니다.\n\n내일 전국 하늘빛 흐리겠고요. 기온도 보시면, 아침에 서울 4도, 청주 5도로 출발하겠고, 한낮에는 서울 7도, 대전 10도 예상됩니다.\n\n남부지방은 아침 기온 광주와 전주 5도 예상되고요. 한낮에는 대구 9도, 제주 13도 예상됩니다.\n\n해상 곳곳에는 풍랑특보가 발효 중인 가운데, 물결이 최고 5m까지 매우 높게 일겠습니다.\n\n이번 주 수요일과 목요일 사이에도 전국에 눈이나 비가 내리겠고요.\n\n주 후반에는 다시 영하권 아침 추위가 찾아올 전망입니다. 날씨 전해드렸습니다.\n\n(전세영 기상캐스터)\n\n\n#날씨 #추위 #눈 #강풍 #비 #주말날씨 #폭설 #대설특보 #호우 #겨울장마\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n노수미(luxiumei88@yna.co.kr)",
-          "content:encodedSnippet": "어제 맑았던 하늘도 잠시, 오늘은 다시 곳곳에 비구름이 지나고 있습니다.\n\n이 비는 내일 오전까지 내리겠는데요.\n\n내륙의 비는 5에서 20mm로 많지 않겠지만, 지난 번에 폭설이 내린 강원 영동에는 화요일까지 또다시 많은 눈이 예보됐습니다.\n\n강원 산지에 많게는 40cm, 경북 북동 산지에 최대 8cm의 눈이 내려 쌓이겠습니다.\n\n특히 밤사이 시간당 최대 3cm의 습하고 무거운 눈이 집중되겠는데요.\n\n최근 80cm가 넘는 폭설이 내린 가운데, 또다시 강한 눈이 예상되는 만큼, 시설물 안전사고에 각별히 유의하셔야겠습니다.\n\n내일까지 전국적으로 바람이 강하게 불겠습니다.\n\n밤부터 경북 동해안에는 초속 20m 안팎의 순간 돌풍이 몰아칠 것으로 예상돼 강풍예비특보가 내려졌습니다.\n\n내일 전국 하늘빛 흐리겠고요. 기온도 보시면, 아침에 서울 4도, 청주 5도로 출발하겠고, 한낮에는 서울 7도, 대전 10도 예상됩니다.\n\n남부지방은 아침 기온 광주와 전주 5도 예상되고요. 한낮에는 대구 9도, 제주 13도 예상됩니다.\n\n해상 곳곳에는 풍랑특보가 발효 중인 가운데, 물결이 최고 5m까지 매우 높게 일겠습니다.\n\n이번 주 수요일과 목요일 사이에도 전국에 눈이나 비가 내리겠고요.\n\n주 후반에는 다시 영하권 아침 추위가 찾아올 전망입니다. 날씨 전해드렸습니다.\n\n(전세영 기상캐스터)\n\n\n#날씨 #추위 #눈 #강풍 #비 #주말날씨 #폭설 #대설특보 #호우 #겨울장마\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n노수미(luxiumei88@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261213/MYH20261213192756H1R.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "노수미",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261213192756H1R#comments",
-          "content": "어제 맑았던 하늘도 잠시, 오늘은 다시 곳곳에 비구름이 지나고 있습니다. 이 비는 내일 오전까지 내리겠는데요. 내륙의 비는 5에서 20mm로 많지 않겠지만, 지난 번에 폭설이 내린 강원 영동에는 화요일까지 또다시 많은 눈이 예보됐습니다. 강원 산지에 많게는 40cm, 경북 북동 산지에 최대 8cm의 눈이 내려 쌓이겠습니다. 특히 밤사이 시간당 최대 3cm의 습하고 무거운 눈이 집중되겠는데요. 최근 80cm가 넘는 폭설이 내린 가운데, 또다...",
-          "contentSnippet": "어제 맑았던 하늘도 잠시, 오늘은 다시 곳곳에 비구름이 지나고 있습니다. 이 비는 내일 오전까지 내리겠는데요. 내륙의 비는 5에서 20mm로 많지 않겠지만, 지난 번에 폭설이 내린 강원 영동에는 화요일까지 또다시 많은 눈이 예보됐습니다. 강원 산지에 많게는 40cm, 경북 북동 산지에 최대 8cm의 눈이 내려 쌓이겠습니다. 특히 밤사이 시간당 최대 3cm의 습하고 무거운 눈이 집중되겠는데요. 최근 80cm가 넘는 폭설이 내린 가운데, 또다...",
-          "guid": "MYH20261213192756H1R",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-13T10:27:57.000Z"
+          "isoDate": "2026-12-14T00:04:05.000Z"
         },
         {
           "creator": "하준",
-          "title": "술자리서 연인·지인에 흉기 휘둘러 2명 사망…곳곳 교통사고·화재",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261213192158JC7",
-          "pubDate": "Sun, 13 Dec 2026 19:21:58 +0900",
-          "content:encoded": "\n[ 앵커 ]\n\n오늘(13일) 새벽 전남광주시에서 50대 남성이 함께 술을 마시던 여성 지인들에게 흉기를 휘둘러 2명이 숨지고 1명이 크게 다쳤습니다.\n\n전북 장수에선 승용차 2대가 충돌해 1명이 숨졌습니다. 주말 사건·사고 소식, 하준 기자가 보도합니다.\n\n[ 기자 ]\n\n어두운 새벽, 순찰차와 구급차가 어디론가 향합니다.\n\n전남광주 오치동의 한 아파트에서 50대 남성 A씨가 함께 술을 마시던 여성 3명에게 흉기를 휘두른 건 13일 새벽 3시쯤.\n\nA씨의 여자친구는 중상을 입었고, 여자친구의 지인인 50대 여성 2명은 숨졌습니다.\n\n&lt;인근 주민&gt; \"'저 사람이 또 술 먹었나 보다' 생각했는데 하도 시끄러워서 문을 열어보니까 경찰들이 빡빡하게 있어요.\"\n\n경찰에 따르면 A씨는 피해 여성들이 자신의 여자친구와 자신을 무시해 홧김에 범행을 저지른 것으로 파악됐습니다.\n\n&lt;경찰 관계자&gt; \"여자 2명이 한 여자를 왕따, 욕, 조롱, 비하 이런 걸 했다고 하더라고요. (당한 사람이) 자기 여자친구인데, 같이 술 먹으면서 뭐라 하니까 (범행한 것으로 추정됩니다.)\"\n\n앞서 A씨와 여자친구 사이에는 교제폭력 등으로 8차례 신고가 접수됐던 것으로 알려졌습니다.\n\n경찰의 안전조치는 피해자가 연장을 원치 않아 사건 발생 엿새 전 종료된 것으로 확인됐습니다.\n\n경찰은 A씨에 대해 살인과 살인미수 혐의로 구속영장을 신청할 방침입니다.\n\n이날 새벽 4시 반쯤, 전남광주 북구 중흥동의 한 4층짜리 고시원 건물에서 불이 났습니다.\n\n불은 출동한 소방에 의해 약 20분 만에 모두 꺼졌습니다.\n\n고시원에 있던 15명이 대피하는 소동이 빚어졌지만, 다행히 인명피해는 없었습니다.\n\n지난 12일 밤 10시쯤 강원 춘천시 석사동의 한 도로에선 20대 여성이 몰던 경차가 역주행하다 오토바이와 승용차 등 3대를 잇달아 들이받았습니다.\n\n이 사고로 여성 운전자가 다쳐 병원에서 치료받았는데, 당시 혈중알코올 농도는 면허취소 수치였습니다.\n\n같은 날 밤 9시 20분쯤 전북 장수군 번암면의 한 도로에서는 승용차 2대가 충돌했습니다.\n\n이 사고로 30대 남성이 심정지 상태로 병원으로 옮겨졌지만 숨졌고, 50대 여성도 크게 다쳤습니다.\n\n경찰은 빙판길 미끄러짐 등 정확한 사고 경위를 조사하고 있습니다.\n\n연합뉴스TV 하준입니다.\n\n[화면제공 시청자 전북도소방본부]\n\n[영상편집 김동현]\n\n[뉴스리뷰]\n\n#사건사고 #교통사고 #화재 #흉기 #광주 #역주행\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n하준(hajun@yna.co.kr)",
-          "content:encodedSnippet": "[ 앵커 ]\n\n오늘(13일) 새벽 전남광주시에서 50대 남성이 함께 술을 마시던 여성 지인들에게 흉기를 휘둘러 2명이 숨지고 1명이 크게 다쳤습니다.\n\n전북 장수에선 승용차 2대가 충돌해 1명이 숨졌습니다. 주말 사건·사고 소식, 하준 기자가 보도합니다.\n\n[ 기자 ]\n\n어두운 새벽, 순찰차와 구급차가 어디론가 향합니다.\n\n전남광주 오치동의 한 아파트에서 50대 남성 A씨가 함께 술을 마시던 여성 3명에게 흉기를 휘두른 건 13일 새벽 3시쯤.\n\nA씨의 여자친구는 중상을 입었고, 여자친구의 지인인 50대 여성 2명은 숨졌습니다.\n\n<인근 주민> \"'저 사람이 또 술 먹었나 보다' 생각했는데 하도 시끄러워서 문을 열어보니까 경찰들이 빡빡하게 있어요.\"\n\n경찰에 따르면 A씨는 피해 여성들이 자신의 여자친구와 자신을 무시해 홧김에 범행을 저지른 것으로 파악됐습니다.\n\n<경찰 관계자> \"여자 2명이 한 여자를 왕따, 욕, 조롱, 비하 이런 걸 했다고 하더라고요. (당한 사람이) 자기 여자친구인데, 같이 술 먹으면서 뭐라 하니까 (범행한 것으로 추정됩니다.)\"\n\n앞서 A씨와 여자친구 사이에는 교제폭력 등으로 8차례 신고가 접수됐던 것으로 알려졌습니다.\n\n경찰의 안전조치는 피해자가 연장을 원치 않아 사건 발생 엿새 전 종료된 것으로 확인됐습니다.\n\n경찰은 A씨에 대해 살인과 살인미수 혐의로 구속영장을 신청할 방침입니다.\n\n이날 새벽 4시 반쯤, 전남광주 북구 중흥동의 한 4층짜리 고시원 건물에서 불이 났습니다.\n\n불은 출동한 소방에 의해 약 20분 만에 모두 꺼졌습니다.\n\n고시원에 있던 15명이 대피하는 소동이 빚어졌지만, 다행히 인명피해는 없었습니다.\n\n지난 12일 밤 10시쯤 강원 춘천시 석사동의 한 도로에선 20대 여성이 몰던 경차가 역주행하다 오토바이와 승용차 등 3대를 잇달아 들이받았습니다.\n\n이 사고로 여성 운전자가 다쳐 병원에서 치료받았는데, 당시 혈중알코올 농도는 면허취소 수치였습니다.\n\n같은 날 밤 9시 20분쯤 전북 장수군 번암면의 한 도로에서는 승용차 2대가 충돌했습니다.\n\n이 사고로 30대 남성이 심정지 상태로 병원으로 옮겨졌지만 숨졌고, 50대 여성도 크게 다쳤습니다.\n\n경찰은 빙판길 미끄러짐 등 정확한 사고 경위를 조사하고 있습니다.\n\n연합뉴스TV 하준입니다.\n\n[화면제공 시청자 전북도소방본부]\n\n[영상편집 김동현]\n\n[뉴스리뷰]\n\n#사건사고 #교통사고 #화재 #흉기 #광주 #역주행\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n하준(hajun@yna.co.kr)",
+          "title": "김경수 정무특보 \"진주로 거처 옮겨\"…2028년 총선 출마 가능성",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214085617TRz",
+          "pubDate": "Mon, 14 Dec 2026 08:56:20 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214085617TRz_01_i.jpg\" alt=\"\"><span class=\"yna_title\">진주 이사 소감 밝히는 김경수</span><span class=\"yna_caption\">[김경수 유튜브 캡처]</span><span class=\"yna_description\">[김경수 유튜브 캡처]</span></div>\n김경수 대통령 정무특별보좌관이 최근 경남 진주로 전입해 2028년 총선 출마 가능성을 시사했습니다.\n\n김 정무특보는 최근 자신의 페이스북에 \"11월 말 창원에서 진주 평거동으로 집을 옮겼다\"며 \"초중고를 모두 여기서 졸업했다. 어머니를 비롯해 가족·친척들이 함께 살고 있는 진주는 제게 사실상의 고향\"이라고 설명했습니다.\n\n그러면서 \"긴 세월 서울과 김해, 창원을 거쳐 진주로 돌아왔다\"며 \"여야, 진보 보수를 떠나 지역발전을 위해서는 함께 힘을 모으는 정치를 해보고 싶다\"고 덧붙였습니다.\n\n이어 \"진주와 서부경남 발전에 도움이 되는 길을 찾겠다\"며 \"더 열심히 뛰겠다\"고 말했습니다.\n\n김 정무특보는 최근 올린 유튜브 영상에서도 \"진주에서 새롭게 시작한다\"며 \"고향을 위해 최선을 다하도록 하겠다\"고 밝혔습니다.\n\n김 정무특보는 올해 6·3 지방선거 경남지사 선거에 나섰다가 재선에 도전한 박완수 경남지사에 밀려 패배했습니다.\n\n최근 진주로 거처를 옮긴 사실이 확인되면서 지역정가에서는 김 정무특보가 진주갑을 지역구로 2028년 4월 치러질 총선에 나서는 것 아니냐는 관측에 무게가 실립니다.\n\n진주갑은 전통적으로 보수세가 강한 지역으로, 현재의 진주갑 지역구가 만들어진 뒤 이곳에서 민주당 계열 당적을 가진 후보가 당선된 적은 한 번도 없었습니다.\n\n현재 진주갑 국회의원은 국민의힘 박대출 의원으로, 이곳에서 내리 4선을 지내고 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n하준(hajun@yna.co.kr)",
+          "content:encodedSnippet": "진주 이사 소감 밝히는 김경수[김경수 유튜브 캡처][김경수 유튜브 캡처]\n김경수 대통령 정무특별보좌관이 최근 경남 진주로 전입해 2028년 총선 출마 가능성을 시사했습니다.\n\n김 정무특보는 최근 자신의 페이스북에 \"11월 말 창원에서 진주 평거동으로 집을 옮겼다\"며 \"초중고를 모두 여기서 졸업했다. 어머니를 비롯해 가족·친척들이 함께 살고 있는 진주는 제게 사실상의 고향\"이라고 설명했습니다.\n\n그러면서 \"긴 세월 서울과 김해, 창원을 거쳐 진주로 돌아왔다\"며 \"여야, 진보 보수를 떠나 지역발전을 위해서는 함께 힘을 모으는 정치를 해보고 싶다\"고 덧붙였습니다.\n\n이어 \"진주와 서부경남 발전에 도움이 되는 길을 찾겠다\"며 \"더 열심히 뛰겠다\"고 말했습니다.\n\n김 정무특보는 최근 올린 유튜브 영상에서도 \"진주에서 새롭게 시작한다\"며 \"고향을 위해 최선을 다하도록 하겠다\"고 밝혔습니다.\n\n김 정무특보는 올해 6·3 지방선거 경남지사 선거에 나섰다가 재선에 도전한 박완수 경남지사에 밀려 패배했습니다.\n\n최근 진주로 거처를 옮긴 사실이 확인되면서 지역정가에서는 김 정무특보가 진주갑을 지역구로 2028년 4월 치러질 총선에 나서는 것 아니냐는 관측에 무게가 실립니다.\n\n진주갑은 전통적으로 보수세가 강한 지역으로, 현재의 진주갑 지역구가 만들어진 뒤 이곳에서 민주당 계열 당적을 가진 후보가 당선된 적은 한 번도 없었습니다.\n\n현재 진주갑 국회의원은 국민의힘 박대출 의원으로, 이곳에서 내리 4선을 지내고 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n하준(hajun@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261213/MYH20261213192158JC7.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214085617TRz_01_i.jpg",
             "type": "image/jpeg"
           },
           "dc:creator": "하준",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261213192158JC7#comments",
-          "content": "[ 앵커 ] 오늘(13일) 새벽 전남광주시에서 50대 남성이 함께 술을 마시던 여성 지인들에게 흉기를 휘둘러 2명이 숨지고 1명이 크게 다쳤습니다. 전북 장수에선 승용차 2대가 충돌해 1명이 숨졌습니다. 주말 사건·사고 소식, 하준 기자가 보도합니다. [ 기자 ] 어두운 새벽, 순찰차와 구급차가 어디론가 향합니다. 전남광주 오치동의 한 아파트에서 50대 남성 A씨가 함께 술을 마시던 여성 3명에게 흉기를 휘두른 건 13일 새벽 3시쯤. A...",
-          "contentSnippet": "[ 앵커 ] 오늘(13일) 새벽 전남광주시에서 50대 남성이 함께 술을 마시던 여성 지인들에게 흉기를 휘둘러 2명이 숨지고 1명이 크게 다쳤습니다. 전북 장수에선 승용차 2대가 충돌해 1명이 숨졌습니다. 주말 사건·사고 소식, 하준 기자가 보도합니다. [ 기자 ] 어두운 새벽, 순찰차와 구급차가 어디론가 향합니다. 전남광주 오치동의 한 아파트에서 50대 남성 A씨가 함께 술을 마시던 여성 3명에게 흉기를 휘두른 건 13일 새벽 3시쯤. A...",
-          "guid": "MYH20261213192158JC7",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214085617TRz#comments",
+          "content": "진주 이사 소감 밝히는 김경수[김경수 유튜브 캡처][김경수 유튜브 캡처] 김경수 대통령 정무특별보좌관이 최근 경남 진주로 전입해 2028년 총선 출마 가능성을 시사했습니다. 김 정무특보는 최근 자신의 페이스북에 \"11월 말 창원에서 진주 평거동으로 집을 옮겼다\"며 \"초중고를 모두 여기서 졸업했다. 어머니를 비롯해 가족·친척들이 함께 살고 있는 진주는 제게 사실상의 고향\"이라고 설명했습니다. 그러면서 \"긴 세월 서울과 김해, 창원을 거쳐 진...",
+          "contentSnippet": "진주 이사 소감 밝히는 김경수[김경수 유튜브 캡처][김경수 유튜브 캡처] 김경수 대통령 정무특별보좌관이 최근 경남 진주로 전입해 2028년 총선 출마 가능성을 시사했습니다. 김 정무특보는 최근 자신의 페이스북에 \"11월 말 창원에서 진주 평거동으로 집을 옮겼다\"며 \"초중고를 모두 여기서 졸업했다. 어머니를 비롯해 가족·친척들이 함께 살고 있는 진주는 제게 사실상의 고향\"이라고 설명했습니다. 그러면서 \"긴 세월 서울과 김해, 창원을 거쳐 진...",
+          "guid": "AKR20261214085617TRz",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-13T10:21:58.000Z"
+          "isoDate": "2026-12-13T23:56:20.000Z"
         },
         {
-          "creator": "박준혁",
-          "title": "與일각 \"한준호 임명해야\"…野 \"뻔뻔·협조 없어\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261213191631pZg",
-          "pubDate": "Sun, 13 Dec 2026 19:16:34 +0900",
-          "content:encoded": "\n[앵커]\n\n한준호 행정안전부장관 후보자의 국회 인사청문경과보고서 채택 기한이 하루 앞으로 다가왔습니다.\n\n더불어민주당이 여론을 살피는 가운데 당내서는 공개 지지 목소리가 나왓는데요.\n\n반면 국민의힘은 보고서 채택에 협조하지 않겠다며 낙마 공세를 이어갔습니다.\n\n박준혁 기자가 보도합니다.\n\n[기자]\n\n더불어민주당 김문수, 김남준 의원이 기자회견을 열고 한준호 행안부장관 후보자의 임명을 촉구했습니다.\n\n실망하신 국민의 질책을 무겁게 받아들인다면서도 중대한 불법 행위나 비리는 없었다고 엄호했습니다.\n\n&lt;김문수 / 더불어민주당 국회의원&gt; \"한 후보자가 지난날의 부족함을 딛고 그동안 쌓아온 경험과 역량을 오롯이 국민과 국가를 위해 쏟을 수 있도록 기회를 주시기를 간곡히 부탁드립니다.\"\n\n다만. 두 의원은 이번 회견에 당내 얼마나 많은 의원이 동참했는지는 구체적으로 공개하지 않았습니다.\n\n당내서는 여론을 살피며 고심하는 분위기가 읽힙니다.\n\n특히 조국혁신당 등 범여권 내에서도 한 후보자의 자진 사퇴 요구가 나온 터라 고민이 더 깊어진 상황입니다.\n\n&lt;이용우 / 더불어민주당 대변인&gt; \"전체적인 여론이라던지 국민적 어떤 비판이 있는 지점에 대해서는 저희들도 잘 지켜보고 있고...\"\n\n국민의힘은 한 후보자를 향해 \"민심의 판정은 이미 내려졌다\"며 보고서 채택에 일절 협조할 수 없다는 뜻을 분명히 했습니다.\n\n&lt;정점식 / 국민의힘 원내대표&gt; \"기어이 한준호 임명을 강행한다면 이는 오만한 정권이 국민과 한판 싸우겠다는 선언이 될 것입니다.\"\n\n또한 국민의힘은 한 후보자가 허위 사실을 엄벌하겠다는 글을 SNS에 올리자 국민을 협박하는 것이냐며 공세 수위를 높였습니다.\n\n국민의힘 김기현 의원은 \"위선자가 아직도 할 말이 남았느냐\"며 사퇴를 촉구했고\n\n나경원 의원은 한 후보자가 글을 올리기 전 이재명 대통령이 허위사실 엄벌 글을 올린 점을 거론하며 \"뻔뻔한 입틀막 선언\"이라고 비판했습니다.\n\n여야의 대치 속에 민주당이 상임위원장을 맡은 국회 행정안전위원회와 문화체육관광위원회는 14일에 전체회의를 열어 한 후보자와 강유정 문화체육관광부 장관 후보자에 대한 인사청문경과보고서 채택을 시도할 예정입니다.\n\n연합뉴스TV 박준혁입니다.\n\n\n영상취재 신용희 박태범 정진우 홍수호\n\n영상편집 김미정\n\n그래픽 김동준\n\n[뉴스리뷰]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박준혁(baktoyou@yna.co.kr)",
-          "content:encodedSnippet": "[앵커]\n\n한준호 행정안전부장관 후보자의 국회 인사청문경과보고서 채택 기한이 하루 앞으로 다가왔습니다.\n\n더불어민주당이 여론을 살피는 가운데 당내서는 공개 지지 목소리가 나왓는데요.\n\n반면 국민의힘은 보고서 채택에 협조하지 않겠다며 낙마 공세를 이어갔습니다.\n\n박준혁 기자가 보도합니다.\n\n[기자]\n\n더불어민주당 김문수, 김남준 의원이 기자회견을 열고 한준호 행안부장관 후보자의 임명을 촉구했습니다.\n\n실망하신 국민의 질책을 무겁게 받아들인다면서도 중대한 불법 행위나 비리는 없었다고 엄호했습니다.\n\n<김문수 / 더불어민주당 국회의원> \"한 후보자가 지난날의 부족함을 딛고 그동안 쌓아온 경험과 역량을 오롯이 국민과 국가를 위해 쏟을 수 있도록 기회를 주시기를 간곡히 부탁드립니다.\"\n\n다만. 두 의원은 이번 회견에 당내 얼마나 많은 의원이 동참했는지는 구체적으로 공개하지 않았습니다.\n\n당내서는 여론을 살피며 고심하는 분위기가 읽힙니다.\n\n특히 조국혁신당 등 범여권 내에서도 한 후보자의 자진 사퇴 요구가 나온 터라 고민이 더 깊어진 상황입니다.\n\n<이용우 / 더불어민주당 대변인> \"전체적인 여론이라던지 국민적 어떤 비판이 있는 지점에 대해서는 저희들도 잘 지켜보고 있고...\"\n\n국민의힘은 한 후보자를 향해 \"민심의 판정은 이미 내려졌다\"며 보고서 채택에 일절 협조할 수 없다는 뜻을 분명히 했습니다.\n\n<정점식 / 국민의힘 원내대표> \"기어이 한준호 임명을 강행한다면 이는 오만한 정권이 국민과 한판 싸우겠다는 선언이 될 것입니다.\"\n\n또한 국민의힘은 한 후보자가 허위 사실을 엄벌하겠다는 글을 SNS에 올리자 국민을 협박하는 것이냐며 공세 수위를 높였습니다.\n\n국민의힘 김기현 의원은 \"위선자가 아직도 할 말이 남았느냐\"며 사퇴를 촉구했고\n\n나경원 의원은 한 후보자가 글을 올리기 전 이재명 대통령이 허위사실 엄벌 글을 올린 점을 거론하며 \"뻔뻔한 입틀막 선언\"이라고 비판했습니다.\n\n여야의 대치 속에 민주당이 상임위원장을 맡은 국회 행정안전위원회와 문화체육관광위원회는 14일에 전체회의를 열어 한 후보자와 강유정 문화체육관광부 장관 후보자에 대한 인사청문경과보고서 채택을 시도할 예정입니다.\n\n연합뉴스TV 박준혁입니다.\n\n\n영상취재 신용희 박태범 정진우 홍수호\n\n영상편집 김미정\n\n그래픽 김동준\n\n[뉴스리뷰]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박준혁(baktoyou@yna.co.kr)",
+          "creator": "권정상",
+          "title": "\"속세 떠나 승려 될 테니 선처해 달라\"…'노출증' 40대, 호소 결과는",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214084844802",
+          "pubDate": "Mon, 14 Dec 2026 08:48:47 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214084844802_01_i.jpg\" alt=\"\"><span class=\"yna_title\">청주지법 충주지원</span><span class=\"yna_caption\">[연합뉴스 자료사진]</span><span class=\"yna_description\">[연합뉴스 자료사진]</span></div>\n\n길거리 등지에서 상습적으로 신체를 노출한 40대가 뒤늦게 법정에서 선처를 호소했지만, 실형을 피하지 못했습니다.\n\n청주지법 충주지원 형사2단독 김주현 부장판사는 공연음란 혐의로 불구속기소 된 A(44) 씨에게 징역 6개월을 선고했다고 오늘(14일) 밝혔습니다.\n\nA 씨는 지난 2월 거리에서 자기 신체를 노출해 불특정 다수를 상대로 음란행위를 한 혐의로 재판에 넘겼습니다.\n\n그는 재판 과정에서 \"노출증 증세 때문에 약물 치료를 하고 있는데 이런 일이 되풀이되고 있다\"라며 \"이제 속세를 떠나서 승려의 길을 가려고 하는데 이번에만 선처해달라\"라고 호소했습니다.\n\n그러나 재판부는 동종 범죄로 처벌받은 전력이 다수 있는 점을 들어 A 씨의 읍소를 받아들이지 않았습니다.\n\n재판부는 \"이미 동종 범죄로 4회 처벌받았고 강제추행 전력도 많다\"라며 \"피고인이 현재 입원해 재범 방지 의지를 밝히고 있으나 범행 경위와 내용, 반복성, 재범 위험성 등을 고려할 때 엄중한 처벌이 불가피하다\"라고 판시했습니다.\n\n#공연음란 #신체노출 #승려 #충주지원\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n권정상(jusang@yna.co.kr)",
+          "content:encodedSnippet": "청주지법 충주지원[연합뉴스 자료사진][연합뉴스 자료사진]\n\n길거리 등지에서 상습적으로 신체를 노출한 40대가 뒤늦게 법정에서 선처를 호소했지만, 실형을 피하지 못했습니다.\n\n청주지법 충주지원 형사2단독 김주현 부장판사는 공연음란 혐의로 불구속기소 된 A(44) 씨에게 징역 6개월을 선고했다고 오늘(14일) 밝혔습니다.\n\nA 씨는 지난 2월 거리에서 자기 신체를 노출해 불특정 다수를 상대로 음란행위를 한 혐의로 재판에 넘겼습니다.\n\n그는 재판 과정에서 \"노출증 증세 때문에 약물 치료를 하고 있는데 이런 일이 되풀이되고 있다\"라며 \"이제 속세를 떠나서 승려의 길을 가려고 하는데 이번에만 선처해달라\"라고 호소했습니다.\n\n그러나 재판부는 동종 범죄로 처벌받은 전력이 다수 있는 점을 들어 A 씨의 읍소를 받아들이지 않았습니다.\n\n재판부는 \"이미 동종 범죄로 4회 처벌받았고 강제추행 전력도 많다\"라며 \"피고인이 현재 입원해 재범 방지 의지를 밝히고 있으나 범행 경위와 내용, 반복성, 재범 위험성 등을 고려할 때 엄중한 처벌이 불가피하다\"라고 판시했습니다.\n\n#공연음란 #신체노출 #승려 #충주지원\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n권정상(jusang@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261213/MYH20261213191631pZg.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214084844802_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "박준혁",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261213191631pZg#comments",
-          "content": "[앵커] 한준호 행정안전부장관 후보자의 국회 인사청문경과보고서 채택 기한이 하루 앞으로 다가왔습니다. 더불어민주당이 여론을 살피는 가운데 당내서는 공개 지지 목소리가 나왓는데요. 반면 국민의힘은 보고서 채택에 협조하지 않겠다며 낙마 공세를 이어갔습니다. 박준혁 기자가 보도합니다. [기자] 더불어민주당 김문수, 김남준 의원이 기자회견을 열고 한준호 행안부장관 후보자의 임명을 촉구했습니다. 실망하신 국민의 질책을 무겁게 받아들인다면서도 중대한...",
-          "contentSnippet": "[앵커] 한준호 행정안전부장관 후보자의 국회 인사청문경과보고서 채택 기한이 하루 앞으로 다가왔습니다. 더불어민주당이 여론을 살피는 가운데 당내서는 공개 지지 목소리가 나왓는데요. 반면 국민의힘은 보고서 채택에 협조하지 않겠다며 낙마 공세를 이어갔습니다. 박준혁 기자가 보도합니다. [기자] 더불어민주당 김문수, 김남준 의원이 기자회견을 열고 한준호 행안부장관 후보자의 임명을 촉구했습니다. 실망하신 국민의 질책을 무겁게 받아들인다면서도 중대한...",
-          "guid": "MYH20261213191631pZg",
+          "dc:creator": "권정상",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214084844802#comments",
+          "content": "청주지법 충주지원[연합뉴스 자료사진][연합뉴스 자료사진] 길거리 등지에서 상습적으로 신체를 노출한 40대가 뒤늦게 법정에서 선처를 호소했지만, 실형을 피하지 못했습니다. 청주지법 충주지원 형사2단독 김주현 부장판사는 공연음란 혐의로 불구속기소 된 A(44) 씨에게 징역 6개월을 선고했다고 오늘(14일) 밝혔습니다. A 씨는 지난 2월 거리에서 자기 신체를 노출해 불특정 다수를 상대로 음란행위를 한 혐의로 재판에 넘겼습니다. 그는 재판 과정...",
+          "contentSnippet": "청주지법 충주지원[연합뉴스 자료사진][연합뉴스 자료사진] 길거리 등지에서 상습적으로 신체를 노출한 40대가 뒤늦게 법정에서 선처를 호소했지만, 실형을 피하지 못했습니다. 청주지법 충주지원 형사2단독 김주현 부장판사는 공연음란 혐의로 불구속기소 된 A(44) 씨에게 징역 6개월을 선고했다고 오늘(14일) 밝혔습니다. A 씨는 지난 2월 거리에서 자기 신체를 노출해 불특정 다수를 상대로 음란행위를 한 혐의로 재판에 넘겼습니다. 그는 재판 과정...",
+          "guid": "AKR20261214084844802",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-13T10:16:34.000Z"
+          "isoDate": "2026-12-13T23:48:47.000Z"
         },
         {
-          "creator": "김태호",
-          "title": "[뉴스13] 12월13일 다시보기",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261213190704BgN",
-          "pubDate": "Sun, 13 Dec 2026 19:07:08 +0900",
-          "content:encoded": "2026년 12월 13일 뉴스13 다시보기\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김태호(klaudho@yna.co.kr)",
-          "content:encodedSnippet": "2026년 12월 13일 뉴스13 다시보기\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김태호(klaudho@yna.co.kr)",
+          "creator": "문승욱",
+          "title": "\"20초면 된다\"…독일서 선로 뛰어들어 시민 구조한 한국인",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214083815Dc9",
+          "pubDate": "Mon, 14 Dec 2026 08:38:16 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214083815Dc9_01_i.jpg\" alt=\"\"><span class=\"yna_title\">독일의 베를린 중앙역 모습. 본 기사 내용과 직접 관련 없음.</span><span class=\"yna_caption\">[베를린 AP=연합뉴스]</span><span class=\"yna_description\">[베를린 AP=연합뉴스]</span></div>\n독일 베를린에서 20대 한국인 유학생이 열차 선로에 떨어진 독일인 남성을 구해 독일 연방경찰로부터 감사 서한을 받은 사연이 알려졌습니다.\n\n한국일보 보도에 따르면 베를린의 한 대학에서 오페라 석사 과정을 밟고 있는 27살 최용현 씨는 현지시간 지난달 30일 오전 2시쯤 베를린 중앙역에서 기차에서 내리자마자 무언가 부딪히는 큰 소리를 들었습니다. 돌아보니 한 남성이 선로에 쓰러져 있었고, 터널 끝에서는 열차 불빛이 다가오고 있었습니다.\n\n평소 운동으로 체력을 다져온 최 씨는 '20초면 들어 올릴 수 있겠다'고 판단하고 가방을 내던진 채 선로로 뛰어내렸습니다. 최씨가 의식을 잃은 남성의 목덜미와 바지춤을 잡고 들어 올리자, 지켜보던 승객들이 승강장에서 받아 올렸습니다.\n\n열흘 뒤 최씨 집에 도착한 감사 편지에서 연방경찰은 \"자신의 생명까지 위협 받을 수 있는 상황에서 선로로 내려가 이 남성을 위험 구역에서 끌어냈다\"며 \"용기 있고 이타적인 행동에 진심으로 감사의 말씀을 드린다. 당신이 보여준 용기는 결코 당연한 것이 아니며 특별히 인정받아 마땅하다\"고 적으며 감사를 표했습니다.\n\n최씨는 한국일보와의 통화에서 \"헬스가 취미라 평소에 140㎏ 무게를 들고 데드리프트를 5~6회 반복하는데, 그래서 구할 수 있다는 자신감이 들었던 것 같다\"며 \"막상 구하고 나니 얼떨떨했다\"고 말했습니다.\n\n최씨의 선행이 알려지자 베를린 한인 사회에서는 \"청년의 용기가 누군가의 한평생을 구했다\", \"타지에서 국위선양 했다\", \"너무 자랑스럽다\"는 반응이 나왔습니다.\n\n특히 같은 날 일본 도쿄 JR 바쿠로초역에서는 중국인 유학생이 승강장 맨 앞에 서 있던 여대생을 선로로 밀어 숨지게 한 사건이 일어나, 두 사건이 대비되면서 최 씨의 사연은 더욱 큰 화제를 모았습니다.\n\n이를 계기로 25년 전 도쿄에서 선로에 떨어진 일본인을 구하려다 숨진 한국인 유학생 고(故) 이수현(당시 26세) 씨의 의로운 행동도 다시 주목 받고 있습니다.\n\n#독일 #베를린 #중앙역 #한국인 #유학생 #의인 #시민구조 #최용현\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n문승욱(winnerwook@yna.co.kr)",
+          "content:encodedSnippet": "독일의 베를린 중앙역 모습. 본 기사 내용과 직접 관련 없음.[베를린 AP=연합뉴스][베를린 AP=연합뉴스]\n독일 베를린에서 20대 한국인 유학생이 열차 선로에 떨어진 독일인 남성을 구해 독일 연방경찰로부터 감사 서한을 받은 사연이 알려졌습니다.\n\n한국일보 보도에 따르면 베를린의 한 대학에서 오페라 석사 과정을 밟고 있는 27살 최용현 씨는 현지시간 지난달 30일 오전 2시쯤 베를린 중앙역에서 기차에서 내리자마자 무언가 부딪히는 큰 소리를 들었습니다. 돌아보니 한 남성이 선로에 쓰러져 있었고, 터널 끝에서는 열차 불빛이 다가오고 있었습니다.\n\n평소 운동으로 체력을 다져온 최 씨는 '20초면 들어 올릴 수 있겠다'고 판단하고 가방을 내던진 채 선로로 뛰어내렸습니다. 최씨가 의식을 잃은 남성의 목덜미와 바지춤을 잡고 들어 올리자, 지켜보던 승객들이 승강장에서 받아 올렸습니다.\n\n열흘 뒤 최씨 집에 도착한 감사 편지에서 연방경찰은 \"자신의 생명까지 위협 받을 수 있는 상황에서 선로로 내려가 이 남성을 위험 구역에서 끌어냈다\"며 \"용기 있고 이타적인 행동에 진심으로 감사의 말씀을 드린다. 당신이 보여준 용기는 결코 당연한 것이 아니며 특별히 인정받아 마땅하다\"고 적으며 감사를 표했습니다.\n\n최씨는 한국일보와의 통화에서 \"헬스가 취미라 평소에 140㎏ 무게를 들고 데드리프트를 5~6회 반복하는데, 그래서 구할 수 있다는 자신감이 들었던 것 같다\"며 \"막상 구하고 나니 얼떨떨했다\"고 말했습니다.\n\n최씨의 선행이 알려지자 베를린 한인 사회에서는 \"청년의 용기가 누군가의 한평생을 구했다\", \"타지에서 국위선양 했다\", \"너무 자랑스럽다\"는 반응이 나왔습니다.\n\n특히 같은 날 일본 도쿄 JR 바쿠로초역에서는 중국인 유학생이 승강장 맨 앞에 서 있던 여대생을 선로로 밀어 숨지게 한 사건이 일어나, 두 사건이 대비되면서 최 씨의 사연은 더욱 큰 화제를 모았습니다.\n\n이를 계기로 25년 전 도쿄에서 선로에 떨어진 일본인을 구하려다 숨진 한국인 유학생 고(故) 이수현(당시 26세) 씨의 의로운 행동도 다시 주목 받고 있습니다.\n\n#독일 #베를린 #중앙역 #한국인 #유학생 #의인 #시민구조 #최용현\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n문승욱(winnerwook@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261213/MYH20261213190704BgN.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214083815Dc9_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "김태호",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261213190704BgN#comments",
-          "content": "2026년 12월 13일 뉴스13 다시보기 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 김태호(klaudho@yna.co.kr)",
-          "contentSnippet": "2026년 12월 13일 뉴스13 다시보기 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 김태호(klaudho@yna.co.kr)",
-          "guid": "MYH20261213190704BgN",
+          "dc:creator": "문승욱",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214083815Dc9#comments",
+          "content": "독일의 베를린 중앙역 모습. 본 기사 내용과 직접 관련 없음.[베를린 AP=연합뉴스][베를린 AP=연합뉴스] 독일 베를린에서 20대 한국인 유학생이 열차 선로에 떨어진 독일인 남성을 구해 독일 연방경찰로부터 감사 서한을 받은 사연이 알려졌습니다. 한국일보 보도에 따르면 베를린의 한 대학에서 오페라 석사 과정을 밟고 있는 27살 최용현 씨는 현지시간 지난달 30일 오전 2시쯤 베를린 중앙역에서 기차에서 내리자마자 무언가 부딪히는 큰 소리를 ...",
+          "contentSnippet": "독일의 베를린 중앙역 모습. 본 기사 내용과 직접 관련 없음.[베를린 AP=연합뉴스][베를린 AP=연합뉴스] 독일 베를린에서 20대 한국인 유학생이 열차 선로에 떨어진 독일인 남성을 구해 독일 연방경찰로부터 감사 서한을 받은 사연이 알려졌습니다. 한국일보 보도에 따르면 베를린의 한 대학에서 오페라 석사 과정을 밟고 있는 27살 최용현 씨는 현지시간 지난달 30일 오전 2시쯤 베를린 중앙역에서 기차에서 내리자마자 무언가 부딪히는 큰 소리를 ...",
+          "guid": "AKR20261214083815Dc9",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-13T10:07:08.000Z"
+          "isoDate": "2026-12-13T23:38:16.000Z"
+        },
+        {
+          "creator": "강지수",
+          "title": "김주형-유해란, 혼성 골프대회 공동 8위…한국 선수끼리 첫 출전",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214083511OqD",
+          "pubDate": "Mon, 14 Dec 2026 08:35:13 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214083511OqD_01_i.jpg\" alt=\"\"><span class=\"yna_title\">17번 홀에서 버디를 따낸 뒤 기뻐하는 김주형(왼쪽)과 유해란</span><span class=\"yna_caption\">[Getty Images via AFP=연합뉴스. 재판매 및 DB 금지]</span><span class=\"yna_description\">[Getty Images via AFP=연합뉴스. 재판매 및 DB 금지]</span></div>\n\n\n한국 골프의 간판 김주형과 유해란이 미국프로골프(PGA) 투어와 미국여자프로골프(LPGA) 투어가 함께 개최한 혼성 대회에서 공동 8위에 올랐습니다.\n\n김주형-유해란 조는 미국 플로리다주 네이플스의 티뷰론 골프클럽에서 열린 그랜트 손턴 인비테이셔널(총상금 410만 달러) 최종 3라운드에서 버디 8개와 보기 1개를 묶어 7언더파 65타를 기록했습니다.\n\n최종 합계 21언더파 195타를 적어낸 두 선수는 라이언 제라드-노예림 조와 함께 16개 팀 가운데 공동 8위로 대회를 마쳤습니다.\n\n한국 선수끼리 한 팀을 이뤄 이 대회에 출전한 것은 이번이 처음입니다.\n\n우승은 잉글랜드의 앨릭스 피츠패트릭-로티 워드 조에게 돌아갔습니다.\n\n전날 단독 선두로 올라선 두 선수는 최종 라운드에서도 7타를 줄여 합계 28언더파 188타로 정상에 올랐습니다.\n\n지난해 앤드루 노백-로런 코글린 조가 세운 대회 최저타 기록과 같은 성적입니다.\n\n피츠패트릭은 올해 4월 PGA 투어 취리히 클래식에 이어 이번 대회까지 제패하며 한 해 두 차례 단체전 우승을 차지했습니다.\n\n한 선수가 한 해 두 번의 단체전에서 우승한 것은 지난해 노백에 이어 역대 두 번째입니다.\n\n지난해 우승팀 노백-코글린 조는 합계 15언더파로 공동 12위에 머물렀습니다.\n\n#프로골프 #PGA #LPGA #김주형 #유해란 #손턴\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강지수(jisurimasuri@yna.co.kr)",
+          "content:encodedSnippet": "17번 홀에서 버디를 따낸 뒤 기뻐하는 김주형(왼쪽)과 유해란[Getty Images via AFP=연합뉴스. 재판매 및 DB 금지][Getty Images via AFP=연합뉴스. 재판매 및 DB 금지]\n\n\n한국 골프의 간판 김주형과 유해란이 미국프로골프(PGA) 투어와 미국여자프로골프(LPGA) 투어가 함께 개최한 혼성 대회에서 공동 8위에 올랐습니다.\n\n김주형-유해란 조는 미국 플로리다주 네이플스의 티뷰론 골프클럽에서 열린 그랜트 손턴 인비테이셔널(총상금 410만 달러) 최종 3라운드에서 버디 8개와 보기 1개를 묶어 7언더파 65타를 기록했습니다.\n\n최종 합계 21언더파 195타를 적어낸 두 선수는 라이언 제라드-노예림 조와 함께 16개 팀 가운데 공동 8위로 대회를 마쳤습니다.\n\n한국 선수끼리 한 팀을 이뤄 이 대회에 출전한 것은 이번이 처음입니다.\n\n우승은 잉글랜드의 앨릭스 피츠패트릭-로티 워드 조에게 돌아갔습니다.\n\n전날 단독 선두로 올라선 두 선수는 최종 라운드에서도 7타를 줄여 합계 28언더파 188타로 정상에 올랐습니다.\n\n지난해 앤드루 노백-로런 코글린 조가 세운 대회 최저타 기록과 같은 성적입니다.\n\n피츠패트릭은 올해 4월 PGA 투어 취리히 클래식에 이어 이번 대회까지 제패하며 한 해 두 차례 단체전 우승을 차지했습니다.\n\n한 선수가 한 해 두 번의 단체전에서 우승한 것은 지난해 노백에 이어 역대 두 번째입니다.\n\n지난해 우승팀 노백-코글린 조는 합계 15언더파로 공동 12위에 머물렀습니다.\n\n#프로골프 #PGA #LPGA #김주형 #유해란 #손턴\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강지수(jisurimasuri@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214083511OqD_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "강지수",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214083511OqD#comments",
+          "content": "17번 홀에서 버디를 따낸 뒤 기뻐하는 김주형(왼쪽)과 유해란[Getty Images via AFP=연합뉴스. 재판매 및 DB 금지][Getty Images via AFP=연합뉴스. 재판매 및 DB 금지] 한국 골프의 간판 김주형과 유해란이 미국프로골프(PGA) 투어와 미국여자프로골프(LPGA) 투어가 함께 개최한 혼성 대회에서 공동 8위에 올랐습니다. 김주형-유해란 조는 미국 플로리다주 네이플스의 티뷰론 골프클럽에서 열린 그랜트 손턴 인...",
+          "contentSnippet": "17번 홀에서 버디를 따낸 뒤 기뻐하는 김주형(왼쪽)과 유해란[Getty Images via AFP=연합뉴스. 재판매 및 DB 금지][Getty Images via AFP=연합뉴스. 재판매 및 DB 금지] 한국 골프의 간판 김주형과 유해란이 미국프로골프(PGA) 투어와 미국여자프로골프(LPGA) 투어가 함께 개최한 혼성 대회에서 공동 8위에 올랐습니다. 김주형-유해란 조는 미국 플로리다주 네이플스의 티뷰론 골프클럽에서 열린 그랜트 손턴 인...",
+          "guid": "AKR20261214083511OqD",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-13T23:35:13.000Z"
+        },
+        {
+          "creator": "이초원",
+          "title": "김민재 빠진 뮌헨, 정규리그 첫 패배…호펜하임에 1-3 패",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214082310fmq",
+          "pubDate": "Mon, 14 Dec 2026 08:23:12 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214082310fmq_01_i.jpg\" alt=\"\"><span class=\"yna_title\">슬라비아 프라하의 무바라크 술레이만과 경합하는 김민재</span><span class=\"yna_caption\">[EPA=연합뉴스]</span><span class=\"yna_description\">[EPA=연합뉴스]</span></div>\n수비수 김민재가 결장한 독일 프로축구 분데스리가 바이에른 뮌헨이 이번 시즌 첫 패배를 안았습니다.\n\n뮌헨은 14일(한국시간) 호펜하임과 2026-2027 분데스리가 13라운드 원정에서 1-3으로 패했습니다.\n\n이날 패배로 뮌헨은 개막 이후 이어진 무패 행진을 마무리했습니다.\n\n슬라비아 프라하전에서 풀타임을 소화했던 뮌헨 수비수 김민재는 이날 교체 명단에 이름을 올렸지만 출전하지 못했습니다.\n\n전반 19분, 호펜하임에 선제골을 내준 뮌헨은 전반 29분 동점 골을 터뜨리며 전반을 1-1로 마쳤습니다. 하지만 후반, 수비에서 약점을 드러내며 2골을 허용했고 끝내 승리를 내줬습니다.\n\n#김민재 #분데스리가\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이초원(grass@yna.co.kr)",
+          "content:encodedSnippet": "슬라비아 프라하의 무바라크 술레이만과 경합하는 김민재[EPA=연합뉴스][EPA=연합뉴스]\n수비수 김민재가 결장한 독일 프로축구 분데스리가 바이에른 뮌헨이 이번 시즌 첫 패배를 안았습니다.\n\n뮌헨은 14일(한국시간) 호펜하임과 2026-2027 분데스리가 13라운드 원정에서 1-3으로 패했습니다.\n\n이날 패배로 뮌헨은 개막 이후 이어진 무패 행진을 마무리했습니다.\n\n슬라비아 프라하전에서 풀타임을 소화했던 뮌헨 수비수 김민재는 이날 교체 명단에 이름을 올렸지만 출전하지 못했습니다.\n\n전반 19분, 호펜하임에 선제골을 내준 뮌헨은 전반 29분 동점 골을 터뜨리며 전반을 1-1로 마쳤습니다. 하지만 후반, 수비에서 약점을 드러내며 2골을 허용했고 끝내 승리를 내줬습니다.\n\n#김민재 #분데스리가\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이초원(grass@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214082310fmq_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "이초원",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214082310fmq#comments",
+          "content": "슬라비아 프라하의 무바라크 술레이만과 경합하는 김민재[EPA=연합뉴스][EPA=연합뉴스] 수비수 김민재가 결장한 독일 프로축구 분데스리가 바이에른 뮌헨이 이번 시즌 첫 패배를 안았습니다. 뮌헨은 14일(한국시간) 호펜하임과 2026-2027 분데스리가 13라운드 원정에서 1-3으로 패했습니다. 이날 패배로 뮌헨은 개막 이후 이어진 무패 행진을 마무리했습니다. 슬라비아 프라하전에서 풀타임을 소화했던 뮌헨 수비수 김민재는 이날 교체 명단에 이...",
+          "contentSnippet": "슬라비아 프라하의 무바라크 술레이만과 경합하는 김민재[EPA=연합뉴스][EPA=연합뉴스] 수비수 김민재가 결장한 독일 프로축구 분데스리가 바이에른 뮌헨이 이번 시즌 첫 패배를 안았습니다. 뮌헨은 14일(한국시간) 호펜하임과 2026-2027 분데스리가 13라운드 원정에서 1-3으로 패했습니다. 이날 패배로 뮌헨은 개막 이후 이어진 무패 행진을 마무리했습니다. 슬라비아 프라하전에서 풀타임을 소화했던 뮌헨 수비수 김민재는 이날 교체 명단에 이...",
+          "guid": "AKR20261214082310fmq",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-13T23:23:12.000Z"
+        },
+        {
+          "creator": "장윤희",
+          "title": "한국 안방극장 잡은 액션스타…'600만 불의 사나이' 하늘로",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214082245lGS",
+          "pubDate": "Mon, 14 Dec 2026 08:22:45 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214082245lGS_01_i.jpg\" alt=\"\"><span class=\"yna_title\">'600만불의 사나이' 리 메이저스</span><span class=\"yna_caption\">[EPA=연합뉴스. 재판매 및 DB 금지]</span><span class=\"yna_description\">[EPA=연합뉴스. 재판매 및 DB 금지]</span></div>\n1970·1980년대 인기 시리즈 '600만 불의 사나이'·'스턴트맨'에서 활약한 미국의 액션스타 배우 리 메이저스가 87세를 일기로 별세했습니다.\n\nAP통신과 연예매체 버라이어티는 메이저스가 현지시간 12일 세상을 떠났다고 보도했습니다.\n\n메이저스의 아내 페이스 메이저스는 성명을 내고 \"사랑하는 남편, 리 메이저스가 12일 사랑하는 이들에게 둘러싸여 평화롭게 세상을 떠났다는 사실을 큰 슬픔을 안고 알린다\"고 말했습니다.\n\n이어 \"남편과 나는 32년간 함께했고, 그 시절을 영원히 간직하겠다\"며 \"자녀들을 대표해 그를 지지해 준 여러 세대의 팬들께도 감사의 말을 전한다\"고 덧붙였습니다.\n\n메이저스의 본명은 하비 리 이어리로, 1939년 미시간주(州) 디트로이트 인근에서 유복자로 태어났습니다. 어릴 때 어머니마저 교통사고로 숨지면서 캔터키에 있는 고모의 집에서 자랐습니다.\n\n고등학교 시절부터 미식축구 선수로 활약했으며, 인디애나대와 이스턴 켄터키대에서도 선수 생활을 이어갔습니다. 이후 부상으로 은퇴하면서 연기에 관심을 가졌습니다.\n\n1965년 서부극 '건 스모크'로 얼굴을 알리기 시작했고, '빅 밸리'에서 주연을 맡았습니다.\n\n대표작은 '600만 불의 사나이'입니다.\n\n1973~1978년 ABC 방송에서 5시즌에 걸쳐 방영된 '600만 불의 사나이'에서 주인공 스티브 오스틴 역할을 맡아 큰 인기를 끌었습니다.\n\n이 작품은 한국 TV를 통해서도 방영됐고, 당시 안방극장을 평정했다는 평가를 받을 정도로 선풍적인 인기를 누렸습니다.\n\n이 시리즈가 흥행하면서 메이저스의 얼굴은 수많은 도시락통과 티셔츠, 침대 시트 등에 새겨졌고, 미국 대중문화계 최고 스타 중 하나로 자리매김했습니다.\n\n1970년대 '미녀 삼총사' 주연이었던 파라 포셋과 결혼해 할리우드 스타 부부로 주목받았고 플레이보이 모델 출신 캐런 벨레즈와도 결혼했습니다.\n\n1981~1986년에는 ABC의 또 다른 시리즈 '스턴트 맨'(The Fall Guy)에서 현상금 사냥꾼이자 스턴트맨인 콜트 시버스 역으로 인기를 이어갔습니다.\n\n영화 '스모키 마운틴 크리스마스', '600만 불의 사나이와 소머즈의 귀환' 등으로 1980년대 후반까지 액션 스타의 면모를 이어갔습니다.\n\n이후 조연으로 물러났지만 '머나먼 정글', '위즈' 등 여러 작품에 꾸준히 출연해왔습니다.\n\n고인을 기리는 추모 행사도 내년에 계획 중이라고 유족은 밝혔습니다.\n\n#600만불의사나이 #리메이저스 #액션스타 #미녀삼총사 #헐리우드\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장윤희(ego@yna.co.kr)",
+          "content:encodedSnippet": "'600만불의 사나이' 리 메이저스[EPA=연합뉴스. 재판매 및 DB 금지][EPA=연합뉴스. 재판매 및 DB 금지]\n1970·1980년대 인기 시리즈 '600만 불의 사나이'·'스턴트맨'에서 활약한 미국의 액션스타 배우 리 메이저스가 87세를 일기로 별세했습니다.\n\nAP통신과 연예매체 버라이어티는 메이저스가 현지시간 12일 세상을 떠났다고 보도했습니다.\n\n메이저스의 아내 페이스 메이저스는 성명을 내고 \"사랑하는 남편, 리 메이저스가 12일 사랑하는 이들에게 둘러싸여 평화롭게 세상을 떠났다는 사실을 큰 슬픔을 안고 알린다\"고 말했습니다.\n\n이어 \"남편과 나는 32년간 함께했고, 그 시절을 영원히 간직하겠다\"며 \"자녀들을 대표해 그를 지지해 준 여러 세대의 팬들께도 감사의 말을 전한다\"고 덧붙였습니다.\n\n메이저스의 본명은 하비 리 이어리로, 1939년 미시간주(州) 디트로이트 인근에서 유복자로 태어났습니다. 어릴 때 어머니마저 교통사고로 숨지면서 캔터키에 있는 고모의 집에서 자랐습니다.\n\n고등학교 시절부터 미식축구 선수로 활약했으며, 인디애나대와 이스턴 켄터키대에서도 선수 생활을 이어갔습니다. 이후 부상으로 은퇴하면서 연기에 관심을 가졌습니다.\n\n1965년 서부극 '건 스모크'로 얼굴을 알리기 시작했고, '빅 밸리'에서 주연을 맡았습니다.\n\n대표작은 '600만 불의 사나이'입니다.\n\n1973~1978년 ABC 방송에서 5시즌에 걸쳐 방영된 '600만 불의 사나이'에서 주인공 스티브 오스틴 역할을 맡아 큰 인기를 끌었습니다.\n\n이 작품은 한국 TV를 통해서도 방영됐고, 당시 안방극장을 평정했다는 평가를 받을 정도로 선풍적인 인기를 누렸습니다.\n\n이 시리즈가 흥행하면서 메이저스의 얼굴은 수많은 도시락통과 티셔츠, 침대 시트 등에 새겨졌고, 미국 대중문화계 최고 스타 중 하나로 자리매김했습니다.\n\n1970년대 '미녀 삼총사' 주연이었던 파라 포셋과 결혼해 할리우드 스타 부부로 주목받았고 플레이보이 모델 출신 캐런 벨레즈와도 결혼했습니다.\n\n1981~1986년에는 ABC의 또 다른 시리즈 '스턴트 맨'(The Fall Guy)에서 현상금 사냥꾼이자 스턴트맨인 콜트 시버스 역으로 인기를 이어갔습니다.\n\n영화 '스모키 마운틴 크리스마스', '600만 불의 사나이와 소머즈의 귀환' 등으로 1980년대 후반까지 액션 스타의 면모를 이어갔습니다.\n\n이후 조연으로 물러났지만 '머나먼 정글', '위즈' 등 여러 작품에 꾸준히 출연해왔습니다.\n\n고인을 기리는 추모 행사도 내년에 계획 중이라고 유족은 밝혔습니다.\n\n#600만불의사나이 #리메이저스 #액션스타 #미녀삼총사 #헐리우드\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장윤희(ego@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214082245lGS_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "장윤희",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214082245lGS#comments",
+          "content": "'600만불의 사나이' 리 메이저스[EPA=연합뉴스. 재판매 및 DB 금지][EPA=연합뉴스. 재판매 및 DB 금지] 1970·1980년대 인기 시리즈 '600만 불의 사나이'·'스턴트맨'에서 활약한 미국의 액션스타 배우 리 메이저스가 87세를 일기로 별세했습니다. AP통신과 연예매체 버라이어티는 메이저스가 현지시간 12일 세상을 떠났다고 보도했습니다. 메이저스의 아내 페이스 메이저스는 성명을 내고 \"사랑하는 남편, 리 메이저스가 12일 ...",
+          "contentSnippet": "'600만불의 사나이' 리 메이저스[EPA=연합뉴스. 재판매 및 DB 금지][EPA=연합뉴스. 재판매 및 DB 금지] 1970·1980년대 인기 시리즈 '600만 불의 사나이'·'스턴트맨'에서 활약한 미국의 액션스타 배우 리 메이저스가 87세를 일기로 별세했습니다. AP통신과 연예매체 버라이어티는 메이저스가 현지시간 12일 세상을 떠났다고 보도했습니다. 메이저스의 아내 페이스 메이저스는 성명을 내고 \"사랑하는 남편, 리 메이저스가 12일 ...",
+          "guid": "AKR20261214082245lGS",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-13T23:22:45.000Z"
         }
       ]
     }
