@@ -7,6 +7,136 @@
       "priority": 1,
       "data": [
         {
+          "title": "알고리듬 기반 임금 실험이 간호직을 불안정하게 만든다",
+          "link": "https://news.hada.io/topic?id=38995&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T18:39:53.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>미국의 간호 인력 중개 플랫폼 <strong>Clipboard Health</strong>에서 간호 근무 100건을 조사한 결과, <strong>88건</strong>에서 같은 시설의 동일한 근무를 거의 동시에 조회한 사용자들에게 서로 다른 시급이 표시됨</li><li>한 근무에서 <strong>48가지 시급</strong>이 확인됐으며, 근무별 최고 제안 시급 대비 최저 제안 시급의 차이는 중앙값 3.57%, 최대 3.93%였음</li><li>의료기관에 청구하는 요금은 대체로 고정된 반면 근로자에게 지급하는 임금은 가변적이어서, <strong>지급 임금이 낮을수록 플랫폼 수익이 늘어나는 구조</strong>임</li><li>가장 낮은 시급을 제안한 사람이 근무를 따내는 <strong>역경매</strong>, 긴급 근무 제안을 9</li></ul></div>…",
+          "contentSnippet": "미국의 간호 인력 중개 플랫폼 Clipboard Health에서 간호 근무 100건을 조사한 결과, 88건에서 같은 시설의 동일한 근무를 거의 동시에 조회한 사용자들에게 서로 다른 시급이 표시됨\n한 근무에서 48가지 시급이 확인됐으며, 근무별 최고 제안 시급 대비 최저 제안 시급의 차이는 중앙값 3.57%, 최대 3.93%였음\n의료기관에 청구하는 요금은 대체로 고정된 반면 근로자에게 지급하는 임금은 가변적이어서, 지급 임금이 낮을수록 플랫폼 수익이 늘어나는 구조임\n가장 낮은 시급을 제안한 사람이 근무를 따내는 역경매, 긴급 근무 제안을 9\n\n…",
+          "id": "https://news.hada.io/topic?id=38995",
+          "isoDate": "2026-12-14T18:39:53.000Z"
+        },
+        {
+          "title": "Microsoft 365 서비스 품질 저하",
+          "link": "https://news.hada.io/topic?id=38994&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T18:36:53.000Z",
+          "author": "neo",
+          "content": "Microsoft 365 서비스 품질 저하",
+          "contentSnippet": "Microsoft 365 서비스 품질 저하",
+          "id": "https://news.hada.io/topic?id=38994",
+          "isoDate": "2026-12-14T18:36:53.000Z"
+        },
+        {
+          "title": "Show GN: backupdrill - Supabase 프로젝트를 내 S3 버킷에 백업하고 복원까지 검증하는 오픈소스 CLI",
+          "link": "https://news.hada.io/topic?id=38993&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T18:11:13.000Z",
+          "author": "backupdrill",
+          "content": "<div><p>Supabase 프로젝트의 Postgres 데이터베이스를 내가 관리하는 S3 호환 버킷(AWS S3, Cloudflare R2, Backblaze B2, MinIO 등)에 백업하고, 그 백업을 일회용 Postgres에 실제로 복원해서 확인해 주는 CLI입니다. 저희 팀(BackupDrill)이 만들고 있고, MIT 라이선스입니다. 가입 없이 npm으로 바로 설치해서 쓸 수 있습니다.</p><h4>왜 만들었나</h4><p>Supabase 기본 백업만으로는 불안한 부분이 있었습니다. 데이터베이스 복원은 <code>storage.objects</code> 메타데이터만 되돌릴 뿐 Storage에 올린 실제 파일은 돌아오지 않습니다. Pro 플랜 백업은 7일까지만 보관되고, 물리 백업 방식을 쓰는 프로젝트는 대시보드에서 덤프를 내려받을 수도 없습니다. 그렇다고 cron으로 <code>pg_dump</code>만 돌려 두면, 한 번도 복원해 보지 않은 파일이 쌓일 뿐입니다.</p></div>…",
+          "contentSnippet": "Supabase 프로젝트의 Postgres 데이터베이스를 내가 관리하는 S3 호환 버킷(AWS S3, Cloudflare R2, Backblaze B2, MinIO 등)에 백업하고, 그 백업을 일회용 Postgres에 실제로 복원해서 확인해 주는 CLI입니다. 저희 팀(BackupDrill)이 만들고 있고, MIT 라이선스입니다. 가입 없이 npm으로 바로 설치해서 쓸 수 있습니다.\n왜 만들었나\nSupabase 기본 백업만으로는 불안한 부분이 있었습니다. 데이터베이스 복원은 storage.objects 메타데이터만 되돌릴 뿐 Storage에 올린 실제 파일은 돌아오지 않습니다. Pro 플랜 백업은 7일까지만 보관되고, 물리 백업 방식을 쓰는 프로젝트는 대시보드에서 덤프를 내려받을 수도 없습니다. 그렇다고 cron으로 pg_dump만 돌려 두면, 한 번도 복원해 보지 않은 파일이 쌓일 뿐입니다.\n…",
+          "id": "https://news.hada.io/topic?id=38993",
+          "isoDate": "2026-12-14T18:11:13.000Z"
+        },
+        {
+          "title": "Serial Diners 공식 규칙 - 토론토 전화번호부에 실린 식당을 알파벳순으로 방문하는 모임",
+          "link": "https://news.hada.io/topic?id=38992&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T17:31:55.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>1989년 창립된 <strong>Serial Diners</strong>는 토론토 업종별 전화번호부인 Yellow Pages에 실린 모든 식당을 알파벳순으로 매주 한 곳씩 방문하는 모임</li><li><strong>매주 금요일 오후 6시</strong>에 지정된 식당에서 만나며, 누구나 참여할 수 있고 보통 10~20명이 참석함</li><li>폐업이나 좌석 부족 등으로 식사가 어려우면 다른 식당으로 이동하며, 한 번 놓친 식당은 <strong>다시 방문 일정에 넣지 않음</strong></li><li>원칙적으로 모든 등재 식당을 방문하되, <strong>체인점은 한 곳만</strong> 방문하고 일부 지역에서는 대중교통 접근성이 떨어지는 식당을 건너뜀</li><li><strong>매년 7월 1일</strong> 새 전화번호부로 바꿔 이전에 멈춘 순</li></ul></div>…",
+          "contentSnippet": "1989년 창립된 Serial Diners는 토론토 업종별 전화번호부인 Yellow Pages에 실린 모든 식당을 알파벳순으로 매주 한 곳씩 방문하는 모임\n매주 금요일 오후 6시에 지정된 식당에서 만나며, 누구나 참여할 수 있고 보통 10~20명이 참석함\n폐업이나 좌석 부족 등으로 식사가 어려우면 다른 식당으로 이동하며, 한 번 놓친 식당은 다시 방문 일정에 넣지 않음\n원칙적으로 모든 등재 식당을 방문하되, 체인점은 한 곳만 방문하고 일부 지역에서는 대중교통 접근성이 떨어지는 식당을 건너뜀\n매년 7월 1일 새 전화번호부로 바꿔 이전에 멈춘 순\n\n…",
+          "id": "https://news.hada.io/topic?id=38992",
+          "isoDate": "2026-12-14T17:31:55.000Z"
+        },
+        {
+          "title": "Ask HN: AI로 인한 불안에 어떻게 대처하시나요?",
+          "link": "https://news.hada.io/topic?id=38991&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T16:36:04.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>지난 몇 년간 <strong>AI 열풍</strong>이 상당 부분 인위적으로 부풀려졌다고 스스로를 설득하려 하면서도, 곧 <strong>일자리가 대거 사라질 것</strong> 같은 불안에 시달리며 지쳐 버림</li><li>실패를 감당하기엔 <strong>AI 투자 규모</strong>가 너무 크고, 온라인에서 AI 이야기로 사람들의 반응을 끌어낼 유인도 크다는 점이 열풍을 의심하는 이유임</li><li>모델 성능이 갈수록 좋아지면서 <strong>사무직</strong>이 사라지고, 안전하다고 여겼던 <strong>육체노동 직종</strong> 등에도 곧 사람이 몰려 결국 자동화될까 봐 두려움</li><li>아무것도 할 수 없다는 <strong>무력감</strong>이 크고, 이성적으로 따져 볼 때마다 비관적인 전망으로 돌아가게 돼 정</li></ul></div>…",
+          "contentSnippet": "지난 몇 년간 AI 열풍이 상당 부분 인위적으로 부풀려졌다고 스스로를 설득하려 하면서도, 곧 일자리가 대거 사라질 것 같은 불안에 시달리며 지쳐 버림\n실패를 감당하기엔 AI 투자 규모가 너무 크고, 온라인에서 AI 이야기로 사람들의 반응을 끌어낼 유인도 크다는 점이 열풍을 의심하는 이유임\n모델 성능이 갈수록 좋아지면서 사무직이 사라지고, 안전하다고 여겼던 육체노동 직종 등에도 곧 사람이 몰려 결국 자동화될까 봐 두려움\n아무것도 할 수 없다는 무력감이 크고, 이성적으로 따져 볼 때마다 비관적인 전망으로 돌아가게 돼 정\n\n…",
+          "id": "https://news.hada.io/topic?id=38991",
+          "isoDate": "2026-12-14T16:36:04.000Z"
+        },
+        {
+          "title": "HashiCorp HCP Terraform, 주말이 지나도 여전히 서비스 중단 상태",
+          "link": "https://news.hada.io/topic?id=38990&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T15:31:29.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>HashiCorp가 <strong>HCP Terraform 환경에서 무단 접근</strong>을 확인한 뒤, 서비스를 중단한 상태로 복구를 위한 <strong>보안 강화 작업</strong>을 진행 중임</li><li>무단 접근의 영향을 받은 고객은 <strong>전체 고객 중 극소수</strong>이며, HashiCorp는 해당 고객에게 개별 통지를 마침</li><li>보안 사고 조사가 <strong>4일째 진행 중</strong>이며, HCP Waypoint도 영향 범위에 포함됨</li><li><strong>HCP Infragraph</strong>에서는 기존 데이터를 조회할 수 있지만 일부 스냅샷은 추가 생성을 예약할 수 없음</li><li><strong>HCP Vault Dedicated</strong>의 기존 클러스터는 정상 작동하지만 백업 복원, 신규 클러스터 생성, 확장, 업그레이드 등의 기능을 사용</li></ul></div>…",
+          "contentSnippet": "HashiCorp가 HCP Terraform 환경에서 무단 접근을 확인한 뒤, 서비스를 중단한 상태로 복구를 위한 보안 강화 작업을 진행 중임\n무단 접근의 영향을 받은 고객은 전체 고객 중 극소수이며, HashiCorp는 해당 고객에게 개별 통지를 마침\n보안 사고 조사가 4일째 진행 중이며, HCP Waypoint도 영향 범위에 포함됨\nHCP Infragraph에서는 기존 데이터를 조회할 수 있지만 일부 스냅샷은 추가 생성을 예약할 수 없음\nHCP Vault Dedicated의 기존 클러스터는 정상 작동하지만 백업 복원, 신규 클러스터 생성, 확장, 업그레이드 등의 기능을 사용\n\n…",
+          "id": "https://news.hada.io/topic?id=38990",
+          "isoDate": "2026-12-14T15:31:29.000Z"
+        },
+        {
+          "title": "Show GN: 신중 - 커뮤니티 핫딜 모음과 중고 통합검색",
+          "link": "https://news.hada.io/topic?id=38988&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T14:31:36.000Z",
+          "author": "yong3825",
+          "content": "<div><p>물건 하나 살 때마다 핫딜 게시판 몇 곳을 돌고, 중고 앱에서 같은 모델명을 다시 검색하는 게 번거로워서 만든 서비스입니다.<br> 혼자 운영하고 있고, https://sinjoong.kr 에서 가입 없이 쓸 수 있습니다. 상단 '중고'에서 '아이폰 16 프로'를 검색하면 당근, 번개장터, 중고나라, N플리마켓, 헬로마켓 매물이 같이 나옵니다.(당근은 내 동네 기준이 아니라 일부만 나옵니다).</p><p>핫딜은 커뮤니티 8곳의 글을 모읍니다. 중고 시세는 인기 모델 190개의 판매 희망가 중간값을 12시간 주기로 쌓고, 최근 30일 흐름을 보여 줍니다. 핫딜 기록이 있는 모델은 새 제품 최저가도 같은 화면에 나오는데, 새 제품이 중고보다 싼 경우도 있습니다. 12월 14일 기준 에어팟 프로 3는 중고 중간값이 230,000원, 11월부터 모은 핫딜 최저가가 205,620원이었습니다.</p></div>…",
+          "contentSnippet": "물건 하나 살 때마다 핫딜 게시판 몇 곳을 돌고, 중고 앱에서 같은 모델명을 다시 검색하는 게 번거로워서 만든 서비스입니다.\n 혼자 운영하고 있고, https://sinjoong.kr 에서 가입 없이 쓸 수 있습니다. 상단 '중고'에서 '아이폰 16 프로'를 검색하면 당근, 번개장터, 중고나라, N플리마켓, 헬로마켓 매물이 같이 나옵니다.(당근은 내 동네 기준이 아니라 일부만 나옵니다).\n핫딜은 커뮤니티 8곳의 글을 모읍니다. 중고 시세는 인기 모델 190개의 판매 희망가 중간값을 12시간 주기로 쌓고, 최근 30일 흐름을 보여 줍니다. 핫딜 기록이 있는 모델은 새 제품 최저가도 같은 화면에 나오는데, 새 제품이 중고보다 싼 경우도 있습니다. 12월 14일 기준 에어팟 프로 3는 중고 중간값이 230,000원, 11월부터 모은 핫딜 최저가가 205,620원이었습니다.\n…",
+          "id": "https://news.hada.io/topic?id=38988",
+          "isoDate": "2026-12-14T14:31:36.000Z"
+        },
+        {
+          "title": "호스팅 업체를 옮길 때는 SPF 레코드를 꼭 정리하세요",
+          "link": "https://news.hada.io/topic?id=38987&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T14:31:15.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>실제 조직을 사칭한 <strong>피싱 메일이 SPF 검사를 통과</strong>한 사례가 발생함</li><li>해당 조직은 호스팅 플랫폼에서 자체 도메인으로 이메일을 보낼 수 있도록 <strong>SPF 레코드</strong>를 설정했음</li><li>호스팅 업체를 옮긴 뒤에도 SPF 레코드에 이전 업체의 <strong><code>include</code> 항목</strong>이 남아 있었음</li><li>피싱 공격자는 이 설정을 발견하고 <strong>이전 호스팅 플랫폼에 계정을 개설</strong>해 해당 조직의 도메인을 사칭한 메일을 발송함</li><li>특히 호스팅 업체의 <strong>이메일 발송 기능</strong>을 사용했다면 업체를 옮길 때 SPF 레코드에서 <strong>기존 업체의 발송 허용 항목</strong>을 삭제해야 함</li></ul><hr><h2>이전 호스팅 업체의 SPF 설정을 악용한</h2></div>…",
+          "contentSnippet": "실제 조직을 사칭한 피싱 메일이 SPF 검사를 통과한 사례가 발생함\n해당 조직은 호스팅 플랫폼에서 자체 도메인으로 이메일을 보낼 수 있도록 SPF 레코드를 설정했음\n호스팅 업체를 옮긴 뒤에도 SPF 레코드에 이전 업체의 include 항목이 남아 있었음\n피싱 공격자는 이 설정을 발견하고 이전 호스팅 플랫폼에 계정을 개설해 해당 조직의 도메인을 사칭한 메일을 발송함\n특히 호스팅 업체의 이메일 발송 기능을 사용했다면 업체를 옮길 때 SPF 레코드에서 기존 업체의 발송 허용 항목을 삭제해야 함\n\n이전 호스팅 업체의 SPF 설정을 악용한\n…",
+          "id": "https://news.hada.io/topic?id=38987",
+          "isoDate": "2026-12-14T14:31:15.000Z"
+        },
+        {
+          "title": "Google Antigravity CLI, 25MB짜리 백그라운드 작업 로그에 약 3시간 30분 동안 287GB 기록",
+          "link": "https://news.hada.io/topic?id=38985&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T13:38:17.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>Antigravity CLI가 백그라운드 명령의 출력이 갱신될 때마다 약 1초 간격으로 <strong>기존 로그 파일을 비우고 전체 내용을 다시 쓰는 버그</strong>가 발견됨</li><li>출력량이 일정한 명령도 누적 로그가 커질수록 매번 쓰는 데이터가 늘어나 <strong>총 쓰기량이 실행 시간의 제곱에 비례</strong>함</li><li>Linux, macOS, Windows에서 재현됐으며, 최초 신고 이후 약 한 달이 지난 <strong>CLI 1.5.30과 Antigravity Desktop 2.40.0</strong>에서도 같은 현상이 확인됨</li><li>Linux 블록 장치 수준의 측정에서도 압축이 잘 되지 않는 출력은 프로세스 쓰기량의 <strong>약 78%가 NVMe 장치에 도달</strong>해 SSD 수명에 영향을</li></ul></div>…",
+          "contentSnippet": "Antigravity CLI가 백그라운드 명령의 출력이 갱신될 때마다 약 1초 간격으로 기존 로그 파일을 비우고 전체 내용을 다시 쓰는 버그가 발견됨\n출력량이 일정한 명령도 누적 로그가 커질수록 매번 쓰는 데이터가 늘어나 총 쓰기량이 실행 시간의 제곱에 비례함\nLinux, macOS, Windows에서 재현됐으며, 최초 신고 이후 약 한 달이 지난 CLI 1.5.30과 Antigravity Desktop 2.40.0에서도 같은 현상이 확인됨\nLinux 블록 장치 수준의 측정에서도 압축이 잘 되지 않는 출력은 프로세스 쓰기량의 약 78%가 NVMe 장치에 도달해 SSD 수명에 영향을\n\n…",
+          "id": "https://news.hada.io/topic?id=38985",
+          "isoDate": "2026-12-14T13:38:17.000Z"
+        },
+        {
+          "title": "DeepSeek-V4.1-Flash-1214 - 자율 컴퓨터 조작 능력 강화, 도구 병렬 호출로 작업 시간 단축",
+          "link": "https://news.hada.io/topic?id=38984&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T13:35:17.000Z",
+          "author": "neo",
+          "content": "<div><ul><li><strong>NVIDIA GPU와 Ascend 950DT</strong>를 함께 사용해 학습한 DeepSeek-V4.1-Flash-1214를 웹, 앱, API에 동시 적용함</li><li>이전 버전과 비슷한 출력 길이를 유지하면서 <strong>도구 병렬 호출</strong>로 도구 응답을 기다리는 횟수와 시간을 줄여 전체 작업 시간을 크게 단축함</li><li>DeepSeek 자체 평가에서 <strong>Terminal Bench 4.1 61.1점</strong>, OSWorld V2.1 83.3점, THU-ResearchMath 65.7점을 기록함</li><li><strong>컴퓨터 조작(Computer Use)</strong> 능력이 향상돼 사용자가 필요한 권한을 부여하고 명확한 지시를 내리면 백그라운드에서 화면을 읽고 복잡한 장기 작업을 자율적으로 수행할 수 있음</li><li>적</li></ul></div>…",
+          "contentSnippet": "NVIDIA GPU와 Ascend 950DT를 함께 사용해 학습한 DeepSeek-V4.1-Flash-1214를 웹, 앱, API에 동시 적용함\n이전 버전과 비슷한 출력 길이를 유지하면서 도구 병렬 호출로 도구 응답을 기다리는 횟수와 시간을 줄여 전체 작업 시간을 크게 단축함\nDeepSeek 자체 평가에서 Terminal Bench 4.1 61.1점, OSWorld V2.1 83.3점, THU-ResearchMath 65.7점을 기록함\n컴퓨터 조작(Computer Use) 능력이 향상돼 사용자가 필요한 권한을 부여하고 명확한 지시를 내리면 백그라운드에서 화면을 읽고 복잡한 장기 작업을 자율적으로 수행할 수 있음\n적\n\n…",
+          "id": "https://news.hada.io/topic?id=38984",
+          "isoDate": "2026-12-14T13:35:17.000Z"
+        },
+        {
+          "title": "Show GN: showpiece - 만들기 전에 고르는, AI 프로덕션급 디자인 스킬",
+          "link": "https://news.hada.io/topic?id=38983&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T13:14:29.000Z",
+          "author": "sh5623",
+          "content": "<div><p>AI 코딩 에이전트로 여러 웹사이트를 만들다 보니 결과물이 서로 비슷해지는 문제가 있었습니다. ui-ux-pro-max, hallmark, impeccable 같은 유명 스킬들을 붙여 봐도 늘 상용 서비스에 못 미치는 아쉬움이 남았고, 금지 목록을 아무리 늘려도 다른 흔한 기본값으로 옮겨 갈 뿐이었습니다.</p><p>디자인을 마음에 들게 수정하려면 이미 구현한 코드를 여러 번 엎어야 했습니다. 그래서 디자이너와 일할 때처럼 구현 전에 시안을 먼저 받아보고 고를 수 있도록 showpiece를 만들었습니다.</p><ul><li><strong>실제 사이트 조사 (scout)</strong>: 코드를 먼저 읽어 아는 건 묻지 않고, 문제를 세 줄로 정의한 뒤 실제 운영 중인 사이트 6~8곳을 직접 열어 분석합니다.</li></ul></div>…",
+          "contentSnippet": "AI 코딩 에이전트로 여러 웹사이트를 만들다 보니 결과물이 서로 비슷해지는 문제가 있었습니다. ui-ux-pro-max, hallmark, impeccable 같은 유명 스킬들을 붙여 봐도 늘 상용 서비스에 못 미치는 아쉬움이 남았고, 금지 목록을 아무리 늘려도 다른 흔한 기본값으로 옮겨 갈 뿐이었습니다.\n디자인을 마음에 들게 수정하려면 이미 구현한 코드를 여러 번 엎어야 했습니다. 그래서 디자이너와 일할 때처럼 구현 전에 시안을 먼저 받아보고 고를 수 있도록 showpiece를 만들었습니다.\n\n실제 사이트 조사 (scout): 코드를 먼저 읽어 아는 건 묻지 않고, 문제를 세 줄로 정의한 뒤 실제 운영 중인 사이트 6~8곳을 직접 열어 분석합니다.\n\n…",
+          "id": "https://news.hada.io/topic?id=38983",
+          "isoDate": "2026-12-14T13:14:29.000Z"
+        },
+        {
+          "title": "체크섬의 승리: 2026년 하반기 Btrfs, bcachefs, OpenZFS, XFS, NTFS, ReFS 비교",
+          "link": "https://news.hada.io/topic?id=38982&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T12:41:08.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>HDD 배열에 데이터 손상을 주입하자 <strong>데이터 체크섬을 사용하는 파일시스템</strong>은 모두 테스트 파일을 온전히 유지했지만, 일반 md/LVM RAID 위의 XFS와 ext4는 세 차례 모두 오류를 알리지 않은 채 손상된 데이터를 반환함</li><li>체크섬에 따른 성능 부담도 크지 않았음. HDD에서 <strong>ZFS와 bcachefs</strong>의 <code>fsync</code> 동반 무작위 쓰기 처리량은 XFS와 Btrfs의 3~13배에 달함</li><li><strong>OpenZFS</strong>는 NVMe와 HDD 모두에서 종합 점수가 가장 높았지만, 기본 128K 레코드 크기에서는 스냅샷 10개만 쌓여도 작은 블록의 덮어쓰기 속도가 30~43% 떨어짐</li><li><strong>Btrfs</strong>는 스냅샷과 파일 복</li></ul></div>…",
+          "contentSnippet": "HDD 배열에 데이터 손상을 주입하자 데이터 체크섬을 사용하는 파일시스템은 모두 테스트 파일을 온전히 유지했지만, 일반 md/LVM RAID 위의 XFS와 ext4는 세 차례 모두 오류를 알리지 않은 채 손상된 데이터를 반환함\n체크섬에 따른 성능 부담도 크지 않았음. HDD에서 ZFS와 bcachefs의 fsync 동반 무작위 쓰기 처리량은 XFS와 Btrfs의 3~13배에 달함\nOpenZFS는 NVMe와 HDD 모두에서 종합 점수가 가장 높았지만, 기본 128K 레코드 크기에서는 스냅샷 10개만 쌓여도 작은 블록의 덮어쓰기 속도가 30~43% 떨어짐\nBtrfs는 스냅샷과 파일 복\n\n…",
+          "id": "https://news.hada.io/topic?id=38982",
+          "isoDate": "2026-12-14T12:41:08.000Z"
+        },
+        {
+          "title": "GitHub Sponsors, 오픈소스 개발자들에게 여전히 수천 달러 미지급",
+          "link": "https://news.hada.io/topic?id=38981&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T12:38:08.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>2025년부터 GitHub Sponsors에서 후원금 지급 지연을 공개적으로 호소한 개발자는 <strong>최소 13명</strong>으로, 미지급되거나 뒤늦게 지급된 금액이 <strong>5,553호주달러</strong>를 넘음</li><li>계정 승인 후에도 별도 안내 없이 <strong>수동 지급 상태</strong>로 남아, 개발자가 지원팀에 직접 문의해야 자동 지급으로 전환되는 버그로 추정됨</li><li>GitHub 약관은 첫 후원 개시 <strong>60일 후</strong>에 후원금을 지급하도록 규정하지만, 750호주달러를 <strong>131일 만에 수령</strong>한 사례가 있음</li><li>1,000달러 후원금 전액을 수수료로 부과한 별도 버그는 Hacker News에서 논란이 된 뒤 신속히 수정됐지만, 지급 지연에 관한</li></ul></div>…",
+          "contentSnippet": "2025년부터 GitHub Sponsors에서 후원금 지급 지연을 공개적으로 호소한 개발자는 최소 13명으로, 미지급되거나 뒤늦게 지급된 금액이 5,553호주달러를 넘음\n계정 승인 후에도 별도 안내 없이 수동 지급 상태로 남아, 개발자가 지원팀에 직접 문의해야 자동 지급으로 전환되는 버그로 추정됨\nGitHub 약관은 첫 후원 개시 60일 후에 후원금을 지급하도록 규정하지만, 750호주달러를 131일 만에 수령한 사례가 있음\n1,000달러 후원금 전액을 수수료로 부과한 별도 버그는 Hacker News에서 논란이 된 뒤 신속히 수정됐지만, 지급 지연에 관한\n\n…",
+          "id": "https://news.hada.io/topic?id=38981",
+          "isoDate": "2026-12-14T12:38:08.000Z"
+        },
+        {
           "title": "Show GN: GridNib - SQL 조회 결과에서 셀을 고치고 커밋 전에 변경을 검토하는 에디터",
           "link": "https://news.hada.io/topic?id=38975&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
           "pubDate": "2026-12-14T07:43:06.000Z",
@@ -15,16 +145,6 @@
           "contentSnippet": "가볍게 쓸 수 있고 셀 편집까지 무료인 DB 툴을 찾다가, 제 손에 맞는 게 잘 안 보여서 직접 만들었습니다.\n테이블을 열어 값을 확인하다가 오타 하나를 발견할 때가 있습니다. 고치고 싶은 값이 있는데 그 한개 때문에 키를 복사하고 UPDATE 문을 다시 쓰는 게 번거로웠습니다.\n그래서 GridNib에서는 엑셀처럼 셀을 더블클릭해서 바로 고칠 수 있게 했습니다. 커밋하기 전에 어느 행의 어떤 값이 바뀌는지 한눈에 볼 수 있고, 마음이 바뀌면 롤백할 수 있습니다.\nPostgreSQL, MySQL, SQLite 등 17개 SQL 엔진에서 연결을 개수 제한 없이\n…",
           "id": "https://news.hada.io/topic?id=38975",
           "isoDate": "2026-12-14T07:43:06.000Z"
-        },
-        {
-          "title": "Show GN: 에이전트 26개로 1인 회사를 굴리며 쓴 Claude Code 한국어 가이드 7편 (설치·권한 모드·hooks·서브에이...",
-          "link": "https://news.hada.io/topic?id=38974&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-14T07:02:44.000Z",
-          "author": "hiio420official",
-          "content": "<div><p>12월 4일 아침, 블로그 글 배포를 맡긴 Claude Code 에이전트가 글을 다 써 놓고 빌드 직전에 멈춰 있었습니다. 빌드 스크립트 안에 사이트 문의용 개인 메일 주소가 있었고, 저희가 깔아 둔 개인정보 지킴이 플러그인이 그 파일을 실행하는 명령을 막은 것이었습니다. 실패를 알리는 메일 스크립트에도 같은 주소가 있어서 실패 메일도 못 보냈습니다. 주소를 공용 주소로 바꿔 10곳을 고친 뒤에야 배포가 다시 돌았습니다.</p><p>저희는 사람 한 명이 결재만 하고, 기획·코드·배포·스토어 제출은 Claude Code 서브에이전트 26개가 나눠 맡는 1인 앱 스튜디오입니다. 그렇게 굴리면서 실제로 쓴 설정을 한국어 가이드 7편으로 정리했습니다. 각 글은 공식 문서(code.claude.com/docs)와 한 줄씩 대조했고, 대조한 날짜를 글에 적었습니다.</p><p><strong>7편 목록</strong></p></div>…",
-          "contentSnippet": "12월 4일 아침, 블로그 글 배포를 맡긴 Claude Code 에이전트가 글을 다 써 놓고 빌드 직전에 멈춰 있었습니다. 빌드 스크립트 안에 사이트 문의용 개인 메일 주소가 있었고, 저희가 깔아 둔 개인정보 지킴이 플러그인이 그 파일을 실행하는 명령을 막은 것이었습니다. 실패를 알리는 메일 스크립트에도 같은 주소가 있어서 실패 메일도 못 보냈습니다. 주소를 공용 주소로 바꿔 10곳을 고친 뒤에야 배포가 다시 돌았습니다.\n저희는 사람 한 명이 결재만 하고, 기획·코드·배포·스토어 제출은 Claude Code 서브에이전트 26개가 나눠 맡는 1인 앱 스튜디오입니다. 그렇게 굴리면서 실제로 쓴 설정을 한국어 가이드 7편으로 정리했습니다. 각 글은 공식 문서(code.claude.com/docs)와 한 줄씩 대조했고, 대조한 날짜를 글에 적었습니다.\n7편 목록\n…",
-          "id": "https://news.hada.io/topic?id=38974",
-          "isoDate": "2026-12-14T07:02:44.000Z"
         },
         {
           "title": "변호사 없이 혼자 민사소송에 나서는 사람들을 위한 안내서",
@@ -85,126 +205,6 @@
           "contentSnippet": "이미지와 PDF를 Markdown, HTML, 검색 가능한 PDF 등으로 변환하는 오픈소스 Windows OCR 프로그램을 만들었습니다.\n기존 OCR 라이브러리를 사용하려면 Python 환경이나 별도의 추론 서버를 구성해야 하는 경우가 많아, Rust와 GPUI를 기반으로 독립적으로 실행되는 데스크톱 앱을 개발했습니다.\n주요 기능\n\nPaddleOCR-VL 1.8 기반 문서 인식\nPP-DocLayoutV4 및 PP-OCRv6 기반 레이아웃 분석과 텍스트 검출\n한국어를 포함한 다국어 및 일본어 세로쓰기 인식\n수식을 LaTeX로, 표를 Markdown으로 변환\n차트 데이터 추출 및 일부 차트 재구성\n\n…",
           "id": "https://news.hada.io/topic?id=38968",
           "isoDate": "2026-12-14T04:28:12.000Z"
-        },
-        {
-          "title": "OnePlus Pad 2 Pro에서 네이티브로 구동하는 macOS",
-          "link": "https://news.hada.io/topic?id=38967&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-14T03:37:59.000Z",
-          "author": "neo",
-          "content": "<div><ul><li><strong>XNU 커널</strong>이 가상화 계층 없이 태블릿 하드웨어를 직접 제어해 macOS 27.3 개발자 베타를 실행하는 오픈소스 프로젝트임</li><li><strong>Snapdragon 8 Elite</strong>의 코어 8개를 모두 활용해 Apple M2와 M3 사이의 CPU 성능을 내며, Adreno 830 GPU로 하드웨어 그래픽 가속을 지원함</li><li>13.2인치 120Hz 화면에서 <strong>멀티터치와 필압 감지 스타일러스</strong>를 사용할 수 있고, 마그네틱 키보드 커버의 트랙패드도 macOS 기본 제스처를 지원함</li><li><strong>Android, Ubuntu, macOS</strong>를 한 기기에 설치하고 통합 부팅 메뉴나 메뉴 막대에서 운영체제를 전환할 수 있음</li><li>아직 iCloud, 외부 디스</li></ul></div>…",
-          "contentSnippet": "XNU 커널이 가상화 계층 없이 태블릿 하드웨어를 직접 제어해 macOS 27.3 개발자 베타를 실행하는 오픈소스 프로젝트임\nSnapdragon 8 Elite의 코어 8개를 모두 활용해 Apple M2와 M3 사이의 CPU 성능을 내며, Adreno 830 GPU로 하드웨어 그래픽 가속을 지원함\n13.2인치 120Hz 화면에서 멀티터치와 필압 감지 스타일러스를 사용할 수 있고, 마그네틱 키보드 커버의 트랙패드도 macOS 기본 제스처를 지원함\nAndroid, Ubuntu, macOS를 한 기기에 설치하고 통합 부팅 메뉴나 메뉴 막대에서 운영체제를 전환할 수 있음\n아직 iCloud, 외부 디스\n\n…",
-          "id": "https://news.hada.io/topic?id=38967",
-          "isoDate": "2026-12-14T03:37:59.000Z"
-        },
-        {
-          "title": "CVE-2026-146431: Dropbear SSH의 타이밍 정보 유출로 ECDSA 개인 키 추출 가능",
-          "link": "https://news.hada.io/topic?id=38966&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-14T03:34:59.000Z",
-          "author": "neo",
-          "content": "CVE-2026-146431: Dropbear SSH의 타이밍 정보 유출로 ECDSA 개인 키 추출 가능",
-          "contentSnippet": "CVE-2026-146431: Dropbear SSH의 타이밍 정보 유출로 ECDSA 개인 키 추출 가능",
-          "id": "https://news.hada.io/topic?id=38966",
-          "isoDate": "2026-12-14T03:34:59.000Z"
-        },
-        {
-          "title": "Show GN: WithHuman - 코딩 에이전트의 Tool Call을 실행 전에 검증하는 오픈소스 보안 엔진",
-          "link": "https://news.hada.io/topic?id=38964&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-14T03:04:16.000Z",
-          "author": "pxxguin",
-          "content": "<div><p>WithHuman은 Claude Code, Codex, Cursor 같은 코딩 에이전트의 Tool Call이 사용자가 요청한 범위 안에 있는지 실행 전에 검증하고, 벗어나면 차단하는 오픈소스(MIT) 보안 엔진입니다. https://withhuman.org/try 에서 설치 없이 Claude Code 세션을 실행해 보고 어떤 호출이 왜 차단됐는지 확인할 수 있고, macOS에서는 brew로 바로 설치할 수 있습니다.</p><p>WithHuman 팀에서 개발에 참여한 MLOps Engineer <a href=\"https://github.com/pxxguin\">pxxguin</a>입니다.</p><ul><li>데모: https://withhuman.org/try</li><li>공식 사이트: https://withhuman.org</li><li>문서: https://bobwithhuman.github.io/do</li></ul></div>…",
-          "contentSnippet": "WithHuman은 Claude Code, Codex, Cursor 같은 코딩 에이전트의 Tool Call이 사용자가 요청한 범위 안에 있는지 실행 전에 검증하고, 벗어나면 차단하는 오픈소스(MIT) 보안 엔진입니다. https://withhuman.org/try 에서 설치 없이 Claude Code 세션을 실행해 보고 어떤 호출이 왜 차단됐는지 확인할 수 있고, macOS에서는 brew로 바로 설치할 수 있습니다.\nWithHuman 팀에서 개발에 참여한 MLOps Engineer pxxguin입니다.\n\n데모: https://withhuman.org/try\n공식 사이트: https://withhuman.org\n문서: https://bobwithhuman.github.io/do\n\n…",
-          "id": "https://news.hada.io/topic?id=38964",
-          "isoDate": "2026-12-14T03:04:16.000Z"
-        },
-        {
-          "title": "랍스터에 대한 고찰(2004) [PDF]",
-          "link": "https://news.hada.io/topic?id=38962&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-14T02:36:56.000Z",
-          "author": "neo",
-          "content": "랍스터에 대한 고찰(2004) [PDF]",
-          "contentSnippet": "랍스터에 대한 고찰(2004) [PDF]",
-          "id": "https://news.hada.io/topic?id=38962",
-          "isoDate": "2026-12-14T02:36:56.000Z"
-        },
-        {
-          "title": "내가 Canonical을 떠나는 이유",
-          "link": "https://news.hada.io/topic?id=38961&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-14T02:33:56.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Canonical에서 5년 반 동안 문서화를 총괄한 Daniele Procida가 <strong>2026년 12월 31일 퇴사</strong>하고, 2027년에는 <strong>나미비아의 오픈소스 활동</strong>에 전념할 계획임</li><li>재직 기간 전체 직원이 650명에서 1,650명으로 늘어나는 동안 <strong>문서화 팀은 4명에서 40명으로 성장</strong>했으며, 채용 규모도 계속 확대되고 있음</li><li>엔지니어들이 테크니컬 라이터와 협업하는 것은 물론 직접 문서 작성에 참여하는 일도 자랑스럽게 여길 만큼 <strong>문서화가 엔지니어링 문화에 정착</strong>함</li><li>전 세계 누구에게나 품질과 기능, 보안 및 공급망 보장이 동일한 소프트웨어를 제공한다는 <strong>Canonical</strong></li></ul></div>…",
-          "contentSnippet": "Canonical에서 5년 반 동안 문서화를 총괄한 Daniele Procida가 2026년 12월 31일 퇴사하고, 2027년에는 나미비아의 오픈소스 활동에 전념할 계획임\n재직 기간 전체 직원이 650명에서 1,650명으로 늘어나는 동안 문서화 팀은 4명에서 40명으로 성장했으며, 채용 규모도 계속 확대되고 있음\n엔지니어들이 테크니컬 라이터와 협업하는 것은 물론 직접 문서 작성에 참여하는 일도 자랑스럽게 여길 만큼 문서화가 엔지니어링 문화에 정착함\n전 세계 누구에게나 품질과 기능, 보안 및 공급망 보장이 동일한 소프트웨어를 제공한다는 Canonical\n\n…",
-          "id": "https://news.hada.io/topic?id=38961",
-          "isoDate": "2026-12-14T02:33:56.000Z"
-        },
-        {
-          "title": "좋은 개발 도구에는 만든 사람의 개성이 묻어난다",
-          "link": "https://news.hada.io/topic?id=38958&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-14T01:40:02.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Ghostty와 Rex 같은 <strong>좋은 개발 도구</strong>는 작업을 방해하지 않으면서도, 사용자가 원하는 작업 방식이 구체화될수록 이를 뒷받침하는 기능이 이미 갖춰져 있어 <strong>만든 사람의 안목</strong>이 드러남</li><li>AI와 함께 진행하는 프로젝트가 늘면서 여러 터미널 세션 중 어느 세션에 왜 개입해야 하는지 파악하기 어려워지고, 기기를 바꿀 때마다 미완료 작업을 확인해야 했음</li><li>Ghostty 개발자가 만든 <strong>Rex</strong>는 터미널 세션을 여러 기기에서 실시간으로 공유해 Mac과 iPhone 어디서든 같은 작업을 이어갈 수 있게 함</li><li>성공한 <strong>1인 개발자의 소프트웨어</strong>는 쓸수록 개발자</li></ul></div>…",
-          "contentSnippet": "Ghostty와 Rex 같은 좋은 개발 도구는 작업을 방해하지 않으면서도, 사용자가 원하는 작업 방식이 구체화될수록 이를 뒷받침하는 기능이 이미 갖춰져 있어 만든 사람의 안목이 드러남\nAI와 함께 진행하는 프로젝트가 늘면서 여러 터미널 세션 중 어느 세션에 왜 개입해야 하는지 파악하기 어려워지고, 기기를 바꿀 때마다 미완료 작업을 확인해야 했음\nGhostty 개발자가 만든 Rex는 터미널 세션을 여러 기기에서 실시간으로 공유해 Mac과 iPhone 어디서든 같은 작업을 이어갈 수 있게 함\n성공한 1인 개발자의 소프트웨어는 쓸수록 개발자\n\n…",
-          "id": "https://news.hada.io/topic?id=38958",
-          "isoDate": "2026-12-14T01:40:02.000Z"
-        },
-        {
-          "title": "BMDS(Bare Metal Do Stuff) - ESP32-P4 보드를 개인용 컴퓨터로 만드는 운영체제",
-          "link": "https://news.hada.io/topic?id=38957&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-14T01:31:36.000Z",
-          "author": "neo",
-          "content": "<div><ul><li><strong>360MHz 듀얼 코어 RISC-V</strong> 기반의 Olimex ESP32-P4-PC에 모니터와 키보드, 마우스, SD 카드를 연결하면 데스크톱, 셸, 파일 관리자, 개발 환경을 갖춘 독립형 PC로 사용할 수 있음</li><li>Linux가 아닌 <strong>DOS식 단일 사용자 모델</strong>을 지향하며, FreeRTOS 커널 위에 드라이버부터 윈도우 시스템, 프로그램 로더, 안정적인 C 인터페이스까지 자체 구현함</li><li>보드에서 <strong>AngelScript 프로그램을 직접 작성하고 실행</strong>할 수 있으며, 별도 PC에서 SDK로 빌드한 C 프로그램과 Doom을 비롯한 게임도 구동함</li><li><strong>패키지 관리자</strong>를 통한 프로그램 설치와 업그레이드, 펌웨어</li></ul></div>…",
-          "contentSnippet": "360MHz 듀얼 코어 RISC-V 기반의 Olimex ESP32-P4-PC에 모니터와 키보드, 마우스, SD 카드를 연결하면 데스크톱, 셸, 파일 관리자, 개발 환경을 갖춘 독립형 PC로 사용할 수 있음\nLinux가 아닌 DOS식 단일 사용자 모델을 지향하며, FreeRTOS 커널 위에 드라이버부터 윈도우 시스템, 프로그램 로더, 안정적인 C 인터페이스까지 자체 구현함\n보드에서 AngelScript 프로그램을 직접 작성하고 실행할 수 있으며, 별도 PC에서 SDK로 빌드한 C 프로그램과 Doom을 비롯한 게임도 구동함\n패키지 관리자를 통한 프로그램 설치와 업그레이드, 펌웨어\n\n…",
-          "id": "https://news.hada.io/topic?id=38957",
-          "isoDate": "2026-12-14T01:31:36.000Z"
-        },
-        {
-          "title": "데이터로 작성하는 테스트 - AI가 생성한 코드가 의도대로 동작하는지 검증하는 방법",
-          "link": "https://news.hada.io/topic?id=38955&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-14T01:30:02.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>AI 코딩 에이전트를 적극 활용하는 Thoughtworks 개발자 <strong>26명을 인터뷰한 결과, 전원이 기존 테스트를 그다지 신뢰하지 않는다</strong>고 답함</li><li>AI가 새 기능을 추가하면서 기존 코드와 테스트를 함께 수정하면, 처음에 사람이 검토한 테스트가 여전히 올바른 동작을 검증하는지 확신하기 어려워짐</li><li>AI가 구현을 맡을수록 개발자는 원하는 동작을 정의하는 고객에 가까워지므로, <strong>인수 테스트를 사람과 AI 사이의 핵심 계약</strong>으로 삼아야 함</li><li>초기 상태, 입력, 기대 결과를 <strong>표나 도메인 특화 언어(DSL)로 작성해 실행 코드와 분리</strong>하면 사람이 검토하기 </li></ul></div>…",
-          "contentSnippet": "AI 코딩 에이전트를 적극 활용하는 Thoughtworks 개발자 26명을 인터뷰한 결과, 전원이 기존 테스트를 그다지 신뢰하지 않는다고 답함\nAI가 새 기능을 추가하면서 기존 코드와 테스트를 함께 수정하면, 처음에 사람이 검토한 테스트가 여전히 올바른 동작을 검증하는지 확신하기 어려워짐\nAI가 구현을 맡을수록 개발자는 원하는 동작을 정의하는 고객에 가까워지므로, 인수 테스트를 사람과 AI 사이의 핵심 계약으로 삼아야 함\n초기 상태, 입력, 기대 결과를 표나 도메인 특화 언어(DSL)로 작성해 실행 코드와 분리하면 사람이 검토하기 \n\n…",
-          "id": "https://news.hada.io/topic?id=38955",
-          "isoDate": "2026-12-14T01:30:02.000Z"
-        },
-        {
-          "title": "CSS Wrapped 2026 - 올해 Chrome에 추가된 CSS, HTML, UI 기능 33가지",
-          "link": "https://news.hada.io/topic?id=38954&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-14T01:20:02.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Google Chrome 팀이 매년 공개하는 웹 플랫폼 기능 연말 결산으로, 2026년에 도입된 주요 기능 <strong>33가지</strong>를 5개 분야로 나눠 소개</li><li><strong><code>text-fit</code></strong> 으로 컨테이너 너비에 맞춰 글자 크기를 자동 조절하고, <strong><code>contrast-color()</code></strong> 로 배경색에 따라 가독성이 높은 글자색을 자동 선택</li><li>JavaScript 없이 스크롤 방향에 따라 헤더를 숨기거나, 특정 위치에서 애니메이션을 시작하고, 키보드 방향키로 UI 요소 간 포커스를 이동할 수 있음</li><li><strong>반응형 iframe</strong>, HTML 문서의 순서와 무관하게 콘텐츠를 전달하는 <strong>Out-of-order Streaming</strong>, Canvas에 HTML을 직접 그리는</li></ul></div>…",
-          "contentSnippet": "Google Chrome 팀이 매년 공개하는 웹 플랫폼 기능 연말 결산으로, 2026년에 도입된 주요 기능 33가지를 5개 분야로 나눠 소개\ntext-fit 으로 컨테이너 너비에 맞춰 글자 크기를 자동 조절하고, contrast-color() 로 배경색에 따라 가독성이 높은 글자색을 자동 선택\nJavaScript 없이 스크롤 방향에 따라 헤더를 숨기거나, 특정 위치에서 애니메이션을 시작하고, 키보드 방향키로 UI 요소 간 포커스를 이동할 수 있음\n반응형 iframe, HTML 문서의 순서와 무관하게 콘텐츠를 전달하는 Out-of-order Streaming, Canvas에 HTML을 직접 그리는\n\n…",
-          "id": "https://news.hada.io/topic?id=38954",
-          "isoDate": "2026-12-14T01:20:02.000Z"
-        },
-        {
-          "title": "모든 에이전트 하네스에 빠져 있는 것 - 모든 것을 플러그인으로",
-          "link": "https://news.hada.io/topic?id=38952&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-14T01:10:02.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>에이전트 하네스의 모든 구성 요소를 <strong>플러그인</strong>으로 만들면 기존 플러그인과 독립적으로 새 기능을 추가하거나 교체할 수 있음</li><li>하네스는 Codex나 Claude Code 같은 제품과 구분되는 <strong>헤드리스 런타임</strong>으로, 실행 상태 유지, 도구 실행, 컨텍스트 관리 등을 담당함</li><li>지금 만드는 하네스 기능의 절반은 모델 발전으로 쓸모없어질 수 있음. 몇 주간 개발한 <strong>컨텍스트 압축 로직</strong>도 1,000만 토큰 컨텍스트 창이 등장하면 불필요해질 수 있음</li><li>설계 결정을 바꾸는 비용이 낮아야 모델이 발전할 때마다 아키텍처를 재구축하지 않고 <strong>플러그인을 교체하고</strong></li></ul></div>…",
-          "contentSnippet": "에이전트 하네스의 모든 구성 요소를 플러그인으로 만들면 기존 플러그인과 독립적으로 새 기능을 추가하거나 교체할 수 있음\n하네스는 Codex나 Claude Code 같은 제품과 구분되는 헤드리스 런타임으로, 실행 상태 유지, 도구 실행, 컨텍스트 관리 등을 담당함\n지금 만드는 하네스 기능의 절반은 모델 발전으로 쓸모없어질 수 있음. 몇 주간 개발한 컨텍스트 압축 로직도 1,000만 토큰 컨텍스트 창이 등장하면 불필요해질 수 있음\n설계 결정을 바꾸는 비용이 낮아야 모델이 발전할 때마다 아키텍처를 재구축하지 않고 플러그인을 교체하고\n\n…",
-          "id": "https://news.hada.io/topic?id=38952",
-          "isoDate": "2026-12-14T01:10:02.000Z"
-        },
-        {
-          "title": "스콧 갤러웨이의 10년간 예측을 돌아보며 - 132개 예측 중 얼마나 맞혔을까?",
-          "link": "https://news.hada.io/topic?id=38948&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-14T00:40:02.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>스콧 갤러웨이와 Prof G Media 연구팀이 지난 10년간 내놓은 <strong>132개 예측을 다시 채점한 결과, 적중률은 52%</strong> 로 부분 적중과 아직 실현되지 않은 예측까지 포함하면 73%</li><li>인간의 행동과 습관에 기반한 기업의 흥망 예측에는 강했지만, 정치처럼 자신의 희망이 개입하기 쉬운 분야에는 약했음</li><li>메타버스의 실패, WeWork의 몰락, Facebook의 암호화폐 Libra 실패 등을 예측했지만, <strong>50% 하락을 예상했던 Tesla 주가는 오히려 743% 상승</strong></li><li>최근 예측 24개 중 틀린 것은 단 하나였는데, 오히려 <strong>예측이 모호해지고 자체 채점이 관대해졌다는 신호</strong>로 </li></ul></div>…",
-          "contentSnippet": "스콧 갤러웨이와 Prof G Media 연구팀이 지난 10년간 내놓은 132개 예측을 다시 채점한 결과, 적중률은 52% 로 부분 적중과 아직 실현되지 않은 예측까지 포함하면 73%\n인간의 행동과 습관에 기반한 기업의 흥망 예측에는 강했지만, 정치처럼 자신의 희망이 개입하기 쉬운 분야에는 약했음\n메타버스의 실패, WeWork의 몰락, Facebook의 암호화폐 Libra 실패 등을 예측했지만, 50% 하락을 예상했던 Tesla 주가는 오히려 743% 상승\n최근 예측 24개 중 틀린 것은 단 하나였는데, 오히려 예측이 모호해지고 자체 채점이 관대해졌다는 신호로 \n\n…",
-          "id": "https://news.hada.io/topic?id=38948",
-          "isoDate": "2026-12-14T00:40:02.000Z"
-        },
-        {
-          "title": "Ask HN: 요즘 어떤 일을 하고 계신가요? (2026년 12월)",
-          "link": "https://news.hada.io/topic?id=38947&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-14T00:39:44.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>현재 어떤 <strong>작업이나 프로젝트</strong>를 진행하고 있는지 궁금함</li><li>최근 어떤 주제에 <strong>호기심</strong>을 느끼고 있는지도 궁금함</li></ul></div>",
-          "contentSnippet": "현재 어떤 작업이나 프로젝트를 진행하고 있는지 궁금함\n최근 어떤 주제에 호기심을 느끼고 있는지도 궁금함",
-          "id": "https://news.hada.io/topic?id=38947",
-          "isoDate": "2026-12-14T00:39:44.000Z"
         }
       ]
     },
@@ -381,235 +381,235 @@
       "category": "news",
       "data": [
         {
-          "creator": "이성섭",
-          "title": "매장 34바퀴 돈 이케아 쇼핑객들, 무슨 일…영국서 이색 마라톤",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214181034Owf",
-          "pubDate": "Mon, 14 Dec 2026 18:10:35 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214181034Owf_01_i.jpg\" alt=\"\"><span class=\"yna_title\">런던의 이케아 매장에서 열린 마라톤 대회</span><span class=\"yna_caption\">[AP 연합뉴스]</span><span class=\"yna_description\">[AP 연합뉴스]</span></div>\n가구 매장에 쇼핑하러 갔다가 마라톤을 뛰고 온다는 우스갯소리가 영국에서 현실이 됐습니다.\n\nAP통신에 따르면 현지시간 13일 영국 런던 남부 크로이던의 이케아 매장에서 영업 종료 후 이색 마라톤 대회가 열렸습니다.\n\n이케아 직원 20명을 포함한 참가자 120명은 2만 5천 ㎡ 규모의 매장 내 쇼핑 동선을 따라 34바퀴를 돌았습니다.\n\n거실과 침실, 주방 등으로 꾸며진 전시 공간을 지나 가구 창고와 계산대를 거쳐 출발점으로 돌아오는 총 42.2㎞의 마라톤 풀코스에 해당합니다.\n\n축구 경기장이나 주차장, 폐교도소 등에서 이색 달리기 대회를 열어 온 단체가 이번 행사를 기획했습니다.\n\n지난 6월 참가 신청이 시작된 지 불과 몇 분 만에 정원이 찼고 대기 명단에 오른 사람만 1천 명에 이를 만큼 인기를 끌었습니다.\n\n주최 단체 '서식스 트레일 이벤트'의 공동 창립자 제이 매카들은 매장 바닥의 방향 안내 화살표와 넓은 공간 등을 들며 \"레이스를 열기에 완벽했다\"고 말했습니다.\n\n달리다가 지친 참가자들은 매장에 전시된 소파나 의자, 침대에서 쉴 수도 있었습니다.\n\n다만 주최 측은 접시나 유리잔이 깨지는 사고를 막기 위해 주방용품 코너에서는 다른 참가자를 추월하는 행위를 금지했습니다.\n\n80파운드(약 103달러)의 참가비 중 일부는 노숙인 지원 자선단체에 기부됐습니다.\n\n완주자에게는 이케아 가구처럼 직접 조립해야 하는 메달이 수여된다고 AP는 전했습니다.\n\n#이케아 #쇼핑 #마라톤\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이성섭(leess@yna.co.kr)",
-          "content:encodedSnippet": "런던의 이케아 매장에서 열린 마라톤 대회[AP 연합뉴스][AP 연합뉴스]\n가구 매장에 쇼핑하러 갔다가 마라톤을 뛰고 온다는 우스갯소리가 영국에서 현실이 됐습니다.\n\nAP통신에 따르면 현지시간 13일 영국 런던 남부 크로이던의 이케아 매장에서 영업 종료 후 이색 마라톤 대회가 열렸습니다.\n\n이케아 직원 20명을 포함한 참가자 120명은 2만 5천 ㎡ 규모의 매장 내 쇼핑 동선을 따라 34바퀴를 돌았습니다.\n\n거실과 침실, 주방 등으로 꾸며진 전시 공간을 지나 가구 창고와 계산대를 거쳐 출발점으로 돌아오는 총 42.2㎞의 마라톤 풀코스에 해당합니다.\n\n축구 경기장이나 주차장, 폐교도소 등에서 이색 달리기 대회를 열어 온 단체가 이번 행사를 기획했습니다.\n\n지난 6월 참가 신청이 시작된 지 불과 몇 분 만에 정원이 찼고 대기 명단에 오른 사람만 1천 명에 이를 만큼 인기를 끌었습니다.\n\n주최 단체 '서식스 트레일 이벤트'의 공동 창립자 제이 매카들은 매장 바닥의 방향 안내 화살표와 넓은 공간 등을 들며 \"레이스를 열기에 완벽했다\"고 말했습니다.\n\n달리다가 지친 참가자들은 매장에 전시된 소파나 의자, 침대에서 쉴 수도 있었습니다.\n\n다만 주최 측은 접시나 유리잔이 깨지는 사고를 막기 위해 주방용품 코너에서는 다른 참가자를 추월하는 행위를 금지했습니다.\n\n80파운드(약 103달러)의 참가비 중 일부는 노숙인 지원 자선단체에 기부됐습니다.\n\n완주자에게는 이케아 가구처럼 직접 조립해야 하는 메달이 수여된다고 AP는 전했습니다.\n\n#이케아 #쇼핑 #마라톤\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이성섭(leess@yna.co.kr)",
+          "creator": "신선재",
+          "title": "시진핑 \"무역불균형 해법은 인위적 통제 아닌 협력 확대\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261215033344Yw0",
+          "pubDate": "Tue, 15 Dec 2026 03:33:45 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261215033344Yw0_01_i.jpg\" alt=\"\"><span class=\"yna_title\">G20 정상회의 참석한 시진핑 중국 국가주석과 도널드 트럼프 미국 대통령</span><span class=\"yna_caption\">[AP 연합뉴스]</span><span class=\"yna_description\">[AP 연합뉴스]</span></div>\n\n시진핑 중국 국가주석이 서방 국가들이 비판해온 중국의 '무역 불균형' 문제를 해결하기 위해서는 인위적인 무역 통제가 아닌 협력 확대가 필요하다고 강조했습니다.\n\n시 주석은 현지시간 14일 미국에서 열린 주요20개국 정상회의에 참석해 보호주의를 비판하면서 \"해법은 호혜적 협력을 확대해 무역이 균형을 이루고 발전하도록 하는 것\"이라고 연설했습니다.\n\n이에 앞서서는 미국 마이애미에서 유럽연합 지도부를 만나 \"무역 불균형은 발전 과정에서 나타난 문제로, 경제·무역 관계의 발전을 통해 균형을 이루고 대화와 협상으로 상생의 해법을 찾아야 한다\"고 언급하기도 했습니다.\n\n미국과 유럽연합은 중국의 '과잉생산'과 대중국 무역적자 등을 지적하며 무역 불균형 해소를 요구해왔습니다.\n\n특히 최근 들어선 첨단 기술 경쟁과 안보 우려 속에 중국 의존도를 낮추려는 각국 움직임도 나타났습니다.\n\n중국은 이를 시장경제 원칙에 어긋난 것으로 규정하면서 각종 보복 카드를 꺼내고 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신선재(freshash@yna.co.kr)",
+          "content:encodedSnippet": "G20 정상회의 참석한 시진핑 중국 국가주석과 도널드 트럼프 미국 대통령[AP 연합뉴스][AP 연합뉴스]\n\n시진핑 중국 국가주석이 서방 국가들이 비판해온 중국의 '무역 불균형' 문제를 해결하기 위해서는 인위적인 무역 통제가 아닌 협력 확대가 필요하다고 강조했습니다.\n\n시 주석은 현지시간 14일 미국에서 열린 주요20개국 정상회의에 참석해 보호주의를 비판하면서 \"해법은 호혜적 협력을 확대해 무역이 균형을 이루고 발전하도록 하는 것\"이라고 연설했습니다.\n\n이에 앞서서는 미국 마이애미에서 유럽연합 지도부를 만나 \"무역 불균형은 발전 과정에서 나타난 문제로, 경제·무역 관계의 발전을 통해 균형을 이루고 대화와 협상으로 상생의 해법을 찾아야 한다\"고 언급하기도 했습니다.\n\n미국과 유럽연합은 중국의 '과잉생산'과 대중국 무역적자 등을 지적하며 무역 불균형 해소를 요구해왔습니다.\n\n특히 최근 들어선 첨단 기술 경쟁과 안보 우려 속에 중국 의존도를 낮추려는 각국 움직임도 나타났습니다.\n\n중국은 이를 시장경제 원칙에 어긋난 것으로 규정하면서 각종 보복 카드를 꺼내고 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신선재(freshash@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214181034Owf_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261215033344Yw0_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "이성섭",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214181034Owf#comments",
-          "content": "런던의 이케아 매장에서 열린 마라톤 대회[AP 연합뉴스][AP 연합뉴스] 가구 매장에 쇼핑하러 갔다가 마라톤을 뛰고 온다는 우스갯소리가 영국에서 현실이 됐습니다. AP통신에 따르면 현지시간 13일 영국 런던 남부 크로이던의 이케아 매장에서 영업 종료 후 이색 마라톤 대회가 열렸습니다. 이케아 직원 20명을 포함한 참가자 120명은 2만 5천 ㎡ 규모의 매장 내 쇼핑 동선을 따라 34바퀴를 돌았습니다. 거실과 침실, 주방 등으로 꾸며진 전시...",
-          "contentSnippet": "런던의 이케아 매장에서 열린 마라톤 대회[AP 연합뉴스][AP 연합뉴스] 가구 매장에 쇼핑하러 갔다가 마라톤을 뛰고 온다는 우스갯소리가 영국에서 현실이 됐습니다. AP통신에 따르면 현지시간 13일 영국 런던 남부 크로이던의 이케아 매장에서 영업 종료 후 이색 마라톤 대회가 열렸습니다. 이케아 직원 20명을 포함한 참가자 120명은 2만 5천 ㎡ 규모의 매장 내 쇼핑 동선을 따라 34바퀴를 돌았습니다. 거실과 침실, 주방 등으로 꾸며진 전시...",
-          "guid": "AKR20261214181034Owf",
+          "dc:creator": "신선재",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261215033344Yw0#comments",
+          "content": "G20 정상회의 참석한 시진핑 중국 국가주석과 도널드 트럼프 미국 대통령[AP 연합뉴스][AP 연합뉴스] 시진핑 중국 국가주석이 서방 국가들이 비판해온 중국의 '무역 불균형' 문제를 해결하기 위해서는 인위적인 무역 통제가 아닌 협력 확대가 필요하다고 강조했습니다. 시 주석은 현지시간 14일 미국에서 열린 주요20개국 정상회의에 참석해 보호주의를 비판하면서 \"해법은 호혜적 협력을 확대해 무역이 균형을 이루고 발전하도록 하는 것\"이라고 연설했...",
+          "contentSnippet": "G20 정상회의 참석한 시진핑 중국 국가주석과 도널드 트럼프 미국 대통령[AP 연합뉴스][AP 연합뉴스] 시진핑 중국 국가주석이 서방 국가들이 비판해온 중국의 '무역 불균형' 문제를 해결하기 위해서는 인위적인 무역 통제가 아닌 협력 확대가 필요하다고 강조했습니다. 시 주석은 현지시간 14일 미국에서 열린 주요20개국 정상회의에 참석해 보호주의를 비판하면서 \"해법은 호혜적 협력을 확대해 무역이 균형을 이루고 발전하도록 하는 것\"이라고 연설했...",
+          "guid": "AKR20261215033344Yw0",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-14T09:10:35.000Z"
+          "isoDate": "2026-12-14T18:33:45.000Z"
         },
         {
-          "creator": "장한별",
-          "title": "한준호 임명 강행에 진보진영도 비판…\"국민 공감대 얻지 못해\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214180913czR",
-          "pubDate": "Mon, 14 Dec 2026 18:09:13 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214180913czR_01_i.jpg\" alt=\"\"><span class=\"yna_title\">한준호 행정안전부 장관</span><span class=\"yna_caption\">[연합뉴스 제공]</span><span class=\"yna_description\">[연합뉴스 제공]</span></div>\n한준호 행정안전부 장관 임명안이 재가되자 조국혁신당을 비롯한 진보 진영에서도 일제히 우려를 표했습니다.\n\n임명희 조국혁신당 대변인은 오늘(14일) 논평을 내고 \"국민의 눈높이에 부합하는 인사를 기대했던 만큼 아쉬움이 남는다\"고 밝혔습니다.\n\n이어, 국민 신뢰 회복과 국정 운영의 동력을 위해 인사 문제에 있어 국민의 목소리를 더욱 세심하게 경청하고 개혁의 신뢰를 보여달라고 촉구했습니다.\n\n임 대변인은 \"성공적인 국정 운영은 국민적 신뢰와 공감대 위에서 가능하다\"며 \"이제 한 장관과 정부가 그간 우려를 불식시킬 수 있는 책임 있는 국정 운영으로 답해야 할 때\"라고 강조했습니다.\n\n신장식 조국혁신당 대표 또한 이날 유튜브 '최욱의 매불쇼'애 출연해 \"정부가 콩으로 메주를 쑨다고 해도 믿을까 하는 사태를 불러온 사람이 한준호 후보자 아니었나\"라고 반문하며 \"이렇게 되면 앞으로 나오는 인사에 '저 사람은 누구 선이야'를 먼저 보지, 저 사람이 어떤 능력을 갖췄는지를 먼저 보지 않게 된다\"고 우려했습니다.\n\n같은 방송에 출연한 김종훈 진보당 대표도 \"공직사회를 이끌어가는 데 신뢰가 제일 중요하다\"며 \"(임명에) 심사숙고 했어야 되는 것 아니냐는 얘기를 드릴 수밖에 없다\"고 말했습니다.\n\n함께 출연한 사회민주당 한창민 대표는 \"정권의 도덕성과 신뢰, 국민적인 공감대가 개혁의 칼날을 날카롭게 만드는 것\"이라며 \"도덕성과 공감대를 얻지 못하면 어떻게 이재명 정부가 성공하고 개혁 동력을 확보하겠느냐\"고 꼬집었습니다.\n\n그러면서 \"한 장관이 이 대통령 곁에서 계속 장관을 하면 오히려 다른 역할을 하는 동력을 확보하는 데 장애가 될 것\"이라고 덧붙였습니다.\n\n사회민주당은 김보겸 최고위원 명의의 논평에서도 \"이재명 정부와 집권여당이 고위공직자가 갖춰야 할 필수 자질이 무엇인지 인식하고 있는가에 대한 의문을 갖게 한다\"고 비판했습니다.\n\n정의당 또한 정재환 대변인 명의의 논평을 내고 \"청문회에서 해소되지 못한 의혹들과 언론 외압 논란, 여론의 비판에도 불구하고 숙고 없이 임명을 강행한 것에 대해 유감스럽다\"고 전했습니다.\n\n정 대변인은 \"시민들이 확인한 한준호 후보자의 유능함은 찰나의 곤란함을 무마하기 위해 쌓아 올린 미사여구뿐\"이라며, 한 후보자는 인사 청문 과정에서 본인을 둘러싼 의혹을 제대로 해명하지 못했을 뿐만 아니라 행정안전부 장관으로서 어떠한 개혁 철학도 밝히지 못했다고 질책했습니다.\n\n#조국혁신당 #한준호 #정의당 #사회민주당\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장한별(good_star@yna.co.kr)",
-          "content:encodedSnippet": "한준호 행정안전부 장관[연합뉴스 제공][연합뉴스 제공]\n한준호 행정안전부 장관 임명안이 재가되자 조국혁신당을 비롯한 진보 진영에서도 일제히 우려를 표했습니다.\n\n임명희 조국혁신당 대변인은 오늘(14일) 논평을 내고 \"국민의 눈높이에 부합하는 인사를 기대했던 만큼 아쉬움이 남는다\"고 밝혔습니다.\n\n이어, 국민 신뢰 회복과 국정 운영의 동력을 위해 인사 문제에 있어 국민의 목소리를 더욱 세심하게 경청하고 개혁의 신뢰를 보여달라고 촉구했습니다.\n\n임 대변인은 \"성공적인 국정 운영은 국민적 신뢰와 공감대 위에서 가능하다\"며 \"이제 한 장관과 정부가 그간 우려를 불식시킬 수 있는 책임 있는 국정 운영으로 답해야 할 때\"라고 강조했습니다.\n\n신장식 조국혁신당 대표 또한 이날 유튜브 '최욱의 매불쇼'애 출연해 \"정부가 콩으로 메주를 쑨다고 해도 믿을까 하는 사태를 불러온 사람이 한준호 후보자 아니었나\"라고 반문하며 \"이렇게 되면 앞으로 나오는 인사에 '저 사람은 누구 선이야'를 먼저 보지, 저 사람이 어떤 능력을 갖췄는지를 먼저 보지 않게 된다\"고 우려했습니다.\n\n같은 방송에 출연한 김종훈 진보당 대표도 \"공직사회를 이끌어가는 데 신뢰가 제일 중요하다\"며 \"(임명에) 심사숙고 했어야 되는 것 아니냐는 얘기를 드릴 수밖에 없다\"고 말했습니다.\n\n함께 출연한 사회민주당 한창민 대표는 \"정권의 도덕성과 신뢰, 국민적인 공감대가 개혁의 칼날을 날카롭게 만드는 것\"이라며 \"도덕성과 공감대를 얻지 못하면 어떻게 이재명 정부가 성공하고 개혁 동력을 확보하겠느냐\"고 꼬집었습니다.\n\n그러면서 \"한 장관이 이 대통령 곁에서 계속 장관을 하면 오히려 다른 역할을 하는 동력을 확보하는 데 장애가 될 것\"이라고 덧붙였습니다.\n\n사회민주당은 김보겸 최고위원 명의의 논평에서도 \"이재명 정부와 집권여당이 고위공직자가 갖춰야 할 필수 자질이 무엇인지 인식하고 있는가에 대한 의문을 갖게 한다\"고 비판했습니다.\n\n정의당 또한 정재환 대변인 명의의 논평을 내고 \"청문회에서 해소되지 못한 의혹들과 언론 외압 논란, 여론의 비판에도 불구하고 숙고 없이 임명을 강행한 것에 대해 유감스럽다\"고 전했습니다.\n\n정 대변인은 \"시민들이 확인한 한준호 후보자의 유능함은 찰나의 곤란함을 무마하기 위해 쌓아 올린 미사여구뿐\"이라며, 한 후보자는 인사 청문 과정에서 본인을 둘러싼 의혹을 제대로 해명하지 못했을 뿐만 아니라 행정안전부 장관으로서 어떠한 개혁 철학도 밝히지 못했다고 질책했습니다.\n\n#조국혁신당 #한준호 #정의당 #사회민주당\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장한별(good_star@yna.co.kr)",
+          "creator": "이따끔",
+          "title": "푸틴, G20서 대러 제재 비판…트럼프 치켜세워",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR202612150328588xN",
+          "pubDate": "Tue, 15 Dec 2026 03:28:58 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR202612150328588xN_01_i.jpg\" alt=\"\"><span class=\"yna_title\">화상으로 G20 참석한 푸틴</span><span class=\"yna_caption\">[연합뉴스 제공]</span><span class=\"yna_description\">[연합뉴스 제공]</span></div>\n블라디미르 푸틴 러시아 대통령이 현지시간 14일 G20 정상회의에서 서방의 대러 제재를 강하게 비판하면서도 우크라이나 전쟁 중재에 나선 도널드 트럼프 미국 대통령은 치켜세웠습니다.\n\n러시아 관영 타스통신 등에 따르면 푸틴 대통령은 이날 미국 마이애미에서 열린 G20 정상회의에 화상으로 참석해 \"여러 국가가 제재로 경제 발전을 억제하려는 시도는 모두에게 문제를 초래한다\"고 말했습니다.\n\n이어 \"경제전쟁을 일으키는 것은 교착 상태를 초래하며 승자는 없다\"며 \"러시아와의 관계 단절이 유럽의 사회적 문제를 악화시키고 있다\"고 주장했습니다.\n\n그러면서 \"러시아 경제는 충격을 견딜 여력이 충분하다\"며 \"자주적 정책 덕분에 세계에서 가장 회복력 강한 경제국 중 하나로 부상했다\"고 강조했습니다.\n\n이 같은 발언은 유럽연합(EU)이 이날 러시아판 스타링크로 불리는 위성통신 시스템 등 러시아 군산복합체를 겨냥한 추가 제재에 합의한 가운데 나왔습니다.\n\n반면 트럼프 대통령에 대해서는 우호적인 태도를 보였습니다.\n\n푸틴 대통령은 \"우크라이나 분쟁의 평화적 해결을 위한 도널드 트럼프 미국 대통령의 기여를 인정하고 싶다\"고 밝혔습니다.\n\n최근 트럼프 대통령은 러시아와 우크라이나의 종전 협상을 중재하는 과정에서 푸틴 대통령과 밀착하는 모습을 보이는 반면, 볼로디미르 젤렌스키 우크라이나 대통령과는 갈등을 빚고 있습니다.\n\n이번 G20 정상회의에도 비회원국 15개국 정상이 초청됐지만, 젤렌스키 대통령은 초청 명단에서 제외됐습니다.\n\n#푸틴 #트럼프 #미국 #러시아 #우크라이나 #G20\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이따끔(ouch@yna.co.kr)",
+          "content:encodedSnippet": "화상으로 G20 참석한 푸틴[연합뉴스 제공][연합뉴스 제공]\n블라디미르 푸틴 러시아 대통령이 현지시간 14일 G20 정상회의에서 서방의 대러 제재를 강하게 비판하면서도 우크라이나 전쟁 중재에 나선 도널드 트럼프 미국 대통령은 치켜세웠습니다.\n\n러시아 관영 타스통신 등에 따르면 푸틴 대통령은 이날 미국 마이애미에서 열린 G20 정상회의에 화상으로 참석해 \"여러 국가가 제재로 경제 발전을 억제하려는 시도는 모두에게 문제를 초래한다\"고 말했습니다.\n\n이어 \"경제전쟁을 일으키는 것은 교착 상태를 초래하며 승자는 없다\"며 \"러시아와의 관계 단절이 유럽의 사회적 문제를 악화시키고 있다\"고 주장했습니다.\n\n그러면서 \"러시아 경제는 충격을 견딜 여력이 충분하다\"며 \"자주적 정책 덕분에 세계에서 가장 회복력 강한 경제국 중 하나로 부상했다\"고 강조했습니다.\n\n이 같은 발언은 유럽연합(EU)이 이날 러시아판 스타링크로 불리는 위성통신 시스템 등 러시아 군산복합체를 겨냥한 추가 제재에 합의한 가운데 나왔습니다.\n\n반면 트럼프 대통령에 대해서는 우호적인 태도를 보였습니다.\n\n푸틴 대통령은 \"우크라이나 분쟁의 평화적 해결을 위한 도널드 트럼프 미국 대통령의 기여를 인정하고 싶다\"고 밝혔습니다.\n\n최근 트럼프 대통령은 러시아와 우크라이나의 종전 협상을 중재하는 과정에서 푸틴 대통령과 밀착하는 모습을 보이는 반면, 볼로디미르 젤렌스키 우크라이나 대통령과는 갈등을 빚고 있습니다.\n\n이번 G20 정상회의에도 비회원국 15개국 정상이 초청됐지만, 젤렌스키 대통령은 초청 명단에서 제외됐습니다.\n\n#푸틴 #트럼프 #미국 #러시아 #우크라이나 #G20\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이따끔(ouch@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214180913czR_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR202612150328588xN_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "장한별",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214180913czR#comments",
-          "content": "한준호 행정안전부 장관[연합뉴스 제공][연합뉴스 제공] 한준호 행정안전부 장관 임명안이 재가되자 조국혁신당을 비롯한 진보 진영에서도 일제히 우려를 표했습니다. 임명희 조국혁신당 대변인은 오늘(14일) 논평을 내고 \"국민의 눈높이에 부합하는 인사를 기대했던 만큼 아쉬움이 남는다\"고 밝혔습니다. 이어, 국민 신뢰 회복과 국정 운영의 동력을 위해 인사 문제에 있어 국민의 목소리를 더욱 세심하게 경청하고 개혁의 신뢰를 보여달라고 촉구했습니다. 임...",
-          "contentSnippet": "한준호 행정안전부 장관[연합뉴스 제공][연합뉴스 제공] 한준호 행정안전부 장관 임명안이 재가되자 조국혁신당을 비롯한 진보 진영에서도 일제히 우려를 표했습니다. 임명희 조국혁신당 대변인은 오늘(14일) 논평을 내고 \"국민의 눈높이에 부합하는 인사를 기대했던 만큼 아쉬움이 남는다\"고 밝혔습니다. 이어, 국민 신뢰 회복과 국정 운영의 동력을 위해 인사 문제에 있어 국민의 목소리를 더욱 세심하게 경청하고 개혁의 신뢰를 보여달라고 촉구했습니다. 임...",
-          "guid": "AKR20261214180913czR",
+          "dc:creator": "이따끔",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR202612150328588xN#comments",
+          "content": "화상으로 G20 참석한 푸틴[연합뉴스 제공][연합뉴스 제공] 블라디미르 푸틴 러시아 대통령이 현지시간 14일 G20 정상회의에서 서방의 대러 제재를 강하게 비판하면서도 우크라이나 전쟁 중재에 나선 도널드 트럼프 미국 대통령은 치켜세웠습니다. 러시아 관영 타스통신 등에 따르면 푸틴 대통령은 이날 미국 마이애미에서 열린 G20 정상회의에 화상으로 참석해 \"여러 국가가 제재로 경제 발전을 억제하려는 시도는 모두에게 문제를 초래한다\"고 말했습니다...",
+          "contentSnippet": "화상으로 G20 참석한 푸틴[연합뉴스 제공][연합뉴스 제공] 블라디미르 푸틴 러시아 대통령이 현지시간 14일 G20 정상회의에서 서방의 대러 제재를 강하게 비판하면서도 우크라이나 전쟁 중재에 나선 도널드 트럼프 미국 대통령은 치켜세웠습니다. 러시아 관영 타스통신 등에 따르면 푸틴 대통령은 이날 미국 마이애미에서 열린 G20 정상회의에 화상으로 참석해 \"여러 국가가 제재로 경제 발전을 억제하려는 시도는 모두에게 문제를 초래한다\"고 말했습니다...",
+          "guid": "AKR202612150328588xN",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-14T09:09:13.000Z"
+          "isoDate": "2026-12-14T18:28:58.000Z"
         },
         {
-          "creator": "이동훈",
-          "title": "[속보] 헌재 \"김형두 재판관, 법원행정처 근무때 격려금 지급 관여 안 해\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214180801B0M",
-          "pubDate": "Mon, 14 Dec 2026 18:08:01 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214180801B0M_01_i.jpg\" alt=\"\"><span class=\"yna_title\">'대법원장 탄핵' 첫 재판관회의 앞둔 헌법재판소</span><span class=\"yna_caption\">[연합뉴스 제공]</span><span class=\"yna_description\">[연합뉴스 제공]</span></div>\n[속보] 헌재 \"김형두 재판관, 법원행정처 근무때 격려금 지급 관여 안 해\"\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이동훈(yigiza@yna.co.kr)",
-          "content:encodedSnippet": "'대법원장 탄핵' 첫 재판관회의 앞둔 헌법재판소[연합뉴스 제공][연합뉴스 제공]\n[속보] 헌재 \"김형두 재판관, 법원행정처 근무때 격려금 지급 관여 안 해\"\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이동훈(yigiza@yna.co.kr)",
+          "creator": "신선재",
+          "title": "'엘니뇨발' 뎅기열 확산…페루, 석달간 비상사태",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261215030946gw5",
+          "pubDate": "Tue, 15 Dec 2026 03:09:46 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261215030946gw5_01_i.jpg\" alt=\"\"><span class=\"yna_title\">페루의 뎅기열 환자</span><span class=\"yna_caption\">[AFP=연합뉴스]</span><span class=\"yna_description\">[AFP=연합뉴스]</span></div>\n남미 국가 페루와 에콰도르가 엘니뇨로 촉발된 이상 고온과 폭우, 감염병 급증에 석 달 동안 비상사태를 선포했습니다.\n\n현지시간 14일 AFP·로이터 통신 등에 따르면 페루 정부는 뎅기열 확진자와 사망자가 크게 늘어남에 따라 전국 24개 주와 수도 리마 인근 카야오주에 90일간 '보건 비상 사태'를 발동했습니다.\n\n페루 정부는 이에 따라 예방과 역학 감시, 보건 역량 강화를 위해 8,658만 달러, 우리 돈으로 약 1,150억 원 넘는 긴급 예산을 투입합니다.\n\n뎅기열은 모기를 통해 감염되는데, 보건 당국은 엘니뇨로 인한 이상고온과 폭우가 모기 번식을 부추겼다고 분석했습니다.\n\n12월 10일 기준 페루 뎅기열 확진자는 15만 4,415명, 사망자는 193명으로 지난 해보다 4배 수준으로 뛴 걸로 나타났습니다.\n\n페루와 국경을 맞댄 에콰도르도 엘니뇨로 인한 악천후에 대응하기 위해 90일간 국가비상사태를 선포했습니다.\n\n에콰도르에서는 엘니뇨가 부른 폭우로 산사태와 침수 등이 잇따르면서 60명 넘게 숨지고 막대한 재산 피해가 발생했습니다.\n\n엘니뇨는 적도 부근 해수면 온도가 비정상적으로 올라 전 세계에 가뭄과 홍수 등 이상기후를 일으키는 현상으로, 올해는 기상 관측 이래 최악의 '슈퍼 엘니뇨'가 중남미 일대를 덮치고 있습니다.\n\n#페루 #에콰도르 #슈퍼엘니뇨 #이상기후 #뎅기열 #비상사태\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신선재(freshash@yna.co.kr)",
+          "content:encodedSnippet": "페루의 뎅기열 환자[AFP=연합뉴스][AFP=연합뉴스]\n남미 국가 페루와 에콰도르가 엘니뇨로 촉발된 이상 고온과 폭우, 감염병 급증에 석 달 동안 비상사태를 선포했습니다.\n\n현지시간 14일 AFP·로이터 통신 등에 따르면 페루 정부는 뎅기열 확진자와 사망자가 크게 늘어남에 따라 전국 24개 주와 수도 리마 인근 카야오주에 90일간 '보건 비상 사태'를 발동했습니다.\n\n페루 정부는 이에 따라 예방과 역학 감시, 보건 역량 강화를 위해 8,658만 달러, 우리 돈으로 약 1,150억 원 넘는 긴급 예산을 투입합니다.\n\n뎅기열은 모기를 통해 감염되는데, 보건 당국은 엘니뇨로 인한 이상고온과 폭우가 모기 번식을 부추겼다고 분석했습니다.\n\n12월 10일 기준 페루 뎅기열 확진자는 15만 4,415명, 사망자는 193명으로 지난 해보다 4배 수준으로 뛴 걸로 나타났습니다.\n\n페루와 국경을 맞댄 에콰도르도 엘니뇨로 인한 악천후에 대응하기 위해 90일간 국가비상사태를 선포했습니다.\n\n에콰도르에서는 엘니뇨가 부른 폭우로 산사태와 침수 등이 잇따르면서 60명 넘게 숨지고 막대한 재산 피해가 발생했습니다.\n\n엘니뇨는 적도 부근 해수면 온도가 비정상적으로 올라 전 세계에 가뭄과 홍수 등 이상기후를 일으키는 현상으로, 올해는 기상 관측 이래 최악의 '슈퍼 엘니뇨'가 중남미 일대를 덮치고 있습니다.\n\n#페루 #에콰도르 #슈퍼엘니뇨 #이상기후 #뎅기열 #비상사태\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신선재(freshash@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214180801B0M_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261215030946gw5_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "이동훈",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214180801B0M#comments",
-          "content": "'대법원장 탄핵' 첫 재판관회의 앞둔 헌법재판소[연합뉴스 제공][연합뉴스 제공] [속보] 헌재 \"김형두 재판관, 법원행정처 근무때 격려금 지급 관여 안 해\" 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 이동훈(yigiza@yna.co.kr)",
-          "contentSnippet": "'대법원장 탄핵' 첫 재판관회의 앞둔 헌법재판소[연합뉴스 제공][연합뉴스 제공] [속보] 헌재 \"김형두 재판관, 법원행정처 근무때 격려금 지급 관여 안 해\" 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 이동훈(yigiza@yna.co.kr)",
-          "guid": "AKR20261214180801B0M",
+          "dc:creator": "신선재",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261215030946gw5#comments",
+          "content": "페루의 뎅기열 환자[AFP=연합뉴스][AFP=연합뉴스] 남미 국가 페루와 에콰도르가 엘니뇨로 촉발된 이상 고온과 폭우, 감염병 급증에 석 달 동안 비상사태를 선포했습니다. 현지시간 14일 AFP·로이터 통신 등에 따르면 페루 정부는 뎅기열 확진자와 사망자가 크게 늘어남에 따라 전국 24개 주와 수도 리마 인근 카야오주에 90일간 '보건 비상 사태'를 발동했습니다. 페루 정부는 이에 따라 예방과 역학 감시, 보건 역량 강화를 위해 8,658...",
+          "contentSnippet": "페루의 뎅기열 환자[AFP=연합뉴스][AFP=연합뉴스] 남미 국가 페루와 에콰도르가 엘니뇨로 촉발된 이상 고온과 폭우, 감염병 급증에 석 달 동안 비상사태를 선포했습니다. 현지시간 14일 AFP·로이터 통신 등에 따르면 페루 정부는 뎅기열 확진자와 사망자가 크게 늘어남에 따라 전국 24개 주와 수도 리마 인근 카야오주에 90일간 '보건 비상 사태'를 발동했습니다. 페루 정부는 이에 따라 예방과 역학 감시, 보건 역량 강화를 위해 8,658...",
+          "guid": "AKR20261215030946gw5",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-14T09:08:01.000Z"
+          "isoDate": "2026-12-14T18:09:46.000Z"
         },
         {
-          "creator": "김예린",
-          "title": "\"트럼프 집권기 G20 위상 약화…강대국 관계 더 중시돼\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214180626JW0",
-          "pubDate": "Mon, 14 Dec 2026 18:06:28 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214180626JW0_01_i.jpg\" alt=\"\"><span class=\"yna_title\">주요 20개국(G20) 정상회의 행사장</span><span class=\"yna_caption\">[AP=연합뉴스 제공]</span><span class=\"yna_description\">[AP=연합뉴스 제공]</span></div>\n현지 시간 14~15일 미국에서 열리는 주요 20개국 정상회의를 앞두고, 도널드 트럼프 미 행정부 들어 G20을 비롯한 다자기구의 위상이 약해지는 대신 강대국 간 관계가 부각되고 있다는 평가가 나옵니다.\n\nG20 정상회의 공동선언문 채택에 대한 기대감이 적은 상황에서, 올해 4번째를 맞이하는 미중 정상회담에 관심이 쏠리는 상황입니다.\n\n현지 시간 14일 중화권 매체 연합조보에 따르면 싱가포르 ISEAS-유소프 이샥 연구소의 스티븐 올슨 객원 선임 연구원은 \"이게 트럼프 시대의 다자주의다. 다자기구의 위상이 약해지고 대국 관계가 더 중시되고 있다\"고 짚었습니다.\n\n실제 미 플로리다주 마이애미 소재 트럼프 대통령 소유의 고급 골프 리조트에서 열리는 이번 G20 정상회의에서는 다자주의가 핵심 의제에 포함되지 않았습니다.\n\n또 미국과 갈등을 빚고 있는 남아프리카공화국은 지난해 G20 정상회의 주최국임에도 초청받지 못했고, 국제통화기금(IMF)·세계은행(WB)·유엔(UN) 지도자도 초청 명단에 포함되지 않았습니다.\n\n사우디아라비아 실권자인 무함마드 빈 살만 왕세자는 행사에 불참하고, 블라디미르 푸틴 러시아 대통령은 화상으로 참석합니다.\n\n다만 올슨 연구원은 트럼프 행정부의 이러한 흐름이 장기적 추세로 이어질지는 지켜봐야 한다며 \"G20과 아시아태평양경제협력체(APEC)는 영향력을 회복할 가능성이 있다고 본다\"고 말했습니다.\n\n그는 \"중소국가들이 과거에는 다자기구와 공통규범에 의지해 자국 이익을 지켰지만 앞으로는 자국의 역량으로 이익을 쟁취해야 할 것\"이라면서도 \"의제에 영향을 끼칠 기회는 여전히 있을 것\"이라고 봤습니다.\n\n홍콩 매체 홍콩01은 지정학적 균열이 갈수록 심해지고 있지만 여전히 G20 정상회의가 중요하다며 \"완전무결하지는 않지만 세계 지도자들이 직접 마주 보고 교류할 장, 트럼프 대통령과 직접 대화할 기회를 제공한다\"고 밝혔습니다.\n\n그러면서도 정상회의에서의 토론 내용을 글로벌 기구나 회원국들의 구체적 행동으로 어떻게 전환할지는 장기적인 난제라고 덧붙였습니다.\n\n\n#G20 #트럼프 #다자주의 #미중정상회담\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김예린(yey@yna.co.kr)",
-          "content:encodedSnippet": "주요 20개국(G20) 정상회의 행사장[AP=연합뉴스 제공][AP=연합뉴스 제공]\n현지 시간 14~15일 미국에서 열리는 주요 20개국 정상회의를 앞두고, 도널드 트럼프 미 행정부 들어 G20을 비롯한 다자기구의 위상이 약해지는 대신 강대국 간 관계가 부각되고 있다는 평가가 나옵니다.\n\nG20 정상회의 공동선언문 채택에 대한 기대감이 적은 상황에서, 올해 4번째를 맞이하는 미중 정상회담에 관심이 쏠리는 상황입니다.\n\n현지 시간 14일 중화권 매체 연합조보에 따르면 싱가포르 ISEAS-유소프 이샥 연구소의 스티븐 올슨 객원 선임 연구원은 \"이게 트럼프 시대의 다자주의다. 다자기구의 위상이 약해지고 대국 관계가 더 중시되고 있다\"고 짚었습니다.\n\n실제 미 플로리다주 마이애미 소재 트럼프 대통령 소유의 고급 골프 리조트에서 열리는 이번 G20 정상회의에서는 다자주의가 핵심 의제에 포함되지 않았습니다.\n\n또 미국과 갈등을 빚고 있는 남아프리카공화국은 지난해 G20 정상회의 주최국임에도 초청받지 못했고, 국제통화기금(IMF)·세계은행(WB)·유엔(UN) 지도자도 초청 명단에 포함되지 않았습니다.\n\n사우디아라비아 실권자인 무함마드 빈 살만 왕세자는 행사에 불참하고, 블라디미르 푸틴 러시아 대통령은 화상으로 참석합니다.\n\n다만 올슨 연구원은 트럼프 행정부의 이러한 흐름이 장기적 추세로 이어질지는 지켜봐야 한다며 \"G20과 아시아태평양경제협력체(APEC)는 영향력을 회복할 가능성이 있다고 본다\"고 말했습니다.\n\n그는 \"중소국가들이 과거에는 다자기구와 공통규범에 의지해 자국 이익을 지켰지만 앞으로는 자국의 역량으로 이익을 쟁취해야 할 것\"이라면서도 \"의제에 영향을 끼칠 기회는 여전히 있을 것\"이라고 봤습니다.\n\n홍콩 매체 홍콩01은 지정학적 균열이 갈수록 심해지고 있지만 여전히 G20 정상회의가 중요하다며 \"완전무결하지는 않지만 세계 지도자들이 직접 마주 보고 교류할 장, 트럼프 대통령과 직접 대화할 기회를 제공한다\"고 밝혔습니다.\n\n그러면서도 정상회의에서의 토론 내용을 글로벌 기구나 회원국들의 구체적 행동으로 어떻게 전환할지는 장기적인 난제라고 덧붙였습니다.\n\n\n#G20 #트럼프 #다자주의 #미중정상회담\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김예린(yey@yna.co.kr)",
+          "creator": "이따끔",
+          "title": "콜롬비아서 총격으로 13명 사망…반군단체 보복 추정",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261215025603fCR",
+          "pubDate": "Tue, 15 Dec 2026 02:56:03 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261215025603fCR_01_i.jpg\" alt=\"\"><span class=\"yna_title\"></span><span class=\"yna_caption\">[연합뉴스 제공]</span><span class=\"yna_description\">[연합뉴스 제공]</span></div>\n콜롬비아 남서부 카우카주 파디야에서 무장 괴한들의 총격으로 13명이 숨졌습니다.\n\n현지시간 14일 외신 등에 따르면 전날 밤 파디야의 한 주택에 괴한들이 트럭 두 대를 타고 들이닥쳐 사람들을 향해 무차별 총격을 가했습니다.\n\n이로 인해 13명이 사망하고 7명이 다쳐 인근 병원에서 치료를 받고 있습니다.\n\n사망자 중에는 시의원의 아들과 군·경 소속 관계자 1명이 포함된 것으로 전해졌습니다.\n\n당국은 이번 사건을 콜롬비아무장혁명군 분파가 경쟁 범죄 조직을 겨냥해 감행한 보복 공격으로 추정하고 있습니다.\n\n아벨라르도 데 라 에스프리예야 대통령은 엑스(X)를 통해 \"책임자들은 반드시 법의 심판을 받게 될 것\"이라며 당국에 신속한 수사를 지시했습니다.\n\n지난 8월 취임한 우파 성향의 데 라 에스프리예야 대통령이 무장 단체 소탕전에 나서면서 콜롬비아 전역에서는 드론 공격과 총격 등 보복성 테러가 잇따르고 있습니다.\n\n#콜롬비아 #반군 #공격 #테러\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이따끔(ouch@yna.co.kr)",
+          "content:encodedSnippet": "[연합뉴스 제공][연합뉴스 제공]\n콜롬비아 남서부 카우카주 파디야에서 무장 괴한들의 총격으로 13명이 숨졌습니다.\n\n현지시간 14일 외신 등에 따르면 전날 밤 파디야의 한 주택에 괴한들이 트럭 두 대를 타고 들이닥쳐 사람들을 향해 무차별 총격을 가했습니다.\n\n이로 인해 13명이 사망하고 7명이 다쳐 인근 병원에서 치료를 받고 있습니다.\n\n사망자 중에는 시의원의 아들과 군·경 소속 관계자 1명이 포함된 것으로 전해졌습니다.\n\n당국은 이번 사건을 콜롬비아무장혁명군 분파가 경쟁 범죄 조직을 겨냥해 감행한 보복 공격으로 추정하고 있습니다.\n\n아벨라르도 데 라 에스프리예야 대통령은 엑스(X)를 통해 \"책임자들은 반드시 법의 심판을 받게 될 것\"이라며 당국에 신속한 수사를 지시했습니다.\n\n지난 8월 취임한 우파 성향의 데 라 에스프리예야 대통령이 무장 단체 소탕전에 나서면서 콜롬비아 전역에서는 드론 공격과 총격 등 보복성 테러가 잇따르고 있습니다.\n\n#콜롬비아 #반군 #공격 #테러\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이따끔(ouch@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214180626JW0_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261215025603fCR_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "김예린",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214180626JW0#comments",
-          "content": "주요 20개국(G20) 정상회의 행사장[AP=연합뉴스 제공][AP=연합뉴스 제공] 현지 시간 14~15일 미국에서 열리는 주요 20개국 정상회의를 앞두고, 도널드 트럼프 미 행정부 들어 G20을 비롯한 다자기구의 위상이 약해지는 대신 강대국 간 관계가 부각되고 있다는 평가가 나옵니다. G20 정상회의 공동선언문 채택에 대한 기대감이 적은 상황에서, 올해 4번째를 맞이하는 미중 정상회담에 관심이 쏠리는 상황입니다. 현지 시간 14일 중화권 ...",
-          "contentSnippet": "주요 20개국(G20) 정상회의 행사장[AP=연합뉴스 제공][AP=연합뉴스 제공] 현지 시간 14~15일 미국에서 열리는 주요 20개국 정상회의를 앞두고, 도널드 트럼프 미 행정부 들어 G20을 비롯한 다자기구의 위상이 약해지는 대신 강대국 간 관계가 부각되고 있다는 평가가 나옵니다. G20 정상회의 공동선언문 채택에 대한 기대감이 적은 상황에서, 올해 4번째를 맞이하는 미중 정상회담에 관심이 쏠리는 상황입니다. 현지 시간 14일 중화권 ...",
-          "guid": "AKR20261214180626JW0",
+          "dc:creator": "이따끔",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261215025603fCR#comments",
+          "content": "[연합뉴스 제공][연합뉴스 제공] 콜롬비아 남서부 카우카주 파디야에서 무장 괴한들의 총격으로 13명이 숨졌습니다. 현지시간 14일 외신 등에 따르면 전날 밤 파디야의 한 주택에 괴한들이 트럭 두 대를 타고 들이닥쳐 사람들을 향해 무차별 총격을 가했습니다. 이로 인해 13명이 사망하고 7명이 다쳐 인근 병원에서 치료를 받고 있습니다. 사망자 중에는 시의원의 아들과 군·경 소속 관계자 1명이 포함된 것으로 전해졌습니다. 당국은 이번 사건을 콜...",
+          "contentSnippet": "[연합뉴스 제공][연합뉴스 제공] 콜롬비아 남서부 카우카주 파디야에서 무장 괴한들의 총격으로 13명이 숨졌습니다. 현지시간 14일 외신 등에 따르면 전날 밤 파디야의 한 주택에 괴한들이 트럭 두 대를 타고 들이닥쳐 사람들을 향해 무차별 총격을 가했습니다. 이로 인해 13명이 사망하고 7명이 다쳐 인근 병원에서 치료를 받고 있습니다. 사망자 중에는 시의원의 아들과 군·경 소속 관계자 1명이 포함된 것으로 전해졌습니다. 당국은 이번 사건을 콜...",
+          "guid": "AKR20261215025603fCR",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-14T09:06:28.000Z"
+          "isoDate": "2026-12-14T17:56:03.000Z"
         },
         {
-          "creator": "이동훈",
-          "title": "[속보] 헌재 \"조희대 탄핵심판 수명재판관에 정형식·정계선\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214180330hz7",
-          "pubDate": "Mon, 14 Dec 2026 18:03:30 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214180330hz7_01_i.jpg\" alt=\"\"><span class=\"yna_title\">'대법원장 탄핵' 첫 재판관회의 앞둔 헌법재판소</span><span class=\"yna_caption\">[연합뉴스 제공]</span><span class=\"yna_description\">[연합뉴스 제공]</span></div>\n[속보] 헌재 \"조희대 탄핵심판 수명재판관에 정형식·정계선\"\n\n[속보] 헌재 \"조희대 탄핵심판, 29일 오후 3시 첫 변론준비기일\"\n\n[속보] 헌재 \"탄핵심판 전담연구팀 구성…선임연구관 등 10명 정도\"\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이동훈(yigiza@yna.co.kr)",
-          "content:encodedSnippet": "'대법원장 탄핵' 첫 재판관회의 앞둔 헌법재판소[연합뉴스 제공][연합뉴스 제공]\n[속보] 헌재 \"조희대 탄핵심판 수명재판관에 정형식·정계선\"\n\n[속보] 헌재 \"조희대 탄핵심판, 29일 오후 3시 첫 변론준비기일\"\n\n[속보] 헌재 \"탄핵심판 전담연구팀 구성…선임연구관 등 10명 정도\"\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이동훈(yigiza@yna.co.kr)",
+          "creator": "신선재",
+          "title": "이번엔 대전서 외부인 학교 침입…경찰 추적 중",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261215025116kxn",
+          "pubDate": "Tue, 15 Dec 2026 02:51:18 +0900",
+          "content:encoded": "지난 13일 새벽 3시쯤 대전 서구의 한 고등학교 교무실에 신원을 알 수 없는 외부인이 침입해 경찰이 추적에 나섰습니다.\n\n대전 둔산경찰서는 침입자가 학교 담장을 넘어 1층과 2층 사이 계단 쪽의 잠기지 않는 창문으로 들어간 뒤 교무실 출입문의 유리를 깨고 들어간 걸로 보고 있습니다.\n\n침입자는 3시간 넘게 교무실에 머물다 오전 6시 반쯤 순찰하던 경비원에게 발각되자 달아났습니다.\n\n학교 측은 이 일로 이날부터 예정됐던 기말고사 일정을 연기했습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신선재(freshash@yna.co.kr)",
+          "content:encodedSnippet": "지난 13일 새벽 3시쯤 대전 서구의 한 고등학교 교무실에 신원을 알 수 없는 외부인이 침입해 경찰이 추적에 나섰습니다.\n\n대전 둔산경찰서는 침입자가 학교 담장을 넘어 1층과 2층 사이 계단 쪽의 잠기지 않는 창문으로 들어간 뒤 교무실 출입문의 유리를 깨고 들어간 걸로 보고 있습니다.\n\n침입자는 3시간 넘게 교무실에 머물다 오전 6시 반쯤 순찰하던 경비원에게 발각되자 달아났습니다.\n\n학교 측은 이 일로 이날부터 예정됐던 기말고사 일정을 연기했습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신선재(freshash@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214180330hz7_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261214/MYH20261215025116kxn.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "이동훈",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214180330hz7#comments",
-          "content": "'대법원장 탄핵' 첫 재판관회의 앞둔 헌법재판소[연합뉴스 제공][연합뉴스 제공] [속보] 헌재 \"조희대 탄핵심판 수명재판관에 정형식·정계선\" [속보] 헌재 \"조희대 탄핵심판, 29일 오후 3시 첫 변론준비기일\" [속보] 헌재 \"탄핵심판 전담연구팀 구성…선임연구관 등 10명 정도\" 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 이동훈(yigiza@yna.co.kr)",
-          "contentSnippet": "'대법원장 탄핵' 첫 재판관회의 앞둔 헌법재판소[연합뉴스 제공][연합뉴스 제공] [속보] 헌재 \"조희대 탄핵심판 수명재판관에 정형식·정계선\" [속보] 헌재 \"조희대 탄핵심판, 29일 오후 3시 첫 변론준비기일\" [속보] 헌재 \"탄핵심판 전담연구팀 구성…선임연구관 등 10명 정도\" 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 이동훈(yigiza@yna.co.kr)",
-          "guid": "AKR20261214180330hz7",
+          "dc:creator": "신선재",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261215025116kxn#comments",
+          "content": "지난 13일 새벽 3시쯤 대전 서구의 한 고등학교 교무실에 신원을 알 수 없는 외부인이 침입해 경찰이 추적에 나섰습니다. 대전 둔산경찰서는 침입자가 학교 담장을 넘어 1층과 2층 사이 계단 쪽의 잠기지 않는 창문으로 들어간 뒤 교무실 출입문의 유리를 깨고 들어간 걸로 보고 있습니다. 침입자는 3시간 넘게 교무실에 머물다 오전 6시 반쯤 순찰하던 경비원에게 발각되자 달아났습니다. 학교 측은 이 일로 이날부터 예정됐던 기말고사 일정을 연기했습...",
+          "contentSnippet": "지난 13일 새벽 3시쯤 대전 서구의 한 고등학교 교무실에 신원을 알 수 없는 외부인이 침입해 경찰이 추적에 나섰습니다. 대전 둔산경찰서는 침입자가 학교 담장을 넘어 1층과 2층 사이 계단 쪽의 잠기지 않는 창문으로 들어간 뒤 교무실 출입문의 유리를 깨고 들어간 걸로 보고 있습니다. 침입자는 3시간 넘게 교무실에 머물다 오전 6시 반쯤 순찰하던 경비원에게 발각되자 달아났습니다. 학교 측은 이 일로 이날부터 예정됐던 기말고사 일정을 연기했습...",
+          "guid": "MYH20261215025116kxn",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-14T09:03:30.000Z"
+          "isoDate": "2026-12-14T17:51:18.000Z"
+        },
+        {
+          "creator": "소재형",
+          "title": "이 대통령 \"기술혁신으로 구조적 저성장 돌파\"…규제개혁도 강조",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261215021514FcO",
+          "pubDate": "Tue, 15 Dec 2026 02:15:17 +0900",
+          "content:encoded": "\n<b>\"세계 경제, 구조적 저성장 위기 직면…G20 새 과제 마주해\"</b>\n<b>\"도전의 문턱 낮춰야 성장의 길 열려\"…트럼프 성과 부각하기도</b>\n<b>\"성장의 기회 나누는 것은 더 큰 성장 만들어 내는 원동력\"</b>\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261215021514FcO_01_i.jpg\" alt=\"\"><span class=\"yna_title\">G20 정상회의장 도착한 이재명 대통령</span><span class=\"yna_caption\">G20 정상회의장 도착한 이재명 대통령\n(마이애미=연합뉴스) 황광모 기자 = 이재명 대통령이 14일(현지시간) 2026 마이애미 G20 정상회의가 열리는 트럼프 내셔널 도럴 마이애미 리조트에 도착하고 있다. 2026.12.15\nhkmpooh@yna.co.kr\n(끝)\n\n\n<저작권자(c) 연합뉴스, 무단 전재-재배포, AI 학습 및 활용 금지></span><span class=\"yna_description\">G20 정상회의장 도착한 이재명 대통령\n(마이애미=연합뉴스) 황광모 기자 = 이재명 대통령이 14일(현지시간) 2026 마이애미 G20 정상회의가 열리는 트럼프 내셔널 도럴 마이애미 리조트에 도착하고 있다. 2026.12.15\nhkmpooh@yna.co.kr\n(끝)\n\n\n<저작권자(c) 연합뉴스, 무단 전재-재배포, AI 학습 및 활용 금지></span></div>\n미국 마이애미에서 열리는 G20 정상회의에 참석한 이재명 대통령이 기술혁신과 규제 개혁, 포용적 성장을 세계 경제의 구조적 저성장 극복을 위한 해법으로 제시했습니다.\n\n이 대통령은 현지시간 14일 세션1 연설에서 \"지금 세계 경제는 구조적 저성장의 위기에 직면했다\"며 \"글로벌 금융위기 극복을 이끌었던 G20은 이제 두 번째 라운드를 맞아 구조적 저성장을 극복해야 하는 새로운 과제를 마주했다\"고 진단했습니다.\n\n이어 \"미래에 대한 투자와 혁신은 저성장의 돌파구\"라며 \"인공지능(AI)을 넘어 슈퍼 인공지능(SI)으로 진화하는 기술혁신은 저성장을 반전시킬 열쇠\"라고 언급했습니다.\n\n그러면서 \"미래에 대한 과감한 투자와 기술혁신을 통해 구조적 저성장을 돌파하고 새로운 성장의 길을 열어 가는 길에 대한민국이 G20과 함께 하겠다\"고 부연했습니다.\n\n또 \"도전의 문턱을 낮춰야 성장의 길도 열린다\"며 규제 개혁을 강조하기도 했습니다.\n\n이 대통령은 \"뛰어난 기술과 아이디어도 낡은 제도와 규제가 가로막고 있다면 새로운 성장으로 이어질 수 없다\"고 언급하며 도널드 트럼프 미국 대통령이 이룬 규제 개혁 성과를 부각하기도 했습니다.\n\n아울러 \"성장의 기회를 나누는 것은 더 큰 성장을 만들어 내는 원동력\"이라며 모두의 성장을 강조하기도 했습니다.\n\n마지막으로 \"2028년 G20 의장국으로서, 혁신이 성장을 이끌고 성장이 더 큰 혁신을 촉진하는 선순환을 여러분과 함께 만들며 G20을 다시금 위대하게 만드는 데 앞장서겠다\"고 말했습니다.\n\n\n#이재명 #대통령 #G20 #정상회의 #기술혁신 #규제개혁 #모두의성장 #저성장\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n소재형(sojay@yna.co.kr)",
+          "content:encodedSnippet": "\"세계 경제, 구조적 저성장 위기 직면…G20 새 과제 마주해\"\n\"도전의 문턱 낮춰야 성장의 길 열려\"…트럼프 성과 부각하기도\n\"성장의 기회 나누는 것은 더 큰 성장 만들어 내는 원동력\"\n\nG20 정상회의장 도착한 이재명 대통령G20 정상회의장 도착한 이재명 대통령\n(마이애미=연합뉴스) 황광모 기자 = 이재명 대통령이 14일(현지시간) 2026 마이애미 G20 정상회의가 열리는 트럼프 내셔널 도럴 마이애미 리조트에 도착하고 있다. 2026.12.15\nhkmpooh@yna.co.kr\n(끝)\n\n\nG20 정상회의장 도착한 이재명 대통령\n(마이애미=연합뉴스) 황광모 기자 = 이재명 대통령이 14일(현지시간) 2026 마이애미 G20 정상회의가 열리는 트럼프 내셔널 도럴 마이애미 리조트에 도착하고 있다. 2026.12.15\nhkmpooh@yna.co.kr\n(끝)\n\n\n\n미국 마이애미에서 열리는 G20 정상회의에 참석한 이재명 대통령이 기술혁신과 규제 개혁, 포용적 성장을 세계 경제의 구조적 저성장 극복을 위한 해법으로 제시했습니다.\n\n이 대통령은 현지시간 14일 세션1 연설에서 \"지금 세계 경제는 구조적 저성장의 위기에 직면했다\"며 \"글로벌 금융위기 극복을 이끌었던 G20은 이제 두 번째 라운드를 맞아 구조적 저성장을 극복해야 하는 새로운 과제를 마주했다\"고 진단했습니다.\n\n이어 \"미래에 대한 투자와 혁신은 저성장의 돌파구\"라며 \"인공지능(AI)을 넘어 슈퍼 인공지능(SI)으로 진화하는 기술혁신은 저성장을 반전시킬 열쇠\"라고 언급했습니다.\n\n그러면서 \"미래에 대한 과감한 투자와 기술혁신을 통해 구조적 저성장을 돌파하고 새로운 성장의 길을 열어 가는 길에 대한민국이 G20과 함께 하겠다\"고 부연했습니다.\n\n또 \"도전의 문턱을 낮춰야 성장의 길도 열린다\"며 규제 개혁을 강조하기도 했습니다.\n\n이 대통령은 \"뛰어난 기술과 아이디어도 낡은 제도와 규제가 가로막고 있다면 새로운 성장으로 이어질 수 없다\"고 언급하며 도널드 트럼프 미국 대통령이 이룬 규제 개혁 성과를 부각하기도 했습니다.\n\n아울러 \"성장의 기회를 나누는 것은 더 큰 성장을 만들어 내는 원동력\"이라며 모두의 성장을 강조하기도 했습니다.\n\n마지막으로 \"2028년 G20 의장국으로서, 혁신이 성장을 이끌고 성장이 더 큰 혁신을 촉진하는 선순환을 여러분과 함께 만들며 G20을 다시금 위대하게 만드는 데 앞장서겠다\"고 말했습니다.\n\n\n#이재명 #대통령 #G20 #정상회의 #기술혁신 #규제개혁 #모두의성장 #저성장\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n소재형(sojay@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261215021514FcO_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "소재형",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261215021514FcO#comments",
+          "content": "\"세계 경제, 구조적 저성장 위기 직면…G20 새 과제 마주해\" \"도전의 문턱 낮춰야 성장의 길 열려\"…트럼프 성과 부각하기도 \"성장의 기회 나누는 것은 더 큰 성장 만들어 내는 원동력\" G20 정상회의장 도착한 이재명 대통령G20 정상회의장 도착한 이재명 대통령 (마이애미=연합뉴스) 황광모 기자 = 이재명 대통령이 14일(현지시간) 2026 마이애미 G20 정상회의가 열리는 트럼프 내셔널 도럴 마이애미 리조트에 도착하고 있다. 2026....",
+          "contentSnippet": "\"세계 경제, 구조적 저성장 위기 직면…G20 새 과제 마주해\" \"도전의 문턱 낮춰야 성장의 길 열려\"…트럼프 성과 부각하기도 \"성장의 기회 나누는 것은 더 큰 성장 만들어 내는 원동력\" G20 정상회의장 도착한 이재명 대통령G20 정상회의장 도착한 이재명 대통령 (마이애미=연합뉴스) 황광모 기자 = 이재명 대통령이 14일(현지시간) 2026 마이애미 G20 정상회의가 열리는 트럼프 내셔널 도럴 마이애미 리조트에 도착하고 있다. 2026....",
+          "guid": "AKR20261215021514FcO",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-14T17:15:17.000Z"
+        },
+        {
+          "creator": "신선재",
+          "title": "\"큰 차 준비하라\"…트럼프, G20 정상들에 골프채 선물",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261215012624zTm",
+          "pubDate": "Tue, 15 Dec 2026 01:26:27 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261215012624zTm_01_i.jpg\" alt=\"\"><span class=\"yna_title\">도널드 트럼프 미국 대통령</span><span class=\"yna_caption\">[AP=연합뉴스 자료사진. 재판매 및 DB 금지]</span><span class=\"yna_description\">[AP=연합뉴스 자료사진. 재판매 및 DB 금지]</span></div>\n도널드 트럼프 미국 대통령이 주요 20개국(G20) 정상회의에 참석하는 각국 정상들에게 골프채 세트를 선물할 예정인 것으로 전해졌습니다.\n\n현지시간 14일 CNN에 따르면 미국은 각국 대표단에 G20 정상회의 선물을 실어 나를 수 있을만큼 큰 차량을 준비하라고 안내했습니다.\n\n미국이 준비한 선물은 '트럼프 G20' 로고가 새겨진 골프채 세트로, 골프 애호가로 알려진 트럼프 대통령의 취향이 반영된 것으로 보입니다.\n\n이번 G20 정상회의는 트럼프 대통령 소유의 플로리다주 마이애미 골프 리조트인 '트럼프 내셔널 도럴'에서 열립니다.\n\n트럼프 대통령은 이후 자신의 사저가 있는 팜비치의 마러라고 리조트로 각국 정상들을 초청해 만찬도 개최합니다.\n\n#트럼프 #골프 #G20\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신선재(freshash@yna.co.kr)",
+          "content:encodedSnippet": "도널드 트럼프 미국 대통령[AP=연합뉴스 자료사진. 재판매 및 DB 금지][AP=연합뉴스 자료사진. 재판매 및 DB 금지]\n도널드 트럼프 미국 대통령이 주요 20개국(G20) 정상회의에 참석하는 각국 정상들에게 골프채 세트를 선물할 예정인 것으로 전해졌습니다.\n\n현지시간 14일 CNN에 따르면 미국은 각국 대표단에 G20 정상회의 선물을 실어 나를 수 있을만큼 큰 차량을 준비하라고 안내했습니다.\n\n미국이 준비한 선물은 '트럼프 G20' 로고가 새겨진 골프채 세트로, 골프 애호가로 알려진 트럼프 대통령의 취향이 반영된 것으로 보입니다.\n\n이번 G20 정상회의는 트럼프 대통령 소유의 플로리다주 마이애미 골프 리조트인 '트럼프 내셔널 도럴'에서 열립니다.\n\n트럼프 대통령은 이후 자신의 사저가 있는 팜비치의 마러라고 리조트로 각국 정상들을 초청해 만찬도 개최합니다.\n\n#트럼프 #골프 #G20\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신선재(freshash@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261215012624zTm_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "신선재",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261215012624zTm#comments",
+          "content": "도널드 트럼프 미국 대통령[AP=연합뉴스 자료사진. 재판매 및 DB 금지][AP=연합뉴스 자료사진. 재판매 및 DB 금지] 도널드 트럼프 미국 대통령이 주요 20개국(G20) 정상회의에 참석하는 각국 정상들에게 골프채 세트를 선물할 예정인 것으로 전해졌습니다. 현지시간 14일 CNN에 따르면 미국은 각국 대표단에 G20 정상회의 선물을 실어 나를 수 있을만큼 큰 차량을 준비하라고 안내했습니다. 미국이 준비한 선물은 '트럼프 G20' 로고가...",
+          "contentSnippet": "도널드 트럼프 미국 대통령[AP=연합뉴스 자료사진. 재판매 및 DB 금지][AP=연합뉴스 자료사진. 재판매 및 DB 금지] 도널드 트럼프 미국 대통령이 주요 20개국(G20) 정상회의에 참석하는 각국 정상들에게 골프채 세트를 선물할 예정인 것으로 전해졌습니다. 현지시간 14일 CNN에 따르면 미국은 각국 대표단에 G20 정상회의 선물을 실어 나를 수 있을만큼 큰 차량을 준비하라고 안내했습니다. 미국이 준비한 선물은 '트럼프 G20' 로고가...",
+          "guid": "AKR20261215012624zTm",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-14T16:26:27.000Z"
         },
         {
           "creator": "김경인",
-          "title": "광주공항서 제주항공 여객기 안전점검으로 4시간 출발 지연",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214175632Ro4",
-          "pubDate": "Mon, 14 Dec 2026 17:56:33 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214175632Ro4_01_i.jpeg\" alt=\"\"><span class=\"yna_title\">광주공항</span><span class=\"yna_caption\"></span><span class=\"yna_description\"></span></div>\n광주공항에서 제주공항으로 향할 예정이던 제주항공 여객기가 안전 점검으로 출발이 지연돼 승객들이 불편을 겪었습니다.\n\n한국공항공사 광주공항 등에 따르면 오늘(14일) 오전 10시쯤 광주공항에서 제주공항으로 출발할 예정이던 제주항공 7C301편이 이륙하지 못했습니다.\n\n제주항공 측은 여객기에 대한 안전 점검을 해야 한다고 광주공항에 알린 것으로 전해졌습니다.\n\n승객 180여명은 여객기에서 내린 뒤 공항에서 대기하다가 대체 편을 타고 당초 출발 예정 시각보다 4시간 30여분 지연된 오후 2시 36분쯤 제주로 향했습니다.\n\n\n#제주항공 #여객기 #광주공항 #지연\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김경인(kikim@yna.co.kr)",
-          "content:encodedSnippet": "광주공항\n광주공항에서 제주공항으로 향할 예정이던 제주항공 여객기가 안전 점검으로 출발이 지연돼 승객들이 불편을 겪었습니다.\n\n한국공항공사 광주공항 등에 따르면 오늘(14일) 오전 10시쯤 광주공항에서 제주공항으로 출발할 예정이던 제주항공 7C301편이 이륙하지 못했습니다.\n\n제주항공 측은 여객기에 대한 안전 점검을 해야 한다고 광주공항에 알린 것으로 전해졌습니다.\n\n승객 180여명은 여객기에서 내린 뒤 공항에서 대기하다가 대체 편을 타고 당초 출발 예정 시각보다 4시간 30여분 지연된 오후 2시 36분쯤 제주로 향했습니다.\n\n\n#제주항공 #여객기 #광주공항 #지연\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김경인(kikim@yna.co.kr)",
+          "title": "장윤기 항소심 오늘 시작…유가족 \"사형 선고해야\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261215002553l50",
+          "pubDate": "Tue, 15 Dec 2026 00:25:55 +0900",
+          "content:encoded": "[앵커]\n\n1심에서 무기징역을 선고받은 장윤기의 항소심 첫 재판이 오늘(15일) 열립니다.\n\n유가족들은 사형 선고를 촉구하고 있는데요, 가석방 없는 무기형 도입 추진까지 이어진 항소심 결과에 관심이 쏠리고 있습니다.\n\n김경인 기자입니다.\n\n[기자]\n\n일면식도 없는 여고생을 성폭행하려다가 잔혹하게 살해한 23살 장윤기.\n\n&lt;장윤기 / 여고생 살인 사건 피고인&gt; \"(지금 심정이 어떠십니까?) 죄송합니다. (스토킹 여성 왜 찾아갔습니까? 계획범죄 아닙니까?) 죄송합니다.\"\n\n검사는 법정 최고형을 구형했지만, 1심 재판부는 무기징역을 선고했습니다.\n\n다만, 재판부는 장윤기에게 가석방을 허용해서는 안 된다는 견해를 판결문에 명시했지만, 법적 구속력은 없습니다.\n\n유가족은 무기징역 판결을 받아들일 수 없다며 눈물을 쏟아냈습니다.\n\n&lt;고 이채원 양 어머니 / 지난 9월&gt; \"사형을 선고하지 않을 것이라면… 가석방 없는 무기징역을 법 제도화하여 강력 범죄자를 사회로부터 영원히 격리해야 합니다.\"\n\n공소청은 1심 형량이 가볍다며 항소했고, 장윤기도 판결에 불복해 항소장을 제출했습니다.\n\n정부는 장윤기 사건을 계기로 형법 개정에 나섰습니다.\n\n&lt;이용철 법무부 장관 / 지난 9일&gt; \"무기형을 가석방이 허용되는 무기형과 허용되지 않는 무기형으로 나누고, 법원이 판결을 선고할 때 가석방 없는 무기형을 선택할 수 있도록 하는 것입니다.\"\n\n다만, 가석방 없는 무기형이 도입되더라도 장윤기에는 소급 적용하기는 어렵습니다.\n\n장윤기에 대한 항소심 첫 재판은 오늘(15일) 오전 10시 50분 광주고법에서 열립니다.\n\n재판을 앞두고 장윤기에게 사형을 선고해 달라는 온라인 청원에는 5만명에 가까운 시민들이 서명했습니다.\n\n유가족은 법원 앞에서 장윤기에게 사형을 촉구하는 1인 시위를 진행할 예정입니다.\n\n연합뉴스TV 김경인입니다.\n\n[영상취재 : 이승안]\n\n#장윤기 #항소심 #법정최고형 #사형 #무기징역 #엄벌 #가석방\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김경인(kikim@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n1심에서 무기징역을 선고받은 장윤기의 항소심 첫 재판이 오늘(15일) 열립니다.\n\n유가족들은 사형 선고를 촉구하고 있는데요, 가석방 없는 무기형 도입 추진까지 이어진 항소심 결과에 관심이 쏠리고 있습니다.\n\n김경인 기자입니다.\n\n[기자]\n\n일면식도 없는 여고생을 성폭행하려다가 잔혹하게 살해한 23살 장윤기.\n\n<장윤기 / 여고생 살인 사건 피고인> \"(지금 심정이 어떠십니까?) 죄송합니다. (스토킹 여성 왜 찾아갔습니까? 계획범죄 아닙니까?) 죄송합니다.\"\n\n검사는 법정 최고형을 구형했지만, 1심 재판부는 무기징역을 선고했습니다.\n\n다만, 재판부는 장윤기에게 가석방을 허용해서는 안 된다는 견해를 판결문에 명시했지만, 법적 구속력은 없습니다.\n\n유가족은 무기징역 판결을 받아들일 수 없다며 눈물을 쏟아냈습니다.\n\n<고 이채원 양 어머니 / 지난 9월> \"사형을 선고하지 않을 것이라면… 가석방 없는 무기징역을 법 제도화하여 강력 범죄자를 사회로부터 영원히 격리해야 합니다.\"\n\n공소청은 1심 형량이 가볍다며 항소했고, 장윤기도 판결에 불복해 항소장을 제출했습니다.\n\n정부는 장윤기 사건을 계기로 형법 개정에 나섰습니다.\n\n<이용철 법무부 장관 / 지난 9일> \"무기형을 가석방이 허용되는 무기형과 허용되지 않는 무기형으로 나누고, 법원이 판결을 선고할 때 가석방 없는 무기형을 선택할 수 있도록 하는 것입니다.\"\n\n다만, 가석방 없는 무기형이 도입되더라도 장윤기에는 소급 적용하기는 어렵습니다.\n\n장윤기에 대한 항소심 첫 재판은 오늘(15일) 오전 10시 50분 광주고법에서 열립니다.\n\n재판을 앞두고 장윤기에게 사형을 선고해 달라는 온라인 청원에는 5만명에 가까운 시민들이 서명했습니다.\n\n유가족은 법원 앞에서 장윤기에게 사형을 촉구하는 1인 시위를 진행할 예정입니다.\n\n연합뉴스TV 김경인입니다.\n\n[영상취재 : 이승안]\n\n#장윤기 #항소심 #법정최고형 #사형 #무기징역 #엄벌 #가석방\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김경인(kikim@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214175632Ro4_01_i.jpeg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261214/MYH20261215002553l50.jpg",
             "type": "image/jpeg"
           },
           "dc:creator": "김경인",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214175632Ro4#comments",
-          "content": "광주공항 광주공항에서 제주공항으로 향할 예정이던 제주항공 여객기가 안전 점검으로 출발이 지연돼 승객들이 불편을 겪었습니다. 한국공항공사 광주공항 등에 따르면 오늘(14일) 오전 10시쯤 광주공항에서 제주공항으로 출발할 예정이던 제주항공 7C301편이 이륙하지 못했습니다. 제주항공 측은 여객기에 대한 안전 점검을 해야 한다고 광주공항에 알린 것으로 전해졌습니다. 승객 180여명은 여객기에서 내린 뒤 공항에서 대기하다가 대체 편을 타고 당초 ...",
-          "contentSnippet": "광주공항 광주공항에서 제주공항으로 향할 예정이던 제주항공 여객기가 안전 점검으로 출발이 지연돼 승객들이 불편을 겪었습니다. 한국공항공사 광주공항 등에 따르면 오늘(14일) 오전 10시쯤 광주공항에서 제주공항으로 출발할 예정이던 제주항공 7C301편이 이륙하지 못했습니다. 제주항공 측은 여객기에 대한 안전 점검을 해야 한다고 광주공항에 알린 것으로 전해졌습니다. 승객 180여명은 여객기에서 내린 뒤 공항에서 대기하다가 대체 편을 타고 당초 ...",
-          "guid": "AKR20261214175632Ro4",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261215002553l50#comments",
+          "content": "[앵커] 1심에서 무기징역을 선고받은 장윤기의 항소심 첫 재판이 오늘(15일) 열립니다. 유가족들은 사형 선고를 촉구하고 있는데요, 가석방 없는 무기형 도입 추진까지 이어진 항소심 결과에 관심이 쏠리고 있습니다. 김경인 기자입니다. [기자] 일면식도 없는 여고생을 성폭행하려다가 잔혹하게 살해한 23살 장윤기. &lt;장윤기 / 여고생 살인 사건 피고인&gt; \"(지금 심정이 어떠십니까?) 죄송합니다. (스토킹 여성 왜 찾아갔습니까? 계획범...",
+          "contentSnippet": "[앵커] 1심에서 무기징역을 선고받은 장윤기의 항소심 첫 재판이 오늘(15일) 열립니다. 유가족들은 사형 선고를 촉구하고 있는데요, 가석방 없는 무기형 도입 추진까지 이어진 항소심 결과에 관심이 쏠리고 있습니다. 김경인 기자입니다. [기자] 일면식도 없는 여고생을 성폭행하려다가 잔혹하게 살해한 23살 장윤기. <장윤기 / 여고생 살인 사건 피고인> \"(지금 심정이 어떠십니까?) 죄송합니다. (스토킹 여성 왜 찾아갔습니까? 계획범...",
+          "guid": "MYH20261215002553l50",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-14T08:56:33.000Z"
+          "isoDate": "2026-12-14T15:25:55.000Z"
         },
         {
-          "creator": "유연희",
-          "title": "[속보] 의정부~창동 상하행 열차 운행중단…사다리차 넘어져 전기 공급 장애",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH202612141753483s5",
-          "pubDate": "Mon, 14 Dec 2026 17:53:50 +0900",
-          "content:encoded": "오늘 오후 4시 35분쯤 경원선 방학역~창동역 구간에서 이삿짐 센터 사다리차가 넘어져, 열차 전기 공급에 장애가 발생했습니다.\n\n이 때문에 의정부에서 창동역 구간 상하행 전동열차 운행이 일시 중지됐습니다.\n\n저희 연합뉴스tv로 들어온 제보 영상을 보면 거대한 사다리가 그대로 쓰러지면서 고압선을 건드리면서 스파크가 튀는 장면을 확인할 수 있는데요.\n\n코레일은 초기대응팀을 보내 긴급 조치에 나서는 한편, 해당 구간 이용 고객에게 다른 교통수단을 이용해달라고 안내했습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n유연희(rjs1027@yna.co.kr)",
-          "content:encodedSnippet": "오늘 오후 4시 35분쯤 경원선 방학역~창동역 구간에서 이삿짐 센터 사다리차가 넘어져, 열차 전기 공급에 장애가 발생했습니다.\n\n이 때문에 의정부에서 창동역 구간 상하행 전동열차 운행이 일시 중지됐습니다.\n\n저희 연합뉴스tv로 들어온 제보 영상을 보면 거대한 사다리가 그대로 쓰러지면서 고압선을 건드리면서 스파크가 튀는 장면을 확인할 수 있는데요.\n\n코레일은 초기대응팀을 보내 긴급 조치에 나서는 한편, 해당 구간 이용 고객에게 다른 교통수단을 이용해달라고 안내했습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n유연희(rjs1027@yna.co.kr)",
+          "creator": "김재훈",
+          "title": "강원 산지 1m 넘는 폭설…내일 전국 또 겨울비",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH202612150025257Qv",
+          "pubDate": "Tue, 15 Dec 2026 00:25:27 +0900",
+          "content:encoded": "[앵커]\n\n폭설이 쏟아진 강원 산지는 오늘(15일)까지도 많은 눈이 더 내리겠습니다.\n\n지난주부터 많은 눈이 쌓여서 피해도 우려되는데요.\n\n내일부터(16일)는 전국에 또다시 비와 눈이 내린다는 예보입니다.\n\n김재훈 기자입니다.\n\n[기자]\n\n쉴 새 없는 굵은 눈발에 제설차도 바쁘게 움직입니다.\n\n어른 허리 높이까지 뒤덮은 폭설에 탐방로는 눈밭으로 변했습니다.\n\n강원 산지에 또다시 많은 눈이 쏟아졌습니다.\n\n어제 하루에만 강원 산간에 30㎝ 안팎의 눈이 쌓였는데, 지난주부터 눈이 누적된 향로봉과 설악산은 적설이 1m를 넘었습니다.\n\n한반도 북쪽 고기압과 남쪽 저기압 사이에서 강한 동풍이 불어왔고, 바다에서 수증기를 품은 바람이 산맥에 부딪혀 폭설 구름으로 발달한 것입니다.\n\n오늘까지 강원 산지에 최고 20㎝, 강원 북부 동해안 2~7㎝, 경북 북동 산지 1~5㎝의 눈이 더 쌓이겠습니다.\n\n지난주부터 많은 눈이 내린 데다, 이번 눈도 물기를 머금어 무거운 만큼 시설물 붕괴 등 안전사고에 주의가 필요합니다.\n\n&lt;이상우 / 기상청 예보분석관&gt; \"동풍의 영향으로 동해안과 산지를 중심으로 비 또는 눈이 내리겠고, 특히 강원 산지에는 많은 눈이 내려 쌓이겠습니다.\"\n\n강원 영동의 눈과 비는 오늘 밤부터 차차 그칠 텐데, 내일부터는 다시 우리나라로 먹구름이 몰려올 것이란 예보입니다.\n\n12월 중순인데도 여전히 기온이 높은 터라, 강원 산지를 제외하면 대부분 지역에서 비가 예상됩니다.\n\n기상청은 비가 그친 뒤 주 후반부터는 북서쪽 찬 공기가 남하하면서 예년 겨울의 영하권 추위가 찾아올 것으로 전망했습니다.\n\n연합뉴스TV 김재훈입니다.\n\n[영상편집 오슬비]\n\n[그래픽 남진희]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김재훈(kimjh0@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n폭설이 쏟아진 강원 산지는 오늘(15일)까지도 많은 눈이 더 내리겠습니다.\n\n지난주부터 많은 눈이 쌓여서 피해도 우려되는데요.\n\n내일부터(16일)는 전국에 또다시 비와 눈이 내린다는 예보입니다.\n\n김재훈 기자입니다.\n\n[기자]\n\n쉴 새 없는 굵은 눈발에 제설차도 바쁘게 움직입니다.\n\n어른 허리 높이까지 뒤덮은 폭설에 탐방로는 눈밭으로 변했습니다.\n\n강원 산지에 또다시 많은 눈이 쏟아졌습니다.\n\n어제 하루에만 강원 산간에 30㎝ 안팎의 눈이 쌓였는데, 지난주부터 눈이 누적된 향로봉과 설악산은 적설이 1m를 넘었습니다.\n\n한반도 북쪽 고기압과 남쪽 저기압 사이에서 강한 동풍이 불어왔고, 바다에서 수증기를 품은 바람이 산맥에 부딪혀 폭설 구름으로 발달한 것입니다.\n\n오늘까지 강원 산지에 최고 20㎝, 강원 북부 동해안 2~7㎝, 경북 북동 산지 1~5㎝의 눈이 더 쌓이겠습니다.\n\n지난주부터 많은 눈이 내린 데다, 이번 눈도 물기를 머금어 무거운 만큼 시설물 붕괴 등 안전사고에 주의가 필요합니다.\n\n<이상우 / 기상청 예보분석관> \"동풍의 영향으로 동해안과 산지를 중심으로 비 또는 눈이 내리겠고, 특히 강원 산지에는 많은 눈이 내려 쌓이겠습니다.\"\n\n강원 영동의 눈과 비는 오늘 밤부터 차차 그칠 텐데, 내일부터는 다시 우리나라로 먹구름이 몰려올 것이란 예보입니다.\n\n12월 중순인데도 여전히 기온이 높은 터라, 강원 산지를 제외하면 대부분 지역에서 비가 예상됩니다.\n\n기상청은 비가 그친 뒤 주 후반부터는 북서쪽 찬 공기가 남하하면서 예년 겨울의 영하권 추위가 찾아올 것으로 전망했습니다.\n\n연합뉴스TV 김재훈입니다.\n\n[영상편집 오슬비]\n\n[그래픽 남진희]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김재훈(kimjh0@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261214/MYH202612141753483s5.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261214/MYH202612150025257Qv.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "유연희",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH202612141753483s5#comments",
-          "content": "오늘 오후 4시 35분쯤 경원선 방학역~창동역 구간에서 이삿짐 센터 사다리차가 넘어져, 열차 전기 공급에 장애가 발생했습니다. 이 때문에 의정부에서 창동역 구간 상하행 전동열차 운행이 일시 중지됐습니다. 저희 연합뉴스tv로 들어온 제보 영상을 보면 거대한 사다리가 그대로 쓰러지면서 고압선을 건드리면서 스파크가 튀는 장면을 확인할 수 있는데요. 코레일은 초기대응팀을 보내 긴급 조치에 나서는 한편, 해당 구간 이용 고객에게 다른 교통수단을 이...",
-          "contentSnippet": "오늘 오후 4시 35분쯤 경원선 방학역~창동역 구간에서 이삿짐 센터 사다리차가 넘어져, 열차 전기 공급에 장애가 발생했습니다. 이 때문에 의정부에서 창동역 구간 상하행 전동열차 운행이 일시 중지됐습니다. 저희 연합뉴스tv로 들어온 제보 영상을 보면 거대한 사다리가 그대로 쓰러지면서 고압선을 건드리면서 스파크가 튀는 장면을 확인할 수 있는데요. 코레일은 초기대응팀을 보내 긴급 조치에 나서는 한편, 해당 구간 이용 고객에게 다른 교통수단을 이...",
-          "guid": "MYH202612141753483s5",
+          "dc:creator": "김재훈",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH202612150025257Qv#comments",
+          "content": "[앵커] 폭설이 쏟아진 강원 산지는 오늘(15일)까지도 많은 눈이 더 내리겠습니다. 지난주부터 많은 눈이 쌓여서 피해도 우려되는데요. 내일부터(16일)는 전국에 또다시 비와 눈이 내린다는 예보입니다. 김재훈 기자입니다. [기자] 쉴 새 없는 굵은 눈발에 제설차도 바쁘게 움직입니다. 어른 허리 높이까지 뒤덮은 폭설에 탐방로는 눈밭으로 변했습니다. 강원 산지에 또다시 많은 눈이 쏟아졌습니다. 어제 하루에만 강원 산간에 30㎝ 안팎의 눈이 쌓였...",
+          "contentSnippet": "[앵커] 폭설이 쏟아진 강원 산지는 오늘(15일)까지도 많은 눈이 더 내리겠습니다. 지난주부터 많은 눈이 쌓여서 피해도 우려되는데요. 내일부터(16일)는 전국에 또다시 비와 눈이 내린다는 예보입니다. 김재훈 기자입니다. [기자] 쉴 새 없는 굵은 눈발에 제설차도 바쁘게 움직입니다. 어른 허리 높이까지 뒤덮은 폭설에 탐방로는 눈밭으로 변했습니다. 강원 산지에 또다시 많은 눈이 쏟아졌습니다. 어제 하루에만 강원 산간에 30㎝ 안팎의 눈이 쌓였...",
+          "guid": "MYH202612150025257Qv",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-14T08:53:50.000Z"
+          "isoDate": "2026-12-14T15:25:27.000Z"
         },
         {
-          "creator": "이동훈",
-          "title": "[속보] 서울고법 전체판사회의 2시간 45분 만에 종료… '탄핵 규탄' 논의",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214174843omg",
-          "pubDate": "Mon, 14 Dec 2026 17:48:44 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214174843omg_01_i.jpg\" alt=\"\"><span class=\"yna_title\">서울고등법원</span><span class=\"yna_caption\">[연합뉴스 제공]</span><span class=\"yna_description\">[연합뉴스 제공]</span></div>\n[속보] 서울고법 전체판사회의 2시간 45분 만에 종료… '탄핵 규탄' 논의\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이동훈(yigiza@yna.co.kr)",
-          "content:encodedSnippet": "서울고등법원[연합뉴스 제공][연합뉴스 제공]\n[속보] 서울고법 전체판사회의 2시간 45분 만에 종료… '탄핵 규탄' 논의\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이동훈(yigiza@yna.co.kr)",
+          "creator": "이따끔",
+          "title": "사다리차 쓰러지며 전선 덮쳐…한때 열차 운행 중단·800세대 정전",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261215002450jpo",
+          "pubDate": "Tue, 15 Dec 2026 00:24:51 +0900",
+          "content:encoded": "[앵커]\n\n서울 방학역에서 이삿짐 사다리차가 쓰러지며 전철 선로를 덮치는 사고가 났습니다.\n\n퇴근길 일부 구간 열차 운행이 한때 중단됐고, 주변 아파트 800여 세대엔 전기 공급이 끊겼습니다.\n\n이따끔 기자입니다.\n\n[기자]\n\n아파트 고층 높이의 사다리차가 도로 건너편으로 쓰러집니다.\n\n전선을 건드리며 시뻘건 불꽃이 튑니다.\n\n서울 도봉구 방학동의 한 아파트 단지에서 작업 중이던 이삿짐센터 사다리차가 중심을 잃고 전철 선로 쪽으로 넘어진 겁니다.\n\n사고가 난 현장입니다.\n\n제 뒤로 보이는 철제 사다리차는 사고 충격으로 종잇장처럼 휘어졌습니다.\n\n다행히 다친 사람은 없었지만, 역사에 전기공급 장애가 발생하면서 퇴근길 지하철 1호선 의정부에서 창동역 구간 상하행 전동열차 운행이 한때 중단됐습니다.\n\n인근 2개 아파트 단지 800여 세대에 전기 공급도 한동안 끊겼습니다.\n\n&lt;김정자/ 아파트 주민&gt; \"갑자기 컴퓨터가 팍! 하고 전체적으로 전등이 다 나가고 애가 놀랄 정도로 '엄마 이게 무슨 일이야' 그러더라고요.\"\n\n아파트 경로당엔 30명 정도 들어갈 수 있는 임시 대피소도 마련됐습니다.\n\n&lt;이승옥/ 아파트 주민&gt; \"어두워지니까 밥을 해야 하는데 밥도 할 수가 없고 그래서 지금 식구들은 다 밥 먹으러 나가고, 여기 대피소가 있다. 그래서 충전하러 나왔어요.\"\n\n사고 발생 4시간 반 만인 오후 9시쯤 복구 작업이 완료돼 열차 운행이 재개됐고, 이보다 30분쯤 전에는 정전 피해를 입은 모든 세대에 전력 공급도 재개됐습니다.\n\n경찰과 소방당국은 이삿짐 운반을 마치고 사다리를 접는 과정에서 사고가 난 것으로 보고 정확한 사고 원인을 조사하고 있습니다.\n\n연합뉴스TV 이따끔입니다.\n\n[영상취재 김상윤]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이따끔(ouch@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n서울 방학역에서 이삿짐 사다리차가 쓰러지며 전철 선로를 덮치는 사고가 났습니다.\n\n퇴근길 일부 구간 열차 운행이 한때 중단됐고, 주변 아파트 800여 세대엔 전기 공급이 끊겼습니다.\n\n이따끔 기자입니다.\n\n[기자]\n\n아파트 고층 높이의 사다리차가 도로 건너편으로 쓰러집니다.\n\n전선을 건드리며 시뻘건 불꽃이 튑니다.\n\n서울 도봉구 방학동의 한 아파트 단지에서 작업 중이던 이삿짐센터 사다리차가 중심을 잃고 전철 선로 쪽으로 넘어진 겁니다.\n\n사고가 난 현장입니다.\n\n제 뒤로 보이는 철제 사다리차는 사고 충격으로 종잇장처럼 휘어졌습니다.\n\n다행히 다친 사람은 없었지만, 역사에 전기공급 장애가 발생하면서 퇴근길 지하철 1호선 의정부에서 창동역 구간 상하행 전동열차 운행이 한때 중단됐습니다.\n\n인근 2개 아파트 단지 800여 세대에 전기 공급도 한동안 끊겼습니다.\n\n<김정자/ 아파트 주민> \"갑자기 컴퓨터가 팍! 하고 전체적으로 전등이 다 나가고 애가 놀랄 정도로 '엄마 이게 무슨 일이야' 그러더라고요.\"\n\n아파트 경로당엔 30명 정도 들어갈 수 있는 임시 대피소도 마련됐습니다.\n\n<이승옥/ 아파트 주민> \"어두워지니까 밥을 해야 하는데 밥도 할 수가 없고 그래서 지금 식구들은 다 밥 먹으러 나가고, 여기 대피소가 있다. 그래서 충전하러 나왔어요.\"\n\n사고 발생 4시간 반 만인 오후 9시쯤 복구 작업이 완료돼 열차 운행이 재개됐고, 이보다 30분쯤 전에는 정전 피해를 입은 모든 세대에 전력 공급도 재개됐습니다.\n\n경찰과 소방당국은 이삿짐 운반을 마치고 사다리를 접는 과정에서 사고가 난 것으로 보고 정확한 사고 원인을 조사하고 있습니다.\n\n연합뉴스TV 이따끔입니다.\n\n[영상취재 김상윤]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이따끔(ouch@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214174843omg_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261214/MYH20261215002450jpo.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "이동훈",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214174843omg#comments",
-          "content": "서울고등법원[연합뉴스 제공][연합뉴스 제공] [속보] 서울고법 전체판사회의 2시간 45분 만에 종료… '탄핵 규탄' 논의 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 이동훈(yigiza@yna.co.kr)",
-          "contentSnippet": "서울고등법원[연합뉴스 제공][연합뉴스 제공] [속보] 서울고법 전체판사회의 2시간 45분 만에 종료… '탄핵 규탄' 논의 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 이동훈(yigiza@yna.co.kr)",
-          "guid": "AKR20261214174843omg",
+          "dc:creator": "이따끔",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261215002450jpo#comments",
+          "content": "[앵커] 서울 방학역에서 이삿짐 사다리차가 쓰러지며 전철 선로를 덮치는 사고가 났습니다. 퇴근길 일부 구간 열차 운행이 한때 중단됐고, 주변 아파트 800여 세대엔 전기 공급이 끊겼습니다. 이따끔 기자입니다. [기자] 아파트 고층 높이의 사다리차가 도로 건너편으로 쓰러집니다. 전선을 건드리며 시뻘건 불꽃이 튑니다. 서울 도봉구 방학동의 한 아파트 단지에서 작업 중이던 이삿짐센터 사다리차가 중심을 잃고 전철 선로 쪽으로 넘어진 겁니다. 사고...",
+          "contentSnippet": "[앵커] 서울 방학역에서 이삿짐 사다리차가 쓰러지며 전철 선로를 덮치는 사고가 났습니다. 퇴근길 일부 구간 열차 운행이 한때 중단됐고, 주변 아파트 800여 세대엔 전기 공급이 끊겼습니다. 이따끔 기자입니다. [기자] 아파트 고층 높이의 사다리차가 도로 건너편으로 쓰러집니다. 전선을 건드리며 시뻘건 불꽃이 튑니다. 서울 도봉구 방학동의 한 아파트 단지에서 작업 중이던 이삿짐센터 사다리차가 중심을 잃고 전철 선로 쪽으로 넘어진 겁니다. 사고...",
+          "guid": "MYH20261215002450jpo",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-14T08:48:44.000Z"
-        },
-        {
-          "creator": "윤석이",
-          "title": "[속보] 대구고법 \"사법·재판 독립 위협받는 현 상황 심각하게 인식\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR202612141748041S4",
-          "pubDate": "Mon, 14 Dec 2026 17:48:05 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR202612141748041S4_01_i.jpg\" alt=\"\"><span class=\"yna_title\">대구지법·고법 전체 판사회의 개최</span><span class=\"yna_caption\">(대구=연합뉴스) 김현태 기자 = 14일 대구지법과 고법에서 전체 판사회의가 잇따라 열리는 가운데 이날 오전 회의 장소인 대구법원에서 법원 관계자들이 오가고 있다. 2026.12.14 mtkht@yna.co.kr</span><span class=\"yna_description\">(대구=연합뉴스) 김현태 기자 = 14일 대구지법과 고법에서 전체 판사회의가 잇따라 열리는 가운데 이날 오전 회의 장소인 대구법원에서 법원 관계자들이 오가고 있다. 2026.12.14 mtkht@yna.co.kr</span></div>\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n윤석이(seokyee@yna.co.kr)",
-          "content:encodedSnippet": "대구지법·고법 전체 판사회의 개최(대구=연합뉴스) 김현태 기자 = 14일 대구지법과 고법에서 전체 판사회의가 잇따라 열리는 가운데 이날 오전 회의 장소인 대구법원에서 법원 관계자들이 오가고 있다. 2026.12.14 mtkht@yna.co.kr(대구=연합뉴스) 김현태 기자 = 14일 대구지법과 고법에서 전체 판사회의가 잇따라 열리는 가운데 이날 오전 회의 장소인 대구법원에서 법원 관계자들이 오가고 있다. 2026.12.14 mtkht@yna.co.kr\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n윤석이(seokyee@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR202612141748041S4_01_i.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "윤석이",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR202612141748041S4#comments",
-          "content": "대구지법·고법 전체 판사회의 개최(대구=연합뉴스) 김현태 기자 = 14일 대구지법과 고법에서 전체 판사회의가 잇따라 열리는 가운데 이날 오전 회의 장소인 대구법원에서 법원 관계자들이 오가고 있다. 2026.12.14 mtkht@yna.co.kr(대구=연합뉴스) 김현태 기자 = 14일 대구지법과 고법에서 전체 판사회의가 잇따라 열리는 가운데 이날 오전 회의 장소인 대구법원에서 법원 관계자들이 오가고 있다. 2026.12.14 mtkht@yn...",
-          "contentSnippet": "대구지법·고법 전체 판사회의 개최(대구=연합뉴스) 김현태 기자 = 14일 대구지법과 고법에서 전체 판사회의가 잇따라 열리는 가운데 이날 오전 회의 장소인 대구법원에서 법원 관계자들이 오가고 있다. 2026.12.14 mtkht@yna.co.kr(대구=연합뉴스) 김현태 기자 = 14일 대구지법과 고법에서 전체 판사회의가 잇따라 열리는 가운데 이날 오전 회의 장소인 대구법원에서 법원 관계자들이 오가고 있다. 2026.12.14 mtkht@yn...",
-          "guid": "AKR202612141748041S4",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-14T08:48:05.000Z"
-        },
-        {
-          "creator": "한지이",
-          "title": "한 총리 \"가해자 관리·제재 강화…전자장치 부착 확대\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214174516UT0",
-          "pubDate": "Mon, 14 Dec 2026 17:45:16 +0900",
-          "content:encoded": "<b>\"피해자 일상 제한에서 가해자 격리로 전환\"</b>\n<b>\"고위험 범죄자 관리, 실질적 안전장치 돼야\"</b>\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214174516UT0_01_i.jpg\" alt=\"\"><span class=\"yna_title\">인사말하는 한성숙 국무총리</span><span class=\"yna_caption\">인사말하는 한성숙 국무총리\n(서울=연합뉴스) 김성민 기자 = 한성숙 국무총리가 14일 서울 동대문구 서울보호관찰소에서 열린 '반사회적 강력범죄 대응 관련 현장방문'에서 인사말하고 있다. 2026.12.14\nksm7976@yna.co.kr\n(끝)\n\n\n<저작권자(c) 연합뉴스, 무단 전재-재배포, AI 학습 및 활용 금지></span><span class=\"yna_description\">인사말하는 한성숙 국무총리\n(서울=연합뉴스) 김성민 기자 = 한성숙 국무총리가 14일 서울 동대문구 서울보호관찰소에서 열린 '반사회적 강력범죄 대응 관련 현장방문'에서 인사말하고 있다. 2026.12.14\nksm7976@yna.co.kr\n(끝)\n\n\n<저작권자(c) 연합뉴스, 무단 전재-재배포, AI 학습 및 활용 금지></span></div>\n\n한성숙 국무총리는 가정폭력과 아동학대 범죄자에게도 전자장치를 부착하고, 피해자가 일상을 포기하지 않도록 가해자를 격리하는 방안을 추진하겠다고 밝혔습니다.\n\n한 총리는 오늘(14일) 서울 동대문구 서울보호관찰소 위치추적 중앙관제센터를 찾아 \"전자장치 부착자 등 고위험 범죄자에 대한 관리를 강화하겠다\"며 이같이 말했습니다.\n\n한 총리는 \"범죄 사후 대응 방식에서 사전 예방 중심으로, 피해자의 일상을 제한하는 방식에서 가해자의 관리와 제재를 강화하는 방식으로 범죄 대응 체계를 획기적으로 전환해야 할 때\"라고 강조했습니다.\n\n이어 최근 잇따른 반사회적 강력범죄로 국민 불안이 커지고 있다며 \"국민의 생명과 안전을 지키는 것은 국가의 가장 기본적인 책무이자 최우선 가치\"라고 말했습니다.\n\n그러면서 \"국가가 위험 징후를 포착하고도 범죄를 막지 못하는 일이 더 이상 반복돼서는 안 된다\"고 밝혔습니다.\n\n특히 보호관찰과 전자감독 과정에서 더욱 긴장감을 갖고, 고위험 범죄자 관리가 국민의 생명을 지키는 실질적인 안전장치가 되도록 모든 역량을 모아 달라고 당부했습니다.\n\n한 총리는 \"대책 마련은 시작에 불과하다\"며 대책이 현장에서 제대로 작동하는지 살피고, 미흡한 점을 신속히 보완해 실제 범죄 예방으로 이어지도록 해야 한다고 강조했습니다.\n\n또 보호관찰소와 위치추적관제센터 관계자들에게 감사를 전하고, 현장의 의견을 들어 부처 간 협력과 보완이 필요한 부분을 개선하겠다고 밝혔습니다.\n\n#한성숙 #보호관찰 #범죄\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n한지이(hanji@yna.co.kr)",
-          "content:encodedSnippet": "\"피해자 일상 제한에서 가해자 격리로 전환\"\n\"고위험 범죄자 관리, 실질적 안전장치 돼야\"\n\n인사말하는 한성숙 국무총리인사말하는 한성숙 국무총리\n(서울=연합뉴스) 김성민 기자 = 한성숙 국무총리가 14일 서울 동대문구 서울보호관찰소에서 열린 '반사회적 강력범죄 대응 관련 현장방문'에서 인사말하고 있다. 2026.12.14\nksm7976@yna.co.kr\n(끝)\n\n\n인사말하는 한성숙 국무총리\n(서울=연합뉴스) 김성민 기자 = 한성숙 국무총리가 14일 서울 동대문구 서울보호관찰소에서 열린 '반사회적 강력범죄 대응 관련 현장방문'에서 인사말하고 있다. 2026.12.14\nksm7976@yna.co.kr\n(끝)\n\n\n\n\n한성숙 국무총리는 가정폭력과 아동학대 범죄자에게도 전자장치를 부착하고, 피해자가 일상을 포기하지 않도록 가해자를 격리하는 방안을 추진하겠다고 밝혔습니다.\n\n한 총리는 오늘(14일) 서울 동대문구 서울보호관찰소 위치추적 중앙관제센터를 찾아 \"전자장치 부착자 등 고위험 범죄자에 대한 관리를 강화하겠다\"며 이같이 말했습니다.\n\n한 총리는 \"범죄 사후 대응 방식에서 사전 예방 중심으로, 피해자의 일상을 제한하는 방식에서 가해자의 관리와 제재를 강화하는 방식으로 범죄 대응 체계를 획기적으로 전환해야 할 때\"라고 강조했습니다.\n\n이어 최근 잇따른 반사회적 강력범죄로 국민 불안이 커지고 있다며 \"국민의 생명과 안전을 지키는 것은 국가의 가장 기본적인 책무이자 최우선 가치\"라고 말했습니다.\n\n그러면서 \"국가가 위험 징후를 포착하고도 범죄를 막지 못하는 일이 더 이상 반복돼서는 안 된다\"고 밝혔습니다.\n\n특히 보호관찰과 전자감독 과정에서 더욱 긴장감을 갖고, 고위험 범죄자 관리가 국민의 생명을 지키는 실질적인 안전장치가 되도록 모든 역량을 모아 달라고 당부했습니다.\n\n한 총리는 \"대책 마련은 시작에 불과하다\"며 대책이 현장에서 제대로 작동하는지 살피고, 미흡한 점을 신속히 보완해 실제 범죄 예방으로 이어지도록 해야 한다고 강조했습니다.\n\n또 보호관찰소와 위치추적관제센터 관계자들에게 감사를 전하고, 현장의 의견을 들어 부처 간 협력과 보완이 필요한 부분을 개선하겠다고 밝혔습니다.\n\n#한성숙 #보호관찰 #범죄\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n한지이(hanji@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214174516UT0_01_i.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "한지이",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214174516UT0#comments",
-          "content": "\"피해자 일상 제한에서 가해자 격리로 전환\" \"고위험 범죄자 관리, 실질적 안전장치 돼야\" 인사말하는 한성숙 국무총리인사말하는 한성숙 국무총리 (서울=연합뉴스) 김성민 기자 = 한성숙 국무총리가 14일 서울 동대문구 서울보호관찰소에서 열린 '반사회적 강력범죄 대응 관련 현장방문'에서 인사말하고 있다. 2026.12.14 ksm7976@yna.co.kr (끝) 인사말하는 한성숙 국무총리 (서울=연합뉴스) 김성민 기자 = 한성숙 국무총리가 1...",
-          "contentSnippet": "\"피해자 일상 제한에서 가해자 격리로 전환\" \"고위험 범죄자 관리, 실질적 안전장치 돼야\" 인사말하는 한성숙 국무총리인사말하는 한성숙 국무총리 (서울=연합뉴스) 김성민 기자 = 한성숙 국무총리가 14일 서울 동대문구 서울보호관찰소에서 열린 '반사회적 강력범죄 대응 관련 현장방문'에서 인사말하고 있다. 2026.12.14 ksm7976@yna.co.kr (끝) 인사말하는 한성숙 국무총리 (서울=연합뉴스) 김성민 기자 = 한성숙 국무총리가 1...",
-          "guid": "AKR20261214174516UT0",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-14T08:45:16.000Z"
+          "isoDate": "2026-12-14T15:24:51.000Z"
         },
         {
           "creator": "노수미",
-          "title": "[날씨] 내일까지 동해안 눈·비…강원 산간 대설특보",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261214174022PWJ",
-          "pubDate": "Mon, 14 Dec 2026 17:40:22 +0900",
-          "content:encoded": "이번 주도 비 소식이 자주 들어 있습니다.\n\n현재 동해안과 남부 지방 곳곳에 비가 내리고 있는데요.\n\n기온이 낮은 산지를 중심으로는 비가 눈으로 바뀌어 내리고 있습니다.\n\n특히 강원 산간에는 대설특보가 내려진 가운데, 시간당 1~3cm의 강한 눈이 쏟아지겠습니다.\n\n내일까지 동해안과 제주도에 최대 30mm의 비가 내리겠고요.\n\n강원 산간에는 최대 20cm, 경북 산간에는 1~5cm의 눈이 내려 쌓이겠습니다.\n\n비나 눈이 내릴 때는 길이 미끄러운 곳이 많으니까, 교통안전에 유의하셔야겠습니다.\n\n내일 아침 기온은 서울 2도로 출발하겠고, 낮 기온은 서울 7도, 대전 8도까지 오르며 큰 추위는 없겠습니다.\n\n남부 지방도 아침에는 대구 4도로 출발해, 한낮에는 전주 10도, 부산 11도까지 오르겠습니다.\n\n해상 곳곳에는 풍랑특보가 내려진 가운데, 바다의 물결은 최고 5m까지 거세게 일겠습니다.\n\n또, 해안가로는 강한 너울도 조심하셔야겠습니다.\n\n이번 주 중반에는 전국에서 비나 눈이 예상됩니다.\n\n이 비가 그친 후에는 또다시 영하권 추위가 찾아오겠습니다.\n\n지금까지 날씨였습니다.\n\n(김수진 기상캐스터)\n\n#날씨 #눈 #비 #겨울 #빙판길 #대설특보\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n노수미(luxiumei88@yna.co.kr)",
-          "content:encodedSnippet": "이번 주도 비 소식이 자주 들어 있습니다.\n\n현재 동해안과 남부 지방 곳곳에 비가 내리고 있는데요.\n\n기온이 낮은 산지를 중심으로는 비가 눈으로 바뀌어 내리고 있습니다.\n\n특히 강원 산간에는 대설특보가 내려진 가운데, 시간당 1~3cm의 강한 눈이 쏟아지겠습니다.\n\n내일까지 동해안과 제주도에 최대 30mm의 비가 내리겠고요.\n\n강원 산간에는 최대 20cm, 경북 산간에는 1~5cm의 눈이 내려 쌓이겠습니다.\n\n비나 눈이 내릴 때는 길이 미끄러운 곳이 많으니까, 교통안전에 유의하셔야겠습니다.\n\n내일 아침 기온은 서울 2도로 출발하겠고, 낮 기온은 서울 7도, 대전 8도까지 오르며 큰 추위는 없겠습니다.\n\n남부 지방도 아침에는 대구 4도로 출발해, 한낮에는 전주 10도, 부산 11도까지 오르겠습니다.\n\n해상 곳곳에는 풍랑특보가 내려진 가운데, 바다의 물결은 최고 5m까지 거세게 일겠습니다.\n\n또, 해안가로는 강한 너울도 조심하셔야겠습니다.\n\n이번 주 중반에는 전국에서 비나 눈이 예상됩니다.\n\n이 비가 그친 후에는 또다시 영하권 추위가 찾아오겠습니다.\n\n지금까지 날씨였습니다.\n\n(김수진 기상캐스터)\n\n#날씨 #눈 #비 #겨울 #빙판길 #대설특보\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n노수미(luxiumei88@yna.co.kr)",
+          "title": "[날씨] 강원 산지 대설…수~목요일 전국 다시 눈·비",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261214234753UUu",
+          "pubDate": "Mon, 14 Dec 2026 23:47:54 +0900",
+          "content:encoded": "비 소식 잦습니다.\n\n우선 화요일까지 동해안과 제주도를 중심으로 눈비가 이어지겠는데요.\n\n강원 산지는 시간당 1~3㎝의 습설이 집중되겠습니다.\n\n지난주부터 이미 1m가 넘는 눈이 내린 강원 산지에 또다시 대설이 예보된 건데요.\n\n비닐하우스 같은 시설물이 무너지지 않도록 신경 써주셔야겠습니다.\n\n해안으로는 바람도 강하게 불겠습니다.\n\n영남 해안에 순간 초속 20m 이상의 거센 바람이 예상되고요.\n\n바다의 물결도 동해상과 남해상, 제주 해상에 최고 5m까지 매우 높게 일겠습니다.\n\n여기에 동해안과 제주 해안으로는 너울에 의한 높은 물결이 강하게 밀려들겠습니다.\n\n해안가 안전사고에 유의하셔야겠습니다.\n\n내륙 지역은 하늘만 흐리고 포근하겠습니다.\n\n서울이 2도로 예년보다 6도가량 높게 출발하겠고요.\n\n한낮에는 서울이 7도, 청주는 9도, 대전이 8도를 가리키겠습니다.\n\n남부 지방은 전주와 광주가 5도, 한낮에는 전주와 광주가 10도, 대구 8도 부산이 11도를 보이겠습니다.\n\n수요일과 목요일 사이에는 전국에 비가 오겠고요.\n\n이후에는 찬 공기가 유입돼 영하권 추위가 나타날 전망입니다.\n\n지금까지 날씨였습니다.\n\n(권진영 기상캐스터)\n\n#날씨 #대설 #습설 #눈비 #강한바람\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n노수미(luxiumei88@yna.co.kr)",
+          "content:encodedSnippet": "비 소식 잦습니다.\n\n우선 화요일까지 동해안과 제주도를 중심으로 눈비가 이어지겠는데요.\n\n강원 산지는 시간당 1~3㎝의 습설이 집중되겠습니다.\n\n지난주부터 이미 1m가 넘는 눈이 내린 강원 산지에 또다시 대설이 예보된 건데요.\n\n비닐하우스 같은 시설물이 무너지지 않도록 신경 써주셔야겠습니다.\n\n해안으로는 바람도 강하게 불겠습니다.\n\n영남 해안에 순간 초속 20m 이상의 거센 바람이 예상되고요.\n\n바다의 물결도 동해상과 남해상, 제주 해상에 최고 5m까지 매우 높게 일겠습니다.\n\n여기에 동해안과 제주 해안으로는 너울에 의한 높은 물결이 강하게 밀려들겠습니다.\n\n해안가 안전사고에 유의하셔야겠습니다.\n\n내륙 지역은 하늘만 흐리고 포근하겠습니다.\n\n서울이 2도로 예년보다 6도가량 높게 출발하겠고요.\n\n한낮에는 서울이 7도, 청주는 9도, 대전이 8도를 가리키겠습니다.\n\n남부 지방은 전주와 광주가 5도, 한낮에는 전주와 광주가 10도, 대구 8도 부산이 11도를 보이겠습니다.\n\n수요일과 목요일 사이에는 전국에 비가 오겠고요.\n\n이후에는 찬 공기가 유입돼 영하권 추위가 나타날 전망입니다.\n\n지금까지 날씨였습니다.\n\n(권진영 기상캐스터)\n\n#날씨 #대설 #습설 #눈비 #강한바람\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n노수미(luxiumei88@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261214/MYH20261214174022PWJ.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261214/MYH20261214234753UUu.jpg",
             "type": "image/jpeg"
           },
           "dc:creator": "노수미",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261214174022PWJ#comments",
-          "content": "이번 주도 비 소식이 자주 들어 있습니다. 현재 동해안과 남부 지방 곳곳에 비가 내리고 있는데요. 기온이 낮은 산지를 중심으로는 비가 눈으로 바뀌어 내리고 있습니다. 특히 강원 산간에는 대설특보가 내려진 가운데, 시간당 1~3cm의 강한 눈이 쏟아지겠습니다. 내일까지 동해안과 제주도에 최대 30mm의 비가 내리겠고요. 강원 산간에는 최대 20cm, 경북 산간에는 1~5cm의 눈이 내려 쌓이겠습니다. 비나 눈이 내릴 때는 길이 미끄러운 곳이...",
-          "contentSnippet": "이번 주도 비 소식이 자주 들어 있습니다. 현재 동해안과 남부 지방 곳곳에 비가 내리고 있는데요. 기온이 낮은 산지를 중심으로는 비가 눈으로 바뀌어 내리고 있습니다. 특히 강원 산간에는 대설특보가 내려진 가운데, 시간당 1~3cm의 강한 눈이 쏟아지겠습니다. 내일까지 동해안과 제주도에 최대 30mm의 비가 내리겠고요. 강원 산간에는 최대 20cm, 경북 산간에는 1~5cm의 눈이 내려 쌓이겠습니다. 비나 눈이 내릴 때는 길이 미끄러운 곳이...",
-          "guid": "MYH20261214174022PWJ",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261214234753UUu#comments",
+          "content": "비 소식 잦습니다. 우선 화요일까지 동해안과 제주도를 중심으로 눈비가 이어지겠는데요. 강원 산지는 시간당 1~3㎝의 습설이 집중되겠습니다. 지난주부터 이미 1m가 넘는 눈이 내린 강원 산지에 또다시 대설이 예보된 건데요. 비닐하우스 같은 시설물이 무너지지 않도록 신경 써주셔야겠습니다. 해안으로는 바람도 강하게 불겠습니다. 영남 해안에 순간 초속 20m 이상의 거센 바람이 예상되고요. 바다의 물결도 동해상과 남해상, 제주 해상에 최고 5m까...",
+          "contentSnippet": "비 소식 잦습니다. 우선 화요일까지 동해안과 제주도를 중심으로 눈비가 이어지겠는데요. 강원 산지는 시간당 1~3㎝의 습설이 집중되겠습니다. 지난주부터 이미 1m가 넘는 눈이 내린 강원 산지에 또다시 대설이 예보된 건데요. 비닐하우스 같은 시설물이 무너지지 않도록 신경 써주셔야겠습니다. 해안으로는 바람도 강하게 불겠습니다. 영남 해안에 순간 초속 20m 이상의 거센 바람이 예상되고요. 바다의 물결도 동해상과 남해상, 제주 해상에 최고 5m까...",
+          "guid": "MYH20261214234753UUu",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-14T08:40:22.000Z"
+          "isoDate": "2026-12-14T14:47:54.000Z"
         }
       ]
     }
