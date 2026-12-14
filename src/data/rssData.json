@@ -7,204 +7,204 @@
       "priority": 1,
       "data": [
         {
-          "title": "Show GN: CodeVibe 2.0 - 여러 AI 코딩 에이전트가 함께 개발하고 서로의 코드를 리뷰하는 도구",
-          "link": "https://news.hada.io/topic?id=38936&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T22:47:46.000Z",
-          "author": "quantiya",
-          "content": "<div><p>작업 인계가 작동하지 않았던 날</p><p>7월 2일, Codex의 사용량 한도가 소진됐습니다.</p><p>그날만큼은 그게 바로 저희가 바라던 일이었습니다.</p><p>당시 저희는 CodeVibe 2.0의 초기 버전을 테스트하고 있었습니다. Codex가 사용량 한도에 도달하는 순간, Claude Code가 작업을 이어받도록 만들어 놓았습니다.</p><p>그런데 아무 일도 일어나지 않았습니다.</p><p>저는 Claude Code, Codex CLI, Antigravity를 함께 사용해 CodeVibe를 개발하고 있습니다. 이 중 하나가 사용량 한도에 도달하면, 다른 터미널을 열고 작업을 계속할 수 있습니다. 하지만 그때마다 가</p></div>…",
-          "contentSnippet": "작업 인계가 작동하지 않았던 날\n7월 2일, Codex의 사용량 한도가 소진됐습니다.\n그날만큼은 그게 바로 저희가 바라던 일이었습니다.\n당시 저희는 CodeVibe 2.0의 초기 버전을 테스트하고 있었습니다. Codex가 사용량 한도에 도달하는 순간, Claude Code가 작업을 이어받도록 만들어 놓았습니다.\n그런데 아무 일도 일어나지 않았습니다.\n저는 Claude Code, Codex CLI, Antigravity를 함께 사용해 CodeVibe를 개발하고 있습니다. 이 중 하나가 사용량 한도에 도달하면, 다른 터미널을 열고 작업을 계속할 수 있습니다. 하지만 그때마다 가\n…",
-          "id": "https://news.hada.io/topic?id=38936",
-          "isoDate": "2026-12-13T22:47:46.000Z"
+          "title": "Opus와 Sonnet, 스킬에 명시된 규칙을 반복해서 위반",
+          "link": "https://news.hada.io/topic?id=38970&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T04:37:44.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>최상위 모델을 쓰는 코딩 에이전트라면 <strong>Superpowers 같은 스킬을 제거</strong>하고 결과를 검증하는 스크립트만 남길 것을 권장함</li><li>실제 이슈 42건을 대상으로 한 Codex 벤치마크에서 Superpowers를 적용하자 <strong>Sol과 Terra의 해결률이 하락</strong>했고, 세 모델 모두 실행 시간과 비용이 늘어남</li><li>세 모델 중 성능이 가장 낮은 <strong>Luna</strong>만 이슈 해결률이 27.4%에서 34.5%로 높아짐</li><li>Hatamoto 개발 과정에서 Opus와 Sonnet이 스킬에 명시된 절차를 어겨 도구 호출이 차단된 사례가 7주간 <strong>3,787건</strong>에 달함</li><li>반면 테스트와 리뷰 결과 등을 스크립트로 검사하는 <strong>배포 게</strong></li></ul></div>…",
+          "contentSnippet": "최상위 모델을 쓰는 코딩 에이전트라면 Superpowers 같은 스킬을 제거하고 결과를 검증하는 스크립트만 남길 것을 권장함\n실제 이슈 42건을 대상으로 한 Codex 벤치마크에서 Superpowers를 적용하자 Sol과 Terra의 해결률이 하락했고, 세 모델 모두 실행 시간과 비용이 늘어남\n세 모델 중 성능이 가장 낮은 Luna만 이슈 해결률이 27.4%에서 34.5%로 높아짐\nHatamoto 개발 과정에서 Opus와 Sonnet이 스킬에 명시된 절차를 어겨 도구 호출이 차단된 사례가 7주간 3,787건에 달함\n반면 테스트와 리뷰 결과 등을 스크립트로 검사하는 배포 게\n\n…",
+          "id": "https://news.hada.io/topic?id=38970",
+          "isoDate": "2026-12-14T04:37:44.000Z"
         },
         {
-          "title": "Rust에는 탈중앙화가 필요하다",
-          "link": "https://news.hada.io/topic?id=38935&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T22:42:14.000Z",
+          "title": "젊은 시청자들, AI가 만든 콘텐츠에 빠르게 흥미를 잃고 있다",
+          "link": "https://news.hada.io/topic?id=38969&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T04:34:44.000Z",
           "author": "neo",
-          "content": "<div><ul><li>Rust 언어의 상호운용성은 유지하되, 공식 컴파일러에 변경을 반영하지 않고도 새 기능을 실험할 수 있도록 <strong>툴체인 포크</strong>를 장려해야 함</li><li>소수에게 의사결정이 집중돼 있으며, 2023년에 제출된 Rust 언어 RFC의 <strong>절반 가까이가 3년 넘게</strong> 결정을 기다리고 있음</li><li><strong>LLM으로 컴파일러를 재구현하는 비용</strong>이 낮아지면서 빌드 속도나 핫 리로드 등에 불만을 가진 개발자들이 직접 대체 구현을 만들기 시작함</li><li>컴파일러 구성 요소를 <strong>재사용 가능한 라이브러리</strong>로 분리하면 외부에서 독립적으로 설계를 실험하고 그 결과를 공식 툴체인에 반영할 수 있음</li></ul></div>…",
-          "contentSnippet": "Rust 언어의 상호운용성은 유지하되, 공식 컴파일러에 변경을 반영하지 않고도 새 기능을 실험할 수 있도록 툴체인 포크를 장려해야 함\n소수에게 의사결정이 집중돼 있으며, 2023년에 제출된 Rust 언어 RFC의 절반 가까이가 3년 넘게 결정을 기다리고 있음\nLLM으로 컴파일러를 재구현하는 비용이 낮아지면서 빌드 속도나 핫 리로드 등에 불만을 가진 개발자들이 직접 대체 구현을 만들기 시작함\n컴파일러 구성 요소를 재사용 가능한 라이브러리로 분리하면 외부에서 독립적으로 설계를 실험하고 그 결과를 공식 툴체인에 반영할 수 있음\n\n…",
-          "id": "https://news.hada.io/topic?id=38935",
-          "isoDate": "2026-12-13T22:42:14.000Z"
+          "content": "<div><ul><li>미국 알파세대와 Z세대는 2025년 5월부터 11월까지 6개월 사이 <strong>영화와 TV 제작에서 AI를 활용하는 11개 조사 항목 모두에서 거부감이 커짐</strong></li><li>AI가 각본을 썼다는 사실을 알았을 때 시청 의향이 줄어든다는 응답이 늘어난다는 응답보다 <strong>13%p 더 많았음</strong></li><li>AI 생성 음악도 청취 의향이 줄어든다는 응답과 늘어난다는 응답의 격차가 <strong>6%p에서 16%p로 확대</strong>돼 모든 세대 중 가장 큰 변화를 보임</li><li>실제 배우를 디지털 복제본으로 대체하는 데 가장 부정적이었지만, <strong>음향 효과와 시각 효과, 더빙</strong>에는 여전히 긍정적인 응답이 더 많았음</li><li>저품질 AI 콘텐츠</li></ul></div>…",
+          "contentSnippet": "미국 알파세대와 Z세대는 2025년 5월부터 11월까지 6개월 사이 영화와 TV 제작에서 AI를 활용하는 11개 조사 항목 모두에서 거부감이 커짐\nAI가 각본을 썼다는 사실을 알았을 때 시청 의향이 줄어든다는 응답이 늘어난다는 응답보다 13%p 더 많았음\nAI 생성 음악도 청취 의향이 줄어든다는 응답과 늘어난다는 응답의 격차가 6%p에서 16%p로 확대돼 모든 세대 중 가장 큰 변화를 보임\n실제 배우를 디지털 복제본으로 대체하는 데 가장 부정적이었지만, 음향 효과와 시각 효과, 더빙에는 여전히 긍정적인 응답이 더 많았음\n저품질 AI 콘텐츠\n\n…",
+          "id": "https://news.hada.io/topic?id=38969",
+          "isoDate": "2026-12-14T04:34:44.000Z"
         },
         {
-          "title": "Ask HN: 2026년 최고의 팟캐스트는 무엇인가요?",
-          "link": "https://news.hada.io/topic?id=38934&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T22:39:14.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>개인적으로 <strong>2026년 최고의 팟캐스트</strong>로 8개를 꼽음</li><li><strong>TBPN</strong>과 <strong>World War II with Tom Hanks</strong>가 목록에 있음</li><li><strong>Bear Hunt</strong>와 <strong>Prof G Markets</strong>도 선정함</li><li><strong>Philosphize This!</strong> 와 <strong>Stratechery</strong>도 포함됨</li><li><strong>Sean Carroll’s Mindscape</strong>와 <strong>Cheeky Pint</strong>도 꼽음</li></ul><hr><h2>개인적으로 꼽은 2026년 최고의 팟캐스트 8개</h2><ul><li>TBPN</li><li>World War II with Tom Hanks</li><li>Bear Hunt</li><li>Prof G Markets</li><li>Philosphize This!</li><li>Stratechery</li><li>Sean Carroll’s Mindscape</li><li>Cheeky Pint</li></ul></div>",
-          "contentSnippet": "개인적으로 2026년 최고의 팟캐스트로 8개를 꼽음\nTBPN과 World War II with Tom Hanks가 목록에 있음\nBear Hunt와 Prof G Markets도 선정함\nPhilosphize This! 와 Stratechery도 포함됨\nSean Carroll’s Mindscape와 Cheeky Pint도 꼽음\n\n개인적으로 꼽은 2026년 최고의 팟캐스트 8개\n\nTBPN\nWorld War II with Tom Hanks\nBear Hunt\nProf G Markets\nPhilosphize This!\nStratechery\nSean Carroll’s Mindscape\nCheeky Pint",
-          "id": "https://news.hada.io/topic?id=38934",
-          "isoDate": "2026-12-13T22:39:14.000Z"
+          "title": "Show GN: ocr-rs – Rust로 만든 로컬 AI OCR, 수식·표·차트 인식 및 MCP 지원",
+          "link": "https://news.hada.io/topic?id=38968&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T04:28:12.000Z",
+          "author": "kirinonakar",
+          "content": "<div><p>이미지와 PDF를 Markdown, HTML, 검색 가능한 PDF 등으로 변환하는 오픈소스 Windows OCR 프로그램을 만들었습니다.</p><p>기존 OCR 라이브러리를 사용하려면 Python 환경이나 별도의 추론 서버를 구성해야 하는 경우가 많아, Rust와 GPUI를 기반으로 독립적으로 실행되는 데스크톱 앱을 개발했습니다.</p><p><strong>주요 기능</strong></p><ul><li>PaddleOCR-VL 1.8 기반 문서 인식</li><li>PP-DocLayoutV4 및 PP-OCRv6 기반 레이아웃 분석과 텍스트 검출</li><li>한국어를 포함한 다국어 및 일본어 세로쓰기 인식</li><li>수식을 LaTeX로, 표를 Markdown으로 변환</li><li>차트 데이터 추출 및 일부 차트 재구성</li></ul></div>…",
+          "contentSnippet": "이미지와 PDF를 Markdown, HTML, 검색 가능한 PDF 등으로 변환하는 오픈소스 Windows OCR 프로그램을 만들었습니다.\n기존 OCR 라이브러리를 사용하려면 Python 환경이나 별도의 추론 서버를 구성해야 하는 경우가 많아, Rust와 GPUI를 기반으로 독립적으로 실행되는 데스크톱 앱을 개발했습니다.\n주요 기능\n\nPaddleOCR-VL 1.8 기반 문서 인식\nPP-DocLayoutV4 및 PP-OCRv6 기반 레이아웃 분석과 텍스트 검출\n한국어를 포함한 다국어 및 일본어 세로쓰기 인식\n수식을 LaTeX로, 표를 Markdown으로 변환\n차트 데이터 추출 및 일부 차트 재구성\n\n…",
+          "id": "https://news.hada.io/topic?id=38968",
+          "isoDate": "2026-12-14T04:28:12.000Z"
         },
         {
-          "title": "Vulkan 1.4를 지원하는 M4 Mac용 Gravity Linux 출시, M5용 알파도 출시 임박",
-          "link": "https://news.hada.io/topic?id=38932&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T21:46:17.000Z",
+          "title": "OnePlus Pad 2 Pro에서 네이티브로 구동하는 macOS",
+          "link": "https://news.hada.io/topic?id=38967&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T03:37:59.000Z",
           "author": "neo",
-          "content": "<div><ul><li>Apple Silicon Mac용 Fedora 리믹스인 <strong>Gravity Linux</strong>가 모든 M4 계열 Mac과 MacBook Neo용 알파 버전을 출시했으며, 데스크톱 환경은 KDE, GNOME, Sway 중 선택할 수 있음</li><li>GPU 드라이버에 <strong>Vulkan 1.4와 D3D12</strong> 지원을 추가해 최신 AAA 게임 대부분을 원활하게 실행할 수 있으며, 자체 테스트에서 M4 Mac mini로 Elden Ring을 1080p에서 40~45fps로 구동함</li><li>모든 기기에서 <strong>USB-C 외부 모니터 출력</strong>을 지원하지만, 핵심 개발팀이 직접 테스트하지 않은 모델은 설치 프로그램에서 개발자 모드를 켜야 설치할 수 있음</li><li>macOS 오디오 스택을 역공학</li></ul></div>…",
-          "contentSnippet": "Apple Silicon Mac용 Fedora 리믹스인 Gravity Linux가 모든 M4 계열 Mac과 MacBook Neo용 알파 버전을 출시했으며, 데스크톱 환경은 KDE, GNOME, Sway 중 선택할 수 있음\nGPU 드라이버에 Vulkan 1.4와 D3D12 지원을 추가해 최신 AAA 게임 대부분을 원활하게 실행할 수 있으며, 자체 테스트에서 M4 Mac mini로 Elden Ring을 1080p에서 40~45fps로 구동함\n모든 기기에서 USB-C 외부 모니터 출력을 지원하지만, 핵심 개발팀이 직접 테스트하지 않은 모델은 설치 프로그램에서 개발자 모드를 켜야 설치할 수 있음\nmacOS 오디오 스택을 역공학\n\n…",
-          "id": "https://news.hada.io/topic?id=38932",
-          "isoDate": "2026-12-13T21:46:17.000Z"
+          "content": "<div><ul><li><strong>XNU 커널</strong>이 가상화 계층 없이 태블릿 하드웨어를 직접 제어해 macOS 27.3 개발자 베타를 실행하는 오픈소스 프로젝트임</li><li><strong>Snapdragon 8 Elite</strong>의 코어 8개를 모두 활용해 Apple M2와 M3 사이의 CPU 성능을 내며, Adreno 830 GPU로 하드웨어 그래픽 가속을 지원함</li><li>13.2인치 120Hz 화면에서 <strong>멀티터치와 필압 감지 스타일러스</strong>를 사용할 수 있고, 마그네틱 키보드 커버의 트랙패드도 macOS 기본 제스처를 지원함</li><li><strong>Android, Ubuntu, macOS</strong>를 한 기기에 설치하고 통합 부팅 메뉴나 메뉴 막대에서 운영체제를 전환할 수 있음</li><li>아직 iCloud, 외부 디스</li></ul></div>…",
+          "contentSnippet": "XNU 커널이 가상화 계층 없이 태블릿 하드웨어를 직접 제어해 macOS 27.3 개발자 베타를 실행하는 오픈소스 프로젝트임\nSnapdragon 8 Elite의 코어 8개를 모두 활용해 Apple M2와 M3 사이의 CPU 성능을 내며, Adreno 830 GPU로 하드웨어 그래픽 가속을 지원함\n13.2인치 120Hz 화면에서 멀티터치와 필압 감지 스타일러스를 사용할 수 있고, 마그네틱 키보드 커버의 트랙패드도 macOS 기본 제스처를 지원함\nAndroid, Ubuntu, macOS를 한 기기에 설치하고 통합 부팅 메뉴나 메뉴 막대에서 운영체제를 전환할 수 있음\n아직 iCloud, 외부 디스\n\n…",
+          "id": "https://news.hada.io/topic?id=38967",
+          "isoDate": "2026-12-14T03:37:59.000Z"
         },
         {
-          "title": "AI 에이전트, 모니터 303개 모델의 펌웨어에서 추출한 키로 HDMI의 HDCP 2.x 암호화 해제",
-          "link": "https://news.hada.io/topic?id=38931&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T21:43:16.000Z",
+          "title": "CVE-2026-146431: Dropbear SSH의 타이밍 정보 유출로 ECDSA 개인 키 추출 가능",
+          "link": "https://news.hada.io/topic?id=38966&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T03:34:59.000Z",
           "author": "neo",
-          "content": "<div><ul><li>Vector 35 연구원 Xusheng Li가 AI 에이전트로 공개 모니터 펌웨어 814개를 분석해 <strong>HDCP 2.x 개인 키 12개</strong>를 추출함</li><li>AI 에이전트는 중고 스마트폰을 루팅해 <strong>16바이트 공통 비밀값 LC128</strong>을 복구했으며, 이후 모니터 펌웨어 627개에서도 같은 값을 발견함</li><li>AI 에이전트가 FPGA에 직접 구현한 <strong>HDCP 2.x 수신기</strong>에서 개인 키 12개 모두 인증을 통과했고, Netflix의 4K 영상까지 복호화하는 데 성공함</li><li>Samsung과 Pixio의 시판 모니터에서도 <strong>노출된 키를 실제로 사용</strong>하고 있음이 확인됐으며, Pixio는 펌웨어 다운로드를 중단함</li><li>HDCP 라이선스 관리</li></ul></div>…",
-          "contentSnippet": "Vector 35 연구원 Xusheng Li가 AI 에이전트로 공개 모니터 펌웨어 814개를 분석해 HDCP 2.x 개인 키 12개를 추출함\nAI 에이전트는 중고 스마트폰을 루팅해 16바이트 공통 비밀값 LC128을 복구했으며, 이후 모니터 펌웨어 627개에서도 같은 값을 발견함\nAI 에이전트가 FPGA에 직접 구현한 HDCP 2.x 수신기에서 개인 키 12개 모두 인증을 통과했고, Netflix의 4K 영상까지 복호화하는 데 성공함\nSamsung과 Pixio의 시판 모니터에서도 노출된 키를 실제로 사용하고 있음이 확인됐으며, Pixio는 펌웨어 다운로드를 중단함\nHDCP 라이선스 관리\n\n…",
-          "id": "https://news.hada.io/topic?id=38931",
-          "isoDate": "2026-12-13T21:43:16.000Z"
+          "content": "CVE-2026-146431: Dropbear SSH의 타이밍 정보 유출로 ECDSA 개인 키 추출 가능",
+          "contentSnippet": "CVE-2026-146431: Dropbear SSH의 타이밍 정보 유출로 ECDSA 개인 키 추출 가능",
+          "id": "https://news.hada.io/topic?id=38966",
+          "isoDate": "2026-12-14T03:34:59.000Z"
         },
         {
-          "title": "AI는 15일마다 공개 인터넷 전체 분량의 텍스트를 쓰고 있다",
-          "link": "https://news.hada.io/topic?id=38930&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T21:40:16.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>2026년 한 해 동안 LLM이 생성하는 <strong>출력 토큰은 약 1경 4,650조 개</strong>로, 인류가 지금까지 축적한 디지털 텍스트 전체 추정량인 8,700조 개를 넘어설 전망임</li><li>전 세계 토큰 지출액, 주요 사업자의 처리량 공개 자료, 외부 기관 추정치를 교차 검토한 결과, 입력과 캐시된 토큰을 제외한 <strong>출력 토큰 비중</strong>은 전체 처리량의 약 6.5%로 추정됨</li><li>검색엔진에 색인된 공개 웹의 텍스트는 약 <strong>602조 토큰</strong>으로, LLM이 평균 15일마다 이만큼의 텍스트를 생성한다는 뜻이지 실제로 웹에 게시한다는 뜻은 아님</li><li>가장 큰 불확실성은 <strong>중국의 토큰 사용량과 공개</strong></li></ul></div>…",
-          "contentSnippet": "2026년 한 해 동안 LLM이 생성하는 출력 토큰은 약 1경 4,650조 개로, 인류가 지금까지 축적한 디지털 텍스트 전체 추정량인 8,700조 개를 넘어설 전망임\n전 세계 토큰 지출액, 주요 사업자의 처리량 공개 자료, 외부 기관 추정치를 교차 검토한 결과, 입력과 캐시된 토큰을 제외한 출력 토큰 비중은 전체 처리량의 약 6.5%로 추정됨\n검색엔진에 색인된 공개 웹의 텍스트는 약 602조 토큰으로, LLM이 평균 15일마다 이만큼의 텍스트를 생성한다는 뜻이지 실제로 웹에 게시한다는 뜻은 아님\n가장 큰 불확실성은 중국의 토큰 사용량과 공개\n\n…",
-          "id": "https://news.hada.io/topic?id=38930",
-          "isoDate": "2026-12-13T21:40:16.000Z"
+          "title": "Show GN: WithHuman - 코딩 에이전트의 Tool Call을 실행 전에 검증하는 오픈소스 보안 엔진",
+          "link": "https://news.hada.io/topic?id=38964&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T03:04:16.000Z",
+          "author": "pxxguin",
+          "content": "<div><p>WithHuman은 Claude Code, Codex, Cursor 같은 코딩 에이전트의 Tool Call이 사용자가 요청한 범위 안에 있는지 실행 전에 검증하고, 벗어나면 차단하는 오픈소스(MIT) 보안 엔진입니다. https://withhuman.org/try 에서 설치 없이 Claude Code 세션을 실행해 보고 어떤 호출이 왜 차단됐는지 확인할 수 있고, macOS에서는 brew로 바로 설치할 수 있습니다.</p><p>WithHuman 팀에서 개발에 참여한 MLOps Engineer <a href=\"https://github.com/pxxguin\">pxxguin</a>입니다.</p><ul><li>데모: https://withhuman.org/try</li><li>공식 사이트: https://withhuman.org</li><li>문서: https://bobwithhuman.github.io/do</li></ul></div>…",
+          "contentSnippet": "WithHuman은 Claude Code, Codex, Cursor 같은 코딩 에이전트의 Tool Call이 사용자가 요청한 범위 안에 있는지 실행 전에 검증하고, 벗어나면 차단하는 오픈소스(MIT) 보안 엔진입니다. https://withhuman.org/try 에서 설치 없이 Claude Code 세션을 실행해 보고 어떤 호출이 왜 차단됐는지 확인할 수 있고, macOS에서는 brew로 바로 설치할 수 있습니다.\nWithHuman 팀에서 개발에 참여한 MLOps Engineer pxxguin입니다.\n\n데모: https://withhuman.org/try\n공식 사이트: https://withhuman.org\n문서: https://bobwithhuman.github.io/do\n\n…",
+          "id": "https://news.hada.io/topic?id=38964",
+          "isoDate": "2026-12-14T03:04:16.000Z"
         },
         {
-          "title": "Ptolemy - Apple Silicon용 3D 가속 Mac OS 9 및 Mac OS X 에뮬레이터",
-          "link": "https://news.hada.io/topic?id=38929&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T20:44:58.000Z",
+          "title": "랍스터에 대한 고찰(2004) [PDF]",
+          "link": "https://news.hada.io/topic?id=38962&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T02:36:56.000Z",
           "author": "neo",
-          "content": "<div><ul><li><strong>Ptolemy 1.0 베타 6</strong>에서 Mac OS 9.2.2의 독립 부팅을 지원하며, PowerPC용 Mac OS X 10.0부터 Leopard 10.5까지 원본 시스템을 수정하지 않고 실행 가능</li><li>자체 개발한 <strong>Epicycle</strong>이 커널과 드라이버를 포함한 PowerPC 코드를 ARM64로 변환하고, Hypervisor.framework를 통해 Mac의 CPU 코어에서 실행함</li><li>ATI Radeon 9700/9000과 3dfx Voodoo 5를 에뮬레이션하고, 기존 그래픽 드라이버의 2D/3D 작업을 <strong>Metal 기반 GPU 가속</strong>으로 처리함</li><li>프로젝트 측의 M4 MacBook Air 테스트에서 Geekbench 2.2 점수는 단일 G4 약 <strong>6,400점</strong>, 듀얼 G4 약 7,200점</li></ul></div>…",
-          "contentSnippet": "Ptolemy 1.0 베타 6에서 Mac OS 9.2.2의 독립 부팅을 지원하며, PowerPC용 Mac OS X 10.0부터 Leopard 10.5까지 원본 시스템을 수정하지 않고 실행 가능\n자체 개발한 Epicycle이 커널과 드라이버를 포함한 PowerPC 코드를 ARM64로 변환하고, Hypervisor.framework를 통해 Mac의 CPU 코어에서 실행함\nATI Radeon 9700/9000과 3dfx Voodoo 5를 에뮬레이션하고, 기존 그래픽 드라이버의 2D/3D 작업을 Metal 기반 GPU 가속으로 처리함\n프로젝트 측의 M4 MacBook Air 테스트에서 Geekbench 2.2 점수는 단일 G4 약 6,400점, 듀얼 G4 약 7,200점\n\n…",
-          "id": "https://news.hada.io/topic?id=38929",
-          "isoDate": "2026-12-13T20:44:58.000Z"
+          "content": "랍스터에 대한 고찰(2004) [PDF]",
+          "contentSnippet": "랍스터에 대한 고찰(2004) [PDF]",
+          "id": "https://news.hada.io/topic?id=38962",
+          "isoDate": "2026-12-14T02:36:56.000Z"
         },
         {
-          "title": "Show HN: 보정 설정이 잠긴 IKEA 공기질 측정기, 센서의 I²C 버스에 직접 값을 써서 고치기",
-          "link": "https://news.hada.io/topic?id=38928&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T20:41:58.000Z",
+          "title": "내가 Canonical을 떠나는 이유",
+          "link": "https://news.hada.io/topic?id=38961&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T02:33:56.000Z",
           "author": "neo",
-          "content": "<div><ul><li><strong>ALPSTUGA ESPHome</strong>은 IKEA 공기질 측정기에 ESP32-C3 보드를 추가해 Home Assistant에서 온도 오차를 보정하고 CO₂ 센서를 재교정할 수 있는 프로젝트</li><li>IKEA 펌웨어가 사용하지 않는 <strong>온도 보정 슬롯</strong>에 값을 기록해 기기 화면과 Matter, Home Assistant에 모두 보정된 온도가 표시됨</li><li>기존 마이크로컨트롤러의 센서 읽기 통신을 해석해 별도 조회 트래픽 없이 미세먼지, 습도, 온도, CO₂ 측정값을 <strong>Wi-Fi로 전송</strong>함</li><li>ESP32-C3 자체 발열로 온도 오차가 커지는 단점이 있으며, 테스트 기기에서는 기존 1.7°C 오차에 3.3°C가 더해져 <strong>−5°C 보정</strong>이</li></ul></div>…",
-          "contentSnippet": "ALPSTUGA ESPHome은 IKEA 공기질 측정기에 ESP32-C3 보드를 추가해 Home Assistant에서 온도 오차를 보정하고 CO₂ 센서를 재교정할 수 있는 프로젝트\nIKEA 펌웨어가 사용하지 않는 온도 보정 슬롯에 값을 기록해 기기 화면과 Matter, Home Assistant에 모두 보정된 온도가 표시됨\n기존 마이크로컨트롤러의 센서 읽기 통신을 해석해 별도 조회 트래픽 없이 미세먼지, 습도, 온도, CO₂ 측정값을 Wi-Fi로 전송함\nESP32-C3 자체 발열로 온도 오차가 커지는 단점이 있으며, 테스트 기기에서는 기존 1.7°C 오차에 3.3°C가 더해져 −5°C 보정이\n\n…",
-          "id": "https://news.hada.io/topic?id=38928",
-          "isoDate": "2026-12-13T20:41:58.000Z"
+          "content": "<div><ul><li>Canonical에서 5년 반 동안 문서화를 총괄한 Daniele Procida가 <strong>2026년 12월 31일 퇴사</strong>하고, 2027년에는 <strong>나미비아의 오픈소스 활동</strong>에 전념할 계획임</li><li>재직 기간 전체 직원이 650명에서 1,650명으로 늘어나는 동안 <strong>문서화 팀은 4명에서 40명으로 성장</strong>했으며, 채용 규모도 계속 확대되고 있음</li><li>엔지니어들이 테크니컬 라이터와 협업하는 것은 물론 직접 문서 작성에 참여하는 일도 자랑스럽게 여길 만큼 <strong>문서화가 엔지니어링 문화에 정착</strong>함</li><li>전 세계 누구에게나 품질과 기능, 보안 및 공급망 보장이 동일한 소프트웨어를 제공한다는 <strong>Canonical</strong></li></ul></div>…",
+          "contentSnippet": "Canonical에서 5년 반 동안 문서화를 총괄한 Daniele Procida가 2026년 12월 31일 퇴사하고, 2027년에는 나미비아의 오픈소스 활동에 전념할 계획임\n재직 기간 전체 직원이 650명에서 1,650명으로 늘어나는 동안 문서화 팀은 4명에서 40명으로 성장했으며, 채용 규모도 계속 확대되고 있음\n엔지니어들이 테크니컬 라이터와 협업하는 것은 물론 직접 문서 작성에 참여하는 일도 자랑스럽게 여길 만큼 문서화가 엔지니어링 문화에 정착함\n전 세계 누구에게나 품질과 기능, 보안 및 공급망 보장이 동일한 소프트웨어를 제공한다는 Canonical\n\n…",
+          "id": "https://news.hada.io/topic?id=38961",
+          "isoDate": "2026-12-14T02:33:56.000Z"
         },
         {
-          "title": "샤누엘 추측을 증명했다는 OpenAI의 주장 [PDF]",
-          "link": "https://news.hada.io/topic?id=38927&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T20:38:58.000Z",
+          "title": "좋은 개발 도구에는 만든 사람의 개성이 묻어난다",
+          "link": "https://news.hada.io/topic?id=38958&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T01:40:02.000Z",
           "author": "neo",
-          "content": "샤누엘 추측을 증명했다는 OpenAI의 주장 [PDF]",
-          "contentSnippet": "샤누엘 추측을 증명했다는 OpenAI의 주장 [PDF]",
-          "id": "https://news.hada.io/topic?id=38927",
-          "isoDate": "2026-12-13T20:38:58.000Z"
+          "content": "<div><ul><li>Ghostty와 Rex 같은 <strong>좋은 개발 도구</strong>는 작업을 방해하지 않으면서도, 사용자가 원하는 작업 방식이 구체화될수록 이를 뒷받침하는 기능이 이미 갖춰져 있어 <strong>만든 사람의 안목</strong>이 드러남</li><li>AI와 함께 진행하는 프로젝트가 늘면서 여러 터미널 세션 중 어느 세션에 왜 개입해야 하는지 파악하기 어려워지고, 기기를 바꿀 때마다 미완료 작업을 확인해야 했음</li><li>Ghostty 개발자가 만든 <strong>Rex</strong>는 터미널 세션을 여러 기기에서 실시간으로 공유해 Mac과 iPhone 어디서든 같은 작업을 이어갈 수 있게 함</li><li>성공한 <strong>1인 개발자의 소프트웨어</strong>는 쓸수록 개발자</li></ul></div>…",
+          "contentSnippet": "Ghostty와 Rex 같은 좋은 개발 도구는 작업을 방해하지 않으면서도, 사용자가 원하는 작업 방식이 구체화될수록 이를 뒷받침하는 기능이 이미 갖춰져 있어 만든 사람의 안목이 드러남\nAI와 함께 진행하는 프로젝트가 늘면서 여러 터미널 세션 중 어느 세션에 왜 개입해야 하는지 파악하기 어려워지고, 기기를 바꿀 때마다 미완료 작업을 확인해야 했음\nGhostty 개발자가 만든 Rex는 터미널 세션을 여러 기기에서 실시간으로 공유해 Mac과 iPhone 어디서든 같은 작업을 이어갈 수 있게 함\n성공한 1인 개발자의 소프트웨어는 쓸수록 개발자\n\n…",
+          "id": "https://news.hada.io/topic?id=38958",
+          "isoDate": "2026-12-14T01:40:02.000Z"
         },
         {
-          "title": "realloc보다 나은 방법이 있다",
-          "link": "https://news.hada.io/topic?id=38926&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T20:02:12.000Z",
+          "title": "BMDS(Bare Metal Do Stuff) - ESP32-P4 보드를 개인용 컴퓨터로 만드는 운영체제",
+          "link": "https://news.hada.io/topic?id=38957&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T01:31:36.000Z",
           "author": "neo",
-          "content": "<div><ul><li><code>realloc</code>처럼 메모리를 옮길 때 데이터까지 복사하는 대신, <strong>제자리 크기 조절만 시도하는 API</strong>를 두면 실패 시 처리 방식을 호출자가 선택할 수 있음</li><li>해시 테이블은 확장할 때 항목을 다시 배치해야 하므로, 새 메모리에 직접 재해싱하면 <code>realloc</code>의 <strong>불필요한 메모리 복사</strong>를 피할 수 있음</li><li>제자리 확장에 성공하면 <strong>기존 포인터의 유효성</strong>을 보장할 수 있어, 단순 복사로 옮길 수 없는 C++ 객체에도 이 최적화를 적용할 수 있음</li><li>Windows, mimalloc, jemalloc, Zig는 이미 비슷한 기능을 제공하지만 <strong>C 표준과 POSIX</strong>, Rust의 <code>Allocator</code> API에는 아</li></ul></div>…",
-          "contentSnippet": "realloc처럼 메모리를 옮길 때 데이터까지 복사하는 대신, 제자리 크기 조절만 시도하는 API를 두면 실패 시 처리 방식을 호출자가 선택할 수 있음\n해시 테이블은 확장할 때 항목을 다시 배치해야 하므로, 새 메모리에 직접 재해싱하면 realloc의 불필요한 메모리 복사를 피할 수 있음\n제자리 확장에 성공하면 기존 포인터의 유효성을 보장할 수 있어, 단순 복사로 옮길 수 없는 C++ 객체에도 이 최적화를 적용할 수 있음\nWindows, mimalloc, jemalloc, Zig는 이미 비슷한 기능을 제공하지만 C 표준과 POSIX, Rust의 Allocator API에는 아\n\n…",
-          "id": "https://news.hada.io/topic?id=38926",
-          "isoDate": "2026-12-13T20:02:12.000Z"
+          "content": "<div><ul><li><strong>360MHz 듀얼 코어 RISC-V</strong> 기반의 Olimex ESP32-P4-PC에 모니터와 키보드, 마우스, SD 카드를 연결하면 데스크톱, 셸, 파일 관리자, 개발 환경을 갖춘 독립형 PC로 사용할 수 있음</li><li>Linux가 아닌 <strong>DOS식 단일 사용자 모델</strong>을 지향하며, FreeRTOS 커널 위에 드라이버부터 윈도우 시스템, 프로그램 로더, 안정적인 C 인터페이스까지 자체 구현함</li><li>보드에서 <strong>AngelScript 프로그램을 직접 작성하고 실행</strong>할 수 있으며, 별도 PC에서 SDK로 빌드한 C 프로그램과 Doom을 비롯한 게임도 구동함</li><li><strong>패키지 관리자</strong>를 통한 프로그램 설치와 업그레이드, 펌웨어</li></ul></div>…",
+          "contentSnippet": "360MHz 듀얼 코어 RISC-V 기반의 Olimex ESP32-P4-PC에 모니터와 키보드, 마우스, SD 카드를 연결하면 데스크톱, 셸, 파일 관리자, 개발 환경을 갖춘 독립형 PC로 사용할 수 있음\nLinux가 아닌 DOS식 단일 사용자 모델을 지향하며, FreeRTOS 커널 위에 드라이버부터 윈도우 시스템, 프로그램 로더, 안정적인 C 인터페이스까지 자체 구현함\n보드에서 AngelScript 프로그램을 직접 작성하고 실행할 수 있으며, 별도 PC에서 SDK로 빌드한 C 프로그램과 Doom을 비롯한 게임도 구동함\n패키지 관리자를 통한 프로그램 설치와 업그레이드, 펌웨어\n\n…",
+          "id": "https://news.hada.io/topic?id=38957",
+          "isoDate": "2026-12-14T01:31:36.000Z"
         },
         {
-          "title": "옛 인터넷은 어떤 모습이었고 왜 더 나았을까?",
-          "link": "https://news.hada.io/topic?id=38925&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T19:43:21.000Z",
+          "title": "데이터로 작성하는 테스트 - AI가 생성한 코드가 의도대로 동작하는지 검증하는 방법",
+          "link": "https://news.hada.io/topic?id=38955&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T01:30:02.000Z",
           "author": "neo",
-          "content": "<div><ul><li>1990년대 후반부터 2000년대까지의 웹에는 독립 게시판과 개인 홈페이지가 넘쳐났고, <strong>다른 블로그를 통해 새로운 블로그를 발견했으며, 검색 엔진의 목적은 사용자를 다른 사이트로 보내는 것</strong>이었음</li><li>자신의 도메인으로 온라인 정체성을 소유하고 데이터를 경쟁 서비스로 자유롭게 옮길 수 있어 <strong>특정 서비스를 떠나는 비용이 낮았음</strong></li><li>상위 150개 콘텐츠 및 서비스 제공업체의 인터넷 트래픽 비중은 2007년 26%에서 2009년 52%로 불과 2년 만에 두 배로 증가함</li><li>소셜 플랫폼의 <strong>추천 알고리듬</strong>이 사용자의 직접적인 탐색을 대체하고, 소수 기업</li></ul></div>…",
-          "contentSnippet": "1990년대 후반부터 2000년대까지의 웹에는 독립 게시판과 개인 홈페이지가 넘쳐났고, 다른 블로그를 통해 새로운 블로그를 발견했으며, 검색 엔진의 목적은 사용자를 다른 사이트로 보내는 것이었음\n자신의 도메인으로 온라인 정체성을 소유하고 데이터를 경쟁 서비스로 자유롭게 옮길 수 있어 특정 서비스를 떠나는 비용이 낮았음\n상위 150개 콘텐츠 및 서비스 제공업체의 인터넷 트래픽 비중은 2007년 26%에서 2009년 52%로 불과 2년 만에 두 배로 증가함\n소셜 플랫폼의 추천 알고리듬이 사용자의 직접적인 탐색을 대체하고, 소수 기업\n\n…",
-          "id": "https://news.hada.io/topic?id=38925",
-          "isoDate": "2026-12-13T19:43:21.000Z"
+          "content": "<div><ul><li>AI 코딩 에이전트를 적극 활용하는 Thoughtworks 개발자 <strong>26명을 인터뷰한 결과, 전원이 기존 테스트를 그다지 신뢰하지 않는다</strong>고 답함</li><li>AI가 새 기능을 추가하면서 기존 코드와 테스트를 함께 수정하면, 처음에 사람이 검토한 테스트가 여전히 올바른 동작을 검증하는지 확신하기 어려워짐</li><li>AI가 구현을 맡을수록 개발자는 원하는 동작을 정의하는 고객에 가까워지므로, <strong>인수 테스트를 사람과 AI 사이의 핵심 계약</strong>으로 삼아야 함</li><li>초기 상태, 입력, 기대 결과를 <strong>표나 도메인 특화 언어(DSL)로 작성해 실행 코드와 분리</strong>하면 사람이 검토하기 </li></ul></div>…",
+          "contentSnippet": "AI 코딩 에이전트를 적극 활용하는 Thoughtworks 개발자 26명을 인터뷰한 결과, 전원이 기존 테스트를 그다지 신뢰하지 않는다고 답함\nAI가 새 기능을 추가하면서 기존 코드와 테스트를 함께 수정하면, 처음에 사람이 검토한 테스트가 여전히 올바른 동작을 검증하는지 확신하기 어려워짐\nAI가 구현을 맡을수록 개발자는 원하는 동작을 정의하는 고객에 가까워지므로, 인수 테스트를 사람과 AI 사이의 핵심 계약으로 삼아야 함\n초기 상태, 입력, 기대 결과를 표나 도메인 특화 언어(DSL)로 작성해 실행 코드와 분리하면 사람이 검토하기 \n\n…",
+          "id": "https://news.hada.io/topic?id=38955",
+          "isoDate": "2026-12-14T01:30:02.000Z"
         },
         {
-          "title": "S-Transistors, 그래핀 트랜지스터 파일럿 라인 웨이퍼 수율 99.86% 발표",
-          "link": "https://news.hada.io/topic?id=38924&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T19:40:21.000Z",
+          "title": "CSS Wrapped 2026 - 올해 Chrome에 추가된 CSS, HTML, UI 기능 33가지",
+          "link": "https://news.hada.io/topic?id=38954&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T01:20:02.000Z",
           "author": "neo",
-          "content": "<div><ul><li>S-Transistors가 150mm 웨이퍼에 제조한 <strong>그래핀 기반 조셉슨 전계효과 트랜지스터(JoFET)</strong> 2,178개 중 2,175개가 상온 전기 검사를 통과함</li><li><strong>99.86% 수율</strong>은 상온 웨이퍼 프로빙 결과로, 밀리켈빈 온도에서 초전도 특성을 검증한 결과는 아님</li><li><strong>CMOS 호환 공정</strong>으로 제조한 초전도 트랜지스터로, 표준 CMOS 수준의 게이트 전압으로 동작을 조절할 수 있도록 설계됨</li><li>희석냉동기 내부에서 저전력 스위칭, 다중화, 신호 라우팅을 수행해 큐비트 수 확장을 제한하는 <strong>동축 케이블 배선 병목</strong>을 줄이는 것이 목표임</li><li>웨이퍼 전체에서 <strong>균일한 소자 특성</strong>을</li></ul></div>…",
-          "contentSnippet": "S-Transistors가 150mm 웨이퍼에 제조한 그래핀 기반 조셉슨 전계효과 트랜지스터(JoFET) 2,178개 중 2,175개가 상온 전기 검사를 통과함\n99.86% 수율은 상온 웨이퍼 프로빙 결과로, 밀리켈빈 온도에서 초전도 특성을 검증한 결과는 아님\nCMOS 호환 공정으로 제조한 초전도 트랜지스터로, 표준 CMOS 수준의 게이트 전압으로 동작을 조절할 수 있도록 설계됨\n희석냉동기 내부에서 저전력 스위칭, 다중화, 신호 라우팅을 수행해 큐비트 수 확장을 제한하는 동축 케이블 배선 병목을 줄이는 것이 목표임\n웨이퍼 전체에서 균일한 소자 특성을\n\n…",
-          "id": "https://news.hada.io/topic?id=38924",
-          "isoDate": "2026-12-13T19:40:21.000Z"
+          "content": "<div><ul><li>Google Chrome 팀이 매년 공개하는 웹 플랫폼 기능 연말 결산으로, 2026년에 도입된 주요 기능 <strong>33가지</strong>를 5개 분야로 나눠 소개</li><li><strong><code>text-fit</code></strong> 으로 컨테이너 너비에 맞춰 글자 크기를 자동 조절하고, <strong><code>contrast-color()</code></strong> 로 배경색에 따라 가독성이 높은 글자색을 자동 선택</li><li>JavaScript 없이 스크롤 방향에 따라 헤더를 숨기거나, 특정 위치에서 애니메이션을 시작하고, 키보드 방향키로 UI 요소 간 포커스를 이동할 수 있음</li><li><strong>반응형 iframe</strong>, HTML 문서의 순서와 무관하게 콘텐츠를 전달하는 <strong>Out-of-order Streaming</strong>, Canvas에 HTML을 직접 그리는</li></ul></div>…",
+          "contentSnippet": "Google Chrome 팀이 매년 공개하는 웹 플랫폼 기능 연말 결산으로, 2026년에 도입된 주요 기능 33가지를 5개 분야로 나눠 소개\ntext-fit 으로 컨테이너 너비에 맞춰 글자 크기를 자동 조절하고, contrast-color() 로 배경색에 따라 가독성이 높은 글자색을 자동 선택\nJavaScript 없이 스크롤 방향에 따라 헤더를 숨기거나, 특정 위치에서 애니메이션을 시작하고, 키보드 방향키로 UI 요소 간 포커스를 이동할 수 있음\n반응형 iframe, HTML 문서의 순서와 무관하게 콘텐츠를 전달하는 Out-of-order Streaming, Canvas에 HTML을 직접 그리는\n\n…",
+          "id": "https://news.hada.io/topic?id=38954",
+          "isoDate": "2026-12-14T01:20:02.000Z"
         },
         {
-          "title": "오픈 웨이트 모델을 위한 결정론적 BitTorrent 인포해시",
-          "link": "https://news.hada.io/topic?id=38923&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T19:37:20.000Z",
+          "title": "모든 에이전트 하네스에 빠져 있는 것 - 모든 것을 플러그인으로",
+          "link": "https://news.hada.io/topic?id=38952&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T01:10:02.000Z",
           "author": "neo",
-          "content": "<div><ul><li><strong>Canonical Packing Standard v1</strong>은 서로 다른 도구가 동일한 모델 폴더에서 같은 토렌트를 생성할 수 있도록 패키징 규칙을 표준화함</li><li>기존 BitTorrent 명세는 조각 크기, 파일 순서, 패딩 방식 등에 선택의 여지를 남겨 같은 파일도 <strong>인포해시가 달라지고 스웜이 분리</strong>될 수 있음</li><li>항상 <strong>v1과 v2를 결합한 하이브리드 토렌트</strong>를 사용하고, 경로 구성요소별 UTF-8 바이트 정렬 순서와 전체 파일 크기에 따른 조각 크기 계산법을 고정함</li><li>v1은 패딩을 포함한 파일 스트림을 조각별로 SHA-1으로 해싱하고, v2는 파일별로 16 KiB 블록 기반의 <strong>SHA-25</strong></li></ul></div>…",
-          "contentSnippet": "Canonical Packing Standard v1은 서로 다른 도구가 동일한 모델 폴더에서 같은 토렌트를 생성할 수 있도록 패키징 규칙을 표준화함\n기존 BitTorrent 명세는 조각 크기, 파일 순서, 패딩 방식 등에 선택의 여지를 남겨 같은 파일도 인포해시가 달라지고 스웜이 분리될 수 있음\n항상 v1과 v2를 결합한 하이브리드 토렌트를 사용하고, 경로 구성요소별 UTF-8 바이트 정렬 순서와 전체 파일 크기에 따른 조각 크기 계산법을 고정함\nv1은 패딩을 포함한 파일 스트림을 조각별로 SHA-1으로 해싱하고, v2는 파일별로 16 KiB 블록 기반의 SHA-25\n\n…",
-          "id": "https://news.hada.io/topic?id=38923",
-          "isoDate": "2026-12-13T19:37:20.000Z"
+          "content": "<div><ul><li>에이전트 하네스의 모든 구성 요소를 <strong>플러그인</strong>으로 만들면 기존 플러그인과 독립적으로 새 기능을 추가하거나 교체할 수 있음</li><li>하네스는 Codex나 Claude Code 같은 제품과 구분되는 <strong>헤드리스 런타임</strong>으로, 실행 상태 유지, 도구 실행, 컨텍스트 관리 등을 담당함</li><li>지금 만드는 하네스 기능의 절반은 모델 발전으로 쓸모없어질 수 있음. 몇 주간 개발한 <strong>컨텍스트 압축 로직</strong>도 1,000만 토큰 컨텍스트 창이 등장하면 불필요해질 수 있음</li><li>설계 결정을 바꾸는 비용이 낮아야 모델이 발전할 때마다 아키텍처를 재구축하지 않고 <strong>플러그인을 교체하고</strong></li></ul></div>…",
+          "contentSnippet": "에이전트 하네스의 모든 구성 요소를 플러그인으로 만들면 기존 플러그인과 독립적으로 새 기능을 추가하거나 교체할 수 있음\n하네스는 Codex나 Claude Code 같은 제품과 구분되는 헤드리스 런타임으로, 실행 상태 유지, 도구 실행, 컨텍스트 관리 등을 담당함\n지금 만드는 하네스 기능의 절반은 모델 발전으로 쓸모없어질 수 있음. 몇 주간 개발한 컨텍스트 압축 로직도 1,000만 토큰 컨텍스트 창이 등장하면 불필요해질 수 있음\n설계 결정을 바꾸는 비용이 낮아야 모델이 발전할 때마다 아키텍처를 재구축하지 않고 플러그인을 교체하고\n\n…",
+          "id": "https://news.hada.io/topic?id=38952",
+          "isoDate": "2026-12-14T01:10:02.000Z"
         },
         {
-          "title": "A12Z SoC를 탑재한 2020년형 iPad Pro에서 Debian Linux 구동",
-          "link": "https://news.hada.io/topic?id=38922&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T18:52:09.000Z",
+          "title": "스콧 갤러웨이의 10년간 예측을 돌아보며 - 132개 예측 중 얼마나 맞혔을까?",
+          "link": "https://news.hada.io/topic?id=38948&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T00:40:02.000Z",
           "author": "neo",
-          "content": "<div><ul><li>11인치 iPad Pro 2세대에서 iPadOS를 그대로 유지하면서 내부 저장장치의 이미지 파일로 <strong>Debian 13과 GNOME</strong>을 구동함</li><li>Linux로 부팅할 때마다 외부 <strong>RP2350 보드</strong>와 부트 ROM 익스플로잇이 필요하며, 개발자 환경에서 시도당 성공률은 약 60%임</li><li><strong>120Hz 디스플레이</strong>, 멀티터치, GPU 가속, 하드웨어 동영상 디코딩, Wi-Fi, Bluetooth, 외부 디스플레이 등이 동작함</li><li>카메라, Face ID, Apple Pencil, 깊은 절전 모드 등은 지원하지 않으며, 스피커는 <strong>보호 기능 부재</strong>로 기본 비활성화됨</li><li><strong>기기 한 대에서 테스트</strong>한 개발용 환경으로, GPU 드라이버의 커</li></ul></div>…",
-          "contentSnippet": "11인치 iPad Pro 2세대에서 iPadOS를 그대로 유지하면서 내부 저장장치의 이미지 파일로 Debian 13과 GNOME을 구동함\nLinux로 부팅할 때마다 외부 RP2350 보드와 부트 ROM 익스플로잇이 필요하며, 개발자 환경에서 시도당 성공률은 약 60%임\n120Hz 디스플레이, 멀티터치, GPU 가속, 하드웨어 동영상 디코딩, Wi-Fi, Bluetooth, 외부 디스플레이 등이 동작함\n카메라, Face ID, Apple Pencil, 깊은 절전 모드 등은 지원하지 않으며, 스피커는 보호 기능 부재로 기본 비활성화됨\n기기 한 대에서 테스트한 개발용 환경으로, GPU 드라이버의 커\n\n…",
-          "id": "https://news.hada.io/topic?id=38922",
-          "isoDate": "2026-12-13T18:52:09.000Z"
+          "content": "<div><ul><li>스콧 갤러웨이와 Prof G Media 연구팀이 지난 10년간 내놓은 <strong>132개 예측을 다시 채점한 결과, 적중률은 52%</strong> 로 부분 적중과 아직 실현되지 않은 예측까지 포함하면 73%</li><li>인간의 행동과 습관에 기반한 기업의 흥망 예측에는 강했지만, 정치처럼 자신의 희망이 개입하기 쉬운 분야에는 약했음</li><li>메타버스의 실패, WeWork의 몰락, Facebook의 암호화폐 Libra 실패 등을 예측했지만, <strong>50% 하락을 예상했던 Tesla 주가는 오히려 743% 상승</strong></li><li>최근 예측 24개 중 틀린 것은 단 하나였는데, 오히려 <strong>예측이 모호해지고 자체 채점이 관대해졌다는 신호</strong>로 </li></ul></div>…",
+          "contentSnippet": "스콧 갤러웨이와 Prof G Media 연구팀이 지난 10년간 내놓은 132개 예측을 다시 채점한 결과, 적중률은 52% 로 부분 적중과 아직 실현되지 않은 예측까지 포함하면 73%\n인간의 행동과 습관에 기반한 기업의 흥망 예측에는 강했지만, 정치처럼 자신의 희망이 개입하기 쉬운 분야에는 약했음\n메타버스의 실패, WeWork의 몰락, Facebook의 암호화폐 Libra 실패 등을 예측했지만, 50% 하락을 예상했던 Tesla 주가는 오히려 743% 상승\n최근 예측 24개 중 틀린 것은 단 하나였는데, 오히려 예측이 모호해지고 자체 채점이 관대해졌다는 신호로 \n\n…",
+          "id": "https://news.hada.io/topic?id=38948",
+          "isoDate": "2026-12-14T00:40:02.000Z"
         },
         {
-          "title": "J. R. R. 톨킨의 작품이 세월이 흘러도 빛바래지 않는 이유",
-          "link": "https://news.hada.io/topic?id=38921&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T18:49:09.000Z",
+          "title": "Ask HN: 요즘 어떤 일을 하고 계신가요? (2026년 12월)",
+          "link": "https://news.hada.io/topic?id=38947&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T00:39:44.000Z",
           "author": "neo",
-          "content": "<div><ul><li>『반지의 제왕』은 40개 이상의 언어로 <strong>1억 5천만 부</strong>가 판매됐으며, Dungeons &amp; Dragons부터 왕좌의 게임까지 이후 등장한 판타지 작품에 지대한 영향을 미침</li><li>톨킨의 독창성은 세계관의 모든 것을 설명하는 대신, 곳곳에 암시적인 디테일을 배치해 <strong>독자의 상상력이 빈틈을 채우도록 한 것</strong>에 있음</li><li>권력이 인간을 타락시키는 과정을 그린 『반지의 제왕』은 오늘날에도 유효하며, 전직 Anthropic 직원은 <strong>초지능 AI를 절대반지에 비유</strong>하기도 함</li><li>실리콘밸리 창업자들은 자신을 영웅의 여정에 나선 인물로 여기고, <strong>Anduril과 Palantir</strong>처럼 톨킨</li></ul></div>…",
-          "contentSnippet": "『반지의 제왕』은 40개 이상의 언어로 1억 5천만 부가 판매됐으며, Dungeons & Dragons부터 왕좌의 게임까지 이후 등장한 판타지 작품에 지대한 영향을 미침\n톨킨의 독창성은 세계관의 모든 것을 설명하는 대신, 곳곳에 암시적인 디테일을 배치해 독자의 상상력이 빈틈을 채우도록 한 것에 있음\n권력이 인간을 타락시키는 과정을 그린 『반지의 제왕』은 오늘날에도 유효하며, 전직 Anthropic 직원은 초지능 AI를 절대반지에 비유하기도 함\n실리콘밸리 창업자들은 자신을 영웅의 여정에 나선 인물로 여기고, Anduril과 Palantir처럼 톨킨\n\n…",
-          "id": "https://news.hada.io/topic?id=38921",
-          "isoDate": "2026-12-13T18:49:09.000Z"
+          "content": "<div><ul><li>현재 어떤 <strong>작업이나 프로젝트</strong>를 진행하고 있는지 궁금함</li><li>최근 어떤 주제에 <strong>호기심</strong>을 느끼고 있는지도 궁금함</li></ul></div>",
+          "contentSnippet": "현재 어떤 작업이나 프로젝트를 진행하고 있는지 궁금함\n최근 어떤 주제에 호기심을 느끼고 있는지도 궁금함",
+          "id": "https://news.hada.io/topic?id=38947",
+          "isoDate": "2026-12-14T00:39:44.000Z"
         },
         {
-          "title": "극심한 더위 속에서 모의 피부 온도를 면 원단보다 최대 12°C 낮춘 기능성 원단",
-          "link": "https://news.hada.io/topic?id=38920&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T18:46:08.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>킹압둘라과학기술대학교(KAUST) 연구진이 전기 없이 피부 온도를 낮추면서 땀에 젖은 옷에서 세균 증식을 억제하는 <strong>Anti-B 원단</strong>을 개발함</li><li>천연 항균 소재인 <strong>키토산</strong>과 발수성 플라스틱인 <strong>폴리옥시메틸렌</strong> 사이의 수소 결합을 이용해 고분자 광섬유 자체에 항균 기능을 구현함</li><li>고온다습한 야외 실험에서 <strong>모의 피부 온도</strong>가 면 원단보다 최대 <strong>12.3°C</strong> 낮았으며, 땀을 모사한 조건에서도 냉각 성능이 유지됨</li><li><strong>자원자 1명</strong>이 티셔츠를 입고 비교한 결과, Anti-B 쪽 피부 온도가 시판 냉감 원단 쪽보다 <strong>최대 5.1°C</strong> 낮았음</li><li>4개 균주를 대상으로 한 실</li></ul></div>…",
-          "contentSnippet": "킹압둘라과학기술대학교(KAUST) 연구진이 전기 없이 피부 온도를 낮추면서 땀에 젖은 옷에서 세균 증식을 억제하는 Anti-B 원단을 개발함\n천연 항균 소재인 키토산과 발수성 플라스틱인 폴리옥시메틸렌 사이의 수소 결합을 이용해 고분자 광섬유 자체에 항균 기능을 구현함\n고온다습한 야외 실험에서 모의 피부 온도가 면 원단보다 최대 12.3°C 낮았으며, 땀을 모사한 조건에서도 냉각 성능이 유지됨\n자원자 1명이 티셔츠를 입고 비교한 결과, Anti-B 쪽 피부 온도가 시판 냉감 원단 쪽보다 최대 5.1°C 낮았음\n4개 균주를 대상으로 한 실\n\n…",
-          "id": "https://news.hada.io/topic?id=38920",
-          "isoDate": "2026-12-13T18:46:08.000Z"
+          "title": "Google Magenta RealTime 3 - 사람의 연주를 들으며 실시간으로 반주하는 AI",
+          "link": "https://news.hada.io/topic?id=38946&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T00:37:02.000Z",
+          "author": "xguru",
+          "content": "<div><ul><li>Google DeepMind가 공개한 <strong>23억 파라미터 규모의 음악 생성 모델</strong>로, 사람의 연주에 맞춰 실시간으로 반주를 생성</li><li>기타나 피아노를 연주하거나 마이크에 멜로디를 흥얼거리기만 해도 AI와 즉흥 연주 가능</li><li>연주 도중 템포나 코드가 바뀌면 AI의 반주도 그에 맞춰 변화. 실시간으로 들어오는 모든 오디오를 입력으로 활용.</li><li>베이스, 드럼 등 AI가 담당할 역할을 선택하고 텍스트나 참고 음원으로 스타일 지정</li><li><strong>320ms 뒤의 음악을 미리 예측</strong>해 오디오 처리와 모델 추론에 따른 지연을 보완하고 박자를 맞춤</li><li>48kHz 스테레오 오디오를 생성하며 인</li></ul></div>…",
+          "contentSnippet": "Google DeepMind가 공개한 23억 파라미터 규모의 음악 생성 모델로, 사람의 연주에 맞춰 실시간으로 반주를 생성\n기타나 피아노를 연주하거나 마이크에 멜로디를 흥얼거리기만 해도 AI와 즉흥 연주 가능\n연주 도중 템포나 코드가 바뀌면 AI의 반주도 그에 맞춰 변화. 실시간으로 들어오는 모든 오디오를 입력으로 활용.\n베이스, 드럼 등 AI가 담당할 역할을 선택하고 텍스트나 참고 음원으로 스타일 지정\n320ms 뒤의 음악을 미리 예측해 오디오 처리와 모델 추론에 따른 지연을 보완하고 박자를 맞춤\n48kHz 스테레오 오디오를 생성하며 인\n\n…",
+          "id": "https://news.hada.io/topic?id=38946",
+          "isoDate": "2026-12-14T00:37:02.000Z"
         },
         {
-          "title": "게임 개발 경험 없이 AI로 3주 만에 고향을 144km² 오픈 월드로 만들었다",
-          "link": "https://news.hada.io/topic?id=38919&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T18:43:08.000Z",
+          "title": "숏드라마의 진화 - 웹소설 광고에서 AI 제작까지, 결국 돈은 플랫폼이 번다",
+          "link": "https://news.hada.io/topic?id=38945&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T00:30:02.000Z",
           "author": "neo",
-          "content": "<div><ul><li>게임이나 3D 모델을 만들어 본 적 없는 개발자가 폴란드의 고향 마을을 <strong>3주 만에 144km² 규모의 <a href=\"https://kudowa-zdroj.kotrys.dev/?lang=en\">오픈 월드 게임</a></strong> 으로 구현함</li><li>처음에는 관광 안내용 가상 지도를 만들려 했지만, 딸들이 게임 안에서 할아버지 할머니 댁까지 걸어갈 수 있느냐고 묻자 체코 국경 너머까지 탐험할 수 있는 게임으로 확장함</li><li><strong>10년 된 Echo Dot과 Mac Studio</strong>를 연결한 음성 비서 Jarvis로 게임 대부분을 제작했으며, OpenClaw가 대화를 관리하고 Codex가 구현을 맡음</li><li>OpenStreetMap과 라이다 데이터를 결합하고 Blender와 Three.js로 3D 세계를 구현했으며, 지도</li></ul></div>…",
-          "contentSnippet": "게임이나 3D 모델을 만들어 본 적 없는 개발자가 폴란드의 고향 마을을 3주 만에 144km² 규모의 오픈 월드 게임 으로 구현함\n처음에는 관광 안내용 가상 지도를 만들려 했지만, 딸들이 게임 안에서 할아버지 할머니 댁까지 걸어갈 수 있느냐고 묻자 체코 국경 너머까지 탐험할 수 있는 게임으로 확장함\n10년 된 Echo Dot과 Mac Studio를 연결한 음성 비서 Jarvis로 게임 대부분을 제작했으며, OpenClaw가 대화를 관리하고 Codex가 구현을 맡음\nOpenStreetMap과 라이다 데이터를 결합하고 Blender와 Three.js로 3D 세계를 구현했으며, 지도\n\n…",
-          "id": "https://news.hada.io/topic?id=38919",
-          "isoDate": "2026-12-13T18:43:08.000Z"
+          "content": "<div><ul><li>중국의 숏드라마는 <strong>웹소설 앱 설치를 유도하던 1분짜리 광고</strong>에서 시작해, 8년 만에 시장 규모 1,000억 위안, 시청자 8억 명을 넘어선 거대 산업으로 성장</li><li>광고업계의 전환율 최적화 기법이 드라마 제작에 그대로 적용돼, <strong>3초마다 반전, 10초마다 새로운 정보</strong>, 8~12회차에 첫 결제를 유도하는 서사 공식이 탄생</li><li>유료 숏드라마는 매출의 90%가 시청자 확보를 위한 광고비로 플랫폼에 돌아가고, 제작사와 광고 집행사가 나머지 10%를 나누는 구조</li><li>ByteDance는 웹소설 IP, Douyin의 트래픽, 무료 숏드라마 앱 Hongguo, 광고 수익 배분까지 자</li></ul></div>…",
+          "contentSnippet": "중국의 숏드라마는 웹소설 앱 설치를 유도하던 1분짜리 광고에서 시작해, 8년 만에 시장 규모 1,000억 위안, 시청자 8억 명을 넘어선 거대 산업으로 성장\n광고업계의 전환율 최적화 기법이 드라마 제작에 그대로 적용돼, 3초마다 반전, 10초마다 새로운 정보, 8~12회차에 첫 결제를 유도하는 서사 공식이 탄생\n유료 숏드라마는 매출의 90%가 시청자 확보를 위한 광고비로 플랫폼에 돌아가고, 제작사와 광고 집행사가 나머지 10%를 나누는 구조\nByteDance는 웹소설 IP, Douyin의 트래픽, 무료 숏드라마 앱 Hongguo, 광고 수익 배분까지 자\n\n…",
+          "id": "https://news.hada.io/topic?id=38945",
+          "isoDate": "2026-12-14T00:30:02.000Z"
         },
         {
-          "title": "Zinc: FPGA에 구현한 OCaml 바이트코드 CPU",
-          "link": "https://news.hada.io/topic?id=38918&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T17:46:36.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Digilent Nexys A7-100T 보드에 OCaml 바이트코드를 직접 실행하는 CPU를 구현해, 개발 12일 만에 <strong>OCaml 5.5.2 대화형 환경</strong>(톱레벨)을 수정 없이 구동함</li><li>CPU 자체를 OCaml 기반 하드웨어 설계 라이브러리 <strong>Hardcaml</strong>로 작성하고, <code>ocamlrund</code>의 실행 상태와 시뮬레이션 결과를 명령어마다 비교해 검증함</li><li>가비지 컬렉션, 클로저, 효과 처리기 등을 하드웨어로 구현하고 입출력 등 나머지 런타임 기능은 <strong>Raspberry Pi 5</strong>에 위임해 OCaml 공식 테스트 215개 중 142개를 통과함</li><li>50MHz에서 바이트코드 명령어당 평균 <strong>4.5사이클</strong>이 걸려 Xeon에서 실행</li></ul></div>…",
-          "contentSnippet": "Digilent Nexys A7-100T 보드에 OCaml 바이트코드를 직접 실행하는 CPU를 구현해, 개발 12일 만에 OCaml 5.5.2 대화형 환경(톱레벨)을 수정 없이 구동함\nCPU 자체를 OCaml 기반 하드웨어 설계 라이브러리 Hardcaml로 작성하고, ocamlrund의 실행 상태와 시뮬레이션 결과를 명령어마다 비교해 검증함\n가비지 컬렉션, 클로저, 효과 처리기 등을 하드웨어로 구현하고 입출력 등 나머지 런타임 기능은 Raspberry Pi 5에 위임해 OCaml 공식 테스트 215개 중 142개를 통과함\n50MHz에서 바이트코드 명령어당 평균 4.5사이클이 걸려 Xeon에서 실행\n\n…",
-          "id": "https://news.hada.io/topic?id=38918",
-          "isoDate": "2026-12-13T17:46:36.000Z"
+          "title": "PhoneBox - 안 쓰는 안드로이드폰을 PC용 모니터링 대시보드와 터치 컨트롤러로",
+          "link": "https://news.hada.io/topic?id=38944&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T00:27:02.000Z",
+          "author": "xguru",
+          "content": "<div><ul><li>안드로이드 폰을 <strong>PC 모니터링 화면이나 Elgato Stream Deck 같은 터치 컨트롤러</strong>로 활용하는 오픈소스 앱</li><li>브라우저 기반 비주얼 편집기에서 <strong>163개 위젯과 33개 템플릿</strong>을 조합해 원하는 화면 구성</li><li>CPU, GPU, RAM, 네트워크 사용량 모니터링 및 앱 실행, 단축키, 매크로, 볼륨, OBS 제어</li><li>Claude Code, Codex, OpenCode, Cursor 등의 실행 세션과 토큰 사용량, 사용 한도 확인</li><li><strong>스마트폰에서 AI 에이전트의 작업을 승인하거나 거부</strong>하고 질문에도 답변 가능</li><li><strong>터치 컨트롤러</strong> - 앱 실행, URL 열기, 키보드 단축키와 매크로 실행, 앱별 볼륨 조절, </li></ul></div>…",
+          "contentSnippet": "안드로이드 폰을 PC 모니터링 화면이나 Elgato Stream Deck 같은 터치 컨트롤러로 활용하는 오픈소스 앱\n브라우저 기반 비주얼 편집기에서 163개 위젯과 33개 템플릿을 조합해 원하는 화면 구성\nCPU, GPU, RAM, 네트워크 사용량 모니터링 및 앱 실행, 단축키, 매크로, 볼륨, OBS 제어\nClaude Code, Codex, OpenCode, Cursor 등의 실행 세션과 토큰 사용량, 사용 한도 확인\n스마트폰에서 AI 에이전트의 작업을 승인하거나 거부하고 질문에도 답변 가능\n터치 컨트롤러 - 앱 실행, URL 열기, 키보드 단축키와 매크로 실행, 앱별 볼륨 조절, \n\n…",
+          "id": "https://news.hada.io/topic?id=38944",
+          "isoDate": "2026-12-14T00:27:02.000Z"
         },
         {
-          "title": "RSCode - AI 에이전트가 Rust로 재구현한 VS Code",
-          "link": "https://news.hada.io/topic?id=38917&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T17:43:36.000Z",
+          "title": "토마스 툰구즈의 2027년 AI 시장 전망 12가지",
+          "link": "https://news.hada.io/topic?id=38943&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T00:20:03.000Z",
           "author": "neo",
-          "content": "<div><ul><li>VS Code의 워크벤치, 편집기, 서비스를 <strong>Rust와 GPUI 기반 네이티브 앱</strong>으로 재구현하고 기존 UI, 단축키, 설정과 확장 API를 유지함</li><li>기존 VS Code 확장 프로그램은 <strong>Bun에서 구동하는 VS Code 자체 확장 호스트</strong>를 통해 수정 없이 실행할 수 있으며, Open VSX에서 설치 가능</li><li>자체 벤치마크에서 파일 21,627개가 포함된 VS Code 소스 폴더를 열었을 때 CPU 안정화까지 <strong>1.9초</strong>, 최대 메모리 점유량은 <strong>199MiB</strong>로, VS Code의 12.6초, 1,153MiB보다 낮았음</li><li>이식 대상으로 선정한 442개 구성 요소가 모두 자체 검증을 통과했으며, AI 기능, Microsof</li></ul></div>…",
-          "contentSnippet": "VS Code의 워크벤치, 편집기, 서비스를 Rust와 GPUI 기반 네이티브 앱으로 재구현하고 기존 UI, 단축키, 설정과 확장 API를 유지함\n기존 VS Code 확장 프로그램은 Bun에서 구동하는 VS Code 자체 확장 호스트를 통해 수정 없이 실행할 수 있으며, Open VSX에서 설치 가능\n자체 벤치마크에서 파일 21,627개가 포함된 VS Code 소스 폴더를 열었을 때 CPU 안정화까지 1.9초, 최대 메모리 점유량은 199MiB로, VS Code의 12.6초, 1,153MiB보다 낮았음\n이식 대상으로 선정한 442개 구성 요소가 모두 자체 검증을 통과했으며, AI 기능, Microsof\n\n…",
-          "id": "https://news.hada.io/topic?id=38917",
-          "isoDate": "2026-12-13T17:43:36.000Z"
+          "content": "<div><ul><li>Theory Ventures의 Tomasz Tunguz가 지난해 예측 12개를 자체 채점해 <strong>12점 만점에 9.3점</strong>을 기록하고, 2027년의 새로운 예측 12가지를 공개</li><li>기업의 <strong>AI 보안용 토큰 지출이 코딩 에이전트 지출을 추월</strong>하고, 지식재산 유출 우려로 자체 모델과 인프라를 확보하는 기업 AI 주권이 주요 흐름으로 부상</li><li>빅테크의 자체 반도체 확산으로 <strong>NVIDIA의 신규 AI GPU 매출 점유율은 50%로 하락</strong>하지만, AI 학습과 추론 수요 증가로 GPU 임대료는 두 배로 상승</li><li>미국의 공개 가중치 모델이 중국을 추월하고, 연말에는 <strong>스마트폰에서 Claude Fable 5.2급 모델</strong></li></ul></div>…",
+          "contentSnippet": "Theory Ventures의 Tomasz Tunguz가 지난해 예측 12개를 자체 채점해 12점 만점에 9.3점을 기록하고, 2027년의 새로운 예측 12가지를 공개\n기업의 AI 보안용 토큰 지출이 코딩 에이전트 지출을 추월하고, 지식재산 유출 우려로 자체 모델과 인프라를 확보하는 기업 AI 주권이 주요 흐름으로 부상\n빅테크의 자체 반도체 확산으로 NVIDIA의 신규 AI GPU 매출 점유율은 50%로 하락하지만, AI 학습과 추론 수요 증가로 GPU 임대료는 두 배로 상승\n미국의 공개 가중치 모델이 중국을 추월하고, 연말에는 스마트폰에서 Claude Fable 5.2급 모델\n\n…",
+          "id": "https://news.hada.io/topic?id=38943",
+          "isoDate": "2026-12-14T00:20:03.000Z"
         },
         {
-          "title": "새 리눅스 서버에서 가장 먼저 할 일 - 초기 설정 체크리스트",
-          "link": "https://news.hada.io/topic?id=38916&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-13T17:40:36.000Z",
+          "title": "bcachefs - 이제 파일시스템 전체가 Rust로",
+          "link": "https://news.hada.io/topic?id=38942&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-14T00:03:07.000Z",
           "author": "neo",
-          "content": "<div><ul><li>지난 10년간 여러 업체의 서버 수십 대를 사용하며 다듬은 <strong>개인용 서버 초기 설정 체크리스트</strong>로, Debian 설치부터 HTTPS 접속 확인까지 단계별 명령어와 함께 정리</li><li>VPS, Raspberry Pi, 전용 서버 등에 적용할 수 있으며 DNS 설정, 시스템 업데이트, 사용자 계정 생성, 셸 환경과 dotfiles 구성까지 포함</li><li>첫 로그인 후에는 sudo 권한이 있는 일반 계정으로 전환하고, <strong>SSH 키 인증</strong>이 정상적으로 작동하는지 확인한 뒤 최소한 root 계정의 비밀번호 인증은 비활성화함</li><li><strong>UFW</strong>로 필요한 포트만 허용하고, <code>unattended-upgrades</code>로 보안 업데이트를</li></ul></div>…",
-          "contentSnippet": "지난 10년간 여러 업체의 서버 수십 대를 사용하며 다듬은 개인용 서버 초기 설정 체크리스트로, Debian 설치부터 HTTPS 접속 확인까지 단계별 명령어와 함께 정리\nVPS, Raspberry Pi, 전용 서버 등에 적용할 수 있으며 DNS 설정, 시스템 업데이트, 사용자 계정 생성, 셸 환경과 dotfiles 구성까지 포함\n첫 로그인 후에는 sudo 권한이 있는 일반 계정으로 전환하고, SSH 키 인증이 정상적으로 작동하는지 확인한 뒤 최소한 root 계정의 비밀번호 인증은 비활성화함\nUFW로 필요한 포트만 허용하고, unattended-upgrades로 보안 업데이트를\n\n…",
-          "id": "https://news.hada.io/topic?id=38916",
-          "isoDate": "2026-12-13T17:40:36.000Z"
+          "content": "<div><ul><li>bcachefs가 외부에서 가져온 호환 코드(shim)를 제외하고 <strong>C 코드를 모두 Rust로 전환</strong>했으며, 전환 후 코드 정리도 대부분 마침</li><li>전환과 집중 테스트 과정에서 여러 버그를 발견했으며, Rust의 <strong>타입 시스템</strong> 덕분에 일부 논리 오류는 코드로 표현하는 것 자체가 불가능해짐</li><li>제네릭으로 커널과 FUSE 계층의 중복 코드를 통합하고 있으며, 남은 C 의존성을 제거하면 <strong>UEFI, RedoxOS, Asterinas</strong>로의 이식도 훨씬 쉬워질 전망</li><li>Rust 라이브러리로 커널 RAID 코드를 대체해 <strong>이레이저 코딩의 메모리 점유량</strong>을 대폭 줄이고, 드라이브가 2개 넘게 고장</li></ul></div>…",
+          "contentSnippet": "bcachefs가 외부에서 가져온 호환 코드(shim)를 제외하고 C 코드를 모두 Rust로 전환했으며, 전환 후 코드 정리도 대부분 마침\n전환과 집중 테스트 과정에서 여러 버그를 발견했으며, Rust의 타입 시스템 덕분에 일부 논리 오류는 코드로 표현하는 것 자체가 불가능해짐\n제네릭으로 커널과 FUSE 계층의 중복 코드를 통합하고 있으며, 남은 C 의존성을 제거하면 UEFI, RedoxOS, Asterinas로의 이식도 훨씬 쉬워질 전망\nRust 라이브러리로 커널 RAID 코드를 대체해 이레이저 코딩의 메모리 점유량을 대폭 줄이고, 드라이브가 2개 넘게 고장\n\n…",
+          "id": "https://news.hada.io/topic?id=38942",
+          "isoDate": "2026-12-14T00:03:07.000Z"
         }
       ]
     },
@@ -381,235 +381,235 @@
       "category": "news",
       "data": [
         {
-          "creator": "김채영",
-          "title": "코스피, 1.95% 상승한 5,163.16 출발…코스닥도 2%대 상승",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214091203rUg",
-          "pubDate": "Mon, 14 Dec 2026 09:12:04 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214091203rUg_01_i.jpg\" alt=\"\"><span class=\"yna_title\">[코스피] 98.84p(1.95%) 오른 5,163.16(개장) - 2026년 12월 14일</span><span class=\"yna_caption\">[연합뉴스 제공]</span><span class=\"yna_description\">[연합뉴스 제공]</span></div>\n코스피가 5,100선에서 상승 출발했습니다.\n\n오늘(14일) 코스피는 전 거래일(11일)보다 1.95% 상승한 5,163.16에 거래를 시작했습니다.\n\n오전 9시 10분 현재 5,157.71에 거래되고 있습니다.\n\n코스닥 지수도 전 거래일보다 2.04% 오른 722.30에 출발했습니다.\n\n한편 서울 외환시장에서 원·달러 환율은 1,320원 중반대를 보이고 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김채영(chaechae@yna.co.kr)",
-          "content:encodedSnippet": "[코스피] 98.84p(1.95%) 오른 5,163.16(개장) - 2026년 12월 14일[연합뉴스 제공][연합뉴스 제공]\n코스피가 5,100선에서 상승 출발했습니다.\n\n오늘(14일) 코스피는 전 거래일(11일)보다 1.95% 상승한 5,163.16에 거래를 시작했습니다.\n\n오전 9시 10분 현재 5,157.71에 거래되고 있습니다.\n\n코스닥 지수도 전 거래일보다 2.04% 오른 722.30에 출발했습니다.\n\n한편 서울 외환시장에서 원·달러 환율은 1,320원 중반대를 보이고 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김채영(chaechae@yna.co.kr)",
+          "creator": "이동훈",
+          "title": "[속보] 특검, 전 중앙선관위 사무총장 금품수수 정황 포착…자택 압수수색",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214142838jZa",
+          "pubDate": "Mon, 14 Dec 2026 14:28:39 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214142838jZa_01_i.jpg\" alt=\"\"><span class=\"yna_title\">선관위 특검 현판</span><span class=\"yna_caption\">[연합뉴스 제공]</span><span class=\"yna_description\">[연합뉴스 제공]</span></div>\n[속보] 특검, 전 중앙선관위 사무총장 금품수수 정황 포착…자택 압수수색\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이동훈(yigiza@yna.co.kr)",
+          "content:encodedSnippet": "선관위 특검 현판[연합뉴스 제공][연합뉴스 제공]\n[속보] 특검, 전 중앙선관위 사무총장 금품수수 정황 포착…자택 압수수색\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이동훈(yigiza@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214091203rUg_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214142838jZa_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "김채영",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214091203rUg#comments",
-          "content": "[코스피] 98.84p(1.95%) 오른 5,163.16(개장) - 2026년 12월 14일[연합뉴스 제공][연합뉴스 제공] 코스피가 5,100선에서 상승 출발했습니다. 오늘(14일) 코스피는 전 거래일(11일)보다 1.95% 상승한 5,163.16에 거래를 시작했습니다. 오전 9시 10분 현재 5,157.71에 거래되고 있습니다. 코스닥 지수도 전 거래일보다 2.04% 오른 722.30에 출발했습니다. 한편 서울 외환시장에서 원·달러 환...",
-          "contentSnippet": "[코스피] 98.84p(1.95%) 오른 5,163.16(개장) - 2026년 12월 14일[연합뉴스 제공][연합뉴스 제공] 코스피가 5,100선에서 상승 출발했습니다. 오늘(14일) 코스피는 전 거래일(11일)보다 1.95% 상승한 5,163.16에 거래를 시작했습니다. 오전 9시 10분 현재 5,157.71에 거래되고 있습니다. 코스닥 지수도 전 거래일보다 2.04% 오른 722.30에 출발했습니다. 한편 서울 외환시장에서 원·달러 환...",
-          "guid": "AKR20261214091203rUg",
+          "dc:creator": "이동훈",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214142838jZa#comments",
+          "content": "선관위 특검 현판[연합뉴스 제공][연합뉴스 제공] [속보] 특검, 전 중앙선관위 사무총장 금품수수 정황 포착…자택 압수수색 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 이동훈(yigiza@yna.co.kr)",
+          "contentSnippet": "선관위 특검 현판[연합뉴스 제공][연합뉴스 제공] [속보] 특검, 전 중앙선관위 사무총장 금품수수 정황 포착…자택 압수수색 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 이동훈(yigiza@yna.co.kr)",
+          "guid": "AKR20261214142838jZa",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-14T00:12:04.000Z"
-        },
-        {
-          "creator": "장한별",
-          "title": "유승민 \"딸 교수채용 청탁, 결코 한 적 없어…기획된 정치보복\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214091153Cya",
-          "pubDate": "Mon, 14 Dec 2026 09:11:55 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214091153Cya_01_i.jpg\" alt=\"\"><span class=\"yna_title\">국민의힘 유승민 전 의원</span><span class=\"yna_caption\">[연합뉴스 자료사진]</span><span class=\"yna_description\">[연합뉴스 자료사진]</span></div>\n국민의힘 유승민 전 의원은 감사원이 지난해 국립 인천대학교가 자신의 딸 유담 씨를 교수로 채용하는 과정에서 부정 청탁이 있었다는 취지의 감사 결과를 발표하자 \"기획된 정치 보복\"이라고 반발했습니다.\n\n유 전 의원은 오늘(14일) 페이스북에 게시한 입장문에서 \"저는 부정 청탁이든 업무 방해든 결코 한 적이 없다\"며 이같이 밝혔습니다.\n\n유 전 의원은 \"감사원의 주장대로 만약 제가 부정 청탁을 했고 인천대가 부정 심사, 부정 채용을 했다면 제 딸의 임용은 취소돼야 마땅하지 않겠나. 그러나 감사원은 임용 취소를 요구할 근거가 없다고 한다\"며 \"감사원 스스로 앞뒤가 맞지 않는 억지 주장을 하는 것\"이라고 강조했습니다.\n\n교수임용 1차 심사에서 '순위가 6위에서 2위로 바뀌었다'는 감사원 발표에 대해서도 \"저와 무관할 뿐 아니라 감사원의 일방적이고 왜곡된 주장일 뿐\"이라며 \"학교 측이 채용공고에서 '박사학위 논문은 일부만 인정한다'는 점을 미리 밝히지 않아 제 딸이 1차 심사에서 억울한 감점을 당한 사실을 감사원은 고의로 감추고 있다\"고 지적했습니다.\n\n또, \"인천대에서 수년 전 퇴직한 교수 친구에게 '정치인의 딸이라고 불이익을 주지는 않느냐'고 물어봤고 '공정하게 심사할 거다'라는 답을 들은 것, 이것이 사실관계의 전부\"라고 밝혔습니다.\n\n그러면서 \"이걸 두고 경찰은 업무방해죄로 저를 공소청에 송치했고, 오늘 감사원은 부정 청탁이라며 과태료 부과 대상이라 한다\"며 \"심사 위원도 아닌 퇴직 교수에게 이 간단한 질문을 한 것이 무슨 업무방해이며 부정 청탁이라는 말인가\"라고 항변했습니다.\n\n유 전 의원은 \"권력의 지시를 받아 제게 모욕을 주고 탄압하려는 정치 감사이고 정치 수사일 뿐\"이라며 \"앞으로 어떤 어려움이 있더라도 저의 결백과 무죄를 반드시 입증해낼 것\"이라고 목소리를 높였습니다.\n\n#유승민 #감사원\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장한별(good_star@yna.co.kr)",
-          "content:encodedSnippet": "국민의힘 유승민 전 의원[연합뉴스 자료사진][연합뉴스 자료사진]\n국민의힘 유승민 전 의원은 감사원이 지난해 국립 인천대학교가 자신의 딸 유담 씨를 교수로 채용하는 과정에서 부정 청탁이 있었다는 취지의 감사 결과를 발표하자 \"기획된 정치 보복\"이라고 반발했습니다.\n\n유 전 의원은 오늘(14일) 페이스북에 게시한 입장문에서 \"저는 부정 청탁이든 업무 방해든 결코 한 적이 없다\"며 이같이 밝혔습니다.\n\n유 전 의원은 \"감사원의 주장대로 만약 제가 부정 청탁을 했고 인천대가 부정 심사, 부정 채용을 했다면 제 딸의 임용은 취소돼야 마땅하지 않겠나. 그러나 감사원은 임용 취소를 요구할 근거가 없다고 한다\"며 \"감사원 스스로 앞뒤가 맞지 않는 억지 주장을 하는 것\"이라고 강조했습니다.\n\n교수임용 1차 심사에서 '순위가 6위에서 2위로 바뀌었다'는 감사원 발표에 대해서도 \"저와 무관할 뿐 아니라 감사원의 일방적이고 왜곡된 주장일 뿐\"이라며 \"학교 측이 채용공고에서 '박사학위 논문은 일부만 인정한다'는 점을 미리 밝히지 않아 제 딸이 1차 심사에서 억울한 감점을 당한 사실을 감사원은 고의로 감추고 있다\"고 지적했습니다.\n\n또, \"인천대에서 수년 전 퇴직한 교수 친구에게 '정치인의 딸이라고 불이익을 주지는 않느냐'고 물어봤고 '공정하게 심사할 거다'라는 답을 들은 것, 이것이 사실관계의 전부\"라고 밝혔습니다.\n\n그러면서 \"이걸 두고 경찰은 업무방해죄로 저를 공소청에 송치했고, 오늘 감사원은 부정 청탁이라며 과태료 부과 대상이라 한다\"며 \"심사 위원도 아닌 퇴직 교수에게 이 간단한 질문을 한 것이 무슨 업무방해이며 부정 청탁이라는 말인가\"라고 항변했습니다.\n\n유 전 의원은 \"권력의 지시를 받아 제게 모욕을 주고 탄압하려는 정치 감사이고 정치 수사일 뿐\"이라며 \"앞으로 어떤 어려움이 있더라도 저의 결백과 무죄를 반드시 입증해낼 것\"이라고 목소리를 높였습니다.\n\n#유승민 #감사원\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장한별(good_star@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214091153Cya_01_i.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "장한별",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214091153Cya#comments",
-          "content": "국민의힘 유승민 전 의원[연합뉴스 자료사진][연합뉴스 자료사진] 국민의힘 유승민 전 의원은 감사원이 지난해 국립 인천대학교가 자신의 딸 유담 씨를 교수로 채용하는 과정에서 부정 청탁이 있었다는 취지의 감사 결과를 발표하자 \"기획된 정치 보복\"이라고 반발했습니다. 유 전 의원은 오늘(14일) 페이스북에 게시한 입장문에서 \"저는 부정 청탁이든 업무 방해든 결코 한 적이 없다\"며 이같이 밝혔습니다. 유 전 의원은 \"감사원의 주장대로 만약 제가 ...",
-          "contentSnippet": "국민의힘 유승민 전 의원[연합뉴스 자료사진][연합뉴스 자료사진] 국민의힘 유승민 전 의원은 감사원이 지난해 국립 인천대학교가 자신의 딸 유담 씨를 교수로 채용하는 과정에서 부정 청탁이 있었다는 취지의 감사 결과를 발표하자 \"기획된 정치 보복\"이라고 반발했습니다. 유 전 의원은 오늘(14일) 페이스북에 게시한 입장문에서 \"저는 부정 청탁이든 업무 방해든 결코 한 적이 없다\"며 이같이 밝혔습니다. 유 전 의원은 \"감사원의 주장대로 만약 제가 ...",
-          "guid": "AKR20261214091153Cya",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-14T00:11:55.000Z"
-        },
-        {
-          "creator": "신주원",
-          "title": "[사건사고] 술자리서 연인·지인에 흉기 휘둘러 2명 사망 등 外",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261214091018LG8",
-          "pubDate": "Mon, 14 Dec 2026 09:10:18 +0900",
-          "content:encoded": "사건사고입니다.\n\n▶ 술자리서 연인·지인에 흉기 휘둘러 2명 사망…곳곳 교통사고·화재\n\n폴리스라인이 쳐져 있는 이곳은 전남광주시의 한 아파트입니다.\n\n어제 새벽, 50대 남성이 이곳에서 함께 술을 마시던 여성들에게 흉기를 휘둘러 2명이 숨지고 1명이 크게 다쳤습니다.\n\n전북 장수에서는 승용차 두 대가 정면으로 충돌해 1명이 숨지고 1명이 크게 다치는 사고가 있었는데요.\n\n이 밖에도 고시원 화재와 만취 운전자의 역주행 사고까지, 주말사이 발생한 사건사고 소식, 하준 기자가 정리했습니다.\n\n▶ '3명 사상' 약수역 돌진 60대 운전자 구속…\"도주 우려\"\n\n서울 약수역 인근에서 승용차를 몰다 3명의 사상자를 낸 60대 운전자 박 모씨입니다.\n\n당초 차량 급발진을 주장했던 박 씨는 입장을 바꿨는데요.\n\n어제 영장실질심사에 출석하면서 여전히 급발진을 주장하느냐는 취재진의 질문에 '아닌 것 같다며' 며 '죄송하다'고 답했습니다.\n\n그러면서 거듭 고개를 숙이고 피해자와 유가족에게 '정말 죄송하다'고 말했는데요.\n\n서울중앙지법은 교통사고처리특례법상 치사 등 혐의를 받는 박 모씨에 대해 '도망할 염려가 있다'며 구속영장을 발부했습니다.\n\n▶ \"사람 죽였다\" 술 취해 허위 신고한 50대 구속 송치\n\n순찰차와 함께 경찰관들이 출동한 모습입니다.\n\n사람을 죽였다는 신고가 접수됐기 때문인데요.\n\n그런데 정작 신고자는 어디에 있었을까요?\n\n자신의 집에서 잠을 자고 있었습니다.\n\n지난 10월 28일, 오전 8시쯤 경기 의정부의 한 오피스텔에서 술에 취한 50대 남성이 112에 전화를 걸어 사람을 죽였다며 거짓신고를 한 건데요.\n\n이 신고에 경찰과 소방 등 40여명이 현장에 출동했고, 남성은 신고 4시간 만에 경찰에 붙잡혀 범행을 자백했습니다.\n\n자신을 알아주는 사람이 없고, 평소 112에 신고해도 경찰이 출동하지 않는다는 불만에 이런 일을 벌였다고 진술했는데요.\n\n경찰은 이 남성을 위계에 의한 공무집행방해 혐의로 구속 송치했습니다.\n\n▶ 어린이대공원 앞 승용차 건물 돌진…일대 한때 정전\n\n차량 앞부분이 처참하게 찌그러져 있고요.\n\n무너진 벽돌 잔해들이 주변에 널브러져 있습니다.\n\n어제 오후 5시쯤, 서울 광진구 어린이대공원 앞 도로에서 승용차 한 대가 인도를 넘어 건물 외벽을 들이받는 아찔한 사고가 발생했습니다.\n\n이 사고로 다친 사람은 없었지만, 차량이 변압기까지 들이받으면서 일대 전력 공급이 한때 끊겼다가 복구됐는데요.\n\n70대 남성 운전자는 차량이 급발진 했다고 주장했습니다.\n\n경찰은 운전자의 진술을 토대로 정확한 사고 경위를 조사하고 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신주원(nanjuhee@yna.co.kr)",
-          "content:encodedSnippet": "사건사고입니다.\n\n▶ 술자리서 연인·지인에 흉기 휘둘러 2명 사망…곳곳 교통사고·화재\n\n폴리스라인이 쳐져 있는 이곳은 전남광주시의 한 아파트입니다.\n\n어제 새벽, 50대 남성이 이곳에서 함께 술을 마시던 여성들에게 흉기를 휘둘러 2명이 숨지고 1명이 크게 다쳤습니다.\n\n전북 장수에서는 승용차 두 대가 정면으로 충돌해 1명이 숨지고 1명이 크게 다치는 사고가 있었는데요.\n\n이 밖에도 고시원 화재와 만취 운전자의 역주행 사고까지, 주말사이 발생한 사건사고 소식, 하준 기자가 정리했습니다.\n\n▶ '3명 사상' 약수역 돌진 60대 운전자 구속…\"도주 우려\"\n\n서울 약수역 인근에서 승용차를 몰다 3명의 사상자를 낸 60대 운전자 박 모씨입니다.\n\n당초 차량 급발진을 주장했던 박 씨는 입장을 바꿨는데요.\n\n어제 영장실질심사에 출석하면서 여전히 급발진을 주장하느냐는 취재진의 질문에 '아닌 것 같다며' 며 '죄송하다'고 답했습니다.\n\n그러면서 거듭 고개를 숙이고 피해자와 유가족에게 '정말 죄송하다'고 말했는데요.\n\n서울중앙지법은 교통사고처리특례법상 치사 등 혐의를 받는 박 모씨에 대해 '도망할 염려가 있다'며 구속영장을 발부했습니다.\n\n▶ \"사람 죽였다\" 술 취해 허위 신고한 50대 구속 송치\n\n순찰차와 함께 경찰관들이 출동한 모습입니다.\n\n사람을 죽였다는 신고가 접수됐기 때문인데요.\n\n그런데 정작 신고자는 어디에 있었을까요?\n\n자신의 집에서 잠을 자고 있었습니다.\n\n지난 10월 28일, 오전 8시쯤 경기 의정부의 한 오피스텔에서 술에 취한 50대 남성이 112에 전화를 걸어 사람을 죽였다며 거짓신고를 한 건데요.\n\n이 신고에 경찰과 소방 등 40여명이 현장에 출동했고, 남성은 신고 4시간 만에 경찰에 붙잡혀 범행을 자백했습니다.\n\n자신을 알아주는 사람이 없고, 평소 112에 신고해도 경찰이 출동하지 않는다는 불만에 이런 일을 벌였다고 진술했는데요.\n\n경찰은 이 남성을 위계에 의한 공무집행방해 혐의로 구속 송치했습니다.\n\n▶ 어린이대공원 앞 승용차 건물 돌진…일대 한때 정전\n\n차량 앞부분이 처참하게 찌그러져 있고요.\n\n무너진 벽돌 잔해들이 주변에 널브러져 있습니다.\n\n어제 오후 5시쯤, 서울 광진구 어린이대공원 앞 도로에서 승용차 한 대가 인도를 넘어 건물 외벽을 들이받는 아찔한 사고가 발생했습니다.\n\n이 사고로 다친 사람은 없었지만, 차량이 변압기까지 들이받으면서 일대 전력 공급이 한때 끊겼다가 복구됐는데요.\n\n70대 남성 운전자는 차량이 급발진 했다고 주장했습니다.\n\n경찰은 운전자의 진술을 토대로 정확한 사고 경위를 조사하고 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신주원(nanjuhee@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261214/MYH20261214091018LG8.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "신주원",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261214091018LG8#comments",
-          "content": "사건사고입니다. ▶ 술자리서 연인·지인에 흉기 휘둘러 2명 사망…곳곳 교통사고·화재 폴리스라인이 쳐져 있는 이곳은 전남광주시의 한 아파트입니다. 어제 새벽, 50대 남성이 이곳에서 함께 술을 마시던 여성들에게 흉기를 휘둘러 2명이 숨지고 1명이 크게 다쳤습니다. 전북 장수에서는 승용차 두 대가 정면으로 충돌해 1명이 숨지고 1명이 크게 다치는 사고가 있었는데요. 이 밖에도 고시원 화재와 만취 운전자의 역주행 사고까지, 주말사이 발생한 사건...",
-          "contentSnippet": "사건사고입니다. ▶ 술자리서 연인·지인에 흉기 휘둘러 2명 사망…곳곳 교통사고·화재 폴리스라인이 쳐져 있는 이곳은 전남광주시의 한 아파트입니다. 어제 새벽, 50대 남성이 이곳에서 함께 술을 마시던 여성들에게 흉기를 휘둘러 2명이 숨지고 1명이 크게 다쳤습니다. 전북 장수에서는 승용차 두 대가 정면으로 충돌해 1명이 숨지고 1명이 크게 다치는 사고가 있었는데요. 이 밖에도 고시원 화재와 만취 운전자의 역주행 사고까지, 주말사이 발생한 사건...",
-          "guid": "MYH20261214091018LG8",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-14T00:10:18.000Z"
-        },
-        {
-          "creator": "신주원",
-          "title": "[월드앤이슈] 트럼프 호화리조트서 열리는 G20…사익추구 논란",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH202612140906201TV",
-          "pubDate": "Mon, 14 Dec 2026 09:06:22 +0900",
-          "content:encoded": "&lt;출연 : 조윤주 외신캐스터&gt;\n\n다양한 국제뉴스를 깊이있게 전해드리는 &lt;월드앤이슈&gt;입니다.\n\n조윤주 외신캐스터와 함께합니다.\n\n&lt;질문 1&gt; 앞서 보신 것처럼 곧 미국에서 G20 정상회의가 열립니다. 이재명 대통령도 참석하는데, 이번 회의가 열리는 장소와 관련해서 사익 추구 논란이 벌어졌다는데 무슨 일인가요?\n\n&lt;질문 2&gt; 이번 G20 정상회의 기간 동안 미중 정상의 만남도 예정돼 있는데요. 올해만 네 번째 마주 앉는 두 정상, 무역 전쟁을 벌이고 있는 상황인지라 벌써부터 신경전이 치열하다고요?\n\n&lt;질문 3&gt; 젠슨 황 엔비디아 CEO의 불륜 상대이자 중국 스파이로 의심받는 앨리스 황의 스파이 정황이 더 뚜렷해지고 있습니다. 이번엔 메가스피드를 퇴사한 후에도 중국 기업을 통해 회사를 좌지우지 해왔다는 보도가 나왔죠?\n\n&lt;질문 4&gt; 트럼프 행정부의 후반기를 좌우할 중간선거 결과 하원에서 민주당의 견제가 거세질 수밖에 없는 구조인데요. 공화당의 중간선거 패배 이후 백악관에서도 최소 8명의 고위직이 줄사임하면서 트럼프 대통령 곤란한 상황이 됐다죠?\n\n&lt;질문 5&gt; 세르비아 수도 인근의 폭약 공장에서 연쇄 폭발이 일어나 천 명이 넘는 사상자가 발생했는데요, 주민 전체에 대비령이 내려지고 비상사태까지 선포됐다고 하는데, 피해가 어느 정도인가요?\n\n&lt;질문 6&gt; 이스라엘에서는 과반 의석을 확보하지 못한 채 아이젠코트 정부가 출범했습니다만 시작부터 순탄치 않은 것 같습니다. 주말 동안 새 총리를 지지하는 쪽과 반대하는 쪽이 나란히 맞불 시위를 벌였다고요?\n\n&lt;질문 7&gt; 어미에게 버려진 뒤 자신보다 큰 오랑우탄 인형을 품고 다녀 안타까움을 자아냈던 일본원숭이 '펀치', 많은 이들의 응원을 받아왔죠. 그런 원숭이 펀치가 16개월 만에 세상을 떠났다고요?\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신주원(nanjuhee@yna.co.kr)",
-          "content:encodedSnippet": "<출연 : 조윤주 외신캐스터>\n\n다양한 국제뉴스를 깊이있게 전해드리는 <월드앤이슈>입니다.\n\n조윤주 외신캐스터와 함께합니다.\n\n<질문 1> 앞서 보신 것처럼 곧 미국에서 G20 정상회의가 열립니다. 이재명 대통령도 참석하는데, 이번 회의가 열리는 장소와 관련해서 사익 추구 논란이 벌어졌다는데 무슨 일인가요?\n\n<질문 2> 이번 G20 정상회의 기간 동안 미중 정상의 만남도 예정돼 있는데요. 올해만 네 번째 마주 앉는 두 정상, 무역 전쟁을 벌이고 있는 상황인지라 벌써부터 신경전이 치열하다고요?\n\n<질문 3> 젠슨 황 엔비디아 CEO의 불륜 상대이자 중국 스파이로 의심받는 앨리스 황의 스파이 정황이 더 뚜렷해지고 있습니다. 이번엔 메가스피드를 퇴사한 후에도 중국 기업을 통해 회사를 좌지우지 해왔다는 보도가 나왔죠?\n\n<질문 4> 트럼프 행정부의 후반기를 좌우할 중간선거 결과 하원에서 민주당의 견제가 거세질 수밖에 없는 구조인데요. 공화당의 중간선거 패배 이후 백악관에서도 최소 8명의 고위직이 줄사임하면서 트럼프 대통령 곤란한 상황이 됐다죠?\n\n<질문 5> 세르비아 수도 인근의 폭약 공장에서 연쇄 폭발이 일어나 천 명이 넘는 사상자가 발생했는데요, 주민 전체에 대비령이 내려지고 비상사태까지 선포됐다고 하는데, 피해가 어느 정도인가요?\n\n<질문 6> 이스라엘에서는 과반 의석을 확보하지 못한 채 아이젠코트 정부가 출범했습니다만 시작부터 순탄치 않은 것 같습니다. 주말 동안 새 총리를 지지하는 쪽과 반대하는 쪽이 나란히 맞불 시위를 벌였다고요?\n\n<질문 7> 어미에게 버려진 뒤 자신보다 큰 오랑우탄 인형을 품고 다녀 안타까움을 자아냈던 일본원숭이 '펀치', 많은 이들의 응원을 받아왔죠. 그런 원숭이 펀치가 16개월 만에 세상을 떠났다고요?\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신주원(nanjuhee@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261214/MYH202612140906201TV.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "신주원",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH202612140906201TV#comments",
-          "content": "&lt;출연 : 조윤주 외신캐스터&gt; 다양한 국제뉴스를 깊이있게 전해드리는 &lt;월드앤이슈&gt;입니다. 조윤주 외신캐스터와 함께합니다. &lt;질문 1&gt; 앞서 보신 것처럼 곧 미국에서 G20 정상회의가 열립니다. 이재명 대통령도 참석하는데, 이번 회의가 열리는 장소와 관련해서 사익 추구 논란이 벌어졌다는데 무슨 일인가요? &lt;질문 2&gt; 이번 G20 정상회의 기간 동안 미중 정상의 만남도 예정돼 있는데요. 올해만 네 번...",
-          "contentSnippet": "<출연 : 조윤주 외신캐스터> 다양한 국제뉴스를 깊이있게 전해드리는 <월드앤이슈>입니다. 조윤주 외신캐스터와 함께합니다. <질문 1> 앞서 보신 것처럼 곧 미국에서 G20 정상회의가 열립니다. 이재명 대통령도 참석하는데, 이번 회의가 열리는 장소와 관련해서 사익 추구 논란이 벌어졌다는데 무슨 일인가요? <질문 2> 이번 G20 정상회의 기간 동안 미중 정상의 만남도 예정돼 있는데요. 올해만 네 번...",
-          "guid": "MYH202612140906201TV",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-14T00:06:22.000Z"
-        },
-        {
-          "creator": "송채은",
-          "title": "중국 서북부 간쑤성서 규모 5.8 지진…4급 비상대응 발령",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214090405T2N",
-          "pubDate": "Mon, 14 Dec 2026 09:04:05 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214090405T2N_01_i.jpg\" alt=\"\"><span class=\"yna_title\">중국 간쑤성 규모 5.8 지진</span><span class=\"yna_caption\">[CCTV 캡처=연합뉴스 제공]</span><span class=\"yna_description\">[CCTV 캡처=연합뉴스 제공]</span></div>\n14일 오전 중국 서북부 간쑤성에서 규모 5.8의 지진이 발생해 주택의 벽체가 무너지는 등 피해가 잇따랐습니다.\n\n중국 관영 CCTV 등에 따르면 중국 지진대망은 현지시간으로 이날 오전 5시 13분쯤 간쑤성 바이인시 후이닝현에서 규모 5.8의 지진이 발생했다고 밝혔습니다.\n\n진앙은 북위 35.79도, 동경 105.38도로 진원의 깊이는 10㎞입니다.\n\n진앙에서 143㎞ 떨어진 간쑤성 성도 란저우에서도 강한 진동이 감지된 것으로 전해졌습니다.\n\n주민들이 SNS에 올린 영상에서는 일부 주택의 벽채가 무너지거나 균열이 생긴 모습이 담겼습니다.\n\n인명 피해는 아직 보고되지 않은 가운데 당국은 구체적인 피해 규모를 파악하고 있습니다.\n\n중국 지진국은 지진 발생 직후 비상대응 단계 중 가장 낮은 수준인 4급을 발령했습니다.\n\n#중국 #지진 #간쑤성\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n송채은(chaeun@yna.co.kr)",
-          "content:encodedSnippet": "중국 간쑤성 규모 5.8 지진[CCTV 캡처=연합뉴스 제공][CCTV 캡처=연합뉴스 제공]\n14일 오전 중국 서북부 간쑤성에서 규모 5.8의 지진이 발생해 주택의 벽체가 무너지는 등 피해가 잇따랐습니다.\n\n중국 관영 CCTV 등에 따르면 중국 지진대망은 현지시간으로 이날 오전 5시 13분쯤 간쑤성 바이인시 후이닝현에서 규모 5.8의 지진이 발생했다고 밝혔습니다.\n\n진앙은 북위 35.79도, 동경 105.38도로 진원의 깊이는 10㎞입니다.\n\n진앙에서 143㎞ 떨어진 간쑤성 성도 란저우에서도 강한 진동이 감지된 것으로 전해졌습니다.\n\n주민들이 SNS에 올린 영상에서는 일부 주택의 벽채가 무너지거나 균열이 생긴 모습이 담겼습니다.\n\n인명 피해는 아직 보고되지 않은 가운데 당국은 구체적인 피해 규모를 파악하고 있습니다.\n\n중국 지진국은 지진 발생 직후 비상대응 단계 중 가장 낮은 수준인 4급을 발령했습니다.\n\n#중국 #지진 #간쑤성\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n송채은(chaeun@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214090405T2N_01_i.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "송채은",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214090405T2N#comments",
-          "content": "중국 간쑤성 규모 5.8 지진[CCTV 캡처=연합뉴스 제공][CCTV 캡처=연합뉴스 제공] 14일 오전 중국 서북부 간쑤성에서 규모 5.8의 지진이 발생해 주택의 벽체가 무너지는 등 피해가 잇따랐습니다. 중국 관영 CCTV 등에 따르면 중국 지진대망은 현지시간으로 이날 오전 5시 13분쯤 간쑤성 바이인시 후이닝현에서 규모 5.8의 지진이 발생했다고 밝혔습니다. 진앙은 북위 35.79도, 동경 105.38도로 진원의 깊이는 10㎞입니다. 진...",
-          "contentSnippet": "중국 간쑤성 규모 5.8 지진[CCTV 캡처=연합뉴스 제공][CCTV 캡처=연합뉴스 제공] 14일 오전 중국 서북부 간쑤성에서 규모 5.8의 지진이 발생해 주택의 벽체가 무너지는 등 피해가 잇따랐습니다. 중국 관영 CCTV 등에 따르면 중국 지진대망은 현지시간으로 이날 오전 5시 13분쯤 간쑤성 바이인시 후이닝현에서 규모 5.8의 지진이 발생했다고 밝혔습니다. 진앙은 북위 35.79도, 동경 105.38도로 진원의 깊이는 10㎞입니다. 진...",
-          "guid": "AKR20261214090405T2N",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-14T00:04:05.000Z"
-        },
-        {
-          "creator": "하준",
-          "title": "김경수 정무특보 \"진주로 거처 옮겨\"…2028년 총선 출마 가능성",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214085617TRz",
-          "pubDate": "Mon, 14 Dec 2026 08:56:20 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214085617TRz_01_i.jpg\" alt=\"\"><span class=\"yna_title\">진주 이사 소감 밝히는 김경수</span><span class=\"yna_caption\">[김경수 유튜브 캡처]</span><span class=\"yna_description\">[김경수 유튜브 캡처]</span></div>\n김경수 대통령 정무특별보좌관이 최근 경남 진주로 전입해 2028년 총선 출마 가능성을 시사했습니다.\n\n김 정무특보는 최근 자신의 페이스북에 \"11월 말 창원에서 진주 평거동으로 집을 옮겼다\"며 \"초중고를 모두 여기서 졸업했다. 어머니를 비롯해 가족·친척들이 함께 살고 있는 진주는 제게 사실상의 고향\"이라고 설명했습니다.\n\n그러면서 \"긴 세월 서울과 김해, 창원을 거쳐 진주로 돌아왔다\"며 \"여야, 진보 보수를 떠나 지역발전을 위해서는 함께 힘을 모으는 정치를 해보고 싶다\"고 덧붙였습니다.\n\n이어 \"진주와 서부경남 발전에 도움이 되는 길을 찾겠다\"며 \"더 열심히 뛰겠다\"고 말했습니다.\n\n김 정무특보는 최근 올린 유튜브 영상에서도 \"진주에서 새롭게 시작한다\"며 \"고향을 위해 최선을 다하도록 하겠다\"고 밝혔습니다.\n\n김 정무특보는 올해 6·3 지방선거 경남지사 선거에 나섰다가 재선에 도전한 박완수 경남지사에 밀려 패배했습니다.\n\n최근 진주로 거처를 옮긴 사실이 확인되면서 지역정가에서는 김 정무특보가 진주갑을 지역구로 2028년 4월 치러질 총선에 나서는 것 아니냐는 관측에 무게가 실립니다.\n\n진주갑은 전통적으로 보수세가 강한 지역으로, 현재의 진주갑 지역구가 만들어진 뒤 이곳에서 민주당 계열 당적을 가진 후보가 당선된 적은 한 번도 없었습니다.\n\n현재 진주갑 국회의원은 국민의힘 박대출 의원으로, 이곳에서 내리 4선을 지내고 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n하준(hajun@yna.co.kr)",
-          "content:encodedSnippet": "진주 이사 소감 밝히는 김경수[김경수 유튜브 캡처][김경수 유튜브 캡처]\n김경수 대통령 정무특별보좌관이 최근 경남 진주로 전입해 2028년 총선 출마 가능성을 시사했습니다.\n\n김 정무특보는 최근 자신의 페이스북에 \"11월 말 창원에서 진주 평거동으로 집을 옮겼다\"며 \"초중고를 모두 여기서 졸업했다. 어머니를 비롯해 가족·친척들이 함께 살고 있는 진주는 제게 사실상의 고향\"이라고 설명했습니다.\n\n그러면서 \"긴 세월 서울과 김해, 창원을 거쳐 진주로 돌아왔다\"며 \"여야, 진보 보수를 떠나 지역발전을 위해서는 함께 힘을 모으는 정치를 해보고 싶다\"고 덧붙였습니다.\n\n이어 \"진주와 서부경남 발전에 도움이 되는 길을 찾겠다\"며 \"더 열심히 뛰겠다\"고 말했습니다.\n\n김 정무특보는 최근 올린 유튜브 영상에서도 \"진주에서 새롭게 시작한다\"며 \"고향을 위해 최선을 다하도록 하겠다\"고 밝혔습니다.\n\n김 정무특보는 올해 6·3 지방선거 경남지사 선거에 나섰다가 재선에 도전한 박완수 경남지사에 밀려 패배했습니다.\n\n최근 진주로 거처를 옮긴 사실이 확인되면서 지역정가에서는 김 정무특보가 진주갑을 지역구로 2028년 4월 치러질 총선에 나서는 것 아니냐는 관측에 무게가 실립니다.\n\n진주갑은 전통적으로 보수세가 강한 지역으로, 현재의 진주갑 지역구가 만들어진 뒤 이곳에서 민주당 계열 당적을 가진 후보가 당선된 적은 한 번도 없었습니다.\n\n현재 진주갑 국회의원은 국민의힘 박대출 의원으로, 이곳에서 내리 4선을 지내고 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n하준(hajun@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214085617TRz_01_i.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "하준",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214085617TRz#comments",
-          "content": "진주 이사 소감 밝히는 김경수[김경수 유튜브 캡처][김경수 유튜브 캡처] 김경수 대통령 정무특별보좌관이 최근 경남 진주로 전입해 2028년 총선 출마 가능성을 시사했습니다. 김 정무특보는 최근 자신의 페이스북에 \"11월 말 창원에서 진주 평거동으로 집을 옮겼다\"며 \"초중고를 모두 여기서 졸업했다. 어머니를 비롯해 가족·친척들이 함께 살고 있는 진주는 제게 사실상의 고향\"이라고 설명했습니다. 그러면서 \"긴 세월 서울과 김해, 창원을 거쳐 진...",
-          "contentSnippet": "진주 이사 소감 밝히는 김경수[김경수 유튜브 캡처][김경수 유튜브 캡처] 김경수 대통령 정무특별보좌관이 최근 경남 진주로 전입해 2028년 총선 출마 가능성을 시사했습니다. 김 정무특보는 최근 자신의 페이스북에 \"11월 말 창원에서 진주 평거동으로 집을 옮겼다\"며 \"초중고를 모두 여기서 졸업했다. 어머니를 비롯해 가족·친척들이 함께 살고 있는 진주는 제게 사실상의 고향\"이라고 설명했습니다. 그러면서 \"긴 세월 서울과 김해, 창원을 거쳐 진...",
-          "guid": "AKR20261214085617TRz",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-13T23:56:20.000Z"
+          "isoDate": "2026-12-14T05:28:39.000Z"
         },
         {
           "creator": "권정상",
-          "title": "\"속세 떠나 승려 될 테니 선처해 달라\"…'노출증' 40대, 호소 결과는",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214084844802",
-          "pubDate": "Mon, 14 Dec 2026 08:48:47 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214084844802_01_i.jpg\" alt=\"\"><span class=\"yna_title\">청주지법 충주지원</span><span class=\"yna_caption\">[연합뉴스 자료사진]</span><span class=\"yna_description\">[연합뉴스 자료사진]</span></div>\n\n길거리 등지에서 상습적으로 신체를 노출한 40대가 뒤늦게 법정에서 선처를 호소했지만, 실형을 피하지 못했습니다.\n\n청주지법 충주지원 형사2단독 김주현 부장판사는 공연음란 혐의로 불구속기소 된 A(44) 씨에게 징역 6개월을 선고했다고 오늘(14일) 밝혔습니다.\n\nA 씨는 지난 2월 거리에서 자기 신체를 노출해 불특정 다수를 상대로 음란행위를 한 혐의로 재판에 넘겼습니다.\n\n그는 재판 과정에서 \"노출증 증세 때문에 약물 치료를 하고 있는데 이런 일이 되풀이되고 있다\"라며 \"이제 속세를 떠나서 승려의 길을 가려고 하는데 이번에만 선처해달라\"라고 호소했습니다.\n\n그러나 재판부는 동종 범죄로 처벌받은 전력이 다수 있는 점을 들어 A 씨의 읍소를 받아들이지 않았습니다.\n\n재판부는 \"이미 동종 범죄로 4회 처벌받았고 강제추행 전력도 많다\"라며 \"피고인이 현재 입원해 재범 방지 의지를 밝히고 있으나 범행 경위와 내용, 반복성, 재범 위험성 등을 고려할 때 엄중한 처벌이 불가피하다\"라고 판시했습니다.\n\n#공연음란 #신체노출 #승려 #충주지원\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n권정상(jusang@yna.co.kr)",
-          "content:encodedSnippet": "청주지법 충주지원[연합뉴스 자료사진][연합뉴스 자료사진]\n\n길거리 등지에서 상습적으로 신체를 노출한 40대가 뒤늦게 법정에서 선처를 호소했지만, 실형을 피하지 못했습니다.\n\n청주지법 충주지원 형사2단독 김주현 부장판사는 공연음란 혐의로 불구속기소 된 A(44) 씨에게 징역 6개월을 선고했다고 오늘(14일) 밝혔습니다.\n\nA 씨는 지난 2월 거리에서 자기 신체를 노출해 불특정 다수를 상대로 음란행위를 한 혐의로 재판에 넘겼습니다.\n\n그는 재판 과정에서 \"노출증 증세 때문에 약물 치료를 하고 있는데 이런 일이 되풀이되고 있다\"라며 \"이제 속세를 떠나서 승려의 길을 가려고 하는데 이번에만 선처해달라\"라고 호소했습니다.\n\n그러나 재판부는 동종 범죄로 처벌받은 전력이 다수 있는 점을 들어 A 씨의 읍소를 받아들이지 않았습니다.\n\n재판부는 \"이미 동종 범죄로 4회 처벌받았고 강제추행 전력도 많다\"라며 \"피고인이 현재 입원해 재범 방지 의지를 밝히고 있으나 범행 경위와 내용, 반복성, 재범 위험성 등을 고려할 때 엄중한 처벌이 불가피하다\"라고 판시했습니다.\n\n#공연음란 #신체노출 #승려 #충주지원\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n권정상(jusang@yna.co.kr)",
+          "title": "하버드대 '초고난도 수학' 수강생 역대 최다…\"창의적 사고 배워야\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR202612141427293Ad",
+          "pubDate": "Mon, 14 Dec 2026 14:27:29 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR202612141427293Ad_01_i.jpg\" alt=\"\"><span class=\"yna_title\">하버드대 수학과 '수학 55' 과목 소개 페이지</span><span class=\"yna_caption\">[하버드대 수학과 홈페이지 캡처. 연합뉴스]</span><span class=\"yna_description\">[하버드대 수학과 홈페이지 캡처. 연합뉴스]</span></div>\n\n미해결 수학 난제들이 인공지능(AI)에 의해 속속 풀리면서 '수학 위기론'이 대두되는 상황에서도 미국 명문 하버드대에서 가장 까다로운 과목으로 꼽히는 '수학 55' 강의를 올해 역대 최다인 70명의 수강 중이라고 월스트리트저널(WSJ)이 현지시간 14일 전했습니다.\n\n보도에 따르면 '수학 55'는 하버드대 신입생 중 극소수가 선택하는 초고난도 심화 수학 과목으로, 대학 신입생용 수학 과목으로는 세계에서 가장 힘들다는 평가를 받습니다.\n\n첫 학기에는 '대수학과 군론'을, 두 번째 학기에는 '위상수학과 복소해석학'을 다루는데, 보통 3∼4년간 배울만한 분량의 내용을 4학점짜리 통년 과목으로 압축했습니다.\n\n수강생들은 기본 실력이 있어야 할 뿐만 아니라 많은 노력도 필요합니다.\n\n최소한 일변수 미적분, 기초적 집합론, 엄밀한 증명 쓰기 방법에 통달해야 하며, 다변수 미적분과 선형대수학도 접한 경험이 공식적으로 \"강력히 권장\" 된다고 합니다.\n\n하버드대 홈페이지 과목 소개에는 \"숙제하는 데에 (주당) 24시간~60시간이 걸린다는 소문은 과장된 것\"이라면서도 \"학생들은 (수업 출석까지 합해) 이 과목 공부에 대개 주당 20~30시간을 할애하게 된다\"라고 기술돼 있습니다.\n\n당초 첫 학기 수강 신청자는 약 100명이었으나 둘째 주에 어려운 문제들이 잔뜩 과제로 나오자, 수강 취소가 잇따르면서 70명만 남았습니다.\n\n빌 게이츠는 약 50년 전 신입생 때 이 강의를 수강했다가 엄청난 고생 끝에 B+ 학점을 받았습니다.\n\n그는 본인이 생각했던 것만큼 수학에 재능이 있는 것은 아니라는 결론을 내리고 컴퓨터 분야로 눈을 돌려 2학년 때 마이크로소프트를 창업했다고 합니다.\n\n최근 수학계의 최대 미해결 난제인 '리만 가설'을 증명했다는 논문 초안을 공개해 화제가 된 앤트로픽 소속 수학자 레벤트 알푀게는 게이츠와 반대로 이 수업이 너무나 좋아 전산학 대신 수학을 전공했습니다.\n\n역대 이 과목을 수강한 이들을 부르는 '피프티파이버'(55-er) 중에는 수학 교수 뿐만 아니라 게이츠 같은 억만장자 기업가, 알푀게 같은 AI 연구자, 그리고 수학적 모델로 금융 거래를 하는 퀀트 트레이더도 많습니다.\n\n20년 전에는 이 과목 수강생이 11명 뿐이었고 2015년까지도 10명대에 그쳤으나 최근 10년간 조금씩 늘어 올해 역대 최다인 70명에 이르면서 수업 장소도 일반 강의실이 아닌 대형 강의실로 배정됐습니다.\n\n과거에는 이 과목을 수강 신청할 자격을 얻으려면 별도 시험에 합격해야 했으나 지금은 그렇지는 않습니다.\n\n수강생 잭 휘트니-엡스타인은 \"이 수업이 내가 하버드에 온 이유 중 하나\"라고 말했습니다.\n\n이 과목은 공식 방침상 과제 문제 풀이에는 AI 사용을 금지하고 있습니다.\n\n다만 학생들이 수업 내용을 이해하기 위해 AI의 도움을 받는 것은 허용됩니다.\n\nAI 시대를 맞아 시험 방식이나 과제 반영 비중도 바뀌었습니다.\n\nWSJ은 \"저명한 수학자들은 교육의 가장 기본적 요소인 과제를 AI 시대에 맞춰 손보고 있다\"면서 \"실제로 누가 과제를 했는지 확신할 수 없기에 많은 수업에서 과제가 성적에 반영되는 비중이 줄었다\"고 전했습니다.\n\n하버드대 수학과 수업의 경우 예전에는 집에 가져가서 푸는 시험도 흔했으나 지금은 자취를 감췄습니다.\n\n요즘은 모든 시험이 시험장에서 치러지면서 구술시험도 늘었습니다.\n\nWSJ은 \"올해 수강생들이 앞선 세대와 다른 점은 자신들이 4학년이 됐을 때, 아니 2학년이 됐을 때조차 수학이 어떤 모습일지 전혀 모른다는 점\"이라며 AI의 급속한 발전이 수학에 의미하는 바에 대한 의견은 뚜렷이 갈렸다고 전했습니다.\n\n다만, 수강생들은 앞으로 어떤 길을 택하든 창의적이고 분석적으로 사고하는 법을 배우는 일은 가치가 있다는 확신을 밝혔다고 WSJ은 덧붙였습니다.\n\n#하버드대 #수학55 #AI\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n권정상(jusang@yna.co.kr)",
+          "content:encodedSnippet": "하버드대 수학과 '수학 55' 과목 소개 페이지[하버드대 수학과 홈페이지 캡처. 연합뉴스][하버드대 수학과 홈페이지 캡처. 연합뉴스]\n\n미해결 수학 난제들이 인공지능(AI)에 의해 속속 풀리면서 '수학 위기론'이 대두되는 상황에서도 미국 명문 하버드대에서 가장 까다로운 과목으로 꼽히는 '수학 55' 강의를 올해 역대 최다인 70명의 수강 중이라고 월스트리트저널(WSJ)이 현지시간 14일 전했습니다.\n\n보도에 따르면 '수학 55'는 하버드대 신입생 중 극소수가 선택하는 초고난도 심화 수학 과목으로, 대학 신입생용 수학 과목으로는 세계에서 가장 힘들다는 평가를 받습니다.\n\n첫 학기에는 '대수학과 군론'을, 두 번째 학기에는 '위상수학과 복소해석학'을 다루는데, 보통 3∼4년간 배울만한 분량의 내용을 4학점짜리 통년 과목으로 압축했습니다.\n\n수강생들은 기본 실력이 있어야 할 뿐만 아니라 많은 노력도 필요합니다.\n\n최소한 일변수 미적분, 기초적 집합론, 엄밀한 증명 쓰기 방법에 통달해야 하며, 다변수 미적분과 선형대수학도 접한 경험이 공식적으로 \"강력히 권장\" 된다고 합니다.\n\n하버드대 홈페이지 과목 소개에는 \"숙제하는 데에 (주당) 24시간~60시간이 걸린다는 소문은 과장된 것\"이라면서도 \"학생들은 (수업 출석까지 합해) 이 과목 공부에 대개 주당 20~30시간을 할애하게 된다\"라고 기술돼 있습니다.\n\n당초 첫 학기 수강 신청자는 약 100명이었으나 둘째 주에 어려운 문제들이 잔뜩 과제로 나오자, 수강 취소가 잇따르면서 70명만 남았습니다.\n\n빌 게이츠는 약 50년 전 신입생 때 이 강의를 수강했다가 엄청난 고생 끝에 B+ 학점을 받았습니다.\n\n그는 본인이 생각했던 것만큼 수학에 재능이 있는 것은 아니라는 결론을 내리고 컴퓨터 분야로 눈을 돌려 2학년 때 마이크로소프트를 창업했다고 합니다.\n\n최근 수학계의 최대 미해결 난제인 '리만 가설'을 증명했다는 논문 초안을 공개해 화제가 된 앤트로픽 소속 수학자 레벤트 알푀게는 게이츠와 반대로 이 수업이 너무나 좋아 전산학 대신 수학을 전공했습니다.\n\n역대 이 과목을 수강한 이들을 부르는 '피프티파이버'(55-er) 중에는 수학 교수 뿐만 아니라 게이츠 같은 억만장자 기업가, 알푀게 같은 AI 연구자, 그리고 수학적 모델로 금융 거래를 하는 퀀트 트레이더도 많습니다.\n\n20년 전에는 이 과목 수강생이 11명 뿐이었고 2015년까지도 10명대에 그쳤으나 최근 10년간 조금씩 늘어 올해 역대 최다인 70명에 이르면서 수업 장소도 일반 강의실이 아닌 대형 강의실로 배정됐습니다.\n\n과거에는 이 과목을 수강 신청할 자격을 얻으려면 별도 시험에 합격해야 했으나 지금은 그렇지는 않습니다.\n\n수강생 잭 휘트니-엡스타인은 \"이 수업이 내가 하버드에 온 이유 중 하나\"라고 말했습니다.\n\n이 과목은 공식 방침상 과제 문제 풀이에는 AI 사용을 금지하고 있습니다.\n\n다만 학생들이 수업 내용을 이해하기 위해 AI의 도움을 받는 것은 허용됩니다.\n\nAI 시대를 맞아 시험 방식이나 과제 반영 비중도 바뀌었습니다.\n\nWSJ은 \"저명한 수학자들은 교육의 가장 기본적 요소인 과제를 AI 시대에 맞춰 손보고 있다\"면서 \"실제로 누가 과제를 했는지 확신할 수 없기에 많은 수업에서 과제가 성적에 반영되는 비중이 줄었다\"고 전했습니다.\n\n하버드대 수학과 수업의 경우 예전에는 집에 가져가서 푸는 시험도 흔했으나 지금은 자취를 감췄습니다.\n\n요즘은 모든 시험이 시험장에서 치러지면서 구술시험도 늘었습니다.\n\nWSJ은 \"올해 수강생들이 앞선 세대와 다른 점은 자신들이 4학년이 됐을 때, 아니 2학년이 됐을 때조차 수학이 어떤 모습일지 전혀 모른다는 점\"이라며 AI의 급속한 발전이 수학에 의미하는 바에 대한 의견은 뚜렷이 갈렸다고 전했습니다.\n\n다만, 수강생들은 앞으로 어떤 길을 택하든 창의적이고 분석적으로 사고하는 법을 배우는 일은 가치가 있다는 확신을 밝혔다고 WSJ은 덧붙였습니다.\n\n#하버드대 #수학55 #AI\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n권정상(jusang@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214084844802_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR202612141427293Ad_01_i.jpg",
             "type": "image/jpeg"
           },
           "dc:creator": "권정상",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214084844802#comments",
-          "content": "청주지법 충주지원[연합뉴스 자료사진][연합뉴스 자료사진] 길거리 등지에서 상습적으로 신체를 노출한 40대가 뒤늦게 법정에서 선처를 호소했지만, 실형을 피하지 못했습니다. 청주지법 충주지원 형사2단독 김주현 부장판사는 공연음란 혐의로 불구속기소 된 A(44) 씨에게 징역 6개월을 선고했다고 오늘(14일) 밝혔습니다. A 씨는 지난 2월 거리에서 자기 신체를 노출해 불특정 다수를 상대로 음란행위를 한 혐의로 재판에 넘겼습니다. 그는 재판 과정...",
-          "contentSnippet": "청주지법 충주지원[연합뉴스 자료사진][연합뉴스 자료사진] 길거리 등지에서 상습적으로 신체를 노출한 40대가 뒤늦게 법정에서 선처를 호소했지만, 실형을 피하지 못했습니다. 청주지법 충주지원 형사2단독 김주현 부장판사는 공연음란 혐의로 불구속기소 된 A(44) 씨에게 징역 6개월을 선고했다고 오늘(14일) 밝혔습니다. A 씨는 지난 2월 거리에서 자기 신체를 노출해 불특정 다수를 상대로 음란행위를 한 혐의로 재판에 넘겼습니다. 그는 재판 과정...",
-          "guid": "AKR20261214084844802",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR202612141427293Ad#comments",
+          "content": "하버드대 수학과 '수학 55' 과목 소개 페이지[하버드대 수학과 홈페이지 캡처. 연합뉴스][하버드대 수학과 홈페이지 캡처. 연합뉴스] 미해결 수학 난제들이 인공지능(AI)에 의해 속속 풀리면서 '수학 위기론'이 대두되는 상황에서도 미국 명문 하버드대에서 가장 까다로운 과목으로 꼽히는 '수학 55' 강의를 올해 역대 최다인 70명의 수강 중이라고 월스트리트저널(WSJ)이 현지시간 14일 전했습니다. 보도에 따르면 '수학 55'는 하버드대 신...",
+          "contentSnippet": "하버드대 수학과 '수학 55' 과목 소개 페이지[하버드대 수학과 홈페이지 캡처. 연합뉴스][하버드대 수학과 홈페이지 캡처. 연합뉴스] 미해결 수학 난제들이 인공지능(AI)에 의해 속속 풀리면서 '수학 위기론'이 대두되는 상황에서도 미국 명문 하버드대에서 가장 까다로운 과목으로 꼽히는 '수학 55' 강의를 올해 역대 최다인 70명의 수강 중이라고 월스트리트저널(WSJ)이 현지시간 14일 전했습니다. 보도에 따르면 '수학 55'는 하버드대 신...",
+          "guid": "AKR202612141427293Ad",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-13T23:48:47.000Z"
+          "isoDate": "2026-12-14T05:27:29.000Z"
         },
         {
-          "creator": "문승욱",
-          "title": "\"20초면 된다\"…독일서 선로 뛰어들어 시민 구조한 한국인",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214083815Dc9",
-          "pubDate": "Mon, 14 Dec 2026 08:38:16 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214083815Dc9_01_i.jpg\" alt=\"\"><span class=\"yna_title\">독일의 베를린 중앙역 모습. 본 기사 내용과 직접 관련 없음.</span><span class=\"yna_caption\">[베를린 AP=연합뉴스]</span><span class=\"yna_description\">[베를린 AP=연합뉴스]</span></div>\n독일 베를린에서 20대 한국인 유학생이 열차 선로에 떨어진 독일인 남성을 구해 독일 연방경찰로부터 감사 서한을 받은 사연이 알려졌습니다.\n\n한국일보 보도에 따르면 베를린의 한 대학에서 오페라 석사 과정을 밟고 있는 27살 최용현 씨는 현지시간 지난달 30일 오전 2시쯤 베를린 중앙역에서 기차에서 내리자마자 무언가 부딪히는 큰 소리를 들었습니다. 돌아보니 한 남성이 선로에 쓰러져 있었고, 터널 끝에서는 열차 불빛이 다가오고 있었습니다.\n\n평소 운동으로 체력을 다져온 최 씨는 '20초면 들어 올릴 수 있겠다'고 판단하고 가방을 내던진 채 선로로 뛰어내렸습니다. 최씨가 의식을 잃은 남성의 목덜미와 바지춤을 잡고 들어 올리자, 지켜보던 승객들이 승강장에서 받아 올렸습니다.\n\n열흘 뒤 최씨 집에 도착한 감사 편지에서 연방경찰은 \"자신의 생명까지 위협 받을 수 있는 상황에서 선로로 내려가 이 남성을 위험 구역에서 끌어냈다\"며 \"용기 있고 이타적인 행동에 진심으로 감사의 말씀을 드린다. 당신이 보여준 용기는 결코 당연한 것이 아니며 특별히 인정받아 마땅하다\"고 적으며 감사를 표했습니다.\n\n최씨는 한국일보와의 통화에서 \"헬스가 취미라 평소에 140㎏ 무게를 들고 데드리프트를 5~6회 반복하는데, 그래서 구할 수 있다는 자신감이 들었던 것 같다\"며 \"막상 구하고 나니 얼떨떨했다\"고 말했습니다.\n\n최씨의 선행이 알려지자 베를린 한인 사회에서는 \"청년의 용기가 누군가의 한평생을 구했다\", \"타지에서 국위선양 했다\", \"너무 자랑스럽다\"는 반응이 나왔습니다.\n\n특히 같은 날 일본 도쿄 JR 바쿠로초역에서는 중국인 유학생이 승강장 맨 앞에 서 있던 여대생을 선로로 밀어 숨지게 한 사건이 일어나, 두 사건이 대비되면서 최 씨의 사연은 더욱 큰 화제를 모았습니다.\n\n이를 계기로 25년 전 도쿄에서 선로에 떨어진 일본인을 구하려다 숨진 한국인 유학생 고(故) 이수현(당시 26세) 씨의 의로운 행동도 다시 주목 받고 있습니다.\n\n#독일 #베를린 #중앙역 #한국인 #유학생 #의인 #시민구조 #최용현\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n문승욱(winnerwook@yna.co.kr)",
-          "content:encodedSnippet": "독일의 베를린 중앙역 모습. 본 기사 내용과 직접 관련 없음.[베를린 AP=연합뉴스][베를린 AP=연합뉴스]\n독일 베를린에서 20대 한국인 유학생이 열차 선로에 떨어진 독일인 남성을 구해 독일 연방경찰로부터 감사 서한을 받은 사연이 알려졌습니다.\n\n한국일보 보도에 따르면 베를린의 한 대학에서 오페라 석사 과정을 밟고 있는 27살 최용현 씨는 현지시간 지난달 30일 오전 2시쯤 베를린 중앙역에서 기차에서 내리자마자 무언가 부딪히는 큰 소리를 들었습니다. 돌아보니 한 남성이 선로에 쓰러져 있었고, 터널 끝에서는 열차 불빛이 다가오고 있었습니다.\n\n평소 운동으로 체력을 다져온 최 씨는 '20초면 들어 올릴 수 있겠다'고 판단하고 가방을 내던진 채 선로로 뛰어내렸습니다. 최씨가 의식을 잃은 남성의 목덜미와 바지춤을 잡고 들어 올리자, 지켜보던 승객들이 승강장에서 받아 올렸습니다.\n\n열흘 뒤 최씨 집에 도착한 감사 편지에서 연방경찰은 \"자신의 생명까지 위협 받을 수 있는 상황에서 선로로 내려가 이 남성을 위험 구역에서 끌어냈다\"며 \"용기 있고 이타적인 행동에 진심으로 감사의 말씀을 드린다. 당신이 보여준 용기는 결코 당연한 것이 아니며 특별히 인정받아 마땅하다\"고 적으며 감사를 표했습니다.\n\n최씨는 한국일보와의 통화에서 \"헬스가 취미라 평소에 140㎏ 무게를 들고 데드리프트를 5~6회 반복하는데, 그래서 구할 수 있다는 자신감이 들었던 것 같다\"며 \"막상 구하고 나니 얼떨떨했다\"고 말했습니다.\n\n최씨의 선행이 알려지자 베를린 한인 사회에서는 \"청년의 용기가 누군가의 한평생을 구했다\", \"타지에서 국위선양 했다\", \"너무 자랑스럽다\"는 반응이 나왔습니다.\n\n특히 같은 날 일본 도쿄 JR 바쿠로초역에서는 중국인 유학생이 승강장 맨 앞에 서 있던 여대생을 선로로 밀어 숨지게 한 사건이 일어나, 두 사건이 대비되면서 최 씨의 사연은 더욱 큰 화제를 모았습니다.\n\n이를 계기로 25년 전 도쿄에서 선로에 떨어진 일본인을 구하려다 숨진 한국인 유학생 고(故) 이수현(당시 26세) 씨의 의로운 행동도 다시 주목 받고 있습니다.\n\n#독일 #베를린 #중앙역 #한국인 #유학생 #의인 #시민구조 #최용현\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n문승욱(winnerwook@yna.co.kr)",
+          "creator": "김태호",
+          "title": "[속보] 이 대통령, 한준호 행안부 장관 임명안 재가",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261214142121qZu",
+          "pubDate": "Mon, 14 Dec 2026 14:21:22 +0900",
+          "content:encoded": "이재명 대통령이 한준호 행정안전부 장관과 강유정 문화체육관광부 장관을 임명했습니다.\n\nG20 정상회의 참석차 미국을 방문 중인 이 대통령은 오늘 오전 국회에서 인사청문 보고서가 채택된 후 순방지에서 두 장관의 임명 동의안을 재가한 것입니다.\n\n자세한 내용은 이어지는 뉴스에서 전해드리겠습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김태호(klaudho@yna.co.kr)",
+          "content:encodedSnippet": "이재명 대통령이 한준호 행정안전부 장관과 강유정 문화체육관광부 장관을 임명했습니다.\n\nG20 정상회의 참석차 미국을 방문 중인 이 대통령은 오늘 오전 국회에서 인사청문 보고서가 채택된 후 순방지에서 두 장관의 임명 동의안을 재가한 것입니다.\n\n자세한 내용은 이어지는 뉴스에서 전해드리겠습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김태호(klaudho@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214083815Dc9_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261214/MYH20261214142121qZu.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "문승욱",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214083815Dc9#comments",
-          "content": "독일의 베를린 중앙역 모습. 본 기사 내용과 직접 관련 없음.[베를린 AP=연합뉴스][베를린 AP=연합뉴스] 독일 베를린에서 20대 한국인 유학생이 열차 선로에 떨어진 독일인 남성을 구해 독일 연방경찰로부터 감사 서한을 받은 사연이 알려졌습니다. 한국일보 보도에 따르면 베를린의 한 대학에서 오페라 석사 과정을 밟고 있는 27살 최용현 씨는 현지시간 지난달 30일 오전 2시쯤 베를린 중앙역에서 기차에서 내리자마자 무언가 부딪히는 큰 소리를 ...",
-          "contentSnippet": "독일의 베를린 중앙역 모습. 본 기사 내용과 직접 관련 없음.[베를린 AP=연합뉴스][베를린 AP=연합뉴스] 독일 베를린에서 20대 한국인 유학생이 열차 선로에 떨어진 독일인 남성을 구해 독일 연방경찰로부터 감사 서한을 받은 사연이 알려졌습니다. 한국일보 보도에 따르면 베를린의 한 대학에서 오페라 석사 과정을 밟고 있는 27살 최용현 씨는 현지시간 지난달 30일 오전 2시쯤 베를린 중앙역에서 기차에서 내리자마자 무언가 부딪히는 큰 소리를 ...",
-          "guid": "AKR20261214083815Dc9",
+          "dc:creator": "김태호",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261214142121qZu#comments",
+          "content": "이재명 대통령이 한준호 행정안전부 장관과 강유정 문화체육관광부 장관을 임명했습니다. G20 정상회의 참석차 미국을 방문 중인 이 대통령은 오늘 오전 국회에서 인사청문 보고서가 채택된 후 순방지에서 두 장관의 임명 동의안을 재가한 것입니다. 자세한 내용은 이어지는 뉴스에서 전해드리겠습니다. 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 김태호(klaudho@yna.co.kr)",
+          "contentSnippet": "이재명 대통령이 한준호 행정안전부 장관과 강유정 문화체육관광부 장관을 임명했습니다. G20 정상회의 참석차 미국을 방문 중인 이 대통령은 오늘 오전 국회에서 인사청문 보고서가 채택된 후 순방지에서 두 장관의 임명 동의안을 재가한 것입니다. 자세한 내용은 이어지는 뉴스에서 전해드리겠습니다. 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 김태호(klaudho@yna.co.kr)",
+          "guid": "MYH20261214142121qZu",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-13T23:38:16.000Z"
+          "isoDate": "2026-12-14T05:21:22.000Z"
+        },
+        {
+          "creator": "강은나래",
+          "title": "[속보] 이 대통령, 강유정 문체장관 후보 임명안 재가",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214141525nuB",
+          "pubDate": "Mon, 14 Dec 2026 14:15:28 +0900",
+          "content:encoded": "\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214141525nuB_01_i.jpg\" alt=\"\"><span class=\"yna_title\"></span><span class=\"yna_caption\">강유정 문화체육관광부 장관 후보자가 지난 11일 국회에서 열린 인사청문회에서 여야 위원들 질문에 답하고 있다. [연합뉴스 사진]</span><span class=\"yna_description\">강유정 문화체육관광부 장관 후보자가 지난 11일 국회에서 열린 인사청문회에서 여야 위원들 질문에 답하고 있다. [연합뉴스 사진]</span></div>\n\n\n\n#강유정 #문체부장관 #인사청문회\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강은나래(rae@yna.co.kr)",
+          "content:encodedSnippet": "강유정 문화체육관광부 장관 후보자가 지난 11일 국회에서 열린 인사청문회에서 여야 위원들 질문에 답하고 있다. [연합뉴스 사진]강유정 문화체육관광부 장관 후보자가 지난 11일 국회에서 열린 인사청문회에서 여야 위원들 질문에 답하고 있다. [연합뉴스 사진]\n\n\n\n#강유정 #문체부장관 #인사청문회\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강은나래(rae@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214141525nuB_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "강은나래",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214141525nuB#comments",
+          "content": "강유정 문화체육관광부 장관 후보자가 지난 11일 국회에서 열린 인사청문회에서 여야 위원들 질문에 답하고 있다. [연합뉴스 사진]강유정 문화체육관광부 장관 후보자가 지난 11일 국회에서 열린 인사청문회에서 여야 위원들 질문에 답하고 있다. [연합뉴스 사진] #강유정 #문체부장관 #인사청문회 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 강은나래(rae@yna.co.kr)",
+          "contentSnippet": "강유정 문화체육관광부 장관 후보자가 지난 11일 국회에서 열린 인사청문회에서 여야 위원들 질문에 답하고 있다. [연합뉴스 사진]강유정 문화체육관광부 장관 후보자가 지난 11일 국회에서 열린 인사청문회에서 여야 위원들 질문에 답하고 있다. [연합뉴스 사진] #강유정 #문체부장관 #인사청문회 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 강은나래(rae@yna.co.kr)",
+          "guid": "AKR20261214141525nuB",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-14T05:15:28.000Z"
+        },
+        {
+          "creator": "강은나래",
+          "title": "[속보] 이 대통령, 한준호 행안장관 후보자 임명",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214141406OBH",
+          "pubDate": "Mon, 14 Dec 2026 14:14:06 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214141406OBH_01_i.jpg\" alt=\"\"><span class=\"yna_title\">연합뉴스TV 속보(CG)</span><span class=\"yna_caption\"></span><span class=\"yna_description\"></span></div>\n\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강은나래(rae@yna.co.kr)",
+          "content:encodedSnippet": "연합뉴스TV 속보(CG)\n\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강은나래(rae@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214141406OBH_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "강은나래",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214141406OBH#comments",
+          "content": "연합뉴스TV 속보(CG) 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 강은나래(rae@yna.co.kr)",
+          "contentSnippet": "연합뉴스TV 속보(CG) 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 강은나래(rae@yna.co.kr)",
+          "guid": "AKR20261214141406OBH",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-14T05:14:06.000Z"
+        },
+        {
+          "creator": "이상현",
+          "title": "지난주 이어 또 폭설…강원 산지 내일까지 20㎝",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261214140535YJ8",
+          "pubDate": "Mon, 14 Dec 2026 14:05:38 +0900",
+          "content:encoded": "[앵커]\n\n지난주 1m 넘는 폭설이 쏟아졌던 강원 산지에 또다시 많은 눈이 내리고 있습니다.\n\n내일까지 많은 곳은 20㎝ 이상의 눈이 더 쌓일 것으로 예보돼 시설물 피해와 안전사고가 우려됩니다.\n\n이상현 기자입니다.\n\n[기자]\n\n지난주 내린 눈이 채 녹기도 전에 강원 산지에 또다시 폭설이 쏟아지고 있습니다.\n\n어제저녁 삼척과 정선 등 강원 중남부 산지에서 시작된 눈은 북부 산지와 동해안까지 확대됐습니다.\n\n오늘 오전까지 고성 향로봉에 36㎝, 설악산 34㎝, 인제 조침령에 25㎝의 눈이 새로 쌓였습니다.\n\n고성을 비롯해 인제와 홍천 산지에 대설경보가 내려졌습니다.\n\n강릉과 속초 등 동해안에도 대설주의보가 발효됐습니다.\n\n강원도와 각 시군은 밤부터 제설 장비와 인력을 투입해 주요 고갯길과 도로에 쌓인 눈을 치우고 있습니다.\n\n다행히 이렇다 할 피해는 없지만 추가로 많은 눈이 예보돼 긴장을 늦출 수 없는 상황입니다.\n\n내일 오후까지 강원 산지에는 최대 20㎝ 이상의 눈이 더 내리겠습니다.\n\n강원 동해안에도 많은 곳은 10㎝의 눈이 더 쌓일 전망입니다.\n\n특히 지난주에 이어 이번에도 수분을 많이 머금은 무거운 습설이 내리고 있습니다.\n\n이미 많은 눈이 쌓여 있는 만큼 비닐하우스와 축사 등 시설물 붕괴나 나무 쓰러짐 피해에 각별히 주의해야 합니다.\n\n산간도로를 지나는 운전자들은 월동장비를 갖추고 평소보다 속도를 줄이는 등 안전운전에 신경써야 합니다.\n\n연합뉴스TV 이상현입니다.\n\n[영상편집 심지미]\n\n#눈 #폭설 #습설 #대설특보 #대설주의보 #강원도 #산지 #제설 #대설경보\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이상현(idealtype@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n지난주 1m 넘는 폭설이 쏟아졌던 강원 산지에 또다시 많은 눈이 내리고 있습니다.\n\n내일까지 많은 곳은 20㎝ 이상의 눈이 더 쌓일 것으로 예보돼 시설물 피해와 안전사고가 우려됩니다.\n\n이상현 기자입니다.\n\n[기자]\n\n지난주 내린 눈이 채 녹기도 전에 강원 산지에 또다시 폭설이 쏟아지고 있습니다.\n\n어제저녁 삼척과 정선 등 강원 중남부 산지에서 시작된 눈은 북부 산지와 동해안까지 확대됐습니다.\n\n오늘 오전까지 고성 향로봉에 36㎝, 설악산 34㎝, 인제 조침령에 25㎝의 눈이 새로 쌓였습니다.\n\n고성을 비롯해 인제와 홍천 산지에 대설경보가 내려졌습니다.\n\n강릉과 속초 등 동해안에도 대설주의보가 발효됐습니다.\n\n강원도와 각 시군은 밤부터 제설 장비와 인력을 투입해 주요 고갯길과 도로에 쌓인 눈을 치우고 있습니다.\n\n다행히 이렇다 할 피해는 없지만 추가로 많은 눈이 예보돼 긴장을 늦출 수 없는 상황입니다.\n\n내일 오후까지 강원 산지에는 최대 20㎝ 이상의 눈이 더 내리겠습니다.\n\n강원 동해안에도 많은 곳은 10㎝의 눈이 더 쌓일 전망입니다.\n\n특히 지난주에 이어 이번에도 수분을 많이 머금은 무거운 습설이 내리고 있습니다.\n\n이미 많은 눈이 쌓여 있는 만큼 비닐하우스와 축사 등 시설물 붕괴나 나무 쓰러짐 피해에 각별히 주의해야 합니다.\n\n산간도로를 지나는 운전자들은 월동장비를 갖추고 평소보다 속도를 줄이는 등 안전운전에 신경써야 합니다.\n\n연합뉴스TV 이상현입니다.\n\n[영상편집 심지미]\n\n#눈 #폭설 #습설 #대설특보 #대설주의보 #강원도 #산지 #제설 #대설경보\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이상현(idealtype@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261214/MYH20261214140535YJ8.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "이상현",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261214140535YJ8#comments",
+          "content": "[앵커] 지난주 1m 넘는 폭설이 쏟아졌던 강원 산지에 또다시 많은 눈이 내리고 있습니다. 내일까지 많은 곳은 20㎝ 이상의 눈이 더 쌓일 것으로 예보돼 시설물 피해와 안전사고가 우려됩니다. 이상현 기자입니다. [기자] 지난주 내린 눈이 채 녹기도 전에 강원 산지에 또다시 폭설이 쏟아지고 있습니다. 어제저녁 삼척과 정선 등 강원 중남부 산지에서 시작된 눈은 북부 산지와 동해안까지 확대됐습니다. 오늘 오전까지 고성 향로봉에 36㎝, 설악산 ...",
+          "contentSnippet": "[앵커] 지난주 1m 넘는 폭설이 쏟아졌던 강원 산지에 또다시 많은 눈이 내리고 있습니다. 내일까지 많은 곳은 20㎝ 이상의 눈이 더 쌓일 것으로 예보돼 시설물 피해와 안전사고가 우려됩니다. 이상현 기자입니다. [기자] 지난주 내린 눈이 채 녹기도 전에 강원 산지에 또다시 폭설이 쏟아지고 있습니다. 어제저녁 삼척과 정선 등 강원 중남부 산지에서 시작된 눈은 북부 산지와 동해안까지 확대됐습니다. 오늘 오전까지 고성 향로봉에 36㎝, 설악산 ...",
+          "guid": "MYH20261214140535YJ8",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-14T05:05:38.000Z"
+        },
+        {
+          "creator": "차재민",
+          "title": "[경제읽기] '삼전닉스' 시총 절반 아래 뚝…반도체 회복은?",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261214140133fPD",
+          "pubDate": "Mon, 14 Dec 2026 14:01:34 +0900",
+          "content:encoded": "&lt;출연 : 김대호 글로벌이코노믹연구소장&gt;\n\n경제 현안을 보다 쉽게 풀어보는 '경제읽기' 시간입니다.\n\n오늘도 다양한 경제 이슈들, 김대호 글로벌이코노믹연구소장 모시고 이야기 나눠보겠습니다.\n\n&lt;질문 1&gt; 증시 소식 짚어보겠습니다. 지난 금요일 5% 넘게 급락했던 코스피가 오늘은 장 초반 2%대 반등하면서 5,100선(수치 확인)을 회복했습니다. 지난 주말 뉴욕증시에서 기술주가 반등한 데다 국제유가까지 급락하면서 투자심리가 살아나는 모습인데요. 다만 외국인은 여전히 매도세를 이어가고 있습니다. 오늘 시황은 어떻게 보시고, 이번 주 주목할 만한 이벤트는 무엇일까요?\n\n&lt;질문 2&gt; 가상자산 소식도 짚어보겠습니다. 흔히 코인 투자라고 하면 2030세대가 주도할 것 같은데, 실제로는 4050세대가 가장 많이 보유하고 있다고 합니다. 국내 5대 거래소에 있는 가상자산 72조 원 가운데 60%가 넘는 43조 원을 40대와 50대가 보유하고 있는데요. 게다가 60대 이상의 평균 보유액은 20대 이하의 10배에 달한다고 합니다. 대부분 노후자금일 텐데, 중장년층이 가상자산에 투자하는 이유는 뭐라고 보시고, 주의할 점은 무엇일까요?\n\n&lt;질문 3&gt; 정년 연장 관련 소식도 짚어보겠습니다. 법정 정년을 60세에서 65세로 늘리면 근로자와 은퇴자 모두 소비 여력이 커지고, 정부의 재정 부담도 줄어든다는 한국은행 연구 결과가 나왔습니다. 지난해 한은은 정년을 연장하면 청년 일자리가 줄어들 수 있다며 퇴직 후 재고용이 바람직하다고 했는데, 이번 결과는 다르거든요. 어떻게 해석해야 할까요?\n\n&lt;질문 4&gt; 연말연시에 택배 이용하는 분들 많으실 텐데, 금융당국이 스미싱 사기 주의보를 내렸습니다. 택배 배송비 4천 원을 결제하려다 270만 원이 결제되는 피해가 발생한 건데요. 교통범칙금 1만 5천 원을 내려다 650만 원이 결제된 사례도 있다고 합니다. 스미싱 수법이 갈수록 교묘하고 다양해지는데, 피해를 막을 방법이 있을까요?\n\n&lt;질문 5&gt; 이재용 삼성전자 회장의 자녀들이 연일 화제입니다. 지난주에 장남 이지호 중위가 중동 파병에 자원했다는 소식 전해드렸는데요. 이번에는 장녀 이원주 씨가 삼성전자가 아닌 미국 구글에 입사했다고 합니다. 구글은 삼성전자의 주요 고객사이면서 경쟁사인데요. 이원주 씨가 첫 직장으로 구글을 선택한 이유는 뭐라고 보세요? 앞으로 삼성전자 경영에 참여할 가능성도 있다고 보세요?\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n차재민(jmcha@yna.co.kr)",
+          "content:encodedSnippet": "<출연 : 김대호 글로벌이코노믹연구소장>\n\n경제 현안을 보다 쉽게 풀어보는 '경제읽기' 시간입니다.\n\n오늘도 다양한 경제 이슈들, 김대호 글로벌이코노믹연구소장 모시고 이야기 나눠보겠습니다.\n\n<질문 1> 증시 소식 짚어보겠습니다. 지난 금요일 5% 넘게 급락했던 코스피가 오늘은 장 초반 2%대 반등하면서 5,100선(수치 확인)을 회복했습니다. 지난 주말 뉴욕증시에서 기술주가 반등한 데다 국제유가까지 급락하면서 투자심리가 살아나는 모습인데요. 다만 외국인은 여전히 매도세를 이어가고 있습니다. 오늘 시황은 어떻게 보시고, 이번 주 주목할 만한 이벤트는 무엇일까요?\n\n<질문 2> 가상자산 소식도 짚어보겠습니다. 흔히 코인 투자라고 하면 2030세대가 주도할 것 같은데, 실제로는 4050세대가 가장 많이 보유하고 있다고 합니다. 국내 5대 거래소에 있는 가상자산 72조 원 가운데 60%가 넘는 43조 원을 40대와 50대가 보유하고 있는데요. 게다가 60대 이상의 평균 보유액은 20대 이하의 10배에 달한다고 합니다. 대부분 노후자금일 텐데, 중장년층이 가상자산에 투자하는 이유는 뭐라고 보시고, 주의할 점은 무엇일까요?\n\n<질문 3> 정년 연장 관련 소식도 짚어보겠습니다. 법정 정년을 60세에서 65세로 늘리면 근로자와 은퇴자 모두 소비 여력이 커지고, 정부의 재정 부담도 줄어든다는 한국은행 연구 결과가 나왔습니다. 지난해 한은은 정년을 연장하면 청년 일자리가 줄어들 수 있다며 퇴직 후 재고용이 바람직하다고 했는데, 이번 결과는 다르거든요. 어떻게 해석해야 할까요?\n\n<질문 4> 연말연시에 택배 이용하는 분들 많으실 텐데, 금융당국이 스미싱 사기 주의보를 내렸습니다. 택배 배송비 4천 원을 결제하려다 270만 원이 결제되는 피해가 발생한 건데요. 교통범칙금 1만 5천 원을 내려다 650만 원이 결제된 사례도 있다고 합니다. 스미싱 수법이 갈수록 교묘하고 다양해지는데, 피해를 막을 방법이 있을까요?\n\n<질문 5> 이재용 삼성전자 회장의 자녀들이 연일 화제입니다. 지난주에 장남 이지호 중위가 중동 파병에 자원했다는 소식 전해드렸는데요. 이번에는 장녀 이원주 씨가 삼성전자가 아닌 미국 구글에 입사했다고 합니다. 구글은 삼성전자의 주요 고객사이면서 경쟁사인데요. 이원주 씨가 첫 직장으로 구글을 선택한 이유는 뭐라고 보세요? 앞으로 삼성전자 경영에 참여할 가능성도 있다고 보세요?\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n차재민(jmcha@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261214/MYH20261214140133fPD.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "차재민",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261214140133fPD#comments",
+          "content": "&lt;출연 : 김대호 글로벌이코노믹연구소장&gt; 경제 현안을 보다 쉽게 풀어보는 '경제읽기' 시간입니다. 오늘도 다양한 경제 이슈들, 김대호 글로벌이코노믹연구소장 모시고 이야기 나눠보겠습니다. &lt;질문 1&gt; 증시 소식 짚어보겠습니다. 지난 금요일 5% 넘게 급락했던 코스피가 오늘은 장 초반 2%대 반등하면서 5,100선(수치 확인)을 회복했습니다. 지난 주말 뉴욕증시에서 기술주가 반등한 데다 국제유가까지 급락하면서 투자심리가 ...",
+          "contentSnippet": "<출연 : 김대호 글로벌이코노믹연구소장> 경제 현안을 보다 쉽게 풀어보는 '경제읽기' 시간입니다. 오늘도 다양한 경제 이슈들, 김대호 글로벌이코노믹연구소장 모시고 이야기 나눠보겠습니다. <질문 1> 증시 소식 짚어보겠습니다. 지난 금요일 5% 넘게 급락했던 코스피가 오늘은 장 초반 2%대 반등하면서 5,100선(수치 확인)을 회복했습니다. 지난 주말 뉴욕증시에서 기술주가 반등한 데다 국제유가까지 급락하면서 투자심리가 ...",
+          "guid": "MYH20261214140133fPD",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-14T05:01:34.000Z"
+        },
+        {
+          "creator": "최다훈",
+          "title": "한의원 18곳 돌며 진료비 안 내고 도주…70대 구속",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214135915mW4",
+          "pubDate": "Mon, 14 Dec 2026 13:59:16 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214135915mW4_01_i.jpg\" alt=\"\"><span class=\"yna_title\">대전유성경찰서</span><span class=\"yna_caption\">[연합뉴스 제공]</span><span class=\"yna_description\">[연합뉴스 제공]</span></div>\n한의원 18곳에서 입원 치료를 받은 후 진료비 1,357만 원을 내지 않고 달아난 혐의로 70대 남성이 구속됐습니다.\n\n대전유성경찰서에 따르면 A씨는 지난 4월부터 이달까지 대전과 충남 등지의 한의원에서 열흘에서 2주가량 입원한 뒤 진료비 본인부담금을 내지 않고 몰래 빠져나간 혐의를 받습니다.\n\n경찰은 A씨가 숙식을 해결하려고 이 같은 일을 반복한 것으로 보고 있습니다.\n\n피해 한의원의 신고를 받은 경찰은 CCTV를 분석해 A씨를 특정하고 대한한의사협회에 협조를 요청해 지난 7일 충남 천안의 한 한의원에 입원해 있던 A씨를 체포해 지난 9일 구속했습니다.\n\n경찰은 국민건강보험공단 진료기록을 분석해 신고되지 않았던 피해 11건도 확인했으며 추가 범행 여부를 조사한 뒤 오는 15일 A씨를 공소청에 송치할 예정입니다.\n\n#한의원 #먹튀\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n최다훈(hoon@yna.co.kr)",
+          "content:encodedSnippet": "대전유성경찰서[연합뉴스 제공][연합뉴스 제공]\n한의원 18곳에서 입원 치료를 받은 후 진료비 1,357만 원을 내지 않고 달아난 혐의로 70대 남성이 구속됐습니다.\n\n대전유성경찰서에 따르면 A씨는 지난 4월부터 이달까지 대전과 충남 등지의 한의원에서 열흘에서 2주가량 입원한 뒤 진료비 본인부담금을 내지 않고 몰래 빠져나간 혐의를 받습니다.\n\n경찰은 A씨가 숙식을 해결하려고 이 같은 일을 반복한 것으로 보고 있습니다.\n\n피해 한의원의 신고를 받은 경찰은 CCTV를 분석해 A씨를 특정하고 대한한의사협회에 협조를 요청해 지난 7일 충남 천안의 한 한의원에 입원해 있던 A씨를 체포해 지난 9일 구속했습니다.\n\n경찰은 국민건강보험공단 진료기록을 분석해 신고되지 않았던 피해 11건도 확인했으며 추가 범행 여부를 조사한 뒤 오는 15일 A씨를 공소청에 송치할 예정입니다.\n\n#한의원 #먹튀\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n최다훈(hoon@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR20261214135915mW4_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "최다훈",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214135915mW4#comments",
+          "content": "대전유성경찰서[연합뉴스 제공][연합뉴스 제공] 한의원 18곳에서 입원 치료를 받은 후 진료비 1,357만 원을 내지 않고 달아난 혐의로 70대 남성이 구속됐습니다. 대전유성경찰서에 따르면 A씨는 지난 4월부터 이달까지 대전과 충남 등지의 한의원에서 열흘에서 2주가량 입원한 뒤 진료비 본인부담금을 내지 않고 몰래 빠져나간 혐의를 받습니다. 경찰은 A씨가 숙식을 해결하려고 이 같은 일을 반복한 것으로 보고 있습니다. 피해 한의원의 신고를 받은...",
+          "contentSnippet": "대전유성경찰서[연합뉴스 제공][연합뉴스 제공] 한의원 18곳에서 입원 치료를 받은 후 진료비 1,357만 원을 내지 않고 달아난 혐의로 70대 남성이 구속됐습니다. 대전유성경찰서에 따르면 A씨는 지난 4월부터 이달까지 대전과 충남 등지의 한의원에서 열흘에서 2주가량 입원한 뒤 진료비 본인부담금을 내지 않고 몰래 빠져나간 혐의를 받습니다. 경찰은 A씨가 숙식을 해결하려고 이 같은 일을 반복한 것으로 보고 있습니다. 피해 한의원의 신고를 받은...",
+          "guid": "AKR20261214135915mW4",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-14T04:59:16.000Z"
         },
         {
           "creator": "강지수",
-          "title": "김주형-유해란, 혼성 골프대회 공동 8위…한국 선수끼리 첫 출전",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214083511OqD",
-          "pubDate": "Mon, 14 Dec 2026 08:35:13 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214083511OqD_01_i.jpg\" alt=\"\"><span class=\"yna_title\">17번 홀에서 버디를 따낸 뒤 기뻐하는 김주형(왼쪽)과 유해란</span><span class=\"yna_caption\">[Getty Images via AFP=연합뉴스. 재판매 및 DB 금지]</span><span class=\"yna_description\">[Getty Images via AFP=연합뉴스. 재판매 및 DB 금지]</span></div>\n\n\n한국 골프의 간판 김주형과 유해란이 미국프로골프(PGA) 투어와 미국여자프로골프(LPGA) 투어가 함께 개최한 혼성 대회에서 공동 8위에 올랐습니다.\n\n김주형-유해란 조는 미국 플로리다주 네이플스의 티뷰론 골프클럽에서 열린 그랜트 손턴 인비테이셔널(총상금 410만 달러) 최종 3라운드에서 버디 8개와 보기 1개를 묶어 7언더파 65타를 기록했습니다.\n\n최종 합계 21언더파 195타를 적어낸 두 선수는 라이언 제라드-노예림 조와 함께 16개 팀 가운데 공동 8위로 대회를 마쳤습니다.\n\n한국 선수끼리 한 팀을 이뤄 이 대회에 출전한 것은 이번이 처음입니다.\n\n우승은 잉글랜드의 앨릭스 피츠패트릭-로티 워드 조에게 돌아갔습니다.\n\n전날 단독 선두로 올라선 두 선수는 최종 라운드에서도 7타를 줄여 합계 28언더파 188타로 정상에 올랐습니다.\n\n지난해 앤드루 노백-로런 코글린 조가 세운 대회 최저타 기록과 같은 성적입니다.\n\n피츠패트릭은 올해 4월 PGA 투어 취리히 클래식에 이어 이번 대회까지 제패하며 한 해 두 차례 단체전 우승을 차지했습니다.\n\n한 선수가 한 해 두 번의 단체전에서 우승한 것은 지난해 노백에 이어 역대 두 번째입니다.\n\n지난해 우승팀 노백-코글린 조는 합계 15언더파로 공동 12위에 머물렀습니다.\n\n#프로골프 #PGA #LPGA #김주형 #유해란 #손턴\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강지수(jisurimasuri@yna.co.kr)",
-          "content:encodedSnippet": "17번 홀에서 버디를 따낸 뒤 기뻐하는 김주형(왼쪽)과 유해란[Getty Images via AFP=연합뉴스. 재판매 및 DB 금지][Getty Images via AFP=연합뉴스. 재판매 및 DB 금지]\n\n\n한국 골프의 간판 김주형과 유해란이 미국프로골프(PGA) 투어와 미국여자프로골프(LPGA) 투어가 함께 개최한 혼성 대회에서 공동 8위에 올랐습니다.\n\n김주형-유해란 조는 미국 플로리다주 네이플스의 티뷰론 골프클럽에서 열린 그랜트 손턴 인비테이셔널(총상금 410만 달러) 최종 3라운드에서 버디 8개와 보기 1개를 묶어 7언더파 65타를 기록했습니다.\n\n최종 합계 21언더파 195타를 적어낸 두 선수는 라이언 제라드-노예림 조와 함께 16개 팀 가운데 공동 8위로 대회를 마쳤습니다.\n\n한국 선수끼리 한 팀을 이뤄 이 대회에 출전한 것은 이번이 처음입니다.\n\n우승은 잉글랜드의 앨릭스 피츠패트릭-로티 워드 조에게 돌아갔습니다.\n\n전날 단독 선두로 올라선 두 선수는 최종 라운드에서도 7타를 줄여 합계 28언더파 188타로 정상에 올랐습니다.\n\n지난해 앤드루 노백-로런 코글린 조가 세운 대회 최저타 기록과 같은 성적입니다.\n\n피츠패트릭은 올해 4월 PGA 투어 취리히 클래식에 이어 이번 대회까지 제패하며 한 해 두 차례 단체전 우승을 차지했습니다.\n\n한 선수가 한 해 두 번의 단체전에서 우승한 것은 지난해 노백에 이어 역대 두 번째입니다.\n\n지난해 우승팀 노백-코글린 조는 합계 15언더파로 공동 12위에 머물렀습니다.\n\n#프로골프 #PGA #LPGA #김주형 #유해란 #손턴\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강지수(jisurimasuri@yna.co.kr)",
+          "title": "김상수, KT와 최대 3년 18억원에 FA 계약…동행 지속",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR202612141358013JG",
+          "pubDate": "Mon, 14 Dec 2026 13:58:03 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR202612141358013JG_01_i.jpg\" alt=\"\"><span class=\"yna_title\">KT 위즈, 김상수와 2＋1년, 최대 18억원에 FA 계약</span><span class=\"yna_caption\">[ KT 위즈 제공]</span><span class=\"yna_description\">[ KT 위즈 제공]</span></div>\n\n프로야구 KT 위즈가 베테랑 내야수 김상수와 FA 계약을 맺고 동행을 이어갑니다.\n\nKT는 14일 자유계약선수(FA) 내야수 김상수와 계약기간 2+1년, 계약금 6억 원, 총 연봉 9억 원, 인센티브 3억 원 등 총액 최대 18억 원에 계약했다고 밝습니다.\n\n2009년 삼성에서 데뷔한 김상수는 국가대표 유격수 출신으로, 2023년 KT에 합류했습니다.\n\n통산 2,038경기에서 타율 0.271을 기록하며 내야진의 중심을 잡아왔던 김상수는 올시즌131경기에 출전해 타율 0.282, 41타점, 49득점, 출루율 0.378을 기록하며 공수에서 안정적인 활약을 펼쳤습니다.\n\n나도현 KT 위즈 단장은 \"김상수는 3할7푼8리의 높은 출루율을 기록했고, 안정적인 수비를 갖춘 베테랑 내야수다. 팀에 꼭 필요한 자원인 만큼, 앞으로도 경험을 바탕으로 내야진의 중심을 잡아 주길 기대한다\"고 밝혔습니다.\n\n김상수는 \"또 한 번 좋은 조건으로 계약해준 구단에 감사하다. 계속 KT 유니폼을 입고 뛸 수 있어서 기쁘고, 두 번째 우승에 기여할 수 있도록 노력하겠다\"고 각오를 전했습니다.\n\n#프로야구 #ktwiz #김상수\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강지수(jisurimasuri@yna.co.kr)",
+          "content:encodedSnippet": "KT 위즈, 김상수와 2＋1년, 최대 18억원에 FA 계약[ KT 위즈 제공][ KT 위즈 제공]\n\n프로야구 KT 위즈가 베테랑 내야수 김상수와 FA 계약을 맺고 동행을 이어갑니다.\n\nKT는 14일 자유계약선수(FA) 내야수 김상수와 계약기간 2+1년, 계약금 6억 원, 총 연봉 9억 원, 인센티브 3억 원 등 총액 최대 18억 원에 계약했다고 밝습니다.\n\n2009년 삼성에서 데뷔한 김상수는 국가대표 유격수 출신으로, 2023년 KT에 합류했습니다.\n\n통산 2,038경기에서 타율 0.271을 기록하며 내야진의 중심을 잡아왔던 김상수는 올시즌131경기에 출전해 타율 0.282, 41타점, 49득점, 출루율 0.378을 기록하며 공수에서 안정적인 활약을 펼쳤습니다.\n\n나도현 KT 위즈 단장은 \"김상수는 3할7푼8리의 높은 출루율을 기록했고, 안정적인 수비를 갖춘 베테랑 내야수다. 팀에 꼭 필요한 자원인 만큼, 앞으로도 경험을 바탕으로 내야진의 중심을 잡아 주길 기대한다\"고 밝혔습니다.\n\n김상수는 \"또 한 번 좋은 조건으로 계약해준 구단에 감사하다. 계속 KT 유니폼을 입고 뛸 수 있어서 기쁘고, 두 번째 우승에 기여할 수 있도록 노력하겠다\"고 각오를 전했습니다.\n\n#프로야구 #ktwiz #김상수\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강지수(jisurimasuri@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214083511OqD_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261214/AKR202612141358013JG_01_i.jpg",
             "type": "image/jpeg"
           },
           "dc:creator": "강지수",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214083511OqD#comments",
-          "content": "17번 홀에서 버디를 따낸 뒤 기뻐하는 김주형(왼쪽)과 유해란[Getty Images via AFP=연합뉴스. 재판매 및 DB 금지][Getty Images via AFP=연합뉴스. 재판매 및 DB 금지] 한국 골프의 간판 김주형과 유해란이 미국프로골프(PGA) 투어와 미국여자프로골프(LPGA) 투어가 함께 개최한 혼성 대회에서 공동 8위에 올랐습니다. 김주형-유해란 조는 미국 플로리다주 네이플스의 티뷰론 골프클럽에서 열린 그랜트 손턴 인...",
-          "contentSnippet": "17번 홀에서 버디를 따낸 뒤 기뻐하는 김주형(왼쪽)과 유해란[Getty Images via AFP=연합뉴스. 재판매 및 DB 금지][Getty Images via AFP=연합뉴스. 재판매 및 DB 금지] 한국 골프의 간판 김주형과 유해란이 미국프로골프(PGA) 투어와 미국여자프로골프(LPGA) 투어가 함께 개최한 혼성 대회에서 공동 8위에 올랐습니다. 김주형-유해란 조는 미국 플로리다주 네이플스의 티뷰론 골프클럽에서 열린 그랜트 손턴 인...",
-          "guid": "AKR20261214083511OqD",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR202612141358013JG#comments",
+          "content": "KT 위즈, 김상수와 2＋1년, 최대 18억원에 FA 계약[ KT 위즈 제공][ KT 위즈 제공] 프로야구 KT 위즈가 베테랑 내야수 김상수와 FA 계약을 맺고 동행을 이어갑니다. KT는 14일 자유계약선수(FA) 내야수 김상수와 계약기간 2+1년, 계약금 6억 원, 총 연봉 9억 원, 인센티브 3억 원 등 총액 최대 18억 원에 계약했다고 밝습니다. 2009년 삼성에서 데뷔한 김상수는 국가대표 유격수 출신으로, 2023년 KT에 합류했습...",
+          "contentSnippet": "KT 위즈, 김상수와 2＋1년, 최대 18억원에 FA 계약[ KT 위즈 제공][ KT 위즈 제공] 프로야구 KT 위즈가 베테랑 내야수 김상수와 FA 계약을 맺고 동행을 이어갑니다. KT는 14일 자유계약선수(FA) 내야수 김상수와 계약기간 2+1년, 계약금 6억 원, 총 연봉 9억 원, 인센티브 3억 원 등 총액 최대 18억 원에 계약했다고 밝습니다. 2009년 삼성에서 데뷔한 김상수는 국가대표 유격수 출신으로, 2023년 KT에 합류했습...",
+          "guid": "AKR202612141358013JG",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-13T23:35:13.000Z"
+          "isoDate": "2026-12-14T04:58:03.000Z"
         },
         {
-          "creator": "이초원",
-          "title": "김민재 빠진 뮌헨, 정규리그 첫 패배…호펜하임에 1-3 패",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214082310fmq",
-          "pubDate": "Mon, 14 Dec 2026 08:23:12 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214082310fmq_01_i.jpg\" alt=\"\"><span class=\"yna_title\">슬라비아 프라하의 무바라크 술레이만과 경합하는 김민재</span><span class=\"yna_caption\">[EPA=연합뉴스]</span><span class=\"yna_description\">[EPA=연합뉴스]</span></div>\n수비수 김민재가 결장한 독일 프로축구 분데스리가 바이에른 뮌헨이 이번 시즌 첫 패배를 안았습니다.\n\n뮌헨은 14일(한국시간) 호펜하임과 2026-2027 분데스리가 13라운드 원정에서 1-3으로 패했습니다.\n\n이날 패배로 뮌헨은 개막 이후 이어진 무패 행진을 마무리했습니다.\n\n슬라비아 프라하전에서 풀타임을 소화했던 뮌헨 수비수 김민재는 이날 교체 명단에 이름을 올렸지만 출전하지 못했습니다.\n\n전반 19분, 호펜하임에 선제골을 내준 뮌헨은 전반 29분 동점 골을 터뜨리며 전반을 1-1로 마쳤습니다. 하지만 후반, 수비에서 약점을 드러내며 2골을 허용했고 끝내 승리를 내줬습니다.\n\n#김민재 #분데스리가\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이초원(grass@yna.co.kr)",
-          "content:encodedSnippet": "슬라비아 프라하의 무바라크 술레이만과 경합하는 김민재[EPA=연합뉴스][EPA=연합뉴스]\n수비수 김민재가 결장한 독일 프로축구 분데스리가 바이에른 뮌헨이 이번 시즌 첫 패배를 안았습니다.\n\n뮌헨은 14일(한국시간) 호펜하임과 2026-2027 분데스리가 13라운드 원정에서 1-3으로 패했습니다.\n\n이날 패배로 뮌헨은 개막 이후 이어진 무패 행진을 마무리했습니다.\n\n슬라비아 프라하전에서 풀타임을 소화했던 뮌헨 수비수 김민재는 이날 교체 명단에 이름을 올렸지만 출전하지 못했습니다.\n\n전반 19분, 호펜하임에 선제골을 내준 뮌헨은 전반 29분 동점 골을 터뜨리며 전반을 1-1로 마쳤습니다. 하지만 후반, 수비에서 약점을 드러내며 2골을 허용했고 끝내 승리를 내줬습니다.\n\n#김민재 #분데스리가\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이초원(grass@yna.co.kr)",
+          "creator": "박지운",
+          "title": "'언론사 단전·단수' 이상민 징역 9년…내란 재판 첫 확정판결",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261214135134ct8",
+          "pubDate": "Mon, 14 Dec 2026 13:51:36 +0900",
+          "content:encoded": "[앵커]\n\n12.3 비상계엄 당시 언론사 단전단수 지시를 전달한 이상민 전 장관이 대법원에서 징역 9년을 확정 받았습니다.\n\n12.3 계엄 관련 대법원에서 나온 첫 내란 확정판결인데요.\n\n박지운 기자입니다.\n\n[기자]\n\n대법원이 이상민 전 행정안전부 장관 내란중요임무종사 혐의 등 상고심에서, 징역 9년을 선고한 2심 판결을 확정했습니다.\n\n비상계엄 관련 내란죄 사건 가운데 처음으로 나온 확정 판결입니다.\n\n먼저, 비상계엄 당시 윤석열 전 대통령으로부터 언론사 단전·단수 지시를 받고 소방청장에게 협조를 지시해 내란에 가담한 혐의는 유죄 판결이 유지됐습니다.\n\n대법은 이 전 장관이 담당한 임무가 전체 내란에서 중요한 비중과 의미를 갖고 있었고 폭동 행위와도 밀접하게 관련돼 있다고 지적했습니다.\n\n윤 전 대통령 탄핵심판 변론에서 \"지시를 받은 적도, 지시를 한 적도 없다\"고 허위 증언한 혐의도 유죄가 유지됐습니다.\n\n하지만 \"윤 전 대통령이 최상목 전 부총리에게 계엄 관련 문건을 전달하는 걸 보지 못했다\"고 허위 증언한 부분은 무죄가 나왔는데, 대법은 \"객관적 사실에 반하거나 기억에 어긋나는 허위 진술이라고 단정할 수 없다\"고 판시했습니다.\n\n직권남용 부분도 무죄가 유지됐는데, 실제로 일선 소방서에 단전·단수 관련 준비태세가 갖춰지지 않았고, 소방청장이 의무에 없는 일을 하게 하지 않았다는 겁니다.\n\n선고 후 내란특검은 이번 판결에 대해 \"비상계엄이 내란인지를 두고 벌어진 논란에 대법원이 마침표를 찍었다\"고 의의를 밝혔습니다.\n\n한편 이 사건은 당초 전원합의체에 회부돼 있었는데, 소부인 2부에서 결론이 나왔습니다.\n\n대법은 내규상 사건 재회부가 가능한 점을 짚으며 앞선 전합 기일 주요 쟁점과 결론에 관해 의견이 모아졌다고 이유를 설명했습니다.\n\n연합뉴스TV 박지운입니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박지운(zwoonie@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n12.3 비상계엄 당시 언론사 단전단수 지시를 전달한 이상민 전 장관이 대법원에서 징역 9년을 확정 받았습니다.\n\n12.3 계엄 관련 대법원에서 나온 첫 내란 확정판결인데요.\n\n박지운 기자입니다.\n\n[기자]\n\n대법원이 이상민 전 행정안전부 장관 내란중요임무종사 혐의 등 상고심에서, 징역 9년을 선고한 2심 판결을 확정했습니다.\n\n비상계엄 관련 내란죄 사건 가운데 처음으로 나온 확정 판결입니다.\n\n먼저, 비상계엄 당시 윤석열 전 대통령으로부터 언론사 단전·단수 지시를 받고 소방청장에게 협조를 지시해 내란에 가담한 혐의는 유죄 판결이 유지됐습니다.\n\n대법은 이 전 장관이 담당한 임무가 전체 내란에서 중요한 비중과 의미를 갖고 있었고 폭동 행위와도 밀접하게 관련돼 있다고 지적했습니다.\n\n윤 전 대통령 탄핵심판 변론에서 \"지시를 받은 적도, 지시를 한 적도 없다\"고 허위 증언한 혐의도 유죄가 유지됐습니다.\n\n하지만 \"윤 전 대통령이 최상목 전 부총리에게 계엄 관련 문건을 전달하는 걸 보지 못했다\"고 허위 증언한 부분은 무죄가 나왔는데, 대법은 \"객관적 사실에 반하거나 기억에 어긋나는 허위 진술이라고 단정할 수 없다\"고 판시했습니다.\n\n직권남용 부분도 무죄가 유지됐는데, 실제로 일선 소방서에 단전·단수 관련 준비태세가 갖춰지지 않았고, 소방청장이 의무에 없는 일을 하게 하지 않았다는 겁니다.\n\n선고 후 내란특검은 이번 판결에 대해 \"비상계엄이 내란인지를 두고 벌어진 논란에 대법원이 마침표를 찍었다\"고 의의를 밝혔습니다.\n\n한편 이 사건은 당초 전원합의체에 회부돼 있었는데, 소부인 2부에서 결론이 나왔습니다.\n\n대법은 내규상 사건 재회부가 가능한 점을 짚으며 앞선 전합 기일 주요 쟁점과 결론에 관해 의견이 모아졌다고 이유를 설명했습니다.\n\n연합뉴스TV 박지운입니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박지운(zwoonie@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214082310fmq_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261214/MYH20261214135134ct8.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "이초원",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214082310fmq#comments",
-          "content": "슬라비아 프라하의 무바라크 술레이만과 경합하는 김민재[EPA=연합뉴스][EPA=연합뉴스] 수비수 김민재가 결장한 독일 프로축구 분데스리가 바이에른 뮌헨이 이번 시즌 첫 패배를 안았습니다. 뮌헨은 14일(한국시간) 호펜하임과 2026-2027 분데스리가 13라운드 원정에서 1-3으로 패했습니다. 이날 패배로 뮌헨은 개막 이후 이어진 무패 행진을 마무리했습니다. 슬라비아 프라하전에서 풀타임을 소화했던 뮌헨 수비수 김민재는 이날 교체 명단에 이...",
-          "contentSnippet": "슬라비아 프라하의 무바라크 술레이만과 경합하는 김민재[EPA=연합뉴스][EPA=연합뉴스] 수비수 김민재가 결장한 독일 프로축구 분데스리가 바이에른 뮌헨이 이번 시즌 첫 패배를 안았습니다. 뮌헨은 14일(한국시간) 호펜하임과 2026-2027 분데스리가 13라운드 원정에서 1-3으로 패했습니다. 이날 패배로 뮌헨은 개막 이후 이어진 무패 행진을 마무리했습니다. 슬라비아 프라하전에서 풀타임을 소화했던 뮌헨 수비수 김민재는 이날 교체 명단에 이...",
-          "guid": "AKR20261214082310fmq",
+          "dc:creator": "박지운",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261214135134ct8#comments",
+          "content": "[앵커] 12.3 비상계엄 당시 언론사 단전단수 지시를 전달한 이상민 전 장관이 대법원에서 징역 9년을 확정 받았습니다. 12.3 계엄 관련 대법원에서 나온 첫 내란 확정판결인데요. 박지운 기자입니다. [기자] 대법원이 이상민 전 행정안전부 장관 내란중요임무종사 혐의 등 상고심에서, 징역 9년을 선고한 2심 판결을 확정했습니다. 비상계엄 관련 내란죄 사건 가운데 처음으로 나온 확정 판결입니다. 먼저, 비상계엄 당시 윤석열 전 대통령으로부터...",
+          "contentSnippet": "[앵커] 12.3 비상계엄 당시 언론사 단전단수 지시를 전달한 이상민 전 장관이 대법원에서 징역 9년을 확정 받았습니다. 12.3 계엄 관련 대법원에서 나온 첫 내란 확정판결인데요. 박지운 기자입니다. [기자] 대법원이 이상민 전 행정안전부 장관 내란중요임무종사 혐의 등 상고심에서, 징역 9년을 선고한 2심 판결을 확정했습니다. 비상계엄 관련 내란죄 사건 가운데 처음으로 나온 확정 판결입니다. 먼저, 비상계엄 당시 윤석열 전 대통령으로부터...",
+          "guid": "MYH20261214135134ct8",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-13T23:23:12.000Z"
+          "isoDate": "2026-12-14T04:51:36.000Z"
         },
         {
-          "creator": "장윤희",
-          "title": "한국 안방극장 잡은 액션스타…'600만 불의 사나이' 하늘로",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261214082245lGS",
-          "pubDate": "Mon, 14 Dec 2026 08:22:45 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214082245lGS_01_i.jpg\" alt=\"\"><span class=\"yna_title\">'600만불의 사나이' 리 메이저스</span><span class=\"yna_caption\">[EPA=연합뉴스. 재판매 및 DB 금지]</span><span class=\"yna_description\">[EPA=연합뉴스. 재판매 및 DB 금지]</span></div>\n1970·1980년대 인기 시리즈 '600만 불의 사나이'·'스턴트맨'에서 활약한 미국의 액션스타 배우 리 메이저스가 87세를 일기로 별세했습니다.\n\nAP통신과 연예매체 버라이어티는 메이저스가 현지시간 12일 세상을 떠났다고 보도했습니다.\n\n메이저스의 아내 페이스 메이저스는 성명을 내고 \"사랑하는 남편, 리 메이저스가 12일 사랑하는 이들에게 둘러싸여 평화롭게 세상을 떠났다는 사실을 큰 슬픔을 안고 알린다\"고 말했습니다.\n\n이어 \"남편과 나는 32년간 함께했고, 그 시절을 영원히 간직하겠다\"며 \"자녀들을 대표해 그를 지지해 준 여러 세대의 팬들께도 감사의 말을 전한다\"고 덧붙였습니다.\n\n메이저스의 본명은 하비 리 이어리로, 1939년 미시간주(州) 디트로이트 인근에서 유복자로 태어났습니다. 어릴 때 어머니마저 교통사고로 숨지면서 캔터키에 있는 고모의 집에서 자랐습니다.\n\n고등학교 시절부터 미식축구 선수로 활약했으며, 인디애나대와 이스턴 켄터키대에서도 선수 생활을 이어갔습니다. 이후 부상으로 은퇴하면서 연기에 관심을 가졌습니다.\n\n1965년 서부극 '건 스모크'로 얼굴을 알리기 시작했고, '빅 밸리'에서 주연을 맡았습니다.\n\n대표작은 '600만 불의 사나이'입니다.\n\n1973~1978년 ABC 방송에서 5시즌에 걸쳐 방영된 '600만 불의 사나이'에서 주인공 스티브 오스틴 역할을 맡아 큰 인기를 끌었습니다.\n\n이 작품은 한국 TV를 통해서도 방영됐고, 당시 안방극장을 평정했다는 평가를 받을 정도로 선풍적인 인기를 누렸습니다.\n\n이 시리즈가 흥행하면서 메이저스의 얼굴은 수많은 도시락통과 티셔츠, 침대 시트 등에 새겨졌고, 미국 대중문화계 최고 스타 중 하나로 자리매김했습니다.\n\n1970년대 '미녀 삼총사' 주연이었던 파라 포셋과 결혼해 할리우드 스타 부부로 주목받았고 플레이보이 모델 출신 캐런 벨레즈와도 결혼했습니다.\n\n1981~1986년에는 ABC의 또 다른 시리즈 '스턴트 맨'(The Fall Guy)에서 현상금 사냥꾼이자 스턴트맨인 콜트 시버스 역으로 인기를 이어갔습니다.\n\n영화 '스모키 마운틴 크리스마스', '600만 불의 사나이와 소머즈의 귀환' 등으로 1980년대 후반까지 액션 스타의 면모를 이어갔습니다.\n\n이후 조연으로 물러났지만 '머나먼 정글', '위즈' 등 여러 작품에 꾸준히 출연해왔습니다.\n\n고인을 기리는 추모 행사도 내년에 계획 중이라고 유족은 밝혔습니다.\n\n#600만불의사나이 #리메이저스 #액션스타 #미녀삼총사 #헐리우드\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장윤희(ego@yna.co.kr)",
-          "content:encodedSnippet": "'600만불의 사나이' 리 메이저스[EPA=연합뉴스. 재판매 및 DB 금지][EPA=연합뉴스. 재판매 및 DB 금지]\n1970·1980년대 인기 시리즈 '600만 불의 사나이'·'스턴트맨'에서 활약한 미국의 액션스타 배우 리 메이저스가 87세를 일기로 별세했습니다.\n\nAP통신과 연예매체 버라이어티는 메이저스가 현지시간 12일 세상을 떠났다고 보도했습니다.\n\n메이저스의 아내 페이스 메이저스는 성명을 내고 \"사랑하는 남편, 리 메이저스가 12일 사랑하는 이들에게 둘러싸여 평화롭게 세상을 떠났다는 사실을 큰 슬픔을 안고 알린다\"고 말했습니다.\n\n이어 \"남편과 나는 32년간 함께했고, 그 시절을 영원히 간직하겠다\"며 \"자녀들을 대표해 그를 지지해 준 여러 세대의 팬들께도 감사의 말을 전한다\"고 덧붙였습니다.\n\n메이저스의 본명은 하비 리 이어리로, 1939년 미시간주(州) 디트로이트 인근에서 유복자로 태어났습니다. 어릴 때 어머니마저 교통사고로 숨지면서 캔터키에 있는 고모의 집에서 자랐습니다.\n\n고등학교 시절부터 미식축구 선수로 활약했으며, 인디애나대와 이스턴 켄터키대에서도 선수 생활을 이어갔습니다. 이후 부상으로 은퇴하면서 연기에 관심을 가졌습니다.\n\n1965년 서부극 '건 스모크'로 얼굴을 알리기 시작했고, '빅 밸리'에서 주연을 맡았습니다.\n\n대표작은 '600만 불의 사나이'입니다.\n\n1973~1978년 ABC 방송에서 5시즌에 걸쳐 방영된 '600만 불의 사나이'에서 주인공 스티브 오스틴 역할을 맡아 큰 인기를 끌었습니다.\n\n이 작품은 한국 TV를 통해서도 방영됐고, 당시 안방극장을 평정했다는 평가를 받을 정도로 선풍적인 인기를 누렸습니다.\n\n이 시리즈가 흥행하면서 메이저스의 얼굴은 수많은 도시락통과 티셔츠, 침대 시트 등에 새겨졌고, 미국 대중문화계 최고 스타 중 하나로 자리매김했습니다.\n\n1970년대 '미녀 삼총사' 주연이었던 파라 포셋과 결혼해 할리우드 스타 부부로 주목받았고 플레이보이 모델 출신 캐런 벨레즈와도 결혼했습니다.\n\n1981~1986년에는 ABC의 또 다른 시리즈 '스턴트 맨'(The Fall Guy)에서 현상금 사냥꾼이자 스턴트맨인 콜트 시버스 역으로 인기를 이어갔습니다.\n\n영화 '스모키 마운틴 크리스마스', '600만 불의 사나이와 소머즈의 귀환' 등으로 1980년대 후반까지 액션 스타의 면모를 이어갔습니다.\n\n이후 조연으로 물러났지만 '머나먼 정글', '위즈' 등 여러 작품에 꾸준히 출연해왔습니다.\n\n고인을 기리는 추모 행사도 내년에 계획 중이라고 유족은 밝혔습니다.\n\n#600만불의사나이 #리메이저스 #액션스타 #미녀삼총사 #헐리우드\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장윤희(ego@yna.co.kr)",
+          "creator": "성승환",
+          "title": "이 대통령 \"韓 주식시장 저평가…한반도 비핵화 포기 못 해\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH202612141350123rf",
+          "pubDate": "Mon, 14 Dec 2026 13:50:15 +0900",
+          "content:encoded": "[앵커]\n\n주요 20개국(G20) 정상회의 참석을 위해 미국을 방문 중인 이재명 대통령은 \"한반도 비핵화는 포기할 수 없는 목표\"라고 강조했습니다.\n\n글로벌 투자자들을 향해서는 지금이 한국 주식을 가장 저렴하게 매수할 수 있는 시점이라며 러브콜을 보냈습니다.\n\n마이애미에서 성승환 기자입니다.\n\n[기자]\n\n주요 20개국 정상회의 참석에 앞서 이재명 대통령은 미국 언론과의 인터뷰에서 한미간 주요 현안에 대한 입장을 밝혔습니다.\n\n특히 한반도 비핵화와 관련해 \"북한이 핵을 쉽게 포기하지는 않을 것\"이라면서도 \"비핵화는 포기할 수 없는 목표\"라고 강조했습니다.\n\n장기적 목표를 포기하지 않으면서 현실적 선택을 하고 싶다며 \"추가 핵·미사일 개발을 막기 위해 협상할 가치가 있다고 본다\"고 말했습니다.\n\n한미가 협의 중인 우라늄 농축 및 사용후핵연료 재처리 권한 문제와 관련해선 빠른 시간 안에 최종 결론에 이를 것이라고 내다 봤습니다.\n\n특히 \"양 정상이 원칙적 합의를 한 만큼 실행 문제는 실무적인 것\"이라며 \"봉쇄가 반드시 미국의 국익에 부합하는 것도 아니\"라고 부연했습니다.\n\n북미 정상회담 가능성에 대해서는 시기를 단정하긴 어렵지만 양 정상 모두 만남의 필요성을 느끼고 있다고 생각한다고 했습니다.\n\n미국이 추진하는 알래스카 LNG 사업 투자에 대해 상업적 합리성이라는 기존 대원칙을 재확인했습니다.\n\n이 대통령은 검토 시작에 합의했을 뿐 \"실제 투자가 이루어지려면 가장 기본 요건인 상업적 합리성을 확인해야 한다\"고 강조했습니다.\n\n미국 정부가 한국 반도체에 최대 25% 관세 부과를 거론하는 것에 대해선 \"중요한 국가 간 합의가 쉽게 변경되지는 않을 것\"이라고 했습니다.\n\n글로벌 투자자들을 향해서는 지금이 한국 주식을 가장 저렴하게 매수할 수 있는 때라며 주가 추가 상승에 강한 자신감을 드러냈습니다.\n\n시장 안정을 위해 필요한 모든 조치를 취하겠다며 \"한국 시장과 정책 당국자들의 의지, 한국 기업들의 역량을 믿어달라\"고 당부했습니다.\n\n지정학적 리스크에 대해서도 \"근본적 문제들이 해결되면 선진국을 능가하는 자본시장 환경을 조성할 수 있을 것\"이라고 내다봤습니다.\n\n한편 방미 첫 일정으로 동포들과 만난 이 대통령은 한국이 높아진 위상을 언급하며 동포 사회에 대한 아낌없는 지원을 약속했습니다.\n\n이 대통령은 이제 G20 정상회의 참석을 앞두고 있습니다.\n\n에너지부터 다자협력까지 여러 글로벌 현안을 놓고 주요국 정상들과 머리를 맞댈 예정입니다.\n\n마이애미에서 연합뉴스TV 성승환입니다.\n\n[영상취재 이일환]\n\n[영상편집 이애련]\n\n[그래픽 임혜빈]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n성승환(ssh82@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n주요 20개국(G20) 정상회의 참석을 위해 미국을 방문 중인 이재명 대통령은 \"한반도 비핵화는 포기할 수 없는 목표\"라고 강조했습니다.\n\n글로벌 투자자들을 향해서는 지금이 한국 주식을 가장 저렴하게 매수할 수 있는 시점이라며 러브콜을 보냈습니다.\n\n마이애미에서 성승환 기자입니다.\n\n[기자]\n\n주요 20개국 정상회의 참석에 앞서 이재명 대통령은 미국 언론과의 인터뷰에서 한미간 주요 현안에 대한 입장을 밝혔습니다.\n\n특히 한반도 비핵화와 관련해 \"북한이 핵을 쉽게 포기하지는 않을 것\"이라면서도 \"비핵화는 포기할 수 없는 목표\"라고 강조했습니다.\n\n장기적 목표를 포기하지 않으면서 현실적 선택을 하고 싶다며 \"추가 핵·미사일 개발을 막기 위해 협상할 가치가 있다고 본다\"고 말했습니다.\n\n한미가 협의 중인 우라늄 농축 및 사용후핵연료 재처리 권한 문제와 관련해선 빠른 시간 안에 최종 결론에 이를 것이라고 내다 봤습니다.\n\n특히 \"양 정상이 원칙적 합의를 한 만큼 실행 문제는 실무적인 것\"이라며 \"봉쇄가 반드시 미국의 국익에 부합하는 것도 아니\"라고 부연했습니다.\n\n북미 정상회담 가능성에 대해서는 시기를 단정하긴 어렵지만 양 정상 모두 만남의 필요성을 느끼고 있다고 생각한다고 했습니다.\n\n미국이 추진하는 알래스카 LNG 사업 투자에 대해 상업적 합리성이라는 기존 대원칙을 재확인했습니다.\n\n이 대통령은 검토 시작에 합의했을 뿐 \"실제 투자가 이루어지려면 가장 기본 요건인 상업적 합리성을 확인해야 한다\"고 강조했습니다.\n\n미국 정부가 한국 반도체에 최대 25% 관세 부과를 거론하는 것에 대해선 \"중요한 국가 간 합의가 쉽게 변경되지는 않을 것\"이라고 했습니다.\n\n글로벌 투자자들을 향해서는 지금이 한국 주식을 가장 저렴하게 매수할 수 있는 때라며 주가 추가 상승에 강한 자신감을 드러냈습니다.\n\n시장 안정을 위해 필요한 모든 조치를 취하겠다며 \"한국 시장과 정책 당국자들의 의지, 한국 기업들의 역량을 믿어달라\"고 당부했습니다.\n\n지정학적 리스크에 대해서도 \"근본적 문제들이 해결되면 선진국을 능가하는 자본시장 환경을 조성할 수 있을 것\"이라고 내다봤습니다.\n\n한편 방미 첫 일정으로 동포들과 만난 이 대통령은 한국이 높아진 위상을 언급하며 동포 사회에 대한 아낌없는 지원을 약속했습니다.\n\n이 대통령은 이제 G20 정상회의 참석을 앞두고 있습니다.\n\n에너지부터 다자협력까지 여러 글로벌 현안을 놓고 주요국 정상들과 머리를 맞댈 예정입니다.\n\n마이애미에서 연합뉴스TV 성승환입니다.\n\n[영상취재 이일환]\n\n[영상편집 이애련]\n\n[그래픽 임혜빈]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n성승환(ssh82@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261213/AKR20261214082245lGS_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261214/MYH202612141350123rf.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "장윤희",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261214082245lGS#comments",
-          "content": "'600만불의 사나이' 리 메이저스[EPA=연합뉴스. 재판매 및 DB 금지][EPA=연합뉴스. 재판매 및 DB 금지] 1970·1980년대 인기 시리즈 '600만 불의 사나이'·'스턴트맨'에서 활약한 미국의 액션스타 배우 리 메이저스가 87세를 일기로 별세했습니다. AP통신과 연예매체 버라이어티는 메이저스가 현지시간 12일 세상을 떠났다고 보도했습니다. 메이저스의 아내 페이스 메이저스는 성명을 내고 \"사랑하는 남편, 리 메이저스가 12일 ...",
-          "contentSnippet": "'600만불의 사나이' 리 메이저스[EPA=연합뉴스. 재판매 및 DB 금지][EPA=연합뉴스. 재판매 및 DB 금지] 1970·1980년대 인기 시리즈 '600만 불의 사나이'·'스턴트맨'에서 활약한 미국의 액션스타 배우 리 메이저스가 87세를 일기로 별세했습니다. AP통신과 연예매체 버라이어티는 메이저스가 현지시간 12일 세상을 떠났다고 보도했습니다. 메이저스의 아내 페이스 메이저스는 성명을 내고 \"사랑하는 남편, 리 메이저스가 12일 ...",
-          "guid": "AKR20261214082245lGS",
+          "dc:creator": "성승환",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH202612141350123rf#comments",
+          "content": "[앵커] 주요 20개국(G20) 정상회의 참석을 위해 미국을 방문 중인 이재명 대통령은 \"한반도 비핵화는 포기할 수 없는 목표\"라고 강조했습니다. 글로벌 투자자들을 향해서는 지금이 한국 주식을 가장 저렴하게 매수할 수 있는 시점이라며 러브콜을 보냈습니다. 마이애미에서 성승환 기자입니다. [기자] 주요 20개국 정상회의 참석에 앞서 이재명 대통령은 미국 언론과의 인터뷰에서 한미간 주요 현안에 대한 입장을 밝혔습니다. 특히 한반도 비핵화와 관...",
+          "contentSnippet": "[앵커] 주요 20개국(G20) 정상회의 참석을 위해 미국을 방문 중인 이재명 대통령은 \"한반도 비핵화는 포기할 수 없는 목표\"라고 강조했습니다. 글로벌 투자자들을 향해서는 지금이 한국 주식을 가장 저렴하게 매수할 수 있는 시점이라며 러브콜을 보냈습니다. 마이애미에서 성승환 기자입니다. [기자] 주요 20개국 정상회의 참석에 앞서 이재명 대통령은 미국 언론과의 인터뷰에서 한미간 주요 현안에 대한 입장을 밝혔습니다. 특히 한반도 비핵화와 관...",
+          "guid": "MYH202612141350123rf",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-13T23:22:45.000Z"
+          "isoDate": "2026-12-14T04:50:15.000Z"
         }
       ]
     }
