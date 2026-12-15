@@ -7,6 +7,136 @@
       "priority": 1,
       "data": [
         {
+          "title": "ZRuby - Ruby와 Rails 코어 개발자가 Zig로 새롭게 구현하는 Ruby",
+          "link": "https://news.hada.io/topic?id=39069&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-15T20:37:32.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>Ruby와 Rails 코어 개발자인 <strong>Aaron Patterson(tenderlove)</strong> 이 <a href=\"https://ziglang.org/\">Zig</a>로 개발 중인 새로운 Ruby 구현체</li><li>Ruby 4.1을 대상으로 일반적인 코드와 관용구는 최대한 호환하면서, <strong>성능 향상과 구현 단순화를 위해 일부 동적 기능을 제한</strong>하는 접근</li><li>대부분의 내장 메서드 재정의를 제한하고, 선택적으로 작성한 <strong>RBS 타입 주석을 컴파일 또는 실행 시점에 검사</strong>해 코드 최적화에 활용</li><li>전역 VM 잠금(GVL) 없이 그린 스레드와 논블로킹 I/O를 사용하며, Ractor를 통한 CPU 병렬 실행 지원</li><li>현재는 CRuby보다 느리지만, 장기적으로 <strong>사전 컴파일(AOT)과 JIT를</strong></li></ul></div>…",
+          "contentSnippet": "Ruby와 Rails 코어 개발자인 Aaron Patterson(tenderlove) 이 Zig로 개발 중인 새로운 Ruby 구현체\nRuby 4.1을 대상으로 일반적인 코드와 관용구는 최대한 호환하면서, 성능 향상과 구현 단순화를 위해 일부 동적 기능을 제한하는 접근\n대부분의 내장 메서드 재정의를 제한하고, 선택적으로 작성한 RBS 타입 주석을 컴파일 또는 실행 시점에 검사해 코드 최적화에 활용\n전역 VM 잠금(GVL) 없이 그린 스레드와 논블로킹 I/O를 사용하며, Ractor를 통한 CPU 병렬 실행 지원\n현재는 CRuby보다 느리지만, 장기적으로 사전 컴파일(AOT)과 JIT를\n\n…",
+          "id": "https://news.hada.io/topic?id=39069",
+          "isoDate": "2026-12-15T20:37:32.000Z"
+        },
+        {
+          "title": "OpenPilot 1.0 - 조향, 가속, 제동을 하나의 AI 모델로 통합한 오픈소스 운전 보조 시스템",
+          "link": "https://news.hada.io/topic?id=39068&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-15T20:34:32.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>comma.ai가 <a href=\"https://news.hada.io/topic?id=26097\">오픈소스 운전 보조 시스템 openpilot</a>의 첫 알파 버전을 공개한 지 <strong>10년 만에 1.0 출시</strong></li><li><strong>조향, 가속, 제동을 하나의 엔드투엔드 AI 모델로 통합</strong>해 신호등 앞 정지, 차선 유지, 곡선 구간 감속 등을 사람의 운전 방식에서 학습</li><li>실제 운전 영상 <strong>1,000만 분으로 학습한 월드 모델</strong> 안에서 강화학습을 진행하고, 경량 모델로 증류해 차량 내 기기에서 실행</li><li>기존 실험 기능이던 자동 속도 조절이 기본 활성화되며, 운전 보조 기능을 꺼도 <strong>졸음 감지와 경고 기능</strong>은 계속 작동함</li><li>현대, 기아, 제네시스, Toyota, Ford 등 기존 차량의 운</li></ul></div>…",
+          "contentSnippet": "comma.ai가 오픈소스 운전 보조 시스템 openpilot의 첫 알파 버전을 공개한 지 10년 만에 1.0 출시\n조향, 가속, 제동을 하나의 엔드투엔드 AI 모델로 통합해 신호등 앞 정지, 차선 유지, 곡선 구간 감속 등을 사람의 운전 방식에서 학습\n실제 운전 영상 1,000만 분으로 학습한 월드 모델 안에서 강화학습을 진행하고, 경량 모델로 증류해 차량 내 기기에서 실행\n기존 실험 기능이던 자동 속도 조절이 기본 활성화되며, 운전 보조 기능을 꺼도 졸음 감지와 경고 기능은 계속 작동함\n현대, 기아, 제네시스, Toyota, Ford 등 기존 차량의 운\n\n…",
+          "id": "https://news.hada.io/topic?id=39068",
+          "isoDate": "2026-12-15T20:34:32.000Z"
+        },
+        {
+          "title": "스페인 법원, Proton에 LaLiga의 요청에 따라 사이트 차단 명령",
+          "link": "https://news.hada.io/topic?id=39067&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-15T19:42:50.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>Proton VPN은 X를 통해 스페인 법원이 Proton에 <strong>사이트 차단 명령</strong>을 내렸다고 밝힘</li><li>사이트 차단을 요청한 곳은 <strong>LaLiga</strong>임</li><li>법원은 차단 목록에 <strong>오류가 있을 수 있음</strong>을 인정함</li><li>그럼에도 차단 명령은 LaLiga가 요청한 <strong>모든 항목</strong>에 적용됨</li><li>Proton은 법원의 결정에 <strong>항소 중</strong>임</li></ul><hr><h2>스페인 법원의 차단 명령과 Proton의 항소</h2><ul><li>스페인 법원은 Proton에 <strong>LaLiga가 요청한 모든 항목</strong>을 차단하도록 명령함 <ul><li>법원은 “이 목록들에는 오류가 있을 수 있다”고 인정하면서도 차단 대상에서 제외한 항목은 없음</li></ul></li><li>Proton은 이번 결정에 불복해 <strong>항소 절차를 진행 중</strong></li></ul></div>…",
+          "contentSnippet": "Proton VPN은 X를 통해 스페인 법원이 Proton에 사이트 차단 명령을 내렸다고 밝힘\n사이트 차단을 요청한 곳은 LaLiga임\n법원은 차단 목록에 오류가 있을 수 있음을 인정함\n그럼에도 차단 명령은 LaLiga가 요청한 모든 항목에 적용됨\nProton은 법원의 결정에 항소 중임\n\n스페인 법원의 차단 명령과 Proton의 항소\n\n스페인 법원은 Proton에 LaLiga가 요청한 모든 항목을 차단하도록 명령함 \n법원은 “이 목록들에는 오류가 있을 수 있다”고 인정하면서도 차단 대상에서 제외한 항목은 없음\n\nProton은 이번 결정에 불복해 항소 절차를 진행 중\n\n…",
+          "id": "https://news.hada.io/topic?id=39067",
+          "isoDate": "2026-12-15T19:42:50.000Z"
+        },
+        {
+          "title": "뉴욕시 배송 보호 법안(Intro 518)에 반대하는 Amazon의 이메일 캠페인",
+          "link": "https://news.hada.io/topic?id=39066&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-15T19:39:50.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>Amazon은 뉴욕시 이용자들에게 자사가 미리 작성한 <strong>법안 반대 이메일</strong>을 지역구 시의원에게 보내도록 요청함</li><li>앱 팝업은 뉴욕시의회가 <strong>주문당 최대 5달러</strong>의 추가 비용을 부과할 수 있다고 경고함</li><li>‘시의원에게 연락하기’ 양식에서는 <strong>이메일 본문을 수정할 수 없어</strong> 이용자 자신의 의견을 담을 수 없음</li><li>캠페인 시작 후 <strong>36시간 만에 약 6만 통</strong>의 동일한 이메일이 시의원들에게 발송된 것으로 알려짐</li><li>법안을 강력히 지지한다는 의견 등 원하는 내용을 자유롭게 쓸 수 있는 <strong>별도 양식</strong>도 공개됨</li></ul><hr><h2>Amazon의 법안 반대 캠페인</h2><ul><li>뉴욕시의회는 <strong>12월 17</strong></li></ul></div>…",
+          "contentSnippet": "Amazon은 뉴욕시 이용자들에게 자사가 미리 작성한 법안 반대 이메일을 지역구 시의원에게 보내도록 요청함\n앱 팝업은 뉴욕시의회가 주문당 최대 5달러의 추가 비용을 부과할 수 있다고 경고함\n‘시의원에게 연락하기’ 양식에서는 이메일 본문을 수정할 수 없어 이용자 자신의 의견을 담을 수 없음\n캠페인 시작 후 36시간 만에 약 6만 통의 동일한 이메일이 시의원들에게 발송된 것으로 알려짐\n법안을 강력히 지지한다는 의견 등 원하는 내용을 자유롭게 쓸 수 있는 별도 양식도 공개됨\n\nAmazon의 법안 반대 캠페인\n\n뉴욕시의회는 12월 17\n\n…",
+          "id": "https://news.hada.io/topic?id=39066",
+          "isoDate": "2026-12-15T19:39:50.000Z"
+        },
+        {
+          "title": "LLM 시대, Go 프로젝트가 기여자에게 요구하는 것",
+          "link": "https://news.hada.io/topic?id=39065&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-15T19:36:50.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>Go 프로젝트가 AI 사용 여부와 관계없이 <strong>기여자가 직접 검토하고 완전히 이해한 코드와 버그 보고서</strong>에 대해서만 리뷰를 요청하도록 하는 정책을 발표함</li><li>최근 3개월간 코드 변경 요청은 전년 동기 대비 2배 이상, 비정기 기여는 3배로 늘었지만 비정기 기여의 실제 반영률은 절반인 <strong>30%</strong> 로 하락함</li><li>코드 생성 비용이 급격히 낮아지면서 기여의 가치는 무엇을 구현했느냐에서 <strong>왜 이 변경이 필요한가를 판단하는 능력</strong>으로 이동함</li><li>기여자는 변경한 코드의 <strong>모든 줄을 설명할 수 있어야 하며</strong>, AI 도구를 공동 저자로 기재할 수 없음</li><li>유지관리자는</li></ul></div>…",
+          "contentSnippet": "Go 프로젝트가 AI 사용 여부와 관계없이 기여자가 직접 검토하고 완전히 이해한 코드와 버그 보고서에 대해서만 리뷰를 요청하도록 하는 정책을 발표함\n최근 3개월간 코드 변경 요청은 전년 동기 대비 2배 이상, 비정기 기여는 3배로 늘었지만 비정기 기여의 실제 반영률은 절반인 30% 로 하락함\n코드 생성 비용이 급격히 낮아지면서 기여의 가치는 무엇을 구현했느냐에서 왜 이 변경이 필요한가를 판단하는 능력으로 이동함\n기여자는 변경한 코드의 모든 줄을 설명할 수 있어야 하며, AI 도구를 공동 저자로 기재할 수 없음\n유지관리자는\n\n…",
+          "id": "https://news.hada.io/topic?id=39065",
+          "isoDate": "2026-12-15T19:36:50.000Z"
+        },
+        {
+          "title": "OpenAI, 100만 달러 상금이 걸린 빌 추측 증명 논문 공개 [PDF]",
+          "link": "https://news.hada.io/topic?id=39064&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-15T18:31:29.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>OpenAI가 비공개 내부 AI 모델로 <strong>페르마의 마지막 정리를 일반화한 정수론 난제인 빌 추측(Beal's Conjecture)</strong> 을 증명했다는 논문을 공개함</li><li>1993년 미국의 은행가이자 아마추어 수학자인 Andrew Beal이 제안한 문제로, 증명하거나 반례를 찾는 사람에게 <strong>100만 달러의 상금</strong>이 걸려 있음</li><li><code>x^a + y^b = z^c</code>에서 지수가 모두 3 이상인 양의 정수라면, 세 밑 <code>x, y, z</code>에는 반드시 공통 소인수가 존재한다는 추측</li><li>세 지수가 같은 경우를 적용하면 <strong>페르마의 마지막 정리에 대한 새로운 증명</strong>도 얻을 수 있음</li><li>45쪽 분량의 논문과 함께 계산 검증용 </li></ul></div>…",
+          "contentSnippet": "OpenAI가 비공개 내부 AI 모델로 페르마의 마지막 정리를 일반화한 정수론 난제인 빌 추측(Beal's Conjecture) 을 증명했다는 논문을 공개함\n1993년 미국의 은행가이자 아마추어 수학자인 Andrew Beal이 제안한 문제로, 증명하거나 반례를 찾는 사람에게 100만 달러의 상금이 걸려 있음\nx^a + y^b = z^c에서 지수가 모두 3 이상인 양의 정수라면, 세 밑 x, y, z에는 반드시 공통 소인수가 존재한다는 추측\n세 지수가 같은 경우를 적용하면 페르마의 마지막 정리에 대한 새로운 증명도 얻을 수 있음\n45쪽 분량의 논문과 함께 계산 검증용 \n\n…",
+          "id": "https://news.hada.io/topic?id=39064",
+          "isoDate": "2026-12-15T18:31:29.000Z"
+        },
+        {
+          "title": "Ask HN: AI로 코딩하면서 점점 멍청해지는 걸 어떻게 막을 수 있을까요?",
+          "link": "https://news.hada.io/topic?id=39063&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-15T17:35:50.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>주니어 개발자로서 최근 AI 덕분에 <strong>생산성이 크게 높아졌지만</strong>, 이제는 그 정도 생산성을 당연하게 기대하는 분위기임</li><li>AI의 작업 로그를 대충 훑고 넘어가다 보니 <strong>새로 배운 게 거의 머리에 남지 않음</strong></li><li>AI 에이전트의 단순한 중계자에 머무르지 않고, 개발자로 계속 일하는 데 필요한 역량을 어떻게 익히고 키울 수 있을지 고민임</li><li>더 나아가 전반적인 사고력을 키울 방법도 궁금함</li></ul><hr><h2>Hacker News 댓글에서 나온 조언</h2><h3>호기심을 잃지 말고 한 단계 더 깊이 파고들기</h3><ul><li><a href=\"https://news.ycombinator.com/item?id=50906511\">Simon Willison의 조언</a>은 <strong>호기심을 유지하라(Stay curious)</strong> 는 것 <ul><li>LiveJourna</li></ul></li></ul></div>…",
+          "contentSnippet": "주니어 개발자로서 최근 AI 덕분에 생산성이 크게 높아졌지만, 이제는 그 정도 생산성을 당연하게 기대하는 분위기임\nAI의 작업 로그를 대충 훑고 넘어가다 보니 새로 배운 게 거의 머리에 남지 않음\nAI 에이전트의 단순한 중계자에 머무르지 않고, 개발자로 계속 일하는 데 필요한 역량을 어떻게 익히고 키울 수 있을지 고민임\n더 나아가 전반적인 사고력을 키울 방법도 궁금함\n\nHacker News 댓글에서 나온 조언\n호기심을 잃지 말고 한 단계 더 깊이 파고들기\n\nSimon Willison의 조언은 호기심을 유지하라(Stay curious) 는 것 \nLiveJourna\n\n\n…",
+          "id": "https://news.hada.io/topic?id=39063",
+          "isoDate": "2026-12-15T17:35:50.000Z"
+        },
+        {
+          "title": "보안 연구자, Apple이 응답하지 않자 iOS 제로데이 취약점 공개",
+          "link": "https://news.hada.io/topic?id=39062&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-15T16:31:24.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>보안 연구자 lostfnm이 Apple에 신고한 지 <strong>140일 만에 iOS 샌드박스 탈출 취약점 Hotd0g</strong>을 패치가 확인되지 않은 상태에서 공개함</li><li>연구자에 따르면 <strong>iOS 15.0부터 27.3 RC까지</strong> 영향을 받으며, 악성 앱이 다른 앱의 데이터와 사용자 파일을 읽고 수정할 수 있음</li><li>단축어(Shortcuts) 관련 시스템 서비스의 접근 권한 검증 누락과 파일 처리 취약점이 결합된 문제로, Keychain과 일부 보호된 데이터는 접근 범위에서 제외됨</li><li>7월 24일 Apple에 신고한 이후 약 5개월간 별다른 진전이 없었으며, 당초 표시됐던 2026년 가을 수정 예정일도 사라졌</li></ul></div>…",
+          "contentSnippet": "보안 연구자 lostfnm이 Apple에 신고한 지 140일 만에 iOS 샌드박스 탈출 취약점 Hotd0g을 패치가 확인되지 않은 상태에서 공개함\n연구자에 따르면 iOS 15.0부터 27.3 RC까지 영향을 받으며, 악성 앱이 다른 앱의 데이터와 사용자 파일을 읽고 수정할 수 있음\n단축어(Shortcuts) 관련 시스템 서비스의 접근 권한 검증 누락과 파일 처리 취약점이 결합된 문제로, Keychain과 일부 보호된 데이터는 접근 범위에서 제외됨\n7월 24일 Apple에 신고한 이후 약 5개월간 별다른 진전이 없었으며, 당초 표시됐던 2026년 가을 수정 예정일도 사라졌\n\n…",
+          "id": "https://news.hada.io/topic?id=39062",
+          "isoDate": "2026-12-15T16:31:24.000Z"
+        },
+        {
+          "title": "“NDA 시대는 끝났다” 미국 빅테크, 데이터센터 건설 협상에서 비밀유지계약 중단",
+          "link": "https://news.hada.io/topic?id=39061&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-15T15:44:12.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>Microsoft, Amazon, Google, Meta가 데이터센터 건설을 추진하면서 지방정부 및 정부 관계자와 체결해 온 <strong>비밀유지계약(NDA)</strong> 을 잇달아 중단함</li><li>데이터센터의 전력과 물 사용량, 환경 영향, 세금 감면 혜택 등을 지역 주민들이 제대로 알 수 없다는 비판이 커지면서 미국 전역에서 반발이 확산됨</li><li>미국 데이터센터 업계 단체인 Data Center Coalition도 모든 회원사에 <strong>선출직 공직자에게 NDA 서명을 요구하지 않도록</strong> 의무화했지만, SpaceX 등 일부 기업은 회원사가 아님</li><li>델라웨어, 버지니아, 펜실베이니아 등은 이미 NDA 사용을 제한했으며</li></ul></div>…",
+          "contentSnippet": "Microsoft, Amazon, Google, Meta가 데이터센터 건설을 추진하면서 지방정부 및 정부 관계자와 체결해 온 비밀유지계약(NDA) 을 잇달아 중단함\n데이터센터의 전력과 물 사용량, 환경 영향, 세금 감면 혜택 등을 지역 주민들이 제대로 알 수 없다는 비판이 커지면서 미국 전역에서 반발이 확산됨\n미국 데이터센터 업계 단체인 Data Center Coalition도 모든 회원사에 선출직 공직자에게 NDA 서명을 요구하지 않도록 의무화했지만, SpaceX 등 일부 기업은 회원사가 아님\n델라웨어, 버지니아, 펜실베이니아 등은 이미 NDA 사용을 제한했으며\n\n…",
+          "id": "https://news.hada.io/topic?id=39061",
+          "isoDate": "2026-12-15T15:44:12.000Z"
+        },
+        {
+          "title": "AI 시대에 WebAssembly를 다시 주목해야 하는 이유",
+          "link": "https://news.hada.io/topic?id=39060&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-15T15:41:12.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>AI가 WebAssembly(Wasm) 개발의 진입장벽이었던 툴체인 설정과 언어 간 연동 작업을 대신하면서, 동시에 <strong>AI 에이전트가 생성한 코드를 실행할 가볍고 안전한 샌드박스</strong>의 수요까지 키우고 있음</li><li>브라우저 성능 최적화 기술로 주로 알려져 있지만, Wasm의 또 다른 강점은 <strong>한 번 작성한 코드를 다양한 하드웨어에서 빠르게 실행할 수 있는 이식성</strong>임</li><li>서버리스 환경에서는 콜드 스타트를 <strong>1밀리초 미만</strong>으로 줄일 수 있어 컨테이너를 미리 실행해 두지 않고도 요청마다 새로운 실행 환경을 생성할 수 있음</li><li>Wasm 3.0과 WASI 0.3 출시로 가비지 컬렉</li></ul></div>…",
+          "contentSnippet": "AI가 WebAssembly(Wasm) 개발의 진입장벽이었던 툴체인 설정과 언어 간 연동 작업을 대신하면서, 동시에 AI 에이전트가 생성한 코드를 실행할 가볍고 안전한 샌드박스의 수요까지 키우고 있음\n브라우저 성능 최적화 기술로 주로 알려져 있지만, Wasm의 또 다른 강점은 한 번 작성한 코드를 다양한 하드웨어에서 빠르게 실행할 수 있는 이식성임\n서버리스 환경에서는 콜드 스타트를 1밀리초 미만으로 줄일 수 있어 컨테이너를 미리 실행해 두지 않고도 요청마다 새로운 실행 환경을 생성할 수 있음\nWasm 3.0과 WASI 0.3 출시로 가비지 컬렉\n\n…",
+          "id": "https://news.hada.io/topic?id=39060",
+          "isoDate": "2026-12-15T15:41:12.000Z"
+        },
+        {
+          "title": "고엽제 Agent Orange 노출, 베트남전 참전 군인의 골수형성이상증후군 발병 가능성 증가와 연관",
+          "link": "https://news.hada.io/topic?id=39059&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-15T15:38:12.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>베트남전 참전 군인 30만 명 이상을 대상으로 한 연구에서 Agent Orange 노출을 보고한 군인은 그렇지 않은 군인보다 <strong>골수형성이상증후군(MDS) 발병 오즈(odds)가 약 30% 높았음</strong></li><li>미국 보훈부의 <strong>Million Veteran Program</strong> 데이터를 활용해 MDS 발병자 353명과 대조군 1,343명을 비교한 결과, 나이, 성별, 인종, 민족, 흡연 이력을 보정한 뒤에도 연관성이 유지됨</li><li><strong>MDS</strong>는 골수의 비정상적인 조혈세포가 건강한 혈액세포 생산을 방해하는 혈액암으로, 일부는 급성 골수성 백혈병으로 진행될 수 있음</li><li>해병대 출신 참전 군인은 육군 출신보다 <strong>MD</strong></li></ul></div>…",
+          "contentSnippet": "베트남전 참전 군인 30만 명 이상을 대상으로 한 연구에서 Agent Orange 노출을 보고한 군인은 그렇지 않은 군인보다 골수형성이상증후군(MDS) 발병 오즈(odds)가 약 30% 높았음\n미국 보훈부의 Million Veteran Program 데이터를 활용해 MDS 발병자 353명과 대조군 1,343명을 비교한 결과, 나이, 성별, 인종, 민족, 흡연 이력을 보정한 뒤에도 연관성이 유지됨\nMDS는 골수의 비정상적인 조혈세포가 건강한 혈액세포 생산을 방해하는 혈액암으로, 일부는 급성 골수성 백혈병으로 진행될 수 있음\n해병대 출신 참전 군인은 육군 출신보다 MD\n\n…",
+          "id": "https://news.hada.io/topic?id=39059",
+          "isoDate": "2026-12-15T15:38:12.000Z"
+        },
+        {
+          "title": "NIST P-256 키를 겨냥한 세제곱근 공격",
+          "link": "https://news.hada.io/topic?id=39057&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-15T15:01:43.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>AI가 타원곡선 연산 <strong>2⁸⁶회</strong>로 임의의 NIST P-256 키를 깨는 장비의 설계법을 찾아냈다는 소문이 퍼졌지만, 키당 연산 횟수가 같은 장비의 설계법은 이미 2012년 논문에 나옴</li><li>2012년 설계는 장비 구축에 <strong>2¹⁷⁰회의 연산</strong>이 필요하고, 저장 공간과 공격 소요 시간도 감당할 수 없는 수준이라 실제 공격에 쓸 수 없음</li><li><strong>키 하나당 연산 횟수</strong>만으로는 공격의 실효성을 판단할 수 없음. 기존 공격 장비는 하드웨어가 더 적게 들고 구축 시간과 공격 지연 시간도 더 짧음</li><li><strong>NSA의 모호한 정보 공개</strong>로 추측에 따른 공포와 피로감이 뒤섞였으며, 실제</li></ul></div>…",
+          "contentSnippet": "AI가 타원곡선 연산 2⁸⁶회로 임의의 NIST P-256 키를 깨는 장비의 설계법을 찾아냈다는 소문이 퍼졌지만, 키당 연산 횟수가 같은 장비의 설계법은 이미 2012년 논문에 나옴\n2012년 설계는 장비 구축에 2¹⁷⁰회의 연산이 필요하고, 저장 공간과 공격 소요 시간도 감당할 수 없는 수준이라 실제 공격에 쓸 수 없음\n키 하나당 연산 횟수만으로는 공격의 실효성을 판단할 수 없음. 기존 공격 장비는 하드웨어가 더 적게 들고 구축 시간과 공격 지연 시간도 더 짧음\nNSA의 모호한 정보 공개로 추측에 따른 공포와 피로감이 뒤섞였으며, 실제\n\n…",
+          "id": "https://news.hada.io/topic?id=39057",
+          "isoDate": "2026-12-15T15:01:43.000Z"
+        },
+        {
+          "title": "x2c - C와 Lisp 사이에서 슈퍼 베이비가 태어난다면?",
+          "link": "https://news.hada.io/topic?id=39055&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-15T14:50:13.000Z",
+          "author": "neo",
+          "content": "<div><ul><li><strong>x2c</strong>는 C의 타입, 메모리 레이아웃, 헤더, 라이브러리, ABI, 개발 도구를 그대로 활용하면서 반복 코드를 줄이는 <strong>C의 상위 집합</strong>으로, C 코드로 컴파일됨</li><li>정적/동적 타입, 가변/불변 데이터, 컴파일 타임/런타임 실행, 관리형/비관리형 메모리를 선택할 수 있어 <strong>언어를 바꾸지 않고 프로그래밍 패러다임을 전환</strong>할 수 있음</li><li>8바이트짜리 동적 타입 <code>Var</code>, 불변 컬렉션, 패턴 매칭, 지연 이터레이터, <strong>스코프 기반 메모리 관리</strong> 등을 지원함</li><li><strong>내장 Lisp 인터프리터</strong>가 컴파일된 x2c 코드와 같은 데이터 모델을 공유하며, 매크로와 메타 함수로 컴파일</li></ul></div>…",
+          "contentSnippet": "x2c는 C의 타입, 메모리 레이아웃, 헤더, 라이브러리, ABI, 개발 도구를 그대로 활용하면서 반복 코드를 줄이는 C의 상위 집합으로, C 코드로 컴파일됨\n정적/동적 타입, 가변/불변 데이터, 컴파일 타임/런타임 실행, 관리형/비관리형 메모리를 선택할 수 있어 언어를 바꾸지 않고 프로그래밍 패러다임을 전환할 수 있음\n8바이트짜리 동적 타입 Var, 불변 컬렉션, 패턴 매칭, 지연 이터레이터, 스코프 기반 메모리 관리 등을 지원함\n내장 Lisp 인터프리터가 컴파일된 x2c 코드와 같은 데이터 모델을 공유하며, 매크로와 메타 함수로 컴파일\n\n…",
+          "id": "https://news.hada.io/topic?id=39055",
+          "isoDate": "2026-12-15T14:50:13.000Z"
+        },
+        {
           "title": "Alpöge–Anonymous–Claude의 Lean 증명 검증",
           "link": "https://news.hada.io/topic?id=39054&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
           "pubDate": "2026-12-15T14:47:13.000Z",
@@ -17,12 +147,12 @@
           "isoDate": "2026-12-15T14:47:13.000Z"
         },
         {
-          "title": "루프 엔지니어링의 원칙",
+          "title": "AI 에이전트를 위한 루프 엔지니어링의 9가지 원칙",
           "link": "https://news.hada.io/topic?id=39053&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
           "pubDate": "2026-12-15T14:44:14.000Z",
           "author": "neo",
-          "content": "<div><ul><li><strong>루프 엔지니어링</strong>은 AI가 자율적으로 작업하고 결과를 평가해 수정하는 과정을 반복하도록 설계하는 것으로, 측정 가능한 목표와 허용할 수 있는 회귀 범위를 먼저 정해야 함</li><li>각 루프에 <strong>하나의 측정 가능한 목적</strong>을 부여하고 산출물마다 담당 루프를 하나로 정하며, 리뷰 대기열이 한도에 도달하면 새 PR 생성을 멈춰야 함</li><li>배포 후 실제 사용량과 버그를 확인해 <strong>피드백 루프</strong>를 완성해야 하며, 피드백이 늦어질수록 회귀 위에 변경이 쌓여 되돌릴 작업이 늘어남</li><li>에이전트의 지침과 도구 등 <strong>하네스</strong>(harness)를 제품 코드와 같은 저장소에 두면</li></ul></div>…",
-          "contentSnippet": "루프 엔지니어링은 AI가 자율적으로 작업하고 결과를 평가해 수정하는 과정을 반복하도록 설계하는 것으로, 측정 가능한 목표와 허용할 수 있는 회귀 범위를 먼저 정해야 함\n각 루프에 하나의 측정 가능한 목적을 부여하고 산출물마다 담당 루프를 하나로 정하며, 리뷰 대기열이 한도에 도달하면 새 PR 생성을 멈춰야 함\n배포 후 실제 사용량과 버그를 확인해 피드백 루프를 완성해야 하며, 피드백이 늦어질수록 회귀 위에 변경이 쌓여 되돌릴 작업이 늘어남\n에이전트의 지침과 도구 등 하네스(harness)를 제품 코드와 같은 저장소에 두면\n\n…",
+          "content": "<div><ul><li><strong>루프 엔지니어링(Loop Engineering)</strong> 은 AI가 자율적으로 작업하고 결과를 평가해 수정하는 과정을 반복하도록 설계하는 것으로, 측정 가능한 목표와 허용 가능한 성능 저하 범위를 먼저 정해야 함</li><li>Pyn 공동 창업자는 PR 리뷰와 자동 병합 절차를 개선해 직접 리뷰하는 양을 줄이면서도 <strong>하루 PR 병합 건수를 100개에서 200개로 확대</strong></li><li>각 루프에는 하나의 측정 가능한 목적과 명확한 책임 범위를 부여하고, 리뷰 대기열이 가득 차면 새로운 PR 생성을 중단해야 함</li><li>배포 이후 실제 사용자 행동과 버그까지 추적하고, 에이전트의 지침과 도구를</li></ul></div>…",
+          "contentSnippet": "루프 엔지니어링(Loop Engineering) 은 AI가 자율적으로 작업하고 결과를 평가해 수정하는 과정을 반복하도록 설계하는 것으로, 측정 가능한 목표와 허용 가능한 성능 저하 범위를 먼저 정해야 함\nPyn 공동 창업자는 PR 리뷰와 자동 병합 절차를 개선해 직접 리뷰하는 양을 줄이면서도 하루 PR 병합 건수를 100개에서 200개로 확대\n각 루프에는 하나의 측정 가능한 목적과 명확한 책임 범위를 부여하고, 리뷰 대기열이 가득 차면 새로운 PR 생성을 중단해야 함\n배포 이후 실제 사용자 행동과 버그까지 추적하고, 에이전트의 지침과 도구를\n\n…",
           "id": "https://news.hada.io/topic?id=39053",
           "isoDate": "2026-12-15T14:44:14.000Z"
         },
@@ -75,136 +205,6 @@
           "contentSnippet": "제가 직접 만든 화면 녹화 및 데모 영상 편집 앱입니다. 녹화하면 자동 줌과 부드러운 커서가 적용된 데모 영상이 바로 만들어집니다. macOS(SwiftUI + Metal)와 Windows(WinUI 3 + Direct3D 11)에서 네이티브로 동작하고, Mac App Store, Microsoft Store 또는 GitHub Releases에서 받아서 가입 없이 바로 써볼 수 있습니다.\nScreen Studio 같은 도구는 결과물이 좋지만 유료이고 Mac 전용이라, Windows에서도 쓸 수 있는 무료 대안을 만들고 싶었습니다.\n\n클릭과 타이핑을 따라가는 자동 줌, 부드러운 커서, 모션 블러\n멀티 트랙 타임라\n\n…",
           "id": "https://news.hada.io/topic?id=39048",
           "isoDate": "2026-12-15T10:10:54.000Z"
-        },
-        {
-          "title": "AI 에이전트에게 &#039;망상적(Delusional)&#039; 프롬프트를 던져야 하는 이유 (feat. 코드 26만 줄 삭제, 속도 8...",
-          "link": "https://news.hada.io/topic?id=39046&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-15T09:16:14.000Z",
-          "author": "leeshiny7",
-          "content": "<div><ul><li><strong>핵심 배경: 왜 '망상적' 프롬프트가 필요한가</strong><ul><li>기존 LLM은 '사람이 직접 코드를 유지보수하던 시대'의 데이터로 학습되어, 리스크가 큰 대규모 재작성이나 극단적인 최적화를 본능적으로 피하려는 성향이 있음</li><li>에이전트가 수 시간씩 자율적으로 코딩하고 검증할 수 있는 현재는 <em>\"코드를 절반 삭제해\"</em>, *\"속도를 100배 높여\"*처럼 무모해 보이는 목표를 주어야 모델이 보수적 한계를 넘어섬</li><li>프롬프트에 <em>\"대담하게(bold)\"</em>, <em>\"바다를 끓이는 것을 두려워하지 마(not be scared of boiling the ocean)\"</em> 같은 표현을 넣어 탐색적 시도를 허용한다는 신호를 주는 것이 효과적임</li></ul></li></ul></div>…",
-          "contentSnippet": "핵심 배경: 왜 '망상적' 프롬프트가 필요한가\n기존 LLM은 '사람이 직접 코드를 유지보수하던 시대'의 데이터로 학습되어, 리스크가 큰 대규모 재작성이나 극단적인 최적화를 본능적으로 피하려는 성향이 있음\n에이전트가 수 시간씩 자율적으로 코딩하고 검증할 수 있는 현재는 \"코드를 절반 삭제해\", *\"속도를 100배 높여\"*처럼 무모해 보이는 목표를 주어야 모델이 보수적 한계를 넘어섬\n프롬프트에 \"대담하게(bold)\", \"바다를 끓이는 것을 두려워하지 마(not be scared of boiling the ocean)\" 같은 표현을 넣어 탐색적 시도를 허용한다는 신호를 주는 것이 효과적임\n\n\n…",
-          "id": "https://news.hada.io/topic?id=39046",
-          "isoDate": "2026-12-15T09:16:14.000Z"
-        },
-        {
-          "title": "Ask GN: 한국어 윈도우에서 글자가 깨지는 곳 세 개를 찾았는데, 더 있나요?",
-          "link": "https://news.hada.io/topic?id=39043&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-15T07:07:46.000Z",
-          "author": "staffai",
-          "content": "<div><p>한국어 윈도우(코드페이지 949)에서 실제로 겪고, 같은 날 이 노트북에서 다시 재현해 본 세 가지입니다.</p><ol><li>BOM 없는 UTF-8 CSV를 cp949로 읽으면 글자가 깨집니다</li></ol><ul><li>파이썬 csv 모듈로 「품목,수량 / 볼트 M8,1240」 을 utf-8 로 저장하면 첫 바이트가 ed 92 88 eb ... 이고, 이 파일을 cp949 로 읽으면 한자와 물음표가 섞인 글자로 나옵니다.</li><li>utf-8-sig 로 저장하면 파일 맨 앞에 EF BB BF 가 붙습니다(open(..., encoding=\"utf-8-sig\", newline=\"\")). BOM 있는 쪽을 엑셀에서 열어 확인하지는 못했습니다.</li></ul><ol start=\"2\"><li>파이썬 기본 입출력 인코딩이 c</li></ol></div>…",
-          "contentSnippet": "한국어 윈도우(코드페이지 949)에서 실제로 겪고, 같은 날 이 노트북에서 다시 재현해 본 세 가지입니다.\n\nBOM 없는 UTF-8 CSV를 cp949로 읽으면 글자가 깨집니다\n\n파이썬 csv 모듈로 「품목,수량 / 볼트 M8,1240」 을 utf-8 로 저장하면 첫 바이트가 ed 92 88 eb ... 이고, 이 파일을 cp949 로 읽으면 한자와 물음표가 섞인 글자로 나옵니다.\nutf-8-sig 로 저장하면 파일 맨 앞에 EF BB BF 가 붙습니다(open(..., encoding=\"utf-8-sig\", newline=\"\")). BOM 있는 쪽을 엑셀에서 열어 확인하지는 못했습니다.\n\n파이썬 기본 입출력 인코딩이 c\n\n…",
-          "id": "https://news.hada.io/topic?id=39043",
-          "isoDate": "2026-12-15T07:07:46.000Z"
-        },
-        {
-          "title": "1994년, 90MHz Pentium에서 초당 30프레임으로 구현한 사진 기반 VR",
-          "link": "https://news.hada.io/topic?id=39040&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-15T06:44:55.000Z",
-          "author": "neo",
-          "content": "<div><ul><li><strong>VTV</strong>(Virtual TV)는 사실적인 3D 세계를 렌더링하는 대신 실제 세계를 촬영한 뒤, 사용자가 바라보는 방향에 맞춰 영상의 왜곡을 보정하는 방식으로 VR을 구현함</li><li><strong>고정소수점 기반 2차 다항식 텍스처 매핑</strong>으로 원근 계산을 미리 처리해 픽셀당 연산을 배열 조회 한 번과 저장 한 번으로 줄임</li><li>1994년 Windows 3.1을 실행하는 90MHz Pentium 노트북에서 <strong>640×480 해상도로 약 30fps</strong>의 실시간 왜곡 보정이 가능했음</li><li>어안렌즈로 촬영한 정지 사진에서 출발해 <strong>카메라 11대의 영상을 합친 고해상도 전방위 동영상</strong>으로 발전했으며, 카메라 정렬 오차</li></ul></div>…",
-          "contentSnippet": "VTV(Virtual TV)는 사실적인 3D 세계를 렌더링하는 대신 실제 세계를 촬영한 뒤, 사용자가 바라보는 방향에 맞춰 영상의 왜곡을 보정하는 방식으로 VR을 구현함\n고정소수점 기반 2차 다항식 텍스처 매핑으로 원근 계산을 미리 처리해 픽셀당 연산을 배열 조회 한 번과 저장 한 번으로 줄임\n1994년 Windows 3.1을 실행하는 90MHz Pentium 노트북에서 640×480 해상도로 약 30fps의 실시간 왜곡 보정이 가능했음\n어안렌즈로 촬영한 정지 사진에서 출발해 카메라 11대의 영상을 합친 고해상도 전방위 동영상으로 발전했으며, 카메라 정렬 오차\n\n…",
-          "id": "https://news.hada.io/topic?id=39040",
-          "isoDate": "2026-12-15T06:44:55.000Z"
-        },
-        {
-          "title": "Apple 앱으로 WinUI를 홍보한 Microsoft, 정작 Outlook과 Teams는 웹 기반",
-          "link": "https://news.hada.io/topic?id=39039&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-15T06:41:54.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Microsoft가 Windows 네이티브 UI 프레임워크 <strong>WinUI</strong>의 속도와 디자인을 홍보하는 영상에서 경쟁사인 Apple의 Apple Music, Apple TV, iCloud를 전면에 내세움</li><li>정작 자사의 Windows 11용 <strong>Outlook, Teams, Weather는 WebView2 기반</strong>이며, OneDrive와 Clipchamp도 웹 기술에 의존함</li><li>Windows Latest의 테스트에서 새 Outlook의 유휴 상태 메모리 사용량은 기존 버전의 약 4배였으며, 날씨 앱 하나가 <strong>1.2GB 넘는 RAM</strong>을 사용함</li><li>Copilot은 오히려 기존 WinUI 네이티브 앱을 버리고 Microsoft Edge 전체 패키지를 포함한 웹 기반 앱으로 교체함</li><li>Mi</li></ul></div>…",
-          "contentSnippet": "Microsoft가 Windows 네이티브 UI 프레임워크 WinUI의 속도와 디자인을 홍보하는 영상에서 경쟁사인 Apple의 Apple Music, Apple TV, iCloud를 전면에 내세움\n정작 자사의 Windows 11용 Outlook, Teams, Weather는 WebView2 기반이며, OneDrive와 Clipchamp도 웹 기술에 의존함\nWindows Latest의 테스트에서 새 Outlook의 유휴 상태 메모리 사용량은 기존 버전의 약 4배였으며, 날씨 앱 하나가 1.2GB 넘는 RAM을 사용함\nCopilot은 오히려 기존 WinUI 네이티브 앱을 버리고 Microsoft Edge 전체 패키지를 포함한 웹 기반 앱으로 교체함\nMi\n\n…",
-          "id": "https://news.hada.io/topic?id=39039",
-          "isoDate": "2026-12-15T06:41:54.000Z"
-        },
-        {
-          "title": "기술 업계가 50년간 쌓아 온 소프트웨어 공학의 지혜를 버리고 있다",
-          "link": "https://news.hada.io/topic?id=39038&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-15T06:38:54.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>LLM 덕분에 코드 작성 비용이 크게 낮아져 <strong>기술 부채를 대규모로 해소할 수 있는 시대</strong>가 됐지만, 많은 기업이 오히려 이미 엉킨 코드에 저품질 코드를 더하고 있음</li><li>기술 부채 관리, 개발팀의 역량과 의욕 유지, 양보다 질을 중시하는 등 <strong>50년 넘게 축적한 소프트웨어 공학의 원칙</strong>이 흔들리고 있음</li><li>에이전트 군단과 자동 코드 리뷰는 흥미로운 접근법이지만, 깊이 있는 판단과 지속 가능한 개발 속도보다 <strong>무조건적인 속도와 보여주기식 생산성</strong>을 앞세우는 것이 문제</li><li>현재 수준의 AI는 사람이 책임지고 방향을 잡아주지 않으면 시스템의 복</li></ul></div>…",
-          "contentSnippet": "LLM 덕분에 코드 작성 비용이 크게 낮아져 기술 부채를 대규모로 해소할 수 있는 시대가 됐지만, 많은 기업이 오히려 이미 엉킨 코드에 저품질 코드를 더하고 있음\n기술 부채 관리, 개발팀의 역량과 의욕 유지, 양보다 질을 중시하는 등 50년 넘게 축적한 소프트웨어 공학의 원칙이 흔들리고 있음\n에이전트 군단과 자동 코드 리뷰는 흥미로운 접근법이지만, 깊이 있는 판단과 지속 가능한 개발 속도보다 무조건적인 속도와 보여주기식 생산성을 앞세우는 것이 문제\n현재 수준의 AI는 사람이 책임지고 방향을 잡아주지 않으면 시스템의 복\n\n…",
-          "id": "https://news.hada.io/topic?id=39038",
-          "isoDate": "2026-12-15T06:38:54.000Z"
-        },
-        {
-          "title": "Show GN: Sunshine Mac Virtual Display - 안드로이드/폴더블 원격 접속 시 Mac 가상 모니터 자동 전환·화면 끄기",
-          "link": "https://news.hada.io/topic?id=39037&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-15T06:35:56.000Z",
-          "author": "dbstjr3576",
-          "content": "<div><p>밖에서 안드로이드 폰(갤럭시 Z 폴드8)으로 집 MacBook Pro에 Sunshine + Artemis 조합으로 원격 접속할 때의 불편함을 해결하려고 만든 macOS용 애드온입니다.</p><p>원래는 맥북(16:10)과 외부 모니터(16:9) 비율 그대로 송출돼서 폰 화면에 검은 여백이 생기고 글씨가 작게 보이며, 접속 중에도 집 맥북 화면이 켜져 있고 종료 후 잠금도 되지 않았습니다. 기존 가상 디스플레이 툴들은 매번 수동으로 화면을 전환하고 모니터를 꺼야 했습니다.</p><p>이 애드온을 적용하면 Sunshine 본체 코드를 수정하지 않고 연결·종료에 맞춰 아래 과정이 자동으로 동작합니다.</p></div>…",
-          "contentSnippet": "밖에서 안드로이드 폰(갤럭시 Z 폴드8)으로 집 MacBook Pro에 Sunshine + Artemis 조합으로 원격 접속할 때의 불편함을 해결하려고 만든 macOS용 애드온입니다.\n원래는 맥북(16:10)과 외부 모니터(16:9) 비율 그대로 송출돼서 폰 화면에 검은 여백이 생기고 글씨가 작게 보이며, 접속 중에도 집 맥북 화면이 켜져 있고 종료 후 잠금도 되지 않았습니다. 기존 가상 디스플레이 툴들은 매번 수동으로 화면을 전환하고 모니터를 꺼야 했습니다.\n이 애드온을 적용하면 Sunshine 본체 코드를 수정하지 않고 연결·종료에 맞춰 아래 과정이 자동으로 동작합니다.\n…",
-          "id": "https://news.hada.io/topic?id=39037",
-          "isoDate": "2026-12-15T06:35:56.000Z"
-        },
-        {
-          "title": "전 국민 무료 AI 서비스 ‘모두의 AI’ 출시 - 전화, 문자, 카카오톡, TV로도 이용 가능",
-          "link": "https://news.hada.io/topic?id=39035&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-15T06:06:02.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>과학기술정보통신부가 국내 AI 모델을 기반으로 SK텔레콤, 카카오, KT와 함께 개발한 <strong>전 국민 무료 AI 서비스 3종</strong>을 12월 15일 동시 출시함</li><li><strong>SKT 에이닷올(A.ll)</strong> 은 앱 설치나 회원가입 없이 전화와 문자로 AI를 이용할 수 있으며, 앱에서는 사용자 대신 전화를 걸거나 공공 증명서 79종을 발급할 수 있음</li><li><strong>카카오 톡톡박사</strong>는 카카오톡에서 KTX 예매, 한글(HWP) 문서 편집, 공공시설 예약 등을 처리하고 놓치기 쉬운 정부 혜택을 먼저 알려줌</li><li><strong>KT 이음큐브</strong>는 부동산, 금융, 교육, 복지 등 7개 분야의 전문 AI 에이전트를 연결하며 전화, IPT</li></ul></div>…",
-          "contentSnippet": "과학기술정보통신부가 국내 AI 모델을 기반으로 SK텔레콤, 카카오, KT와 함께 개발한 전 국민 무료 AI 서비스 3종을 12월 15일 동시 출시함\nSKT 에이닷올(A.ll) 은 앱 설치나 회원가입 없이 전화와 문자로 AI를 이용할 수 있으며, 앱에서는 사용자 대신 전화를 걸거나 공공 증명서 79종을 발급할 수 있음\n카카오 톡톡박사는 카카오톡에서 KTX 예매, 한글(HWP) 문서 편집, 공공시설 예약 등을 처리하고 놓치기 쉬운 정부 혜택을 먼저 알려줌\nKT 이음큐브는 부동산, 금융, 교육, 복지 등 7개 분야의 전문 AI 에이전트를 연결하며 전화, IPT\n\n…",
-          "id": "https://news.hada.io/topic?id=39035",
-          "isoDate": "2026-12-15T06:06:02.000Z"
-        },
-        {
-          "title": "Show GN: BakeNative - 빌드 타임 스냅샷으로 Hermes 부팅 전 첫 화면을 그리는 RN 대안 프레임워크",
-          "link": "https://news.hada.io/topic?id=39034&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-15T05:43:32.000Z",
-          "author": "gronxb",
-          "content": "<div><p>규모 있는 RN 앱에서 자주 겪는 느린 콜드 스타트와 초기 입력 데드존을 줄이기 위해, <strong>웹의 SSG + Qwik Resumability에서 영감</strong>을 받아 만든 5개 플랫폼(iOS·Android·macOS·Windows·Web) 네이티브 UI 프레임워크 BakeNative를 공유합니다.</p><h4>핵심 원리 (SSG + Qwik 스타일 네이티브)</h4><ul><li><strong>네이티브 SSG (<code>frame.baked</code>)</strong>: 빌드 시점에 첫 화면 구조와 CSS를 스냅샷(바이트코드)으로 구워두고, iOS/Android에서 Hermes(JS)가 켜지기도 전에 실제 네이티브 뷰를 바로 띄웁니다. (픽셀 좌표가 아닌 구조/CSS 저장이라 해상도·노치·다크 모드 자동 대응)</li></ul></div>…",
-          "contentSnippet": "규모 있는 RN 앱에서 자주 겪는 느린 콜드 스타트와 초기 입력 데드존을 줄이기 위해, 웹의 SSG + Qwik Resumability에서 영감을 받아 만든 5개 플랫폼(iOS·Android·macOS·Windows·Web) 네이티브 UI 프레임워크 BakeNative를 공유합니다.\n핵심 원리 (SSG + Qwik 스타일 네이티브)\n\n네이티브 SSG (frame.baked): 빌드 시점에 첫 화면 구조와 CSS를 스냅샷(바이트코드)으로 구워두고, iOS/Android에서 Hermes(JS)가 켜지기도 전에 실제 네이티브 뷰를 바로 띄웁니다. (픽셀 좌표가 아닌 구조/CSS 저장이라 해상도·노치·다크 모드 자동 대응)\n\n…",
-          "id": "https://news.hada.io/topic?id=39034",
-          "isoDate": "2026-12-15T05:43:32.000Z"
-        },
-        {
-          "title": "Show GN: 프로젝트를 73개 만든 해와 21개 만든 해, 어느 쪽이 더 많이 남았을까요",
-          "link": "https://news.hada.io/topic?id=39033&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-15T05:42:58.000Z",
-          "author": "businessyh0312",
-          "content": "<div><p>안녕하세요. 혼자 소프트웨어 연구실을 운영하고 있는 개발자입니다.</p><p>작년 5월에는 한 달 동안 프로젝트를 10개 공개했는데요, 그해 전체로는 73개였습니다. 닷새에 하나씩 만든 셈이거든요. 나중에 세어 보니 그중 44개는 2주 안에 끝난 실험이었구요.</p><p>올해는 반대로 해봤습니다. 21개만 만들고, 만든 건 계속 키워보기로 했는데요, 12월인 지금 19개를 아직 개발하고 있습니다.</p><p>이 차이가 궁금해서 2년 치 기록을 전부 숫자로 정리해봤습니다.</p><p>정리하다가 저도 몰랐던 걸 꽤 발견했는데요, 예를 들면 작년 상반기에 3%였던 AI 프로젝트</p></div>…",
-          "contentSnippet": "안녕하세요. 혼자 소프트웨어 연구실을 운영하고 있는 개발자입니다.\n작년 5월에는 한 달 동안 프로젝트를 10개 공개했는데요, 그해 전체로는 73개였습니다. 닷새에 하나씩 만든 셈이거든요. 나중에 세어 보니 그중 44개는 2주 안에 끝난 실험이었구요.\n올해는 반대로 해봤습니다. 21개만 만들고, 만든 건 계속 키워보기로 했는데요, 12월인 지금 19개를 아직 개발하고 있습니다.\n이 차이가 궁금해서 2년 치 기록을 전부 숫자로 정리해봤습니다.\n정리하다가 저도 몰랐던 걸 꽤 발견했는데요, 예를 들면 작년 상반기에 3%였던 AI 프로젝트\n…",
-          "id": "https://news.hada.io/topic?id=39033",
-          "isoDate": "2026-12-15T05:42:58.000Z"
-        },
-        {
-          "title": "개미 군체 시뮬레이션",
-          "link": "https://news.hada.io/topic?id=39032&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-15T05:36:51.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>개미 한 마리 한 마리가 <strong>각자의 단순한 규칙</strong>에 따라 움직이면서 정해진 각본 없이 둥지와 방, 이동 경로를 만들어 감</li><li>개미나 진딧물 등 생물을 선택하면 <strong>지금 무엇을 하고 있는지, 왜 그렇게 행동하는지</strong> 확인할 수 있음</li><li>둥지 화면에서 <strong>각 칸을 파낸 이유</strong>, 굴착을 유도하는 냄새와 방을 요청하는 신호, 통행량, 토양 수분 등을 전환해 볼 수 있음</li><li>시간을 빠르게 돌려 <strong>군체의 성장 과정</strong>을 관찰하고, 개미의 역할별 분포와 먹이 비축량, 침수나 천적에 따른 피해를 확인할 수 있음</li><li><strong>고급 개미 모드</strong>에서는 개미가 연습을 통해 숙련도를 높이고</li></ul></div>…",
-          "contentSnippet": "개미 한 마리 한 마리가 각자의 단순한 규칙에 따라 움직이면서 정해진 각본 없이 둥지와 방, 이동 경로를 만들어 감\n개미나 진딧물 등 생물을 선택하면 지금 무엇을 하고 있는지, 왜 그렇게 행동하는지 확인할 수 있음\n둥지 화면에서 각 칸을 파낸 이유, 굴착을 유도하는 냄새와 방을 요청하는 신호, 통행량, 토양 수분 등을 전환해 볼 수 있음\n시간을 빠르게 돌려 군체의 성장 과정을 관찰하고, 개미의 역할별 분포와 먹이 비축량, 침수나 천적에 따른 피해를 확인할 수 있음\n고급 개미 모드에서는 개미가 연습을 통해 숙련도를 높이고\n\n…",
-          "id": "https://news.hada.io/topic?id=39032",
-          "isoDate": "2026-12-15T05:36:51.000Z"
-        },
-        {
-          "title": "폴 그레이엄 - AI가 인문학과 사회과학 논문을 읽기 시작하면 벌어질 일",
-          "link": "https://news.hada.io/topic?id=39031&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-15T05:33:51.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>AI가 가짜 과학 논문을 밝혀내는 것은 시작에 불과하며, 곧 인문학과 사회과학 논문에도 눈을 돌릴 것으로 전망함</li><li>지금까지 이들 논문을 보호해 온 유일한 요인은 <strong>아무도 읽지 않는다는 사실</strong>이었지만, 이제 그 상황이 바뀌려 하고 있음</li><li>AI는 난해한 논문을 이해하지 못하는 데 그치지 않고, <strong>각 문단이 실질적으로 아무런 내용도 담고 있지 않다는 사실까지 입증</strong>할 수 있을 것으로 예상함</li><li>마치 프로그램을 디컴파일하듯 논문의 복잡한 문장을 풀어내면, 그 <strong>‘소스 코드’는 축하 카드에 적힌 상투적인 문구 수준</strong>에 불과하다는 사실이 드러</li></ul></div>…",
-          "contentSnippet": "AI가 가짜 과학 논문을 밝혀내는 것은 시작에 불과하며, 곧 인문학과 사회과학 논문에도 눈을 돌릴 것으로 전망함\n지금까지 이들 논문을 보호해 온 유일한 요인은 아무도 읽지 않는다는 사실이었지만, 이제 그 상황이 바뀌려 하고 있음\nAI는 난해한 논문을 이해하지 못하는 데 그치지 않고, 각 문단이 실질적으로 아무런 내용도 담고 있지 않다는 사실까지 입증할 수 있을 것으로 예상함\n마치 프로그램을 디컴파일하듯 논문의 복잡한 문장을 풀어내면, 그 ‘소스 코드’는 축하 카드에 적힌 상투적인 문구 수준에 불과하다는 사실이 드러\n\n…",
-          "id": "https://news.hada.io/topic?id=39031",
-          "isoDate": "2026-12-15T05:33:51.000Z"
-        },
-        {
-          "title": "Show GN: What - 사이트별 브라우저 사용 시간을 기록하는 Chrome 확장 프로그램",
-          "link": "https://news.hada.io/topic?id=39029&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-15T04:57:20.000Z",
-          "author": "ohm1113",
-          "content": "<div><p>하루 평균 4시간 이상 브라우저를 사용하지만, 방문 기록만으로는 어떤 사이트에서 얼마나 많은 시간을 보냈는지 알기 어려웠습니다. 스마트폰의 스크린타임처럼 브라우저에서도 사이트별 사용 시간을 확인하고 싶어 직접 만들었습니다.</p><p>What은 브라우저에서 사이트별 사용 시간을 자동으로 기록하고 시각화하는 Chrome 확장 프로그램입니다. 설치 후 별도의 로그인이나 설정 없이 오늘의 사용 기록을 확인할 수 있습니다.</p><h3>주요 기능</h3><ul><li>팝업에서 오늘의 총 사용 시간 및 상위 5개 사이트 확인</li><li>상세 대시보드에서 일간 및 최근 7일간의 사용</li></ul></div>…",
-          "contentSnippet": "하루 평균 4시간 이상 브라우저를 사용하지만, 방문 기록만으로는 어떤 사이트에서 얼마나 많은 시간을 보냈는지 알기 어려웠습니다. 스마트폰의 스크린타임처럼 브라우저에서도 사이트별 사용 시간을 확인하고 싶어 직접 만들었습니다.\nWhat은 브라우저에서 사이트별 사용 시간을 자동으로 기록하고 시각화하는 Chrome 확장 프로그램입니다. 설치 후 별도의 로그인이나 설정 없이 오늘의 사용 기록을 확인할 수 있습니다.\n주요 기능\n\n팝업에서 오늘의 총 사용 시간 및 상위 5개 사이트 확인\n상세 대시보드에서 일간 및 최근 7일간의 사용\n\n…",
-          "id": "https://news.hada.io/topic?id=39029",
-          "isoDate": "2026-12-15T04:57:20.000Z"
-        },
-        {
-          "title": "미국 NIH 원장 “하바나 증후군 연구 조작됐고 비윤리적으로 진행돼”",
-          "link": "https://news.hada.io/topic?id=39028&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-15T04:33:04.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Jay Bhattacharya 미국 국립보건원(NIH) 원장은 미국 정보기관 관계자 일부가 하바나 증후군 사례의 신빙성을 떨어뜨리고 피해의 심각성을 축소하려고 <strong>NIH 연구를 조작했다</strong>고 밝힘</li><li>Bhattacharya 원장에 따르면 정부 직원들은 의료 서비스를 받으려면 <strong>연구에 참여해야 한다는 압박</strong>을 받았고, 건강한 대조군에서 제외해야 할 질환이 있는 사람들도 <strong>대조군에 포함됨</strong></li><li>NIH는 2024년 하바나 증후군을 보고한 사람들과 대조군의 뇌 구조와 기능을 영상으로 측정한 결과 <strong>두 집단 간 유의미한 차이가 없었다</strong>고 결론 내림</li><li>미 하원 정보위원회도 미국</li></ul></div>…",
-          "contentSnippet": "Jay Bhattacharya 미국 국립보건원(NIH) 원장은 미국 정보기관 관계자 일부가 하바나 증후군 사례의 신빙성을 떨어뜨리고 피해의 심각성을 축소하려고 NIH 연구를 조작했다고 밝힘\nBhattacharya 원장에 따르면 정부 직원들은 의료 서비스를 받으려면 연구에 참여해야 한다는 압박을 받았고, 건강한 대조군에서 제외해야 할 질환이 있는 사람들도 대조군에 포함됨\nNIH는 2024년 하바나 증후군을 보고한 사람들과 대조군의 뇌 구조와 기능을 영상으로 측정한 결과 두 집단 간 유의미한 차이가 없었다고 결론 내림\n미 하원 정보위원회도 미국\n\n…",
-          "id": "https://news.hada.io/topic?id=39028",
-          "isoDate": "2026-12-15T04:33:04.000Z"
         }
       ]
     },
@@ -381,235 +381,235 @@
       "category": "news",
       "data": [
         {
-          "creator": "김민아",
-          "title": "이 대통령, '모두의 AI' 성능 지적에 \"성장하는 어린아이…같이 잘 키우자\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261215235649j0t",
-          "pubDate": "Tue, 15 Dec 2026 23:56:49 +0900",
-          "content:encoded": "<b>\"갓 태어난 아이가 옆집 대학생처럼 못한다고 핀잔\"</b>\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261215/AKR20261215235649j0t_01_i.jpg\" alt=\"\"><span class=\"yna_title\">이재명 대통령, 마이애미 G20 정상회의 발언</span><span class=\"yna_caption\">이재명 대통령이 14일(현지시간) 미국 마이애미 트럼프 내셔널 도럴 리조트에서 열린 G20 정상회의 제1세션에서 발언을 하고 있다. [AFP=연합뉴스. 재판매 및 DB 금지]</span><span class=\"yna_description\">이재명 대통령이 14일(현지시간) 미국 마이애미 트럼프 내셔널 도럴 리조트에서 열린 G20 정상회의 제1세션에서 발언을 하고 있다. [AFP=연합뉴스. 재판매 및 DB 금지]</span></div>\n이재명 대통령이 \"AI는 학습과 추론이 쌓이며 성장하는 어린아이 같다\"며 \"아이를 키우고 가르치듯이, 모두의 AI를 사랑하며 한번 잘 키워보자\"며 모두의 AI 이용을 독려했습니다.\n\n미국을 방문 중인 이 대통령은 오늘(15일) 오후 자신의 X에 '모두의 AI가 출시 첫 날 수능 수학 22점을 받는 등 성능이 떨어진다'는 취지의 글을 공유하고 이같이 말했습니다.\n\n그는 \"왜 옆집 아이는 하버드대 다니는데 우리 애는 초등 한글도 잘 못 읽느냐, 우리 아이 바보라며 흉보고 놀리면 진짜 바보된다\"며 \"이제 갓 태어난 백일 안된 아이가 경험할 기회도 없었고 제대로 가르치지 않았으면서 옆집 대학생처럼 못한다고 핀잔 주고 방치하면 어떻게 되냐\"고 지적했습니다.\n\n이어 인공지능 초기 단계에선 얼마든지 겪는 과정이라며 \"배워가는 과정이고, 보란 듯이 성공한 인공지능도 처음에는 다 그랬다\"고 강조했습니다.\n\n그러면서 \"공짜 민간 인공지능 쓰지 왜 개발하냐고요? 싼 게 좋다고 농산물 다 수입하다 국제적 식량위기 발생하면 어떻게 될까요?\"라고 반문했습니다.\n\n민간에서 운영하는 AI가 아예 유료화하거나 더 많은 이들이 사용할 수 없게 되는 것에 문제의식을 드러낸 것입니다.\n\n앞서 정부는 이날 오전 10시 누구나 무료로 무제한 이용할 수 있는 대국민 인공지능 서비스 '모두의 AI'를 정식으로 출시했습니다.\n\n#이재명대통령 #모두의AI #인공지능 #공공AI\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김민아(goldmina@yna.co.kr)",
-          "content:encodedSnippet": "\"갓 태어난 아이가 옆집 대학생처럼 못한다고 핀잔\"\n이재명 대통령, 마이애미 G20 정상회의 발언이재명 대통령이 14일(현지시간) 미국 마이애미 트럼프 내셔널 도럴 리조트에서 열린 G20 정상회의 제1세션에서 발언을 하고 있다. [AFP=연합뉴스. 재판매 및 DB 금지]이재명 대통령이 14일(현지시간) 미국 마이애미 트럼프 내셔널 도럴 리조트에서 열린 G20 정상회의 제1세션에서 발언을 하고 있다. [AFP=연합뉴스. 재판매 및 DB 금지]\n이재명 대통령이 \"AI는 학습과 추론이 쌓이며 성장하는 어린아이 같다\"며 \"아이를 키우고 가르치듯이, 모두의 AI를 사랑하며 한번 잘 키워보자\"며 모두의 AI 이용을 독려했습니다.\n\n미국을 방문 중인 이 대통령은 오늘(15일) 오후 자신의 X에 '모두의 AI가 출시 첫 날 수능 수학 22점을 받는 등 성능이 떨어진다'는 취지의 글을 공유하고 이같이 말했습니다.\n\n그는 \"왜 옆집 아이는 하버드대 다니는데 우리 애는 초등 한글도 잘 못 읽느냐, 우리 아이 바보라며 흉보고 놀리면 진짜 바보된다\"며 \"이제 갓 태어난 백일 안된 아이가 경험할 기회도 없었고 제대로 가르치지 않았으면서 옆집 대학생처럼 못한다고 핀잔 주고 방치하면 어떻게 되냐\"고 지적했습니다.\n\n이어 인공지능 초기 단계에선 얼마든지 겪는 과정이라며 \"배워가는 과정이고, 보란 듯이 성공한 인공지능도 처음에는 다 그랬다\"고 강조했습니다.\n\n그러면서 \"공짜 민간 인공지능 쓰지 왜 개발하냐고요? 싼 게 좋다고 농산물 다 수입하다 국제적 식량위기 발생하면 어떻게 될까요?\"라고 반문했습니다.\n\n민간에서 운영하는 AI가 아예 유료화하거나 더 많은 이들이 사용할 수 없게 되는 것에 문제의식을 드러낸 것입니다.\n\n앞서 정부는 이날 오전 10시 누구나 무료로 무제한 이용할 수 있는 대국민 인공지능 서비스 '모두의 AI'를 정식으로 출시했습니다.\n\n#이재명대통령 #모두의AI #인공지능 #공공AI\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김민아(goldmina@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261215/AKR20261215235649j0t_01_i.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "김민아",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261215235649j0t#comments",
-          "content": "\"갓 태어난 아이가 옆집 대학생처럼 못한다고 핀잔\" 이재명 대통령, 마이애미 G20 정상회의 발언이재명 대통령이 14일(현지시간) 미국 마이애미 트럼프 내셔널 도럴 리조트에서 열린 G20 정상회의 제1세션에서 발언을 하고 있다. [AFP=연합뉴스. 재판매 및 DB 금지]이재명 대통령이 14일(현지시간) 미국 마이애미 트럼프 내셔널 도럴 리조트에서 열린 G20 정상회의 제1세션에서 발언을 하고 있다. [AFP=연합뉴스. 재판매 및 DB 금지...",
-          "contentSnippet": "\"갓 태어난 아이가 옆집 대학생처럼 못한다고 핀잔\" 이재명 대통령, 마이애미 G20 정상회의 발언이재명 대통령이 14일(현지시간) 미국 마이애미 트럼프 내셔널 도럴 리조트에서 열린 G20 정상회의 제1세션에서 발언을 하고 있다. [AFP=연합뉴스. 재판매 및 DB 금지]이재명 대통령이 14일(현지시간) 미국 마이애미 트럼프 내셔널 도럴 리조트에서 열린 G20 정상회의 제1세션에서 발언을 하고 있다. [AFP=연합뉴스. 재판매 및 DB 금지...",
-          "guid": "AKR20261215235649j0t",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-15T14:56:49.000Z"
-        },
-        {
-          "creator": "노수미",
-          "title": "[날씨] 전국 또다시 겨울비…금요일 아침 영하권 추위",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261215234704Rgs",
-          "pubDate": "Tue, 15 Dec 2026 23:47:07 +0900",
-          "content:encoded": "또다시 겨울비가 내리겠습니다.\n\n새벽에 서쪽 지역에서 비가 시작되겠고요.\n\n오후에는 비구름이 전국으로 확대되겠는데요.\n\n목요일 오전까지 이어지겠습니다.\n\n기온이 낮은 강원 산지를 중심으로는 눈도 내리겠습니다.\n\n지난주부터 폭설이 쏟아진 데에 이어, 습하고 무거운 눈이 추가로 쌓이겠는데요.\n\n특히, 화요일 밤부터 시간당 1~3㎝가 집중되겠습니다.\n\n시설물 관리 잘해주셔야겠습니다.\n\n오전부터 남해안과 제주도는 바람도 강하겠습니다.\n\n순간 초속 15m 안팎이 예상되고요.\n\n바다의 물결도 최고 3.5m까지 높게 일겠습니다.\n\n해안가 안전사고에도 유의하셔야겠습니다.\n\n비가 그친 뒤에는 날이 부쩍 추워지겠습니다.\n\n금요일 아침에 서울이 영하 2도까지 내려가겠고요.\n\n낮에도 2도에 머물겠는데요.\n\n주말에는 영하 4도까지 곤두박질하겠습니다.\n\n지역별 기온 보시면, 서울이 4도로 시작하겠고요.\n\n한낮에는 서울이 6도, 청주와 대전이 7도에 그치겠습니다.\n\n남부 지방은 5도 안팎으로 출발해서, 낮 기온은 광주와 대구가 9도, 전주는 8도, 부산은 12도를 가리키겠습니다.\n\n일요일에는 강원과 영남, 제주도에 비나 눈이 오겠고요.\n\n강원 영동과 영남 지역은 월요일 오전까지 이어질 전망입니다.\n\n지금까지 날씨였습니다.\n\n(권진영 기상캐스터)\n\n#날씨 #전국눈비 #습설 #영하권추위 #강한바람 #겨울비\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n노수미(luxiumei88@yna.co.kr)",
-          "content:encodedSnippet": "또다시 겨울비가 내리겠습니다.\n\n새벽에 서쪽 지역에서 비가 시작되겠고요.\n\n오후에는 비구름이 전국으로 확대되겠는데요.\n\n목요일 오전까지 이어지겠습니다.\n\n기온이 낮은 강원 산지를 중심으로는 눈도 내리겠습니다.\n\n지난주부터 폭설이 쏟아진 데에 이어, 습하고 무거운 눈이 추가로 쌓이겠는데요.\n\n특히, 화요일 밤부터 시간당 1~3㎝가 집중되겠습니다.\n\n시설물 관리 잘해주셔야겠습니다.\n\n오전부터 남해안과 제주도는 바람도 강하겠습니다.\n\n순간 초속 15m 안팎이 예상되고요.\n\n바다의 물결도 최고 3.5m까지 높게 일겠습니다.\n\n해안가 안전사고에도 유의하셔야겠습니다.\n\n비가 그친 뒤에는 날이 부쩍 추워지겠습니다.\n\n금요일 아침에 서울이 영하 2도까지 내려가겠고요.\n\n낮에도 2도에 머물겠는데요.\n\n주말에는 영하 4도까지 곤두박질하겠습니다.\n\n지역별 기온 보시면, 서울이 4도로 시작하겠고요.\n\n한낮에는 서울이 6도, 청주와 대전이 7도에 그치겠습니다.\n\n남부 지방은 5도 안팎으로 출발해서, 낮 기온은 광주와 대구가 9도, 전주는 8도, 부산은 12도를 가리키겠습니다.\n\n일요일에는 강원과 영남, 제주도에 비나 눈이 오겠고요.\n\n강원 영동과 영남 지역은 월요일 오전까지 이어질 전망입니다.\n\n지금까지 날씨였습니다.\n\n(권진영 기상캐스터)\n\n#날씨 #전국눈비 #습설 #영하권추위 #강한바람 #겨울비\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n노수미(luxiumei88@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261215/MYH20261215234704Rgs.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "노수미",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261215234704Rgs#comments",
-          "content": "또다시 겨울비가 내리겠습니다. 새벽에 서쪽 지역에서 비가 시작되겠고요. 오후에는 비구름이 전국으로 확대되겠는데요. 목요일 오전까지 이어지겠습니다. 기온이 낮은 강원 산지를 중심으로는 눈도 내리겠습니다. 지난주부터 폭설이 쏟아진 데에 이어, 습하고 무거운 눈이 추가로 쌓이겠는데요. 특히, 화요일 밤부터 시간당 1~3㎝가 집중되겠습니다. 시설물 관리 잘해주셔야겠습니다. 오전부터 남해안과 제주도는 바람도 강하겠습니다. 순간 초속 15m 안팎이 ...",
-          "contentSnippet": "또다시 겨울비가 내리겠습니다. 새벽에 서쪽 지역에서 비가 시작되겠고요. 오후에는 비구름이 전국으로 확대되겠는데요. 목요일 오전까지 이어지겠습니다. 기온이 낮은 강원 산지를 중심으로는 눈도 내리겠습니다. 지난주부터 폭설이 쏟아진 데에 이어, 습하고 무거운 눈이 추가로 쌓이겠는데요. 특히, 화요일 밤부터 시간당 1~3㎝가 집중되겠습니다. 시설물 관리 잘해주셔야겠습니다. 오전부터 남해안과 제주도는 바람도 강하겠습니다. 순간 초속 15m 안팎이 ...",
-          "guid": "MYH20261215234704Rgs",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-15T14:47:07.000Z"
-        },
-        {
-          "creator": "조한대",
-          "title": "[오늘의영상] 런던 이케아에서 34바퀴 돌기…이색 마리톤 대회",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261215234632M31",
-          "pubDate": "Tue, 15 Dec 2026 23:46:34 +0900",
-          "content:encoded": "영국 런던의 이케아 매장에서 마라톤 대회가 열렸습니다.\n\n참가자 120명은 매장을 34바퀴나 돌았다고 하는데요.\n\n운동복을 입고 매장을 뛰는 이색적인 모습을 오늘의 영상에서 확인해보시죠.\n\n지금까지 스포츠와이드였습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n조한대(onepunch@yna.co.kr)",
-          "content:encodedSnippet": "영국 런던의 이케아 매장에서 마라톤 대회가 열렸습니다.\n\n참가자 120명은 매장을 34바퀴나 돌았다고 하는데요.\n\n운동복을 입고 매장을 뛰는 이색적인 모습을 오늘의 영상에서 확인해보시죠.\n\n지금까지 스포츠와이드였습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n조한대(onepunch@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261215/MYH20261215234632M31.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "조한대",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261215234632M31#comments",
-          "content": "영국 런던의 이케아 매장에서 마라톤 대회가 열렸습니다. 참가자 120명은 매장을 34바퀴나 돌았다고 하는데요. 운동복을 입고 매장을 뛰는 이색적인 모습을 오늘의 영상에서 확인해보시죠. 지금까지 스포츠와이드였습니다. 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 조한대(onepunch@yna.co.kr)",
-          "contentSnippet": "영국 런던의 이케아 매장에서 마라톤 대회가 열렸습니다. 참가자 120명은 매장을 34바퀴나 돌았다고 하는데요. 운동복을 입고 매장을 뛰는 이색적인 모습을 오늘의 영상에서 확인해보시죠. 지금까지 스포츠와이드였습니다. 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 조한대(onepunch@yna.co.kr)",
-          "guid": "MYH20261215234632M31",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-15T14:46:34.000Z"
-        },
-        {
-          "creator": "김선홍",
-          "title": "페이커, 5년 연속 e스포츠 명예의 전당 헌액",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261215234602X1j",
-          "pubDate": "Tue, 15 Dec 2026 23:46:03 +0900",
-          "content:encoded": "리그오브레전드의 '페이커' 이상혁이 5년 연속 e스포츠 명예의 전당에 이름을 올렸습니다.\n\n15일에 열린 '2026 이스포츠 명예의 전당 헌액식'에서 올 한해 국제무대에서 활약을 펼친 6명의 선수들이 팬 투표를 통해 명예의 전당 '스타즈'에 선정됐습니다.\n\n이상혁은 올해를 포함해 통산 8차례 헌액의 영예를 누렸고, 아시안게임 금메달과 미드 시즌 인비테이셔널 우승·MVP 등 최고의 시즌을 보낸 '제우스' 최우제도 3년만에 '스타즈'에 다시 선정됐습니다.\n\n#리그오브레전드 #제우스 #페이커 #이상혁\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김선홍(redsun@yna.co.kr)",
-          "content:encodedSnippet": "리그오브레전드의 '페이커' 이상혁이 5년 연속 e스포츠 명예의 전당에 이름을 올렸습니다.\n\n15일에 열린 '2026 이스포츠 명예의 전당 헌액식'에서 올 한해 국제무대에서 활약을 펼친 6명의 선수들이 팬 투표를 통해 명예의 전당 '스타즈'에 선정됐습니다.\n\n이상혁은 올해를 포함해 통산 8차례 헌액의 영예를 누렸고, 아시안게임 금메달과 미드 시즌 인비테이셔널 우승·MVP 등 최고의 시즌을 보낸 '제우스' 최우제도 3년만에 '스타즈'에 다시 선정됐습니다.\n\n#리그오브레전드 #제우스 #페이커 #이상혁\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김선홍(redsun@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261215/MYH20261215234602X1j.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "김선홍",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261215234602X1j#comments",
-          "content": "리그오브레전드의 '페이커' 이상혁이 5년 연속 e스포츠 명예의 전당에 이름을 올렸습니다. 15일에 열린 '2026 이스포츠 명예의 전당 헌액식'에서 올 한해 국제무대에서 활약을 펼친 6명의 선수들이 팬 투표를 통해 명예의 전당 '스타즈'에 선정됐습니다. 이상혁은 올해를 포함해 통산 8차례 헌액의 영예를 누렸고, 아시안게임 금메달과 미드 시즌 인비테이셔널 우승·MVP 등 최고의 시즌을 보낸 '제우스' 최우제도 3년만에 '스타즈'에 다시 선정...",
-          "contentSnippet": "리그오브레전드의 '페이커' 이상혁이 5년 연속 e스포츠 명예의 전당에 이름을 올렸습니다. 15일에 열린 '2026 이스포츠 명예의 전당 헌액식'에서 올 한해 국제무대에서 활약을 펼친 6명의 선수들이 팬 투표를 통해 명예의 전당 '스타즈'에 선정됐습니다. 이상혁은 올해를 포함해 통산 8차례 헌액의 영예를 누렸고, 아시안게임 금메달과 미드 시즌 인비테이셔널 우승·MVP 등 최고의 시즌을 보낸 '제우스' 최우제도 3년만에 '스타즈'에 다시 선정...",
-          "guid": "MYH20261215234602X1j",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-15T14:46:03.000Z"
-        },
-        {
-          "creator": "김선홍",
-          "title": "'무쇠팔' 최동원, 대한민국 스포츠영웅 헌액…야구인 최초",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261215233311z9v",
-          "pubDate": "Tue, 15 Dec 2026 23:33:12 +0900",
-          "content:encoded": "[앵커]\n\n부산 사직구장의 영원한 11번, '무쇠팔' 최동원이 야구인 최초로 대한민국 스포츠영웅에 헌액됐습니다.\n\n뛰어난 실력뿐만 아니라 선수들의 권익을 위해 앞장섰던 고인의 스포츠정신이 다시 한번 조명받았습니다.\n\n김선홍 기자입니다.\n\n[기자]\n\n역동적인 투구폼으로 던지는 강속구와 지치지 않는 체력.\n\n'철완' 고 최동원이 야구인 최초로 대한민국 스포츠영웅에 이름을 올렸습니다.\n\n스포츠영웅 칭호는 마라톤 손기정, 축구 차범근, 피겨 김연아 등 스포츠 역사에 족적을 남긴 체육인들에게 주어집니다.\n\n최동원은 8시즌 동안 103승, 평균자책점 2.46을 기록했고, 1984년 한국시리즈 5경기에 등판해 4승을 거두는 경이로운 투구로 롯데의 첫 우승을 이끌며 구단 최초 영구결번으로 남았습니다.\n\n1977년 대륙간컵과 1982년 세계야구선수권대회 우승 등 태극마크를 달고 역투도 펼쳤습니다.\n\n특히 은퇴 후인 1988년에는 프로야구선수협회의 모태가 된 선수회 창립을 주도하며 선수 권익 향상에 앞장섰습니다.\n\n&lt;유승민 / 대한체육회장&gt; \"동료선수들이 더 나은 환경에서 뛸 수 있도록 선수들의 권익 보호와 처우 개선에 앞장섰으며, 은퇴 후에는 지도자로서…\"\n\n&lt;이대호 / 前 야구선수&gt; \"선배님께서 에이스로 활약하실 때 제가 타석에 섰다면 선배님의 공을 한번쯤 제대로 칠 수 있었을까. 딱 한번만 승부해볼 수 있었다면…\"\n\n고인 대신 헌액패를 받은 아들은 감사 인사와 함께 아버지를 떠올렸습니다.\n\n&lt;최기호 / 故 최동원 아들&gt; \"아들로서 더없이 큰 자부심과 감동을 느꼈고…아버지께서 지금까지 해오셨던 행동과 생각들이 제대로된 길이었다고…\"\n\n마운드 위에서 보여준 불굴의 투혼과 헌신.\n\n우리 곁을 떠난 지 15년이 지났지만, '무쇠팔' 최동원이 여전히 영원한 전설로 기억되는 이유입니다.\n\n연합뉴스TV 김선홍입니다.\n\n[영상취재 송철홍]\n\n[영상편집 김동현]\n\n[그래픽 임혜빈]\n\n#롯데자이언츠 #최동원 #스포츠영웅\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김선홍(redsun@yna.co.kr)",
-          "content:encodedSnippet": "[앵커]\n\n부산 사직구장의 영원한 11번, '무쇠팔' 최동원이 야구인 최초로 대한민국 스포츠영웅에 헌액됐습니다.\n\n뛰어난 실력뿐만 아니라 선수들의 권익을 위해 앞장섰던 고인의 스포츠정신이 다시 한번 조명받았습니다.\n\n김선홍 기자입니다.\n\n[기자]\n\n역동적인 투구폼으로 던지는 강속구와 지치지 않는 체력.\n\n'철완' 고 최동원이 야구인 최초로 대한민국 스포츠영웅에 이름을 올렸습니다.\n\n스포츠영웅 칭호는 마라톤 손기정, 축구 차범근, 피겨 김연아 등 스포츠 역사에 족적을 남긴 체육인들에게 주어집니다.\n\n최동원은 8시즌 동안 103승, 평균자책점 2.46을 기록했고, 1984년 한국시리즈 5경기에 등판해 4승을 거두는 경이로운 투구로 롯데의 첫 우승을 이끌며 구단 최초 영구결번으로 남았습니다.\n\n1977년 대륙간컵과 1982년 세계야구선수권대회 우승 등 태극마크를 달고 역투도 펼쳤습니다.\n\n특히 은퇴 후인 1988년에는 프로야구선수협회의 모태가 된 선수회 창립을 주도하며 선수 권익 향상에 앞장섰습니다.\n\n<유승민 / 대한체육회장> \"동료선수들이 더 나은 환경에서 뛸 수 있도록 선수들의 권익 보호와 처우 개선에 앞장섰으며, 은퇴 후에는 지도자로서…\"\n\n<이대호 / 前 야구선수> \"선배님께서 에이스로 활약하실 때 제가 타석에 섰다면 선배님의 공을 한번쯤 제대로 칠 수 있었을까. 딱 한번만 승부해볼 수 있었다면…\"\n\n고인 대신 헌액패를 받은 아들은 감사 인사와 함께 아버지를 떠올렸습니다.\n\n<최기호 / 故 최동원 아들> \"아들로서 더없이 큰 자부심과 감동을 느꼈고…아버지께서 지금까지 해오셨던 행동과 생각들이 제대로된 길이었다고…\"\n\n마운드 위에서 보여준 불굴의 투혼과 헌신.\n\n우리 곁을 떠난 지 15년이 지났지만, '무쇠팔' 최동원이 여전히 영원한 전설로 기억되는 이유입니다.\n\n연합뉴스TV 김선홍입니다.\n\n[영상취재 송철홍]\n\n[영상편집 김동현]\n\n[그래픽 임혜빈]\n\n#롯데자이언츠 #최동원 #스포츠영웅\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김선홍(redsun@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261215/MYH20261215233311z9v.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "김선홍",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261215233311z9v#comments",
-          "content": "[앵커] 부산 사직구장의 영원한 11번, '무쇠팔' 최동원이 야구인 최초로 대한민국 스포츠영웅에 헌액됐습니다. 뛰어난 실력뿐만 아니라 선수들의 권익을 위해 앞장섰던 고인의 스포츠정신이 다시 한번 조명받았습니다. 김선홍 기자입니다. [기자] 역동적인 투구폼으로 던지는 강속구와 지치지 않는 체력. '철완' 고 최동원이 야구인 최초로 대한민국 스포츠영웅에 이름을 올렸습니다. 스포츠영웅 칭호는 마라톤 손기정, 축구 차범근, 피겨 김연아 등 스포츠...",
-          "contentSnippet": "[앵커] 부산 사직구장의 영원한 11번, '무쇠팔' 최동원이 야구인 최초로 대한민국 스포츠영웅에 헌액됐습니다. 뛰어난 실력뿐만 아니라 선수들의 권익을 위해 앞장섰던 고인의 스포츠정신이 다시 한번 조명받았습니다. 김선홍 기자입니다. [기자] 역동적인 투구폼으로 던지는 강속구와 지치지 않는 체력. '철완' 고 최동원이 야구인 최초로 대한민국 스포츠영웅에 이름을 올렸습니다. 스포츠영웅 칭호는 마라톤 손기정, 축구 차범근, 피겨 김연아 등 스포츠...",
-          "guid": "MYH20261215233311z9v",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-15T14:33:12.000Z"
-        },
-        {
-          "creator": "강지수",
-          "title": "우리카드 비예나 29점 폭발…현대캐피탈 3연승 저지",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261215233202AuG",
-          "pubDate": "Tue, 15 Dec 2026 23:32:02 +0900",
-          "content:encoded": "남자배구 우리카드가 선두 현대캐피탈을 꺾고 3연승을 저지했습니다.\n\n우리카드는 천안 유관순체육관에서 열린 원정 경기에서 현대캐피탈을 세트 점수 3-1로 제압했습니다.\n\n비예나가 양 팀 최다인 29점, 마틴이 11점, 박영우가 8점을 올리며 힘을 보탰습니다.\n\n2연패를 벗어난 우리카드는 4위 대한항공과 격차를 1점으로 좁혔습니다.\n\n한편 여자배구에서는 모마가 27점, 김세빈이 16점을 올린 한국도로공사가 현대건설을 3-1로 꺾었습니다.\n\n2연패를 끊은 도로공사는 GS칼텍스와 IBK기업은행을 제치고 1위에 올랐습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강지수(jisurimasuri@yna.co.kr)",
-          "content:encodedSnippet": "남자배구 우리카드가 선두 현대캐피탈을 꺾고 3연승을 저지했습니다.\n\n우리카드는 천안 유관순체육관에서 열린 원정 경기에서 현대캐피탈을 세트 점수 3-1로 제압했습니다.\n\n비예나가 양 팀 최다인 29점, 마틴이 11점, 박영우가 8점을 올리며 힘을 보탰습니다.\n\n2연패를 벗어난 우리카드는 4위 대한항공과 격차를 1점으로 좁혔습니다.\n\n한편 여자배구에서는 모마가 27점, 김세빈이 16점을 올린 한국도로공사가 현대건설을 3-1로 꺾었습니다.\n\n2연패를 끊은 도로공사는 GS칼텍스와 IBK기업은행을 제치고 1위에 올랐습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강지수(jisurimasuri@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261215/MYH20261215233202AuG.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "강지수",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261215233202AuG#comments",
-          "content": "남자배구 우리카드가 선두 현대캐피탈을 꺾고 3연승을 저지했습니다. 우리카드는 천안 유관순체육관에서 열린 원정 경기에서 현대캐피탈을 세트 점수 3-1로 제압했습니다. 비예나가 양 팀 최다인 29점, 마틴이 11점, 박영우가 8점을 올리며 힘을 보탰습니다. 2연패를 벗어난 우리카드는 4위 대한항공과 격차를 1점으로 좁혔습니다. 한편 여자배구에서는 모마가 27점, 김세빈이 16점을 올린 한국도로공사가 현대건설을 3-1로 꺾었습니다. 2연패를 끊...",
-          "contentSnippet": "남자배구 우리카드가 선두 현대캐피탈을 꺾고 3연승을 저지했습니다. 우리카드는 천안 유관순체육관에서 열린 원정 경기에서 현대캐피탈을 세트 점수 3-1로 제압했습니다. 비예나가 양 팀 최다인 29점, 마틴이 11점, 박영우가 8점을 올리며 힘을 보탰습니다. 2연패를 벗어난 우리카드는 4위 대한항공과 격차를 1점으로 좁혔습니다. 한편 여자배구에서는 모마가 27점, 김세빈이 16점을 올린 한국도로공사가 현대건설을 3-1로 꺾었습니다. 2연패를 끊...",
-          "guid": "MYH20261215233202AuG",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-15T14:32:02.000Z"
-        },
-        {
-          "creator": "정다예",
-          "title": "서산 스쿨존서 통근버스가 7세 초등생 들이받아 사망",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261215233128Ydf",
-          "pubDate": "Tue, 15 Dec 2026 23:31:29 +0900",
-          "content:encoded": "\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261215/AKR20261215233128Ydf_01_i.jpg\" alt=\"\"><span class=\"yna_title\">스쿨존</span><span class=\"yna_caption\">[연합뉴스 자료사진] *기사와 관련이 없는 자료사진입니다.</span><span class=\"yna_description\">[연합뉴스 자료사진] *기사와 관련이 없는 자료사진입니다.</span></div>\n\n오늘(15일) 오후 5시 45분쯤 충남 서산시 성연면의 한 어린이보호구역(스쿨존) 내 횡단보도에서 45인승 통근버스가 길을 건너던 초등학교 1학년생 A(7)군을 들이받았습니다.\n\nA군은 출동한 구급대원들에 의해 심정지 상태로 병원에 이송됐으나 숨졌습니다.\n\n60대 버스 기사 B씨는 \"운전 중 A군을 미처 발견하지 못했다\"는 취지로 경찰에 진술한 것으로 알려졌습니다.\n\n사고 당시 B씨가 음주운전이나 약물 운전 중은 아니었던 것으로 파악됐습니다.\n\n경찰은 B씨를 교통사고처리 특례법 위반 혐의(치사)로 입건해 자세한 경위를 파악할 방침입니다.\n\n#서산 #스쿨존 #사고\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정다예(yeye@yna.co.kr)",
-          "content:encodedSnippet": "스쿨존[연합뉴스 자료사진] *기사와 관련이 없는 자료사진입니다.[연합뉴스 자료사진] *기사와 관련이 없는 자료사진입니다.\n\n오늘(15일) 오후 5시 45분쯤 충남 서산시 성연면의 한 어린이보호구역(스쿨존) 내 횡단보도에서 45인승 통근버스가 길을 건너던 초등학교 1학년생 A(7)군을 들이받았습니다.\n\nA군은 출동한 구급대원들에 의해 심정지 상태로 병원에 이송됐으나 숨졌습니다.\n\n60대 버스 기사 B씨는 \"운전 중 A군을 미처 발견하지 못했다\"는 취지로 경찰에 진술한 것으로 알려졌습니다.\n\n사고 당시 B씨가 음주운전이나 약물 운전 중은 아니었던 것으로 파악됐습니다.\n\n경찰은 B씨를 교통사고처리 특례법 위반 혐의(치사)로 입건해 자세한 경위를 파악할 방침입니다.\n\n#서산 #스쿨존 #사고\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정다예(yeye@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261215/AKR20261215233128Ydf_01_i.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "정다예",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261215233128Ydf#comments",
-          "content": "스쿨존[연합뉴스 자료사진] *기사와 관련이 없는 자료사진입니다.[연합뉴스 자료사진] *기사와 관련이 없는 자료사진입니다. 오늘(15일) 오후 5시 45분쯤 충남 서산시 성연면의 한 어린이보호구역(스쿨존) 내 횡단보도에서 45인승 통근버스가 길을 건너던 초등학교 1학년생 A(7)군을 들이받았습니다. A군은 출동한 구급대원들에 의해 심정지 상태로 병원에 이송됐으나 숨졌습니다. 60대 버스 기사 B씨는 \"운전 중 A군을 미처 발견하지 못했다\"는...",
-          "contentSnippet": "스쿨존[연합뉴스 자료사진] *기사와 관련이 없는 자료사진입니다.[연합뉴스 자료사진] *기사와 관련이 없는 자료사진입니다. 오늘(15일) 오후 5시 45분쯤 충남 서산시 성연면의 한 어린이보호구역(스쿨존) 내 횡단보도에서 45인승 통근버스가 길을 건너던 초등학교 1학년생 A(7)군을 들이받았습니다. A군은 출동한 구급대원들에 의해 심정지 상태로 병원에 이송됐으나 숨졌습니다. 60대 버스 기사 B씨는 \"운전 중 A군을 미처 발견하지 못했다\"는...",
-          "guid": "AKR20261215233128Ydf",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-15T14:31:29.000Z"
-        },
-        {
           "creator": "이지윤",
-          "title": "미 11월 생산자물가 전월 대비 0.1%↓…예상치 부합",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261215233054Piu",
-          "pubDate": "Tue, 15 Dec 2026 23:30:56 +0900",
-          "content:encoded": "<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261215/AKR20261215233054Piu_01_i.jpg\" alt=\"\"><span class=\"yna_title\">미국 버지니아주 한 마트에서 남성이 장을 보고 있는 모습</span><span class=\"yna_caption\">[신화=연합뉴스 제공]</span><span class=\"yna_description\">[신화=연합뉴스 제공]</span></div>\n미국 노동부 노동통계국은 11월 미국의 생산자물가지수(PPI)가 전월 대비 0.1% 하락했다고 현지 시간 15일 밝혔습니다.\n\n다우존스가 집계한 전문가 전망치와 부합하는 수치입니다.\n\n전년 대비로는 5.7% 상승해 전문가 전망치를 밑돌았습니다.\n\n생산자물가는 일정 시차를 두고 최종 소비재 가격에 반영된다는 점에서 소비자물가의 선행지표로 받아들여집니다.\n\n#미국 #생산자물가지수 #하락\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
-          "content:encodedSnippet": "미국 버지니아주 한 마트에서 남성이 장을 보고 있는 모습[신화=연합뉴스 제공][신화=연합뉴스 제공]\n미국 노동부 노동통계국은 11월 미국의 생산자물가지수(PPI)가 전월 대비 0.1% 하락했다고 현지 시간 15일 밝혔습니다.\n\n다우존스가 집계한 전문가 전망치와 부합하는 수치입니다.\n\n전년 대비로는 5.7% 상승해 전문가 전망치를 밑돌았습니다.\n\n생산자물가는 일정 시차를 두고 최종 소비재 가격에 반영된다는 점에서 소비자물가의 선행지표로 받아들여집니다.\n\n#미국 #생산자물가지수 #하락\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "title": "서울 서대문구 주택 화재…20대 2명 심정지",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261216074520OUu",
+          "pubDate": "Wed, 16 Dec 2026 07:45:22 +0900",
+          "content:encoded": "[앵커]\n\n오늘(16일) 새벽 서울 서대문구의 한 주택에서 불이 났습니다.\n\n20대 여성 2명이 심정지 상태로 병원으로 이송되는 등 인명피해가 발생했는데요.\n\n자세한 내용 보도국 연결해 알아보겠습니다.\n\n이지윤 기자.\n\n[기자]\n\n네, 오늘(16일) 오전 3시 30분쯤 서울 서대문구 남가좌동의 4층짜리 주택에서 불이 났습니다.\n\n“불이 난다”는 신고를 받고 출동한 소방은 화재 발생 약 20분 만에 큰 불길을 잡았는데요.\n\n오전 5시 48분쯤엔 불이 완전히 꺼졌습니다.\n\n이 불로 심정지 상태인 20대 여성 2명 등 6명이 병원으로 이송됐습니다.\n\n3명은 현재 의식 불명 상태인 것으로 확인됐습니다.\n\n아울러 소방은 현재까지 9명을 구조했고, 현장에서 1명을 처치했다고 밝혔습니다.\n\n소방은 2층에서 불이 시작된 것으로 보고, 화재 원인을 조사할 예정입니다.\n\n이번 화재와 관련해 한준호 행정안전부 장관은 가용 인력과 장비를 총동원해 인명 구조와 화재 진압에 총력을 기울이라고 긴급 지시했습니다.\n\n전날 공식 업무를 시작한 한 장관이 내린 첫 긴급 지시인데요.\n\n한 장관은 소방청과 경찰청 등 관계기관에 추가 인명피해가 발생하지 않도록 구조와 진화에 최선을 다하고, 주민 대피와 화재 진압 과정에서 소방대원 안전에도 각별히 유의해 달라고 당부했습니다.\n\n아울러 경찰에는 화재 현장 주변 통제에 만전을 기하라고 지시했습니다.\n\n지금까지 보도국에서 전해드렸습니다.\n\n[영상취재 함정태]\n\n#화재 #서대문구\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n오늘(16일) 새벽 서울 서대문구의 한 주택에서 불이 났습니다.\n\n20대 여성 2명이 심정지 상태로 병원으로 이송되는 등 인명피해가 발생했는데요.\n\n자세한 내용 보도국 연결해 알아보겠습니다.\n\n이지윤 기자.\n\n[기자]\n\n네, 오늘(16일) 오전 3시 30분쯤 서울 서대문구 남가좌동의 4층짜리 주택에서 불이 났습니다.\n\n“불이 난다”는 신고를 받고 출동한 소방은 화재 발생 약 20분 만에 큰 불길을 잡았는데요.\n\n오전 5시 48분쯤엔 불이 완전히 꺼졌습니다.\n\n이 불로 심정지 상태인 20대 여성 2명 등 6명이 병원으로 이송됐습니다.\n\n3명은 현재 의식 불명 상태인 것으로 확인됐습니다.\n\n아울러 소방은 현재까지 9명을 구조했고, 현장에서 1명을 처치했다고 밝혔습니다.\n\n소방은 2층에서 불이 시작된 것으로 보고, 화재 원인을 조사할 예정입니다.\n\n이번 화재와 관련해 한준호 행정안전부 장관은 가용 인력과 장비를 총동원해 인명 구조와 화재 진압에 총력을 기울이라고 긴급 지시했습니다.\n\n전날 공식 업무를 시작한 한 장관이 내린 첫 긴급 지시인데요.\n\n한 장관은 소방청과 경찰청 등 관계기관에 추가 인명피해가 발생하지 않도록 구조와 진화에 최선을 다하고, 주민 대피와 화재 진압 과정에서 소방대원 안전에도 각별히 유의해 달라고 당부했습니다.\n\n아울러 경찰에는 화재 현장 주변 통제에 만전을 기하라고 지시했습니다.\n\n지금까지 보도국에서 전해드렸습니다.\n\n[영상취재 함정태]\n\n#화재 #서대문구\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이지윤(easyun@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261215/AKR20261215233054Piu_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261215/MYH20261216074520OUu.jpg",
             "type": "image/jpeg"
           },
           "dc:creator": "이지윤",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261215233054Piu#comments",
-          "content": "미국 버지니아주 한 마트에서 남성이 장을 보고 있는 모습[신화=연합뉴스 제공][신화=연합뉴스 제공] 미국 노동부 노동통계국은 11월 미국의 생산자물가지수(PPI)가 전월 대비 0.1% 하락했다고 현지 시간 15일 밝혔습니다. 다우존스가 집계한 전문가 전망치와 부합하는 수치입니다. 전년 대비로는 5.7% 상승해 전문가 전망치를 밑돌았습니다. 생산자물가는 일정 시차를 두고 최종 소비재 가격에 반영된다는 점에서 소비자물가의 선행지표로 받아들여집...",
-          "contentSnippet": "미국 버지니아주 한 마트에서 남성이 장을 보고 있는 모습[신화=연합뉴스 제공][신화=연합뉴스 제공] 미국 노동부 노동통계국은 11월 미국의 생산자물가지수(PPI)가 전월 대비 0.1% 하락했다고 현지 시간 15일 밝혔습니다. 다우존스가 집계한 전문가 전망치와 부합하는 수치입니다. 전년 대비로는 5.7% 상승해 전문가 전망치를 밑돌았습니다. 생산자물가는 일정 시차를 두고 최종 소비재 가격에 반영된다는 점에서 소비자물가의 선행지표로 받아들여집...",
-          "guid": "AKR20261215233054Piu",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261216074520OUu#comments",
+          "content": "[앵커] 오늘(16일) 새벽 서울 서대문구의 한 주택에서 불이 났습니다. 20대 여성 2명이 심정지 상태로 병원으로 이송되는 등 인명피해가 발생했는데요. 자세한 내용 보도국 연결해 알아보겠습니다. 이지윤 기자. [기자] 네, 오늘(16일) 오전 3시 30분쯤 서울 서대문구 남가좌동의 4층짜리 주택에서 불이 났습니다. “불이 난다”는 신고를 받고 출동한 소방은 화재 발생 약 20분 만에 큰 불길을 잡았는데요. 오전 5시 48분쯤엔 불이 완전...",
+          "contentSnippet": "[앵커] 오늘(16일) 새벽 서울 서대문구의 한 주택에서 불이 났습니다. 20대 여성 2명이 심정지 상태로 병원으로 이송되는 등 인명피해가 발생했는데요. 자세한 내용 보도국 연결해 알아보겠습니다. 이지윤 기자. [기자] 네, 오늘(16일) 오전 3시 30분쯤 서울 서대문구 남가좌동의 4층짜리 주택에서 불이 났습니다. “불이 난다”는 신고를 받고 출동한 소방은 화재 발생 약 20분 만에 큰 불길을 잡았는데요. 오전 5시 48분쯤엔 불이 완전...",
+          "guid": "MYH20261216074520OUu",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-15T14:30:56.000Z"
+          "isoDate": "2026-12-15T22:45:22.000Z"
+        },
+        {
+          "creator": "조성흠",
+          "title": "젠슨황, 다음달 CES 무대 오른다…공식 대외활동 재개 시동",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261216074117awO",
+          "pubDate": "Wed, 16 Dec 2026 07:41:18 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261215/AKR20261216074117awO_01_i.jpg\" alt=\"\"><span class=\"yna_title\">젠슨 황</span><span class=\"yna_caption\">연합뉴스 제공</span><span class=\"yna_description\">연합뉴스 제공</span></div>\n\n불륜 스캔들과 반도체 중국 유출 의혹으로 퇴진했다가 복귀한 젠슨 황 엔비디아 최고경영자(CEO)가 내년 1월 대외 공식 활동을 재개할 예정입니다.\n\n황 CEO는 내년 1월 미국 라스베이거스에서 열리는 세계 최대 가전·정보기술(IT) 전시회 'CES 2027'에 특별 게스트로 참석해 기조 발표와 시장분석가 대상 브리핑을 진행할 예정이라고 미 정보기술(IT) 전문매체 디인포메이션이 보도했습니다,\n\n황 CEO는 CES에서 엔비디아의 개방형(오픈소스) 인공지능(AI) 모델과 로봇·자율주행 차량 등 '실물AI'(피지컬AI) 관련 사례를 발표할 계획입니다.\n\n또 최근 미 의회 청문회에서 밝힌 대로 AI 반도체를 지역 클라우드 제공업체에 판매하는 대신 AI 서버를 임대하는 방식으로 사업 모델을 바꾸는 방안에 대해서도 언급할 것으로 보입니다.\n\n엔비디아가 전 세계 AI 시장을 이끄는 기업이 된 이후 황 CEO는 회사가 직접 개최하는 개발자회의 'GTC' 외에도 고객사·협력사의 행사나 CES 등 전 세계에서 열리는 주요 IT 행사에 정력적으로 참석해왔습니다.\n\n그러나 중국 스파이 의혹을 받는 앨리스 황(중국명 황러)과의 외도 사실을 인정하고 CEO직에서 물러났다 복귀한 이후에는 이달 초 워싱턴DC의 기조 발표도 생략한 채 상·하원의 청문회 출석을 제외하고는 대외 노출을 최대한 자제해왔습니다.\n\n트럼프 대통령이 전날 주재한 주요 20개국(G20) 정상회의 만찬과 대만 TSMC의 애리조나 공장 착공식 등에도 불참했습니다.\n\n이에 따라 내년 CES 참석은 스캔들 파문 이후 황 CEO가 다시금 기술업계의 전면에 나서는 자리가 될 것으로 보입니다.\n\n다만 황 CEO에 대한 미 의회 등 정치권의 견제와 이사회의 조사는 당분간 계속 진행될 것으로 예상됩니다.\n\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n조성흠(makehmm@yna.co.kr)",
+          "content:encodedSnippet": "젠슨 황연합뉴스 제공연합뉴스 제공\n\n불륜 스캔들과 반도체 중국 유출 의혹으로 퇴진했다가 복귀한 젠슨 황 엔비디아 최고경영자(CEO)가 내년 1월 대외 공식 활동을 재개할 예정입니다.\n\n황 CEO는 내년 1월 미국 라스베이거스에서 열리는 세계 최대 가전·정보기술(IT) 전시회 'CES 2027'에 특별 게스트로 참석해 기조 발표와 시장분석가 대상 브리핑을 진행할 예정이라고 미 정보기술(IT) 전문매체 디인포메이션이 보도했습니다,\n\n황 CEO는 CES에서 엔비디아의 개방형(오픈소스) 인공지능(AI) 모델과 로봇·자율주행 차량 등 '실물AI'(피지컬AI) 관련 사례를 발표할 계획입니다.\n\n또 최근 미 의회 청문회에서 밝힌 대로 AI 반도체를 지역 클라우드 제공업체에 판매하는 대신 AI 서버를 임대하는 방식으로 사업 모델을 바꾸는 방안에 대해서도 언급할 것으로 보입니다.\n\n엔비디아가 전 세계 AI 시장을 이끄는 기업이 된 이후 황 CEO는 회사가 직접 개최하는 개발자회의 'GTC' 외에도 고객사·협력사의 행사나 CES 등 전 세계에서 열리는 주요 IT 행사에 정력적으로 참석해왔습니다.\n\n그러나 중국 스파이 의혹을 받는 앨리스 황(중국명 황러)과의 외도 사실을 인정하고 CEO직에서 물러났다 복귀한 이후에는 이달 초 워싱턴DC의 기조 발표도 생략한 채 상·하원의 청문회 출석을 제외하고는 대외 노출을 최대한 자제해왔습니다.\n\n트럼프 대통령이 전날 주재한 주요 20개국(G20) 정상회의 만찬과 대만 TSMC의 애리조나 공장 착공식 등에도 불참했습니다.\n\n이에 따라 내년 CES 참석은 스캔들 파문 이후 황 CEO가 다시금 기술업계의 전면에 나서는 자리가 될 것으로 보입니다.\n\n다만 황 CEO에 대한 미 의회 등 정치권의 견제와 이사회의 조사는 당분간 계속 진행될 것으로 예상됩니다.\n\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n조성흠(makehmm@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261215/AKR20261216074117awO_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "조성흠",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261216074117awO#comments",
+          "content": "젠슨 황연합뉴스 제공연합뉴스 제공 불륜 스캔들과 반도체 중국 유출 의혹으로 퇴진했다가 복귀한 젠슨 황 엔비디아 최고경영자(CEO)가 내년 1월 대외 공식 활동을 재개할 예정입니다. 황 CEO는 내년 1월 미국 라스베이거스에서 열리는 세계 최대 가전·정보기술(IT) 전시회 'CES 2027'에 특별 게스트로 참석해 기조 발표와 시장분석가 대상 브리핑을 진행할 예정이라고 미 정보기술(IT) 전문매체 디인포메이션이 보도했습니다, 황 CEO는 C...",
+          "contentSnippet": "젠슨 황연합뉴스 제공연합뉴스 제공 불륜 스캔들과 반도체 중국 유출 의혹으로 퇴진했다가 복귀한 젠슨 황 엔비디아 최고경영자(CEO)가 내년 1월 대외 공식 활동을 재개할 예정입니다. 황 CEO는 내년 1월 미국 라스베이거스에서 열리는 세계 최대 가전·정보기술(IT) 전시회 'CES 2027'에 특별 게스트로 참석해 기조 발표와 시장분석가 대상 브리핑을 진행할 예정이라고 미 정보기술(IT) 전문매체 디인포메이션이 보도했습니다, 황 CEO는 C...",
+          "guid": "AKR20261216074117awO",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-15T22:41:18.000Z"
+        },
+        {
+          "creator": "김동혁",
+          "title": "전국 겨울비, 강원산간 또 폭설…주말엔 강추위",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261216073247lye",
+          "pubDate": "Wed, 16 Dec 2026 07:32:48 +0900",
+          "content:encoded": "[앵커]\n\n올겨울은 유독 비나 눈이 자주 내리고 있는데요.\n\n내일(17일)까지 전국에 겨울비가, 강원산간으로는 또 한차례 폭설이 쏟아집니다.\n\n자세한 날씨 상황, 취재기자 연결해 알아보겠습니다.\n\n김동혁 기자.\n\n[기자]\n\n서해상에서 유입된 비구름이 점차 확산하고 있습니다.\n\n전국 대부분으로는 내일 오전까지 비가 내립니다.\n\n청주와 목포, 부산과 제주 등 남부지방 곳곳으로는 겨울비가 내리고 있습니다.\n\n전남광주 구례군 산간은 많은 눈이 내려 대설주의보가 발령 중입니다.\n\n내일까지 비구름의 중심과 가까운 제주도는 최대 60㎜에 달하는 겨울 호우가 쏟아지겠습니다.\n\n충청과 남부 대부분 5~30㎜, 서울 등 수도권도 최대 20㎜의 강수가 내리겠습니다.\n\n기온이 낮은 산간과 일부 내륙에서는 눈이 내려 쌓입니다.\n\n지난주부터 폭설이 쏟아진 강원산간은 최고 15㎝의 눈이 더 오겠고, 강원 내륙과 전남광주 구례군 산간에도 2~7㎝ 적설이 예상됩니다.\n\n특히, 오늘 밤부터 내일 새벽 사이에 강원 산간과 내륙으로 시간당 1~3㎝의 습하고 무거운 눈이 쏟아지겠습니다.\n\n비닐하우스 등 취약 시설물은 붕괴 사고에 각별히 주의하고, 운전과 보행 시 미끄러지지 않도록 조심해야 합니다.\n\n내일 비구름이 물러간 뒤 오후부터는 날씨가 부쩍 추워지겠습니다.\n\n금요일 서울의 아침 기온이 영하권으로 내려가겠고, 주말에는 영하 5도로 올겨울 최저를 보이겠습니다.\n\n기상청은 일요일엔 찬 바람과 함께 강원과 남부 곳곳에서 눈비가 내릴 것으로 전망합니다.\n\n지금까지 보도국에서 전해드렸습니다.\n\n[화면제공 기상청]\n\n[영상편집 김휘수]\n\n#날씨 #눈 #비 #겨울 #기상청 #주말 #폭설\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김동혁(dhkim1004@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n올겨울은 유독 비나 눈이 자주 내리고 있는데요.\n\n내일(17일)까지 전국에 겨울비가, 강원산간으로는 또 한차례 폭설이 쏟아집니다.\n\n자세한 날씨 상황, 취재기자 연결해 알아보겠습니다.\n\n김동혁 기자.\n\n[기자]\n\n서해상에서 유입된 비구름이 점차 확산하고 있습니다.\n\n전국 대부분으로는 내일 오전까지 비가 내립니다.\n\n청주와 목포, 부산과 제주 등 남부지방 곳곳으로는 겨울비가 내리고 있습니다.\n\n전남광주 구례군 산간은 많은 눈이 내려 대설주의보가 발령 중입니다.\n\n내일까지 비구름의 중심과 가까운 제주도는 최대 60㎜에 달하는 겨울 호우가 쏟아지겠습니다.\n\n충청과 남부 대부분 5~30㎜, 서울 등 수도권도 최대 20㎜의 강수가 내리겠습니다.\n\n기온이 낮은 산간과 일부 내륙에서는 눈이 내려 쌓입니다.\n\n지난주부터 폭설이 쏟아진 강원산간은 최고 15㎝의 눈이 더 오겠고, 강원 내륙과 전남광주 구례군 산간에도 2~7㎝ 적설이 예상됩니다.\n\n특히, 오늘 밤부터 내일 새벽 사이에 강원 산간과 내륙으로 시간당 1~3㎝의 습하고 무거운 눈이 쏟아지겠습니다.\n\n비닐하우스 등 취약 시설물은 붕괴 사고에 각별히 주의하고, 운전과 보행 시 미끄러지지 않도록 조심해야 합니다.\n\n내일 비구름이 물러간 뒤 오후부터는 날씨가 부쩍 추워지겠습니다.\n\n금요일 서울의 아침 기온이 영하권으로 내려가겠고, 주말에는 영하 5도로 올겨울 최저를 보이겠습니다.\n\n기상청은 일요일엔 찬 바람과 함께 강원과 남부 곳곳에서 눈비가 내릴 것으로 전망합니다.\n\n지금까지 보도국에서 전해드렸습니다.\n\n[화면제공 기상청]\n\n[영상편집 김휘수]\n\n#날씨 #눈 #비 #겨울 #기상청 #주말 #폭설\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김동혁(dhkim1004@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261215/MYH20261216073247lye.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "김동혁",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261216073247lye#comments",
+          "content": "[앵커] 올겨울은 유독 비나 눈이 자주 내리고 있는데요. 내일(17일)까지 전국에 겨울비가, 강원산간으로는 또 한차례 폭설이 쏟아집니다. 자세한 날씨 상황, 취재기자 연결해 알아보겠습니다. 김동혁 기자. [기자] 서해상에서 유입된 비구름이 점차 확산하고 있습니다. 전국 대부분으로는 내일 오전까지 비가 내립니다. 청주와 목포, 부산과 제주 등 남부지방 곳곳으로는 겨울비가 내리고 있습니다. 전남광주 구례군 산간은 많은 눈이 내려 대설주의보가 ...",
+          "contentSnippet": "[앵커] 올겨울은 유독 비나 눈이 자주 내리고 있는데요. 내일(17일)까지 전국에 겨울비가, 강원산간으로는 또 한차례 폭설이 쏟아집니다. 자세한 날씨 상황, 취재기자 연결해 알아보겠습니다. 김동혁 기자. [기자] 서해상에서 유입된 비구름이 점차 확산하고 있습니다. 전국 대부분으로는 내일 오전까지 비가 내립니다. 청주와 목포, 부산과 제주 등 남부지방 곳곳으로는 겨울비가 내리고 있습니다. 전남광주 구례군 산간은 많은 눈이 내려 대설주의보가 ...",
+          "guid": "MYH20261216073247lye",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-15T22:32:48.000Z"
+        },
+        {
+          "creator": "임혜준",
+          "title": "[이시각헤드라인] 12월 16일 라이브투데이",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261216073113GJg",
+          "pubDate": "Wed, 16 Dec 2026 07:31:14 +0900",
+          "content:encoded": "■전국 겨울비…강원 산지 15cm 폭설■\n\n오늘 오전 남서쪽에서 시작된 비는 오후 전국으로 확대되겠습니다.\n\n폭설이 쏟아진 강원산지에는 15cm 눈이 더 내릴 전망입니다.\n\n■서울 서대문구 주택 화재로 20대 2명 심정지■\n\n서울 서대문구 남가좌동의 한 주택에서 불이 나 인명피해가 발생했습니다.\n\n불은 2시간 만에 완전히 잡혔고, 심정지 상태인 20대 2명을 포함해 7명이 병원으로 이송됐습니다.\n\n■한준호 임명 후폭풍…여야 공방 지속■\n\n한준호 행정안전부 장관이 공식 업무에 돌입했지만 여야 공방은 이어지고 있습니다.\n\n민주당은 성과로 보답할 기회를 달라고 호소했고, 국민의힘은 사퇴를 거듭 촉구했습니다.\n\n■李, 시진핑과 회동…\"한반도 평화 역할 당부\"■\n\n이재명 대통령이 G20 정상회의를 계기로 시진핑 중국 국가주석과 16분 간 별도 회동을 했습니다.\n\n이 대통령은 한반도 평화를 위한 중국의 건설적 역할을 당부했고, 시 주석도 역내 안정 노력을 지속하며 긴밀히 협력하겠다고 화답했습니다.\n\n■트럼프, 알래스카 LNG 사업 또다시 거론■\n\n트럼프 미 대통령이 이재명 대통령과 다카이치 사나에 일본 총리 앞에서 '알래스카 LNG' 투자 사업을 또다시 거론했습니다.\n\n그동안 트럼프 대통령은 한국의 사업 참여를 기정사실처럼 언급해왔으나, 정부는 사업성을 검토하고 있다는 입장을 밝혀왔습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n임혜준(junelim@yna.co.kr)",
+          "content:encodedSnippet": "■전국 겨울비…강원 산지 15cm 폭설■\n\n오늘 오전 남서쪽에서 시작된 비는 오후 전국으로 확대되겠습니다.\n\n폭설이 쏟아진 강원산지에는 15cm 눈이 더 내릴 전망입니다.\n\n■서울 서대문구 주택 화재로 20대 2명 심정지■\n\n서울 서대문구 남가좌동의 한 주택에서 불이 나 인명피해가 발생했습니다.\n\n불은 2시간 만에 완전히 잡혔고, 심정지 상태인 20대 2명을 포함해 7명이 병원으로 이송됐습니다.\n\n■한준호 임명 후폭풍…여야 공방 지속■\n\n한준호 행정안전부 장관이 공식 업무에 돌입했지만 여야 공방은 이어지고 있습니다.\n\n민주당은 성과로 보답할 기회를 달라고 호소했고, 국민의힘은 사퇴를 거듭 촉구했습니다.\n\n■李, 시진핑과 회동…\"한반도 평화 역할 당부\"■\n\n이재명 대통령이 G20 정상회의를 계기로 시진핑 중국 국가주석과 16분 간 별도 회동을 했습니다.\n\n이 대통령은 한반도 평화를 위한 중국의 건설적 역할을 당부했고, 시 주석도 역내 안정 노력을 지속하며 긴밀히 협력하겠다고 화답했습니다.\n\n■트럼프, 알래스카 LNG 사업 또다시 거론■\n\n트럼프 미 대통령이 이재명 대통령과 다카이치 사나에 일본 총리 앞에서 '알래스카 LNG' 투자 사업을 또다시 거론했습니다.\n\n그동안 트럼프 대통령은 한국의 사업 참여를 기정사실처럼 언급해왔으나, 정부는 사업성을 검토하고 있다는 입장을 밝혀왔습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n임혜준(junelim@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261215/MYH20261216073113GJg.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "임혜준",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261216073113GJg#comments",
+          "content": "■전국 겨울비…강원 산지 15cm 폭설■ 오늘 오전 남서쪽에서 시작된 비는 오후 전국으로 확대되겠습니다. 폭설이 쏟아진 강원산지에는 15cm 눈이 더 내릴 전망입니다. ■서울 서대문구 주택 화재로 20대 2명 심정지■ 서울 서대문구 남가좌동의 한 주택에서 불이 나 인명피해가 발생했습니다. 불은 2시간 만에 완전히 잡혔고, 심정지 상태인 20대 2명을 포함해 7명이 병원으로 이송됐습니다. ■한준호 임명 후폭풍…여야 공방 지속■ 한준호 행정안...",
+          "contentSnippet": "■전국 겨울비…강원 산지 15cm 폭설■ 오늘 오전 남서쪽에서 시작된 비는 오후 전국으로 확대되겠습니다. 폭설이 쏟아진 강원산지에는 15cm 눈이 더 내릴 전망입니다. ■서울 서대문구 주택 화재로 20대 2명 심정지■ 서울 서대문구 남가좌동의 한 주택에서 불이 나 인명피해가 발생했습니다. 불은 2시간 만에 완전히 잡혔고, 심정지 상태인 20대 2명을 포함해 7명이 병원으로 이송됐습니다. ■한준호 임명 후폭풍…여야 공방 지속■ 한준호 행정안...",
+          "guid": "MYH20261216073113GJg",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-15T22:31:14.000Z"
+        },
+        {
+          "creator": "정영빈",
+          "title": "G20 정상회의 폐막…미중정상회담 곧 시작",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261216073022R7a",
+          "pubDate": "Wed, 16 Dec 2026 07:30:23 +0900",
+          "content:encoded": "[앵커]\n\n미국 마이애미에서 열린 주요 20개국 정상회의가 이틀 간의 일정을 마치고 폐막했습니다.\n\n폐막을 맞아 정상선언문도 정식으로 채택됐는데요.\n\n워싱턴 연결해 자세한 내용 들어보겠습니다.\n\n정영빈 특파원.\n\n[기자]\n\n네, 워싱턴입니다.\n\n당초 각 국가 간 이해관계가 첨예하게 엇갈리면서 채택이 어려울 것이라는 전망이 나오기도 했지만, 'G20 도럴 선언'이란 이름의 정상선언문이 채택됐습니다.\n\n선언문을 보면 \"신기술 거버넌스에서 각국의 주권을 유지하며 독자적 정책을 수립한다\"는 내용이 담겼습니다.\n\n이어 신기술의 혜택을 극대화하기 위해 모범사례를 공유하고 자발적 국제협력을 지지한다고 강조했습니다.\n\n또 AI가 경제를 변화시킬 잠재력이 있다면서도 안전하고 신뢰할 수 있는 기술 도입을 보장하는 것이 중요하다고 의견을 모았습니다.\n\n선언문에는 AI 대신 트럼프 대통령이 선호하는 슈퍼지능 SI라는 용어가 사용됐습니다.\n\n우크라이나 전쟁이나 이란 전쟁에 대한 직접적 언급은 빠졌는데요.\n\n다만 호르무즈 해협과 흑해 등에서 자유롭고 안전한 항행이 중요하며 현재 진행중인 전쟁과 분쟁의 해결이 경제성장에 필수적이라고 밝혔습니다.\n\n내년 영국에 이어 내후년 우리나라의 G20 의장국 수임도 공식 명기됐습니다.\n\n다만 브라질은 기후문제를 외면한 G20 회의는 처음이라고 반발하며, 정상선언문에 이름을 올리지 않았습니다.\n\n[앵커]\n\n그런데 오늘 회의에서 트럼프 대통령은 이재명 대통령이 보는 앞에서 알래스카 LNG 투자 프로젝트를 재차 언급했다고요?\n\n[기자]\n\n네, 트럼프 대통령은 오늘 회의 도중 이재명 대통령과 다카이치 사나에 일본 총리의 면전에서 알래스카 LNG 투자를 언급했습니다.\n\n직접 들어보시죠.\n\n&lt;도널드 트럼프 / 미국 대통령&gt; \"아시아의 긴밀한 파트너들과 함께 알래스카에 거대한 천연가스 파이프라인을 건설하기 위해 협력하고 있습니다. 이를 통해 전 세계 우방국과 파트너들에게 연간 2천만 톤 가까운 LNG를 추가로 수송할 수 있게 될 것입니다.\"\n\n트럼프 대통령은 또, 알래스카에 막대한 양의 석유가 있다면서 한국과 일본, 중국에 많은 석유를 판매할 것이라고 덧붙였습니다.\n\n알래스카 LNG 프로젝트는 트럼프 대통령이 한국과 일본의 투자 가능성을 거론하며 중점 추진해 온 사업이지만, 미국 내에서도 막대한 건설 비용 등의 이유로 상업성에 의문이 제기되고 있는데요\n\n우리 정부는 상업적 합리성 등을 따져 투자 여부를 결정한다는 방침이지만 트럼프 대통령은 한국의 투자를 기정사실화 하면서 거부할 경우 무역 보복을 가하겠다고 경고하기도 했습니다.\n\n이와 관련해 오늘 오전 미국을 찾은 김정관 산업통상부 장관은 알래스카 LNG 사업 투자도 논의할 것이라고 밝혔습니다.\n\n김정관 장관 발언입니다.\n\n&lt;김정관 / 산업통상부 장관&gt; \"거기에 대해서도 좀 구체적인 것까지 될지는 모르겠습니다만 논의를 할 수 있을 것 같습니다.\"\n\n김 장관은 미국 측의 76억 달러 규모의 추가 대미 투자금 납입 요구와 관련해서도 이번 방미기간 타당성과 근거 등을 협의할 것이라고 설명했습니다.\n\n[앵커]\n\nG20 정상회의가 폐막하면서 이제 시선은 곧바로 이어질 미중 정상회담에 쏠리고 있는데요.\n\n다만 무역 휴전 연장 합의가 나오지 않을 것이라는 관측도 제기됐다고요?\n\n[기자]\n\n네, 이곳 시간으로 잠시 후인 오후 5시 30분부터 트럼프 대통령과 시진핑 주석이 만찬을 겸한 올해 4번째 정상회담을 갖습니다.\n\n가장 관심을 모으는 건은 내년 1월 종료 예정인 무역 휴전이 연장될지 여부와 중국의 희토류 수출 통제 문제입니다.\n\n최근 엔비디아 사태를 계기로 미국 내에서 대중국 반도체 수출을 통제해야 한다는 목소리가 커지자, 중국도 희토류 수출 통제 카드로 맞서는 분위기인데요.\n\n제이미슨 그리어 미국 무역대표부 대표는 로이터 통신과의 인터뷰에서 \"트럼프 대통령이 시 주석에서 희토류와 핵심광물 공급에 대한 우려를 제기할 것\"이라고 밝혔습니다.\n\n이어 \"중국의 희토류 공급이 개선됐지만 미국이 원하는 수준까지는 올라서지 못했다\"면서 \"내년 1월 10일 무역협정이 종료되기 전까지 연장할 시간이 있다\"고 덧붙였는데요.\n\n결국 이번 회담에서 곧바로 무역 휴전을 연장하기보다는 중국의 희토류 공급 확대를 압박하며 유리한 고지에서 협상을 이어나가겠다는 뜻으로 풀이됩니다.\n\n이번 만찬에서는 AI 안전장치와 대만 문제, 이달 초 방중한 김정은 북한 국무위원장의 메시지 여부 등이 논의될 전망인데요.\n\n미 행정부 고위 당국자는 만찬 후 별도 발표는 없을 것이라며, 합의 도출을 위한 담판보다는 양국 관계 관리에 무게를 둔 자리가 될 것임을 시사했습니다.\n\n지금까지 워싱턴에서 연합뉴스TV 정영빈입니다.\n\n[현장연결 유미선]\n\n[영상편집 김은채]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정영빈(jyb21@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n미국 마이애미에서 열린 주요 20개국 정상회의가 이틀 간의 일정을 마치고 폐막했습니다.\n\n폐막을 맞아 정상선언문도 정식으로 채택됐는데요.\n\n워싱턴 연결해 자세한 내용 들어보겠습니다.\n\n정영빈 특파원.\n\n[기자]\n\n네, 워싱턴입니다.\n\n당초 각 국가 간 이해관계가 첨예하게 엇갈리면서 채택이 어려울 것이라는 전망이 나오기도 했지만, 'G20 도럴 선언'이란 이름의 정상선언문이 채택됐습니다.\n\n선언문을 보면 \"신기술 거버넌스에서 각국의 주권을 유지하며 독자적 정책을 수립한다\"는 내용이 담겼습니다.\n\n이어 신기술의 혜택을 극대화하기 위해 모범사례를 공유하고 자발적 국제협력을 지지한다고 강조했습니다.\n\n또 AI가 경제를 변화시킬 잠재력이 있다면서도 안전하고 신뢰할 수 있는 기술 도입을 보장하는 것이 중요하다고 의견을 모았습니다.\n\n선언문에는 AI 대신 트럼프 대통령이 선호하는 슈퍼지능 SI라는 용어가 사용됐습니다.\n\n우크라이나 전쟁이나 이란 전쟁에 대한 직접적 언급은 빠졌는데요.\n\n다만 호르무즈 해협과 흑해 등에서 자유롭고 안전한 항행이 중요하며 현재 진행중인 전쟁과 분쟁의 해결이 경제성장에 필수적이라고 밝혔습니다.\n\n내년 영국에 이어 내후년 우리나라의 G20 의장국 수임도 공식 명기됐습니다.\n\n다만 브라질은 기후문제를 외면한 G20 회의는 처음이라고 반발하며, 정상선언문에 이름을 올리지 않았습니다.\n\n[앵커]\n\n그런데 오늘 회의에서 트럼프 대통령은 이재명 대통령이 보는 앞에서 알래스카 LNG 투자 프로젝트를 재차 언급했다고요?\n\n[기자]\n\n네, 트럼프 대통령은 오늘 회의 도중 이재명 대통령과 다카이치 사나에 일본 총리의 면전에서 알래스카 LNG 투자를 언급했습니다.\n\n직접 들어보시죠.\n\n<도널드 트럼프 / 미국 대통령> \"아시아의 긴밀한 파트너들과 함께 알래스카에 거대한 천연가스 파이프라인을 건설하기 위해 협력하고 있습니다. 이를 통해 전 세계 우방국과 파트너들에게 연간 2천만 톤 가까운 LNG를 추가로 수송할 수 있게 될 것입니다.\"\n\n트럼프 대통령은 또, 알래스카에 막대한 양의 석유가 있다면서 한국과 일본, 중국에 많은 석유를 판매할 것이라고 덧붙였습니다.\n\n알래스카 LNG 프로젝트는 트럼프 대통령이 한국과 일본의 투자 가능성을 거론하며 중점 추진해 온 사업이지만, 미국 내에서도 막대한 건설 비용 등의 이유로 상업성에 의문이 제기되고 있는데요\n\n우리 정부는 상업적 합리성 등을 따져 투자 여부를 결정한다는 방침이지만 트럼프 대통령은 한국의 투자를 기정사실화 하면서 거부할 경우 무역 보복을 가하겠다고 경고하기도 했습니다.\n\n이와 관련해 오늘 오전 미국을 찾은 김정관 산업통상부 장관은 알래스카 LNG 사업 투자도 논의할 것이라고 밝혔습니다.\n\n김정관 장관 발언입니다.\n\n<김정관 / 산업통상부 장관> \"거기에 대해서도 좀 구체적인 것까지 될지는 모르겠습니다만 논의를 할 수 있을 것 같습니다.\"\n\n김 장관은 미국 측의 76억 달러 규모의 추가 대미 투자금 납입 요구와 관련해서도 이번 방미기간 타당성과 근거 등을 협의할 것이라고 설명했습니다.\n\n[앵커]\n\nG20 정상회의가 폐막하면서 이제 시선은 곧바로 이어질 미중 정상회담에 쏠리고 있는데요.\n\n다만 무역 휴전 연장 합의가 나오지 않을 것이라는 관측도 제기됐다고요?\n\n[기자]\n\n네, 이곳 시간으로 잠시 후인 오후 5시 30분부터 트럼프 대통령과 시진핑 주석이 만찬을 겸한 올해 4번째 정상회담을 갖습니다.\n\n가장 관심을 모으는 건은 내년 1월 종료 예정인 무역 휴전이 연장될지 여부와 중국의 희토류 수출 통제 문제입니다.\n\n최근 엔비디아 사태를 계기로 미국 내에서 대중국 반도체 수출을 통제해야 한다는 목소리가 커지자, 중국도 희토류 수출 통제 카드로 맞서는 분위기인데요.\n\n제이미슨 그리어 미국 무역대표부 대표는 로이터 통신과의 인터뷰에서 \"트럼프 대통령이 시 주석에서 희토류와 핵심광물 공급에 대한 우려를 제기할 것\"이라고 밝혔습니다.\n\n이어 \"중국의 희토류 공급이 개선됐지만 미국이 원하는 수준까지는 올라서지 못했다\"면서 \"내년 1월 10일 무역협정이 종료되기 전까지 연장할 시간이 있다\"고 덧붙였는데요.\n\n결국 이번 회담에서 곧바로 무역 휴전을 연장하기보다는 중국의 희토류 공급 확대를 압박하며 유리한 고지에서 협상을 이어나가겠다는 뜻으로 풀이됩니다.\n\n이번 만찬에서는 AI 안전장치와 대만 문제, 이달 초 방중한 김정은 북한 국무위원장의 메시지 여부 등이 논의될 전망인데요.\n\n미 행정부 고위 당국자는 만찬 후 별도 발표는 없을 것이라며, 합의 도출을 위한 담판보다는 양국 관계 관리에 무게를 둔 자리가 될 것임을 시사했습니다.\n\n지금까지 워싱턴에서 연합뉴스TV 정영빈입니다.\n\n[현장연결 유미선]\n\n[영상편집 김은채]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정영빈(jyb21@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261215/MYH20261216073022R7a.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "정영빈",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261216073022R7a#comments",
+          "content": "[앵커] 미국 마이애미에서 열린 주요 20개국 정상회의가 이틀 간의 일정을 마치고 폐막했습니다. 폐막을 맞아 정상선언문도 정식으로 채택됐는데요. 워싱턴 연결해 자세한 내용 들어보겠습니다. 정영빈 특파원. [기자] 네, 워싱턴입니다. 당초 각 국가 간 이해관계가 첨예하게 엇갈리면서 채택이 어려울 것이라는 전망이 나오기도 했지만, 'G20 도럴 선언'이란 이름의 정상선언문이 채택됐습니다. 선언문을 보면 \"신기술 거버넌스에서 각국의 주권을 유지...",
+          "contentSnippet": "[앵커] 미국 마이애미에서 열린 주요 20개국 정상회의가 이틀 간의 일정을 마치고 폐막했습니다. 폐막을 맞아 정상선언문도 정식으로 채택됐는데요. 워싱턴 연결해 자세한 내용 들어보겠습니다. 정영빈 특파원. [기자] 네, 워싱턴입니다. 당초 각 국가 간 이해관계가 첨예하게 엇갈리면서 채택이 어려울 것이라는 전망이 나오기도 했지만, 'G20 도럴 선언'이란 이름의 정상선언문이 채택됐습니다. 선언문을 보면 \"신기술 거버넌스에서 각국의 주권을 유지...",
+          "guid": "MYH20261216073022R7a",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-15T22:30:23.000Z"
+        },
+        {
+          "creator": "장효인",
+          "title": "[속보] 트럼프 \"시진핑과 회담서 AI 안전장치 마련 가능성\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261216072445h77",
+          "pubDate": "Wed, 16 Dec 2026 07:24:46 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261215/AKR20261216072445h77_01_i.jpg\" alt=\"\"><span class=\"yna_title\">트럼프와 시진핑</span><span class=\"yna_caption\">[연합뉴스 제공]</span><span class=\"yna_description\">[연합뉴스 제공]</span></div>\n\n\n#G20 #AI #미중\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장효인(hijang@yna.co.kr)",
+          "content:encodedSnippet": "트럼프와 시진핑[연합뉴스 제공][연합뉴스 제공]\n\n\n#G20 #AI #미중\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장효인(hijang@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261215/AKR20261216072445h77_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "장효인",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261216072445h77#comments",
+          "content": "트럼프와 시진핑[연합뉴스 제공][연합뉴스 제공] #G20 #AI #미중 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 장효인(hijang@yna.co.kr)",
+          "contentSnippet": "트럼프와 시진핑[연합뉴스 제공][연합뉴스 제공] #G20 #AI #미중 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 장효인(hijang@yna.co.kr)",
+          "guid": "AKR20261216072445h77",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-15T22:24:46.000Z"
         },
         {
           "creator": "정다예",
-          "title": "SK하이닉스 반도체클러스터 건설 현장 정전…11시간만에 복구",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261215233032Vtq",
-          "pubDate": "Tue, 15 Dec 2026 23:30:34 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261215/AKR20261215233032Vtq_01_i.jpg\" alt=\"\"><span class=\"yna_title\">용인반도체클러스터 일반산업단지 공사현장</span><span class=\"yna_caption\">[연합뉴스 자료사진]</span><span class=\"yna_description\">[연합뉴스 자료사진]</span></div>\n\n경기 용인시 처인구 SK하이닉스 반도체 클러스터 건설 현장 일부 구역에서 정전이 나 11시간 만에 복구됐습니다.\n\n시공사인 SK에코플랜트 등에 따르면 오늘(15일) 오전 11시 30분쯤 시공 중인 첫 번째 팹(Fab·반도체 생산시설) 건설 현장에 공사용 전력 가설 선로가 단선되면서 정전이 발생했습니다.\n\n이로 인한 인명 피해는 없었으나 건설 현장 외벽에 설치된 승강기가 멈춰 근로자 8명이 출동한 소방대원들에게 구조됐습니다.\n\nSK에코플랜트는 정전이 발생한 구역의 작업을 중단하고 근로자 20여명을 귀가시켰습니다. 나머지 구역에서는 정상적으로 공사를 진행했습니다.\n\n정전 구역의 전력 공급은 한국전력공사의 검사 등 관련 절차를 거쳐 이날 오후 10시 35분쯤 재개됐습니다.\n\n현재 공사는 차질 없이 진행되고 있으며, 가설 선로의 단선 원인은 파악 중입니다.\n\nSK하이닉스 관계자는 \"이번 정전은 공장 준공 후 반도체 생산에 사용할 본 선로와는 무관하다\"고 설명했습니다.\n\n앞서 해당 건설 현장에서는 지난해 12월 23일에도 변압기 부품 이상으로 6시간가량 정전이 발생해 작업이 일시 중단된 적이 있습니다.\n\n#SK하이닉스 #용인 #반도체클러스터 #정전\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정다예(yeye@yna.co.kr)",
-          "content:encodedSnippet": "용인반도체클러스터 일반산업단지 공사현장[연합뉴스 자료사진][연합뉴스 자료사진]\n\n경기 용인시 처인구 SK하이닉스 반도체 클러스터 건설 현장 일부 구역에서 정전이 나 11시간 만에 복구됐습니다.\n\n시공사인 SK에코플랜트 등에 따르면 오늘(15일) 오전 11시 30분쯤 시공 중인 첫 번째 팹(Fab·반도체 생산시설) 건설 현장에 공사용 전력 가설 선로가 단선되면서 정전이 발생했습니다.\n\n이로 인한 인명 피해는 없었으나 건설 현장 외벽에 설치된 승강기가 멈춰 근로자 8명이 출동한 소방대원들에게 구조됐습니다.\n\nSK에코플랜트는 정전이 발생한 구역의 작업을 중단하고 근로자 20여명을 귀가시켰습니다. 나머지 구역에서는 정상적으로 공사를 진행했습니다.\n\n정전 구역의 전력 공급은 한국전력공사의 검사 등 관련 절차를 거쳐 이날 오후 10시 35분쯤 재개됐습니다.\n\n현재 공사는 차질 없이 진행되고 있으며, 가설 선로의 단선 원인은 파악 중입니다.\n\nSK하이닉스 관계자는 \"이번 정전은 공장 준공 후 반도체 생산에 사용할 본 선로와는 무관하다\"고 설명했습니다.\n\n앞서 해당 건설 현장에서는 지난해 12월 23일에도 변압기 부품 이상으로 6시간가량 정전이 발생해 작업이 일시 중단된 적이 있습니다.\n\n#SK하이닉스 #용인 #반도체클러스터 #정전\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정다예(yeye@yna.co.kr)",
+          "title": "[AM-PM] 여, '조희대 탄핵' 소통위 구성…국힘, 대국민 보고대회 外",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261216071623YRJ",
+          "pubDate": "Wed, 16 Dec 2026 07:16:24 +0900",
+          "content:encoded": "오늘(16일) 하루 주요 일정 살펴보는 보도국 AM-PM입니다.\n\n어떤 일정이 있는지 함께 보시죠.\n\n▶ '조희대 탄핵' 여론전…민주 소통위·국힘 보고대회 (국회)\n\n조희대 대법원장 탄핵소추를 둘러싼 여야 여론전이 가열되고 있습니다.\n\n'조희대 탄핵 국민 소통위원회'를 띄운 더불어민주당은 오늘 위원회 구성과 향후 계획을 발표하고 탄핵의 정당성을 알리는 데 주력할 방침인데요.\n\n국민의힘은 국회에서 대국민 보고대회를 열고, 오후에는 여의도역 앞에서 현장 의원총회를 열어 탄핵의 부당성을 알릴 계획입니다.\n\n▶ 이 대통령, G20 일정 마무리…페루로 이동 (미국 마이애미)\n\n이재명 대통령이 미국 마이애미에서 G20 정상회의 일정을 마무리하고 다음 순방지인 페루로 향합니다.\n\n이 대통령은 현지시간 16일 페루 수도 리마에 도착해 동포 간담회를 열고, 이튿날 케이코 후지모리 대통령과 정상회담을 하는데요.\n\n회담에서는 핵심광물 공급망과 방위산업 협력 강화 방안 등이 논의될 예정입니다.\n\n▶ '퇴직금 미지급' 쿠팡CFS 전현직 대표 선고(PM 1:50 서울중앙지법)\n\n취업규칙을 바꿔 퇴직금을 지급하지 않은 혐의로 재판에 넘겨진 쿠팡풀필먼트서비스 전현직 대표들의 1심 선고 결과가 오늘 나옵니다.\n\n정종철 쿠팡풀필먼트 대표와 엄성환 전 대표는 2023년 4월 근로자들에게 불리하게 취업규칙을 변경해 총 40명의 일용직 근로자에게 퇴직금 1억2천여만원을 지급하지 않은 혐의를 받고 있는데요.\n\n앞서 특검팀은 정 대표에게 징역 2년, 엄 전 대표에게 징역 1년 6개월을 구형했습니다.\n\n오늘의 주요 일정은 여기까지입니다.\n\n지금까지 보도국 AM-PM이었습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정다예(yeye@yna.co.kr)",
+          "content:encodedSnippet": "오늘(16일) 하루 주요 일정 살펴보는 보도국 AM-PM입니다.\n\n어떤 일정이 있는지 함께 보시죠.\n\n▶ '조희대 탄핵' 여론전…민주 소통위·국힘 보고대회 (국회)\n\n조희대 대법원장 탄핵소추를 둘러싼 여야 여론전이 가열되고 있습니다.\n\n'조희대 탄핵 국민 소통위원회'를 띄운 더불어민주당은 오늘 위원회 구성과 향후 계획을 발표하고 탄핵의 정당성을 알리는 데 주력할 방침인데요.\n\n국민의힘은 국회에서 대국민 보고대회를 열고, 오후에는 여의도역 앞에서 현장 의원총회를 열어 탄핵의 부당성을 알릴 계획입니다.\n\n▶ 이 대통령, G20 일정 마무리…페루로 이동 (미국 마이애미)\n\n이재명 대통령이 미국 마이애미에서 G20 정상회의 일정을 마무리하고 다음 순방지인 페루로 향합니다.\n\n이 대통령은 현지시간 16일 페루 수도 리마에 도착해 동포 간담회를 열고, 이튿날 케이코 후지모리 대통령과 정상회담을 하는데요.\n\n회담에서는 핵심광물 공급망과 방위산업 협력 강화 방안 등이 논의될 예정입니다.\n\n▶ '퇴직금 미지급' 쿠팡CFS 전현직 대표 선고(PM 1:50 서울중앙지법)\n\n취업규칙을 바꿔 퇴직금을 지급하지 않은 혐의로 재판에 넘겨진 쿠팡풀필먼트서비스 전현직 대표들의 1심 선고 결과가 오늘 나옵니다.\n\n정종철 쿠팡풀필먼트 대표와 엄성환 전 대표는 2023년 4월 근로자들에게 불리하게 취업규칙을 변경해 총 40명의 일용직 근로자에게 퇴직금 1억2천여만원을 지급하지 않은 혐의를 받고 있는데요.\n\n앞서 특검팀은 정 대표에게 징역 2년, 엄 전 대표에게 징역 1년 6개월을 구형했습니다.\n\n오늘의 주요 일정은 여기까지입니다.\n\n지금까지 보도국 AM-PM이었습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정다예(yeye@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261215/AKR20261215233032Vtq_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261215/MYH20261216071623YRJ.jpg",
             "type": "image/jpeg"
           },
           "dc:creator": "정다예",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261215233032Vtq#comments",
-          "content": "용인반도체클러스터 일반산업단지 공사현장[연합뉴스 자료사진][연합뉴스 자료사진] 경기 용인시 처인구 SK하이닉스 반도체 클러스터 건설 현장 일부 구역에서 정전이 나 11시간 만에 복구됐습니다. 시공사인 SK에코플랜트 등에 따르면 오늘(15일) 오전 11시 30분쯤 시공 중인 첫 번째 팹(Fab·반도체 생산시설) 건설 현장에 공사용 전력 가설 선로가 단선되면서 정전이 발생했습니다. 이로 인한 인명 피해는 없었으나 건설 현장 외벽에 설치된 승강...",
-          "contentSnippet": "용인반도체클러스터 일반산업단지 공사현장[연합뉴스 자료사진][연합뉴스 자료사진] 경기 용인시 처인구 SK하이닉스 반도체 클러스터 건설 현장 일부 구역에서 정전이 나 11시간 만에 복구됐습니다. 시공사인 SK에코플랜트 등에 따르면 오늘(15일) 오전 11시 30분쯤 시공 중인 첫 번째 팹(Fab·반도체 생산시설) 건설 현장에 공사용 전력 가설 선로가 단선되면서 정전이 발생했습니다. 이로 인한 인명 피해는 없었으나 건설 현장 외벽에 설치된 승강...",
-          "guid": "AKR20261215233032Vtq",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261216071623YRJ#comments",
+          "content": "오늘(16일) 하루 주요 일정 살펴보는 보도국 AM-PM입니다. 어떤 일정이 있는지 함께 보시죠. ▶ '조희대 탄핵' 여론전…민주 소통위·국힘 보고대회 (국회) 조희대 대법원장 탄핵소추를 둘러싼 여야 여론전이 가열되고 있습니다. '조희대 탄핵 국민 소통위원회'를 띄운 더불어민주당은 오늘 위원회 구성과 향후 계획을 발표하고 탄핵의 정당성을 알리는 데 주력할 방침인데요. 국민의힘은 국회에서 대국민 보고대회를 열고, 오후에는 여의도역 앞에서 현...",
+          "contentSnippet": "오늘(16일) 하루 주요 일정 살펴보는 보도국 AM-PM입니다. 어떤 일정이 있는지 함께 보시죠. ▶ '조희대 탄핵' 여론전…민주 소통위·국힘 보고대회 (국회) 조희대 대법원장 탄핵소추를 둘러싼 여야 여론전이 가열되고 있습니다. '조희대 탄핵 국민 소통위원회'를 띄운 더불어민주당은 오늘 위원회 구성과 향후 계획을 발표하고 탄핵의 정당성을 알리는 데 주력할 방침인데요. 국민의힘은 국회에서 대국민 보고대회를 열고, 오후에는 여의도역 앞에서 현...",
+          "guid": "MYH20261216071623YRJ",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-15T14:30:34.000Z"
+          "isoDate": "2026-12-15T22:16:24.000Z"
         },
         {
-          "creator": "양현주",
-          "title": "개성 뽐내고 하나로 빛내고…K팝 팬덤의 상징 응원봉",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261215233005rs5",
-          "pubDate": "Tue, 15 Dec 2026 23:30:07 +0900",
-          "content:encoded": "[앵커]\n\n아이돌 콘서트장을 밝히는 화려한 빛의 물결, 바로 K팝 응원봉입니다.\n\n최근 팬들 사이에서 자신만의 응원봉을 직접 꾸미는, 이른바 '응꾸'가 하나의 놀이 문화로 자리 잡았는데요.\n\n1,200여 개의 K팝 응원봉이 한자리에 모인 현장에 양현주 기자가 다녀왔습니다.\n\n[기자]\n\nK팝 음악이 흘러나오자 빼곡히 늘어선 응원봉이 일제히 빛을 발합니다.\n\n음악에 맞춰 색을 바꾸며 화려한 빛의 물결을 만들어냅니다.\n\n방탄소년단부터 세븐틴, 뉴진스까지 K팝 아티스트 14개 팀의 공식 응원봉 약 1,200개가 한자리에 모였습니다.\n\n가수마다 고유한 디자인을 갖춘 응원봉입니다.\n\n최근에는 팬들이 직접 장식을 더해 세상에 하나뿐인 응원봉을 만드는 문화도 생겨났습니다.\n\n응원봉 내부 장식을 좋아하는 멤버를 상징하는 심벌로 갈아 끼우고, 손잡이에는 스티커를 붙이거나 각종 액세서리를 답니다.\n\n투명한 응원봉 안에 알록달록한 비즈를 채워 넣기도 합니다.\n\n이른바 '응원봉 꾸미기', 줄여서 '응꾸'입니다.\n\n&lt;사라/이탈리아&gt; \"제가 그렇게 창의적인 편은 아니지만, 응원봉에 저만의 개성을 담으려고 해요. 그래야 저만의 특별한 응원봉이 되는 것 같거든요.\"\n\n1세대 아이돌 팬들이 팀을 상징하는 색의 풍선을 흔들었다면, 이제는 같은 팬덤 안에서도 저마다의 개성을 표현하는 방식이 다양해졌습니다.\n\n그러면서도 각기 다른 모습의 응원봉은 공연장에선 하나의 빛으로 어우러집니다.\n\n무선 제어 기술을 통해 수만 개의 응원봉이 동시에 색을 바꾸면서 객석도 공연 연출의 일부가 됩니다.\n\n가수를 향한 애정을 표현하는 것부터 팬들과 유대감을 나누는 것까지.\n\n단순한 응원 도구를 넘어 응원봉은 팬들이 주체적으로 만들어가는 K팝 문화의 상징이 됐습니다.\n\n연합뉴스TV 양현주입니다.\n\n[화면제공 플레디스엔터테인먼트  하이브]\n\n[영상편집 이승훈]\n\n[그래픽 최현규]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n양현주(yang@yna.co.kr)",
-          "content:encodedSnippet": "[앵커]\n\n아이돌 콘서트장을 밝히는 화려한 빛의 물결, 바로 K팝 응원봉입니다.\n\n최근 팬들 사이에서 자신만의 응원봉을 직접 꾸미는, 이른바 '응꾸'가 하나의 놀이 문화로 자리 잡았는데요.\n\n1,200여 개의 K팝 응원봉이 한자리에 모인 현장에 양현주 기자가 다녀왔습니다.\n\n[기자]\n\nK팝 음악이 흘러나오자 빼곡히 늘어선 응원봉이 일제히 빛을 발합니다.\n\n음악에 맞춰 색을 바꾸며 화려한 빛의 물결을 만들어냅니다.\n\n방탄소년단부터 세븐틴, 뉴진스까지 K팝 아티스트 14개 팀의 공식 응원봉 약 1,200개가 한자리에 모였습니다.\n\n가수마다 고유한 디자인을 갖춘 응원봉입니다.\n\n최근에는 팬들이 직접 장식을 더해 세상에 하나뿐인 응원봉을 만드는 문화도 생겨났습니다.\n\n응원봉 내부 장식을 좋아하는 멤버를 상징하는 심벌로 갈아 끼우고, 손잡이에는 스티커를 붙이거나 각종 액세서리를 답니다.\n\n투명한 응원봉 안에 알록달록한 비즈를 채워 넣기도 합니다.\n\n이른바 '응원봉 꾸미기', 줄여서 '응꾸'입니다.\n\n<사라/이탈리아> \"제가 그렇게 창의적인 편은 아니지만, 응원봉에 저만의 개성을 담으려고 해요. 그래야 저만의 특별한 응원봉이 되는 것 같거든요.\"\n\n1세대 아이돌 팬들이 팀을 상징하는 색의 풍선을 흔들었다면, 이제는 같은 팬덤 안에서도 저마다의 개성을 표현하는 방식이 다양해졌습니다.\n\n그러면서도 각기 다른 모습의 응원봉은 공연장에선 하나의 빛으로 어우러집니다.\n\n무선 제어 기술을 통해 수만 개의 응원봉이 동시에 색을 바꾸면서 객석도 공연 연출의 일부가 됩니다.\n\n가수를 향한 애정을 표현하는 것부터 팬들과 유대감을 나누는 것까지.\n\n단순한 응원 도구를 넘어 응원봉은 팬들이 주체적으로 만들어가는 K팝 문화의 상징이 됐습니다.\n\n연합뉴스TV 양현주입니다.\n\n[화면제공 플레디스엔터테인먼트  하이브]\n\n[영상편집 이승훈]\n\n[그래픽 최현규]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n양현주(yang@yna.co.kr)",
+          "creator": "노수미",
+          "title": "[날씨] 오늘 전국 겨울비…강원 산지 15㎝ 이상 폭설",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261216071602do9",
+          "pubDate": "Wed, 16 Dec 2026 07:16:03 +0900",
+          "content:encoded": "[앵커]\n\n오늘부터 내일 오전 사이 전국에 겨울비가 내리겠습니다.\n\n강원 산지에는 또다시 많은 눈이 내려 쌓일 텐데요.\n\n자세한 날씨는 기상캐스터 연결해 알아보겠습니다.\n\n양윤진 캐스터!\n\n[캐스터]\n\n나오실 때 우산 잘 챙겨주셔야겠습니다.\n\n오늘도 전국에 비가, 기온이 낮은 내륙에는 눈이 내릴 텐데요.\n\n현재는 충청과 호남 중심으로 비가 오고 있고요.\n\n그 밖의 지역엔 약한 빗방울이 떨어지고 있습니다.\n\n먹구름은 점점 내륙으로 파고들면서 곧 전국으로 비가 확대되겠고, 내일 오전이면 대부분 그치겠습니다.\n\n예상되는 비의 양은, 제주에 최대 80mm, 그 밖의 전국엔 5~30mm겠습니다.\n\n비와 함께 남해안과 제주에는 강한 바람도 몰아치겠습니다.\n\n눈은 강원 산지에 15cm 이상, 강원 내륙과 전남 동부 내륙에 2~7cm로 많은 양이 내리겠고요.\n\n경기 동부와 경북 북동부와 제주 산지에도 눈이 쌓이겠습니다.\n\n특히, 이미 많은 폭설이 쏟아진 강원 산지에는 오늘 밤부터 내일 새벽 사이 시간당 1~3cm의 무거운 습설이 집중되겠습니다.\n\n추가적인 눈에 피해 없도록 주의가 필요합니다.\n\n오늘도 평년보다 기온이 높아 크게 춥지 않겠습니다.\n\n현재 기온은 서울과 광주, 대구 5도 선에서 출발하고 있고요.\n\n한낮에는 서울과 대전 7도, 부산 12도 예상됩니다.\n\n비와 눈이 모두 그친 뒤엔 급격히 추워지겠습니다.\n\n금요일부터 아침에 영하권을 보이는 곳이 많겠고요, 주말에는 서울 영하 5도까지 떨어지는 등 전국에 본격적인 이맘때 겨울 추위가 나타나겠습니다.\n\n지금까지 날씨 전해드렸습니다.\n\n(양윤진 기상캐스터)\n\n[현장연결 김태현]\n\n#날씨 #습설 #흐림 #강원산지폭설 #주말영하권추위 #전국겨울비\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n노수미(luxiumei88@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n오늘부터 내일 오전 사이 전국에 겨울비가 내리겠습니다.\n\n강원 산지에는 또다시 많은 눈이 내려 쌓일 텐데요.\n\n자세한 날씨는 기상캐스터 연결해 알아보겠습니다.\n\n양윤진 캐스터!\n\n[캐스터]\n\n나오실 때 우산 잘 챙겨주셔야겠습니다.\n\n오늘도 전국에 비가, 기온이 낮은 내륙에는 눈이 내릴 텐데요.\n\n현재는 충청과 호남 중심으로 비가 오고 있고요.\n\n그 밖의 지역엔 약한 빗방울이 떨어지고 있습니다.\n\n먹구름은 점점 내륙으로 파고들면서 곧 전국으로 비가 확대되겠고, 내일 오전이면 대부분 그치겠습니다.\n\n예상되는 비의 양은, 제주에 최대 80mm, 그 밖의 전국엔 5~30mm겠습니다.\n\n비와 함께 남해안과 제주에는 강한 바람도 몰아치겠습니다.\n\n눈은 강원 산지에 15cm 이상, 강원 내륙과 전남 동부 내륙에 2~7cm로 많은 양이 내리겠고요.\n\n경기 동부와 경북 북동부와 제주 산지에도 눈이 쌓이겠습니다.\n\n특히, 이미 많은 폭설이 쏟아진 강원 산지에는 오늘 밤부터 내일 새벽 사이 시간당 1~3cm의 무거운 습설이 집중되겠습니다.\n\n추가적인 눈에 피해 없도록 주의가 필요합니다.\n\n오늘도 평년보다 기온이 높아 크게 춥지 않겠습니다.\n\n현재 기온은 서울과 광주, 대구 5도 선에서 출발하고 있고요.\n\n한낮에는 서울과 대전 7도, 부산 12도 예상됩니다.\n\n비와 눈이 모두 그친 뒤엔 급격히 추워지겠습니다.\n\n금요일부터 아침에 영하권을 보이는 곳이 많겠고요, 주말에는 서울 영하 5도까지 떨어지는 등 전국에 본격적인 이맘때 겨울 추위가 나타나겠습니다.\n\n지금까지 날씨 전해드렸습니다.\n\n(양윤진 기상캐스터)\n\n[현장연결 김태현]\n\n#날씨 #습설 #흐림 #강원산지폭설 #주말영하권추위 #전국겨울비\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n노수미(luxiumei88@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261215/MYH20261215233005rs5.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261215/MYH20261216071602do9.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "양현주",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261215233005rs5#comments",
-          "content": "[앵커] 아이돌 콘서트장을 밝히는 화려한 빛의 물결, 바로 K팝 응원봉입니다. 최근 팬들 사이에서 자신만의 응원봉을 직접 꾸미는, 이른바 '응꾸'가 하나의 놀이 문화로 자리 잡았는데요. 1,200여 개의 K팝 응원봉이 한자리에 모인 현장에 양현주 기자가 다녀왔습니다. [기자] K팝 음악이 흘러나오자 빼곡히 늘어선 응원봉이 일제히 빛을 발합니다. 음악에 맞춰 색을 바꾸며 화려한 빛의 물결을 만들어냅니다. 방탄소년단부터 세븐틴, 뉴진스까지 K...",
-          "contentSnippet": "[앵커] 아이돌 콘서트장을 밝히는 화려한 빛의 물결, 바로 K팝 응원봉입니다. 최근 팬들 사이에서 자신만의 응원봉을 직접 꾸미는, 이른바 '응꾸'가 하나의 놀이 문화로 자리 잡았는데요. 1,200여 개의 K팝 응원봉이 한자리에 모인 현장에 양현주 기자가 다녀왔습니다. [기자] K팝 음악이 흘러나오자 빼곡히 늘어선 응원봉이 일제히 빛을 발합니다. 음악에 맞춰 색을 바꾸며 화려한 빛의 물결을 만들어냅니다. 방탄소년단부터 세븐틴, 뉴진스까지 K...",
-          "guid": "MYH20261215233005rs5",
+          "dc:creator": "노수미",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261216071602do9#comments",
+          "content": "[앵커] 오늘부터 내일 오전 사이 전국에 겨울비가 내리겠습니다. 강원 산지에는 또다시 많은 눈이 내려 쌓일 텐데요. 자세한 날씨는 기상캐스터 연결해 알아보겠습니다. 양윤진 캐스터! [캐스터] 나오실 때 우산 잘 챙겨주셔야겠습니다. 오늘도 전국에 비가, 기온이 낮은 내륙에는 눈이 내릴 텐데요. 현재는 충청과 호남 중심으로 비가 오고 있고요. 그 밖의 지역엔 약한 빗방울이 떨어지고 있습니다. 먹구름은 점점 내륙으로 파고들면서 곧 전국으로 비가...",
+          "contentSnippet": "[앵커] 오늘부터 내일 오전 사이 전국에 겨울비가 내리겠습니다. 강원 산지에는 또다시 많은 눈이 내려 쌓일 텐데요. 자세한 날씨는 기상캐스터 연결해 알아보겠습니다. 양윤진 캐스터! [캐스터] 나오실 때 우산 잘 챙겨주셔야겠습니다. 오늘도 전국에 비가, 기온이 낮은 내륙에는 눈이 내릴 텐데요. 현재는 충청과 호남 중심으로 비가 오고 있고요. 그 밖의 지역엔 약한 빗방울이 떨어지고 있습니다. 먹구름은 점점 내륙으로 파고들면서 곧 전국으로 비가...",
+          "guid": "MYH20261216071602do9",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-15T14:30:07.000Z"
+          "isoDate": "2026-12-15T22:16:03.000Z"
         },
         {
-          "creator": "정다예",
-          "title": "'한동훈 봉변 집회' 영남대 총학생회 \"특정 정치인 초청 안해\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261215232958TZy",
-          "pubDate": "Tue, 15 Dec 2026 23:29:58 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261215/AKR20261215232958TZy_01_i.jpg\" alt=\"\"><span class=\"yna_title\">불상의 물체에 공격당한 한동훈 의원</span><span class=\"yna_caption\">(경산=연합뉴스) 박세진 기자 = 15일 오후 경북 경산시 영남대역 앞에서 무소속 한동훈 의원이 덤불 위에 주저앉아 있다. 한 의원은 불상의 물체를 던진 시민의 공격에 신체를 맞은 것으로 파악됐다. 2026.12.15 psjpsj@yna.co.kr</span><span class=\"yna_description\">(경산=연합뉴스) 박세진 기자 = 15일 오후 경북 경산시 영남대역 앞에서 무소속 한동훈 의원이 덤불 위에 주저앉아 있다. 한 의원은 불상의 물체를 던진 시민의 공격에 신체를 맞은 것으로 파악됐다. 2026.12.15 psjpsj@yna.co.kr</span></div>\n한동훈 무소속 의원이 영남대학교 총학생회가 개최한 대법원장 탄핵 소추 규탄 집회에서 봉변을 당한 가운데, 영남대 총학생회는 \"특정 정치인을 초대한 적이 없다\"고 밝혔습니다.\n\n영남대 총학생회는 오늘(15일) 입장문을 내고 \"이번 집회와 관련해 특정 정당이나 정치인을 초청한 사실이 없으며 어떠한 정당의 인터뷰 요청에도 응하지 않았다\"고 밝혔습니다.\n\n이어 \"총학생회 의도와 무관한 정치적 행위로 인해 이번 집회의 취지와 학생들의 목소리마저 왜곡되는 일은 없기를 간곡히 바란다\"며 \"저희가 전달하고자 했던 것은 특정 정당의 목소리도, 특정 정치인의 목소리도 아닌 이 시대를 살아가는 대학생들의 목소리였다\"고 했습니다.\n\n그러면서 \"집회 과정에서 정치인의 참석과 외부 인원들의 개입으로 인해 집회의 본래 취지가 흐려지고 학생들의 목소리보다 정치적 갈등이 부각되는 상황에 대해 싶은 유감을 표한다\"고 덧붙였습니다.\n\n앞서 이날 영남대학교 총학생회가 경산캠퍼스 앞에서 개최한 규탄 집회 현장에서 한 의원은 70대 여성이 휘두른 에코백에 얼굴을 맞는 봉변을 당했습니다.\n\n당시 에코백에는 필통과 A4용지 등이 들어 있었던 것으로 전해졌습니다.\n\n#한동훈 #봉변 #영남대\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정다예(yeye@yna.co.kr)",
-          "content:encodedSnippet": "불상의 물체에 공격당한 한동훈 의원(경산=연합뉴스) 박세진 기자 = 15일 오후 경북 경산시 영남대역 앞에서 무소속 한동훈 의원이 덤불 위에 주저앉아 있다. 한 의원은 불상의 물체를 던진 시민의 공격에 신체를 맞은 것으로 파악됐다. 2026.12.15 psjpsj@yna.co.kr(경산=연합뉴스) 박세진 기자 = 15일 오후 경북 경산시 영남대역 앞에서 무소속 한동훈 의원이 덤불 위에 주저앉아 있다. 한 의원은 불상의 물체를 던진 시민의 공격에 신체를 맞은 것으로 파악됐다. 2026.12.15 psjpsj@yna.co.kr\n한동훈 무소속 의원이 영남대학교 총학생회가 개최한 대법원장 탄핵 소추 규탄 집회에서 봉변을 당한 가운데, 영남대 총학생회는 \"특정 정치인을 초대한 적이 없다\"고 밝혔습니다.\n\n영남대 총학생회는 오늘(15일) 입장문을 내고 \"이번 집회와 관련해 특정 정당이나 정치인을 초청한 사실이 없으며 어떠한 정당의 인터뷰 요청에도 응하지 않았다\"고 밝혔습니다.\n\n이어 \"총학생회 의도와 무관한 정치적 행위로 인해 이번 집회의 취지와 학생들의 목소리마저 왜곡되는 일은 없기를 간곡히 바란다\"며 \"저희가 전달하고자 했던 것은 특정 정당의 목소리도, 특정 정치인의 목소리도 아닌 이 시대를 살아가는 대학생들의 목소리였다\"고 했습니다.\n\n그러면서 \"집회 과정에서 정치인의 참석과 외부 인원들의 개입으로 인해 집회의 본래 취지가 흐려지고 학생들의 목소리보다 정치적 갈등이 부각되는 상황에 대해 싶은 유감을 표한다\"고 덧붙였습니다.\n\n앞서 이날 영남대학교 총학생회가 경산캠퍼스 앞에서 개최한 규탄 집회 현장에서 한 의원은 70대 여성이 휘두른 에코백에 얼굴을 맞는 봉변을 당했습니다.\n\n당시 에코백에는 필통과 A4용지 등이 들어 있었던 것으로 전해졌습니다.\n\n#한동훈 #봉변 #영남대\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정다예(yeye@yna.co.kr)",
+          "creator": "장효인",
+          "title": "트럼프, G20 정상회의 돌연 종료…이 대통령 발언 못 해",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261216071410nsW",
+          "pubDate": "Wed, 16 Dec 2026 07:14:10 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261215/AKR20261216071410nsW_01_i.jpg\" alt=\"\"><span class=\"yna_title\">G20 정상회의 참석한 이재명 대통령</span><span class=\"yna_caption\">[AFP=연합뉴스 제공]</span><span class=\"yna_description\">[AFP=연합뉴스 제공]</span></div>\n미국 플로리다주 마이애미에서 열린 주요 20개국(G20) 정상회의 둘째 날 세션이 일찍 종료되는 바람에 이재명 대통령을 포함한 일부 국가의 정상들이 발언 기회를 얻지 못했습니다.\n\n도널드 트럼프 대통령은 현지시간 15일 에너지와 인공지능(AI)을 주제로 열린 두 번째 전체회의에서 사회를 보던 도중 \"정말 훌륭한 이틀이었다. 여러분 모두에게 대단히 감사드린다\"며 돌연 회의 종료를 선언했습니다.\n\n트럼프 대통령은 이날 오전 회의를 시작하면서 \"오늘은 조금 이례적 방식으로 진행하겠다\"고 말했다. 그는 질문이 있거나 발언하고 싶은 정상을 자신이 지목해 발언 기회를 주는 방식으로 운영했습니다.\n\n그러면서 \"여러분 가운데 일부는 아예 발언하지 않을 수도 있다\"고 예고했는데, 전체회의 이후 진행될 시진핑 중국 국가주석과의 만찬 등 양자회담 일정에 차질을 빚지 않도록 하겠다는 의도로 풀이됩니다.\n\n그는 \"점심을 위해 회의를 중단하는 대신, 여기(회의장)서 점심을 먹겠다\"며 \"점심을 먹으면서 동시에 일하는 것\"이라고 설명했습니다.\n\n실제로 회의 도중 약 1시간 동안 회의장에서 비공개로 오찬이 진행됐습니다.\n\n트럼프 대통령은 전날 회의에서 1명씩 돌아가며 모두 발언을 한 것과 관련해 \"약 36건의 연설이 있었다. 아마 기록일 것이다. 시간이 조금 더 걸렸고, 일정이 다소 지연됐다\"며 단축 진행 사유를 설명했습니다.\n\n이에 따라 오찬 전후 2~3시간의 공개 세션 동안 시 주석과 다카이치 사나에 일본 총리를 비롯한 20여 개국 대표가 공개 발언했지만, 이 대통령에게는 발언 시간이 주어지지 않았습니다.\n\n#G20 #트럼프\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장효인(hijang@yna.co.kr)",
+          "content:encodedSnippet": "G20 정상회의 참석한 이재명 대통령[AFP=연합뉴스 제공][AFP=연합뉴스 제공]\n미국 플로리다주 마이애미에서 열린 주요 20개국(G20) 정상회의 둘째 날 세션이 일찍 종료되는 바람에 이재명 대통령을 포함한 일부 국가의 정상들이 발언 기회를 얻지 못했습니다.\n\n도널드 트럼프 대통령은 현지시간 15일 에너지와 인공지능(AI)을 주제로 열린 두 번째 전체회의에서 사회를 보던 도중 \"정말 훌륭한 이틀이었다. 여러분 모두에게 대단히 감사드린다\"며 돌연 회의 종료를 선언했습니다.\n\n트럼프 대통령은 이날 오전 회의를 시작하면서 \"오늘은 조금 이례적 방식으로 진행하겠다\"고 말했다. 그는 질문이 있거나 발언하고 싶은 정상을 자신이 지목해 발언 기회를 주는 방식으로 운영했습니다.\n\n그러면서 \"여러분 가운데 일부는 아예 발언하지 않을 수도 있다\"고 예고했는데, 전체회의 이후 진행될 시진핑 중국 국가주석과의 만찬 등 양자회담 일정에 차질을 빚지 않도록 하겠다는 의도로 풀이됩니다.\n\n그는 \"점심을 위해 회의를 중단하는 대신, 여기(회의장)서 점심을 먹겠다\"며 \"점심을 먹으면서 동시에 일하는 것\"이라고 설명했습니다.\n\n실제로 회의 도중 약 1시간 동안 회의장에서 비공개로 오찬이 진행됐습니다.\n\n트럼프 대통령은 전날 회의에서 1명씩 돌아가며 모두 발언을 한 것과 관련해 \"약 36건의 연설이 있었다. 아마 기록일 것이다. 시간이 조금 더 걸렸고, 일정이 다소 지연됐다\"며 단축 진행 사유를 설명했습니다.\n\n이에 따라 오찬 전후 2~3시간의 공개 세션 동안 시 주석과 다카이치 사나에 일본 총리를 비롯한 20여 개국 대표가 공개 발언했지만, 이 대통령에게는 발언 시간이 주어지지 않았습니다.\n\n#G20 #트럼프\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장효인(hijang@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261215/AKR20261215232958TZy_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261215/AKR20261216071410nsW_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "정다예",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261215232958TZy#comments",
-          "content": "불상의 물체에 공격당한 한동훈 의원(경산=연합뉴스) 박세진 기자 = 15일 오후 경북 경산시 영남대역 앞에서 무소속 한동훈 의원이 덤불 위에 주저앉아 있다. 한 의원은 불상의 물체를 던진 시민의 공격에 신체를 맞은 것으로 파악됐다. 2026.12.15 psjpsj@yna.co.kr(경산=연합뉴스) 박세진 기자 = 15일 오후 경북 경산시 영남대역 앞에서 무소속 한동훈 의원이 덤불 위에 주저앉아 있다. 한 의원은 불상의 물체를 던진 시민의 ...",
-          "contentSnippet": "불상의 물체에 공격당한 한동훈 의원(경산=연합뉴스) 박세진 기자 = 15일 오후 경북 경산시 영남대역 앞에서 무소속 한동훈 의원이 덤불 위에 주저앉아 있다. 한 의원은 불상의 물체를 던진 시민의 공격에 신체를 맞은 것으로 파악됐다. 2026.12.15 psjpsj@yna.co.kr(경산=연합뉴스) 박세진 기자 = 15일 오후 경북 경산시 영남대역 앞에서 무소속 한동훈 의원이 덤불 위에 주저앉아 있다. 한 의원은 불상의 물체를 던진 시민의 ...",
-          "guid": "AKR20261215232958TZy",
+          "dc:creator": "장효인",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261216071410nsW#comments",
+          "content": "G20 정상회의 참석한 이재명 대통령[AFP=연합뉴스 제공][AFP=연합뉴스 제공] 미국 플로리다주 마이애미에서 열린 주요 20개국(G20) 정상회의 둘째 날 세션이 일찍 종료되는 바람에 이재명 대통령을 포함한 일부 국가의 정상들이 발언 기회를 얻지 못했습니다. 도널드 트럼프 대통령은 현지시간 15일 에너지와 인공지능(AI)을 주제로 열린 두 번째 전체회의에서 사회를 보던 도중 \"정말 훌륭한 이틀이었다. 여러분 모두에게 대단히 감사드린다\"...",
+          "contentSnippet": "G20 정상회의 참석한 이재명 대통령[AFP=연합뉴스 제공][AFP=연합뉴스 제공] 미국 플로리다주 마이애미에서 열린 주요 20개국(G20) 정상회의 둘째 날 세션이 일찍 종료되는 바람에 이재명 대통령을 포함한 일부 국가의 정상들이 발언 기회를 얻지 못했습니다. 도널드 트럼프 대통령은 현지시간 15일 에너지와 인공지능(AI)을 주제로 열린 두 번째 전체회의에서 사회를 보던 도중 \"정말 훌륭한 이틀이었다. 여러분 모두에게 대단히 감사드린다\"...",
+          "guid": "AKR20261216071410nsW",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-15T14:29:58.000Z"
+          "isoDate": "2026-12-15T22:14:10.000Z"
+        },
+        {
+          "creator": "임민형",
+          "title": "[글로벌증시] 뉴욕증시 하락 마감…엔비디아 연중 최저",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261216065645Lhi",
+          "pubDate": "Wed, 16 Dec 2026 06:56:45 +0900",
+          "content:encoded": "&lt;전화연결 : 염승환 LS증권 이사&gt;\n\n세계 증시 소식을 빠르게 새벽 배송해 드리는 &lt;글로벌 증시&gt; 시간입니다.\n\n염승환 LS증권 이사와 함께합니다.\n\n&lt;질문 1&gt; 뉴욕증시가 또 하락국면을 면치 못했습니다. 다우지수가 1.6% 넘게 하락했는데요. 간밤 증시흐름부터 짚어주시죠.\n\n&lt;질문 2&gt; 오라클이 시장 예상을 웃도는 실적을 발표하면서 10% 가까이 급등했음에도 AI 투자 불안에 대한 우려까지 불식시키지 못한 모양이에요. 엔비디아는 다시 연중 최저치를 새로 썼는데요, 종목별로는 어땠습니까?\n\n&lt;질문 3&gt; 국제유가가 2% 하락하면서 4개월 만에 최저를 기록했어요. 원유 재고량과 미 연준의 추가 금리인상 전망 등이 유가를 끌어내린 데 영향을 미친 것 같은데요. 이런 유가 흐름은 계속될 걸로 보십니까?\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n임민형(nhm3115@yna.co.kr)",
+          "content:encodedSnippet": "<전화연결 : 염승환 LS증권 이사>\n\n세계 증시 소식을 빠르게 새벽 배송해 드리는 <글로벌 증시> 시간입니다.\n\n염승환 LS증권 이사와 함께합니다.\n\n<질문 1> 뉴욕증시가 또 하락국면을 면치 못했습니다. 다우지수가 1.6% 넘게 하락했는데요. 간밤 증시흐름부터 짚어주시죠.\n\n<질문 2> 오라클이 시장 예상을 웃도는 실적을 발표하면서 10% 가까이 급등했음에도 AI 투자 불안에 대한 우려까지 불식시키지 못한 모양이에요. 엔비디아는 다시 연중 최저치를 새로 썼는데요, 종목별로는 어땠습니까?\n\n<질문 3> 국제유가가 2% 하락하면서 4개월 만에 최저를 기록했어요. 원유 재고량과 미 연준의 추가 금리인상 전망 등이 유가를 끌어내린 데 영향을 미친 것 같은데요. 이런 유가 흐름은 계속될 걸로 보십니까?\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n임민형(nhm3115@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261215/MYH20261216065645Lhi.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "임민형",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261216065645Lhi#comments",
+          "content": "&lt;전화연결 : 염승환 LS증권 이사&gt; 세계 증시 소식을 빠르게 새벽 배송해 드리는 &lt;글로벌 증시&gt; 시간입니다. 염승환 LS증권 이사와 함께합니다. &lt;질문 1&gt; 뉴욕증시가 또 하락국면을 면치 못했습니다. 다우지수가 1.6% 넘게 하락했는데요. 간밤 증시흐름부터 짚어주시죠. &lt;질문 2&gt; 오라클이 시장 예상을 웃도는 실적을 발표하면서 10% 가까이 급등했음에도 AI 투자 불안에 대한 우려까지 불식시키지...",
+          "contentSnippet": "<전화연결 : 염승환 LS증권 이사> 세계 증시 소식을 빠르게 새벽 배송해 드리는 <글로벌 증시> 시간입니다. 염승환 LS증권 이사와 함께합니다. <질문 1> 뉴욕증시가 또 하락국면을 면치 못했습니다. 다우지수가 1.6% 넘게 하락했는데요. 간밤 증시흐름부터 짚어주시죠. <질문 2> 오라클이 시장 예상을 웃도는 실적을 발표하면서 10% 가까이 급등했음에도 AI 투자 불안에 대한 우려까지 불식시키지...",
+          "guid": "MYH20261216065645Lhi",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-15T21:56:45.000Z"
+        },
+        {
+          "creator": "장효인",
+          "title": "한미 국방장관 회담…\"동맹 새 출발\"·\"현대화 노력\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261216065626gki",
+          "pubDate": "Wed, 16 Dec 2026 06:56:27 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261215/AKR20261216065626gki_01_i.jpg\" alt=\"\"><span class=\"yna_title\">강신철 국방부 장관(왼쪽)과 피트 헤그세스 미 국방장관</span><span class=\"yna_caption\">[AFP=연합뉴스 자료사진 제공]</span><span class=\"yna_description\">[AFP=연합뉴스 자료사진 제공]</span></div>\n한미 국방부 장관은 현지시간 15일 회담을 열고 한미동맹의 새로운 출발과 현대화를 추진해 나가자고 밝혔습니다.\n\n강신철 장관과 피트 헤그세스 장관은 이날 버지니아주 미 국방부 청사에서 개최된 회담 모두 발언에서 한미가 혈맹으로서 굳건한 동맹 관계를 유지하고 있다는 점에 공감하며 충분한 군사 대비 태세를 갖춰나가자고 다짐했습니다.\n\n강 장관은 \"(미국이) 힘을 통한 평화를 추구하면서 피트 헤그세스 장관께서 전사 정신으로 정말 세계에서 가장 강한 미군을 이끌고 있음에 깊은 경의를 표한다\"고 말했습니다.\n\n이어 헤그세스 장관이 '자율형 전쟁사령부' 창설을 지시했던 것을 거론하며 \"변화하는 이 세계 속에서 첨단 기술이 어떻게 빨리 획득을 가져오고, 또 그것을 통해서 더 강한 군을 만들어야겠다는 그 획기적인 생각과 창의적인 제안에 정말 깊은 감동을 받았다\"고 했습니다.\n\n그러면서 \"대한민국도 올해 내년 예산을, 정말 역대 최고의 국방 예산을 편성했다\"며 \"이를 통해 우리 대한민국도 첨단 과학기술의 강군으로 만들어 나가는 데 방향을 같이하고 있다\"고 강조했습니다.\n\n강 장관은 \"한미 동맹은 혈맹이다. 그것을 통해서, 오랫동안 신뢰와 협력을 통해서 발전해 왔다\"며 \"이제 여러 가지 안보 환경의 변화, 그리고 장관께서 생각하는 그러한 과학기술의 변화를 우리가 이제는 새롭게 도약하는 그러한 한미 동맹으로 새롭게 출발해야 하는 역사적 상황\"이라고 말했습니다.\n\n또 \"SCM(한미안보협의회의) 전에 우리가 이러한 역사적인 결정들을 하는 데 주요 현안들을 같이 논의하면서 공감대를 넓혀나갈 수 있는 자리를 이렇게 마련해준 것에 대해 다시 한번 깊이 감사드린다\"고 덧붙였습니다.\n\n헤그세스 국방장관은 \"트럼프 대통령은 우리 군을 재건하고, 힘을 통한 평화를 실현할 수 있도록 하고 있다\"며 \"귀국의 대통령께서도 같은 노력을 기울여 오셨다\"고 말했습니다.\n\n이어 \"지속적인 투자와 더불어 실질적인 군사 역량과 대비 태세를 매일 최우선 과제로 삼으며 모범을 보여주신 데 대해 깊이 감사드린다\"며 \"이러한 공동의 노력 덕분에 수십 년간 이어져 온 우리의 동맹은 매우 굳건하게 유지되고 있다\"고 평가했습니다.\n\n헤그세스 장관은 \"미국은 한국과 마찬가지로 분쟁을 추구하지 않는다. 우리는 양국 국민의 실질적인 이익을 증진하는 온전한 평화를 추구한다. 앞으로도 한국 및 모든 동맹국과 협력해 우리 본토에 위해를 가하는 세력을 억제하고 차단할 것\"이라고 밝혔습니다.\n\n특히 \"미 국방부는 대한민국 국군의 역량을 높이 평가하고 있다. 한미 동맹이 충분한 대비 태세와 적절한 군사 태세를 유지할 수 있도록 지속적으로 협력할 것\"이라며 \"한미 동맹을 현대화하기 위한 우리의 노력은 동맹을 그 어느 때보다 강력하게 만들고, 앞으로도 지속될 수 있도록 할 것\"이라고 강조했습니다.\n\n#한미동맹 #한미관계\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장효인(hijang@yna.co.kr)",
+          "content:encodedSnippet": "강신철 국방부 장관(왼쪽)과 피트 헤그세스 미 국방장관[AFP=연합뉴스 자료사진 제공][AFP=연합뉴스 자료사진 제공]\n한미 국방부 장관은 현지시간 15일 회담을 열고 한미동맹의 새로운 출발과 현대화를 추진해 나가자고 밝혔습니다.\n\n강신철 장관과 피트 헤그세스 장관은 이날 버지니아주 미 국방부 청사에서 개최된 회담 모두 발언에서 한미가 혈맹으로서 굳건한 동맹 관계를 유지하고 있다는 점에 공감하며 충분한 군사 대비 태세를 갖춰나가자고 다짐했습니다.\n\n강 장관은 \"(미국이) 힘을 통한 평화를 추구하면서 피트 헤그세스 장관께서 전사 정신으로 정말 세계에서 가장 강한 미군을 이끌고 있음에 깊은 경의를 표한다\"고 말했습니다.\n\n이어 헤그세스 장관이 '자율형 전쟁사령부' 창설을 지시했던 것을 거론하며 \"변화하는 이 세계 속에서 첨단 기술이 어떻게 빨리 획득을 가져오고, 또 그것을 통해서 더 강한 군을 만들어야겠다는 그 획기적인 생각과 창의적인 제안에 정말 깊은 감동을 받았다\"고 했습니다.\n\n그러면서 \"대한민국도 올해 내년 예산을, 정말 역대 최고의 국방 예산을 편성했다\"며 \"이를 통해 우리 대한민국도 첨단 과학기술의 강군으로 만들어 나가는 데 방향을 같이하고 있다\"고 강조했습니다.\n\n강 장관은 \"한미 동맹은 혈맹이다. 그것을 통해서, 오랫동안 신뢰와 협력을 통해서 발전해 왔다\"며 \"이제 여러 가지 안보 환경의 변화, 그리고 장관께서 생각하는 그러한 과학기술의 변화를 우리가 이제는 새롭게 도약하는 그러한 한미 동맹으로 새롭게 출발해야 하는 역사적 상황\"이라고 말했습니다.\n\n또 \"SCM(한미안보협의회의) 전에 우리가 이러한 역사적인 결정들을 하는 데 주요 현안들을 같이 논의하면서 공감대를 넓혀나갈 수 있는 자리를 이렇게 마련해준 것에 대해 다시 한번 깊이 감사드린다\"고 덧붙였습니다.\n\n헤그세스 국방장관은 \"트럼프 대통령은 우리 군을 재건하고, 힘을 통한 평화를 실현할 수 있도록 하고 있다\"며 \"귀국의 대통령께서도 같은 노력을 기울여 오셨다\"고 말했습니다.\n\n이어 \"지속적인 투자와 더불어 실질적인 군사 역량과 대비 태세를 매일 최우선 과제로 삼으며 모범을 보여주신 데 대해 깊이 감사드린다\"며 \"이러한 공동의 노력 덕분에 수십 년간 이어져 온 우리의 동맹은 매우 굳건하게 유지되고 있다\"고 평가했습니다.\n\n헤그세스 장관은 \"미국은 한국과 마찬가지로 분쟁을 추구하지 않는다. 우리는 양국 국민의 실질적인 이익을 증진하는 온전한 평화를 추구한다. 앞으로도 한국 및 모든 동맹국과 협력해 우리 본토에 위해를 가하는 세력을 억제하고 차단할 것\"이라고 밝혔습니다.\n\n특히 \"미 국방부는 대한민국 국군의 역량을 높이 평가하고 있다. 한미 동맹이 충분한 대비 태세와 적절한 군사 태세를 유지할 수 있도록 지속적으로 협력할 것\"이라며 \"한미 동맹을 현대화하기 위한 우리의 노력은 동맹을 그 어느 때보다 강력하게 만들고, 앞으로도 지속될 수 있도록 할 것\"이라고 강조했습니다.\n\n#한미동맹 #한미관계\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장효인(hijang@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261215/AKR20261216065626gki_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "장효인",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261216065626gki#comments",
+          "content": "강신철 국방부 장관(왼쪽)과 피트 헤그세스 미 국방장관[AFP=연합뉴스 자료사진 제공][AFP=연합뉴스 자료사진 제공] 한미 국방부 장관은 현지시간 15일 회담을 열고 한미동맹의 새로운 출발과 현대화를 추진해 나가자고 밝혔습니다. 강신철 장관과 피트 헤그세스 장관은 이날 버지니아주 미 국방부 청사에서 개최된 회담 모두 발언에서 한미가 혈맹으로서 굳건한 동맹 관계를 유지하고 있다는 점에 공감하며 충분한 군사 대비 태세를 갖춰나가자고 다짐했습...",
+          "contentSnippet": "강신철 국방부 장관(왼쪽)과 피트 헤그세스 미 국방장관[AFP=연합뉴스 자료사진 제공][AFP=연합뉴스 자료사진 제공] 한미 국방부 장관은 현지시간 15일 회담을 열고 한미동맹의 새로운 출발과 현대화를 추진해 나가자고 밝혔습니다. 강신철 장관과 피트 헤그세스 장관은 이날 버지니아주 미 국방부 청사에서 개최된 회담 모두 발언에서 한미가 혈맹으로서 굳건한 동맹 관계를 유지하고 있다는 점에 공감하며 충분한 군사 대비 태세를 갖춰나가자고 다짐했습...",
+          "guid": "AKR20261216065626gki",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-15T21:56:27.000Z"
         }
       ]
     }
