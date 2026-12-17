@@ -7,42 +7,152 @@
       "priority": 1,
       "data": [
         {
-          "title": "절대반지 - 형식 검증을 마친 TLS 구현이 자유 소프트웨어에 던지는 딜레마",
+          "title": "Show GN: ArachneControl – 로그인된 내 브라우저로 수집하는 셀프호스트 수집기 (클릭 레시피 · MCP 에이전트)",
+          "link": "https://news.hada.io/topic?id=39152&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-17T01:06:14.000Z",
+          "author": "kingtw",
+          "content": "<div><p><strong>이미 로그인해 둔 내 브라우저</strong>가 수집을 대신 합니다. 무엇을 어떻게 모을지는 서버가 그때그때 내려 보냅니다.<br> 북마크릿을 한 번 등록하면 다시 바꿀 일이 없고, 수집 로직을 고칠 때는 서버만 바꾸면 됩니다.</p><p>크롤러를 새로 짤 때마다 부딪히는 세 가지를 설계로 풉니다.</p><ul><li><strong>로그인 벽</strong>: 내 세션(쿠키) 그대로 접근합니다.</li><li><strong>타겟 부하·차단</strong>: 서버가 타겟에 직접 요청하지 않고, 사람이 보는 페이지에서 읽기만 합니다.</li><li><strong>재배포</strong>: 로직이 바뀌어도 클라이언트는 그대로 둡니다.</li></ul><h3>쓰는 법 세 가지</h3><ul><li><strong>보이는 목록 모으기</strong>: 사이트 탭에 호스트와 셀렉</li></ul></div>…",
+          "contentSnippet": "이미 로그인해 둔 내 브라우저가 수집을 대신 합니다. 무엇을 어떻게 모을지는 서버가 그때그때 내려 보냅니다.\n 북마크릿을 한 번 등록하면 다시 바꿀 일이 없고, 수집 로직을 고칠 때는 서버만 바꾸면 됩니다.\n크롤러를 새로 짤 때마다 부딪히는 세 가지를 설계로 풉니다.\n\n로그인 벽: 내 세션(쿠키) 그대로 접근합니다.\n타겟 부하·차단: 서버가 타겟에 직접 요청하지 않고, 사람이 보는 페이지에서 읽기만 합니다.\n재배포: 로직이 바뀌어도 클라이언트는 그대로 둡니다.\n\n쓰는 법 세 가지\n\n보이는 목록 모으기: 사이트 탭에 호스트와 셀렉\n\n…",
+          "id": "https://news.hada.io/topic?id=39152",
+          "isoDate": "2026-12-17T01:06:14.000Z"
+        },
+        {
+          "title": "AI 시대, 현장 배치 엔지니어(FDE)의 채용 공고가 400% 증가한 이유",
+          "link": "https://news.hada.io/topic?id=39150&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-17T01:00:03.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>고객과 직접 일하며 문제 발견부터 제품 설계, 개발, 배포까지 책임지는 <strong>현장 배치 엔지니어(FDE)</strong> 의 채용 공고가 1년간 400% 증가해 전 세계 약 1,500개에 달함</li><li>Lenny's Podcast에서 기업가치 30억 달러 규모의 AI 스타트업 <strong>Serval</strong>의 초기 FDE인 Jack Gaul이 직무의 성장 배경과 실제 업무 방식을 소개</li><li>AI 코딩 도구로 고객과 대화하는 도중에도 프로토타입을 만들 수 있게 되면서, <strong>무엇을 만들고 무엇을 만들지 않을지 판단하는 능력</strong>이 더욱 중요해짐</li><li>Serval은 창업 이후 전통적인 PM을 한 명도 채용하지 않고, 고객 전담 전략가와 현장</li></ul></div>…",
+          "contentSnippet": "고객과 직접 일하며 문제 발견부터 제품 설계, 개발, 배포까지 책임지는 현장 배치 엔지니어(FDE) 의 채용 공고가 1년간 400% 증가해 전 세계 약 1,500개에 달함\nLenny's Podcast에서 기업가치 30억 달러 규모의 AI 스타트업 Serval의 초기 FDE인 Jack Gaul이 직무의 성장 배경과 실제 업무 방식을 소개\nAI 코딩 도구로 고객과 대화하는 도중에도 프로토타입을 만들 수 있게 되면서, 무엇을 만들고 무엇을 만들지 않을지 판단하는 능력이 더욱 중요해짐\nServal은 창업 이후 전통적인 PM을 한 명도 채용하지 않고, 고객 전담 전략가와 현장\n\n…",
+          "id": "https://news.hada.io/topic?id=39150",
+          "isoDate": "2026-12-17T01:00:03.000Z"
+        },
+        {
+          "title": "풀 리퀘스트를 없애고 장점만 남기기",
+          "link": "https://news.hada.io/topic?id=39149&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-17T00:50:02.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>Zed가 개발한 AI 코딩 협업 도구 <strong><a href=\"https://news.hada.io/topic?id=32453\">Delta</a></strong> 팀은 GitHub에 공개한 오픈소스 저장소를 제외하고 수개월째 풀 리퀘스트(PR) 없이 협업 중</li><li>기존 PR 절차에서 가장 가치 있는 <strong>동료와 변경 사항을 논의하고, 자동 검사를 통과하면 병합하는 두 단계</strong>만 남김</li><li>에이전트와 작업하던 대화 스레드에서 동료를 @멘션하면 코드 리뷰가 시작되며, 리뷰어는 에이전트에게 구현 이유와 검토했던 대안을 직접 질문할 수 있음</li><li>다른 팀원이 중단된 작업을 이어받을 때도 에이전트가 이전 논의를 바탕으로 진행 상황을 설명하고, <strong>병합 충돌 해결과 CI 확인, 최종 </strong></li></ul></div>…",
+          "contentSnippet": "Zed가 개발한 AI 코딩 협업 도구 Delta 팀은 GitHub에 공개한 오픈소스 저장소를 제외하고 수개월째 풀 리퀘스트(PR) 없이 협업 중\n기존 PR 절차에서 가장 가치 있는 동료와 변경 사항을 논의하고, 자동 검사를 통과하면 병합하는 두 단계만 남김\n에이전트와 작업하던 대화 스레드에서 동료를 @멘션하면 코드 리뷰가 시작되며, 리뷰어는 에이전트에게 구현 이유와 검토했던 대안을 직접 질문할 수 있음\n다른 팀원이 중단된 작업을 이어받을 때도 에이전트가 이전 논의를 바탕으로 진행 상황을 설명하고, 병합 충돌 해결과 CI 확인, 최종 \n\n…",
+          "id": "https://news.hada.io/topic?id=39149",
+          "isoDate": "2026-12-17T00:50:02.000Z"
+        },
+        {
+          "title": "네가 Claude로 뽑아낸 그 빌어먹을 결과물은 보고 싶지 않다",
+          "link": "https://news.hada.io/topic?id=39148&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-17T00:41:03.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>사람들이 Claude로 써서 보내는 <strong>장문의 글</strong>이 감당할 수 없을 만큼 쏟아지고 있음</li><li><strong>프롬프트 한두 문장</strong>을 써서 보냈다고 전문가가 되거나 남에게 도움이 되는 건 아님</li><li>Claude가 쓴 글을 <strong>스스로 이해하지 못한다면</strong> 애초에 그 대화에 참여해선 안 됨</li><li>“여기서 우리가 실행에 옮길 만한 게 있나요?”라는 질문은 결국 상대방에게 <strong>몇 페이지 분량의 글을 검증해 달라</strong>는 요구임</li><li>남이 쓰는 <strong>Claude가 내게 일을 배정하는</strong> 꼴이라면 뭔가 거꾸로 가고 있음</li></ul><hr><h2>프롬프트 한두 문장이 전문성을 만들어 주진 않음</h2><ul><li>Claude로 생성한 <strong>장문의 글</strong>을 보내는 사람</li></ul></div>…",
+          "contentSnippet": "사람들이 Claude로 써서 보내는 장문의 글이 감당할 수 없을 만큼 쏟아지고 있음\n프롬프트 한두 문장을 써서 보냈다고 전문가가 되거나 남에게 도움이 되는 건 아님\nClaude가 쓴 글을 스스로 이해하지 못한다면 애초에 그 대화에 참여해선 안 됨\n“여기서 우리가 실행에 옮길 만한 게 있나요?”라는 질문은 결국 상대방에게 몇 페이지 분량의 글을 검증해 달라는 요구임\n남이 쓰는 Claude가 내게 일을 배정하는 꼴이라면 뭔가 거꾸로 가고 있음\n\n프롬프트 한두 문장이 전문성을 만들어 주진 않음\n\nClaude로 생성한 장문의 글을 보내는 사람\n\n…",
+          "id": "https://news.hada.io/topic?id=39148",
+          "isoDate": "2026-12-17T00:41:03.000Z"
+        },
+        {
+          "title": "LlamaIndex OCRia Nano 1.5 - GPU 없이 CPU에서 실행하는 3,200만 파라미터 문서 인식 모델",
+          "link": "https://news.hada.io/topic?id=39147&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-17T00:40:02.000Z",
+          "author": "xguru",
+          "content": "<div><ul><li>GPU 없이 일반 CPU에서 PDF와 스캔 문서를 처리할 수 있도록 설계한 <strong>3,200만 파라미터 규모의 초경량 문서 파싱 모델</strong></li><li>문자 영역 감지와 인식을 담당하는 OCR 모델에 표와 문서 레이아웃을 분석하는 LayoutNet을 결합</li><li>한국어, 중국어, 일본어 인식을 위한 별도의 <strong>518만 파라미터 CJK 모델</strong> 포함</li><li>PDF에 이미 포함된 텍스트와 OCR 결과를 병합하고 각 요소의 위치 정보를 포함한 Markdown이나 JSON으로 변환</li><li>개발팀 벤치마크에서 16 vCPU, 32GiB 메모리 환경으로 <strong>초당 26.4페이지</strong> 처리</li><li>ONNX 기반으로 Windows, macOS, Linux에서 실행하며 Web</li></ul></div>…",
+          "contentSnippet": "GPU 없이 일반 CPU에서 PDF와 스캔 문서를 처리할 수 있도록 설계한 3,200만 파라미터 규모의 초경량 문서 파싱 모델\n문자 영역 감지와 인식을 담당하는 OCR 모델에 표와 문서 레이아웃을 분석하는 LayoutNet을 결합\n한국어, 중국어, 일본어 인식을 위한 별도의 518만 파라미터 CJK 모델 포함\nPDF에 이미 포함된 텍스트와 OCR 결과를 병합하고 각 요소의 위치 정보를 포함한 Markdown이나 JSON으로 변환\n개발팀 벤치마크에서 16 vCPU, 32GiB 메모리 환경으로 초당 26.4페이지 처리\nONNX 기반으로 Windows, macOS, Linux에서 실행하며 Web\n\n…",
+          "id": "https://news.hada.io/topic?id=39147",
+          "isoDate": "2026-12-17T00:40:02.000Z"
+        },
+        {
+          "title": "Show GN: AST diff 확장과 서브에이전트를 지원하는 Rust 터미널 AI 코딩 에이전트",
+          "link": "https://news.hada.io/topic?id=39146&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-17T00:34:59.000Z",
+          "author": "ivere27",
+          "content": "<div><p>안녕하세요. 평소 메인 코딩은 codex나 antigravity cli로 하는데, 리뷰나 웹 리서치할 때 사이드킥으로 사용 가능한 AI 코딩 에이전트입니다. 또는 메인 모델 토큰이 바닥났을 때, gemini 웹 브라우저 복붙할 필요 없이 TUI에<br> 서 가능합니다. 물론 deepseek이나 strata(qwen) 같은 OpenAI-compatible API도 지원합니다.</p><ul><li>rust로 만들어서 가볍고 빠릅니다.</li><li>직접 AI와 사용할 TOOL을 설계하고, 테스트해 볼 수 있습니다.</li><li>multiple subagent(+브라우저 제어) 가능합니다.</li><li>서로 다른 모델을 섞어서 오케스트레이션 가능합니다(서버 보안 검</li></ul></div>…",
+          "contentSnippet": "안녕하세요. 평소 메인 코딩은 codex나 antigravity cli로 하는데, 리뷰나 웹 리서치할 때 사이드킥으로 사용 가능한 AI 코딩 에이전트입니다. 또는 메인 모델 토큰이 바닥났을 때, gemini 웹 브라우저 복붙할 필요 없이 TUI에\n 서 가능합니다. 물론 deepseek이나 strata(qwen) 같은 OpenAI-compatible API도 지원합니다.\n\nrust로 만들어서 가볍고 빠릅니다.\n직접 AI와 사용할 TOOL을 설계하고, 테스트해 볼 수 있습니다.\nmultiple subagent(+브라우저 제어) 가능합니다.\n서로 다른 모델을 섞어서 오케스트레이션 가능합니다(서버 보안 검\n\n…",
+          "id": "https://news.hada.io/topic?id=39146",
+          "isoDate": "2026-12-17T00:34:59.000Z"
+        },
+        {
+          "title": "Sculta - AI 에이전트를 위한 1.7MB짜리 3D 모델링 엔진",
+          "link": "https://news.hada.io/topic?id=39145&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-17T00:30:02.000Z",
+          "author": "xguru",
+          "content": "<div><ul><li>AI 에이전트가 <strong>3D 모델을 생성하고, 검증하고, 수정하는 과정</strong>을 자동화할 수 있도록 처음부터 Rust로 구현한 오픈소스 엔진</li><li>기존에는 Blender를 설치하고 Python API(<code>bpy</code>)로 수십 줄의 코드를 작성해야 했던 작업을 <strong>간결한 선언형 언어 Sculta-Pipe</strong>로 처리 <ul><li><code>box(4, 2, 0.4) | cut(cyl(0.5, 1)) | bevel(vertical, 0.12)</code> 한 줄로 직사각형 판을 만들고, 중앙에 구멍을 뚫고, 수직 모서리를 깎을 수 있음</li><li>도형을 수정할 때마다 달라지는 정점 번호 대신 <code>vertical</code>, <code>top_rim</code>, <code>outer_rim</code> 등 의미 기반 선택자를 사용</li></ul></li><li>매 작업 후 부피, 치수, 형</li></ul></div>…",
+          "contentSnippet": "AI 에이전트가 3D 모델을 생성하고, 검증하고, 수정하는 과정을 자동화할 수 있도록 처음부터 Rust로 구현한 오픈소스 엔진\n기존에는 Blender를 설치하고 Python API(bpy)로 수십 줄의 코드를 작성해야 했던 작업을 간결한 선언형 언어 Sculta-Pipe로 처리 \nbox(4, 2, 0.4) | cut(cyl(0.5, 1)) | bevel(vertical, 0.12) 한 줄로 직사각형 판을 만들고, 중앙에 구멍을 뚫고, 수직 모서리를 깎을 수 있음\n도형을 수정할 때마다 달라지는 정점 번호 대신 vertical, top_rim, outer_rim 등 의미 기반 선택자를 사용\n\n매 작업 후 부피, 치수, 형\n\n…",
+          "id": "https://news.hada.io/topic?id=39145",
+          "isoDate": "2026-12-17T00:30:02.000Z"
+        },
+        {
+          "title": "Gemini Live 1과 Gemini Live Duplex 1 - 다국어 음성 에이전트용 모델과 전이중 영상 대화 모델",
+          "link": "https://news.hada.io/topic?id=39142&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-16T22:47:04.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>Google이 실시간 음성 및 영상 대화 모델로 70개 이상 언어를 지원하는 <strong>Gemini Live 1</strong>과 주로 영어에 최적화한 <strong>Gemini Live Duplex 1</strong>을 공개함</li><li>Gemini Live Duplex 1은 <strong>전이중(full-duplex) 방식</strong>으로 말하는 동안에도 사용자 음성과 영상을 계속 처리해, 대화 흐름을 끊지 않고 맞장구를 치거나 중간에 끼어들 수 있음</li><li>Artificial Analysis Speech-to-Speech Index에서 <strong>Gemini Live Duplex 1은 종합 1위</strong>, Gemini Live 1은 3위를 기록함</li><li>Gemini Live 1은 여러 단계에 걸쳐 도구를 호출하는 동안에도 자연스럽게 대화를 이어가며, 다국어 음</li></ul></div>…",
+          "contentSnippet": "Google이 실시간 음성 및 영상 대화 모델로 70개 이상 언어를 지원하는 Gemini Live 1과 주로 영어에 최적화한 Gemini Live Duplex 1을 공개함\nGemini Live Duplex 1은 전이중(full-duplex) 방식으로 말하는 동안에도 사용자 음성과 영상을 계속 처리해, 대화 흐름을 끊지 않고 맞장구를 치거나 중간에 끼어들 수 있음\nArtificial Analysis Speech-to-Speech Index에서 Gemini Live Duplex 1은 종합 1위, Gemini Live 1은 3위를 기록함\nGemini Live 1은 여러 단계에 걸쳐 도구를 호출하는 동안에도 자연스럽게 대화를 이어가며, 다국어 음\n\n…",
+          "id": "https://news.hada.io/topic?id=39142",
+          "isoDate": "2026-12-16T22:47:04.000Z"
+        },
+        {
+          "title": "Redis, 침해 사고 확인…고객 데이터베이스 26개의 백업 데이터 8.4MB 탈취돼",
+          "link": "https://news.hada.io/topic?id=39141&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-16T22:44:04.000Z",
+          "author": "neo",
+          "content": "<div><ul><li>공격자가 탈취한 <strong>GitHub 토큰</strong>으로 Redis의 공개 및 내부 저장소에 악성 워크플로를 추가하고 빌드 및 테스트 시스템에서 무단으로 코드를 실행해 일부 인증 정보가 노출됨</li><li>백업 데이터 유출은 서드파티 서비스를 통해 구매한 <strong>입문형 요금제 데이터베이스 26개</strong>에 한정되며, Redis는 해당 데이터베이스 소유자 모두에게 직접 통지함</li><li>Redis는 탈취된 토큰을 폐기하고 개발 및 테스트 시스템을 격리했으며, <strong>저장소 208개</strong>에서 GitHub Actions를 비활성화함</li><li>지금까지 검토한 배포 로그와 Docker Hub 활동 기록에서는 <strong>패키지나 컨테이너 이미지 </strong></li></ul></div>…",
+          "contentSnippet": "공격자가 탈취한 GitHub 토큰으로 Redis의 공개 및 내부 저장소에 악성 워크플로를 추가하고 빌드 및 테스트 시스템에서 무단으로 코드를 실행해 일부 인증 정보가 노출됨\n백업 데이터 유출은 서드파티 서비스를 통해 구매한 입문형 요금제 데이터베이스 26개에 한정되며, Redis는 해당 데이터베이스 소유자 모두에게 직접 통지함\nRedis는 탈취된 토큰을 폐기하고 개발 및 테스트 시스템을 격리했으며, 저장소 208개에서 GitHub Actions를 비활성화함\n지금까지 검토한 배포 로그와 Docker Hub 활동 기록에서는 패키지나 컨테이너 이미지 \n\n…",
+          "id": "https://news.hada.io/topic?id=39141",
+          "isoDate": "2026-12-16T22:44:04.000Z"
+        },
+        {
+          "title": "iOS에서 ‘허용 안 함’을 눌러도 앱의 카메라 접근을 막지 못했던 버그",
+          "link": "https://news.hada.io/topic?id=39140&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-16T21:39:39.000Z",
+          "author": "neo",
+          "content": "<div><ul><li><strong>CVE-2026-86990</strong> 취약점으로 카메라 접근 권한이 거부된 앱이 Apple의 측정(Measure) 앱 권한을 이용해 실시간 카메라 영상을 수신할 수 있었음</li><li>카메라 데몬이 모든 앱의 카메라 소스를 하나의 목록에서 조회하면서 <strong>요청한 앱과 소유 앱이 일치하는지 확인하지 않았음</strong></li><li>개념 증명(PoC) 앱은 특수 권한 없이 샌드박스에서 실행됐으며, 영상을 수신하는 동안에도 자체 카메라 권한은 <strong>거부 상태</strong>로 유지됨</li><li>테스트한 iPad에서는 실시간 영상이 계속 들어오는데도 <strong>녹색 카메라 사용 표시등</strong>이 꺼졌고 제어 센터에도 카메라 사용 기록이 나타나지 않</li></ul></div>…",
+          "contentSnippet": "CVE-2026-86990 취약점으로 카메라 접근 권한이 거부된 앱이 Apple의 측정(Measure) 앱 권한을 이용해 실시간 카메라 영상을 수신할 수 있었음\n카메라 데몬이 모든 앱의 카메라 소스를 하나의 목록에서 조회하면서 요청한 앱과 소유 앱이 일치하는지 확인하지 않았음\n개념 증명(PoC) 앱은 특수 권한 없이 샌드박스에서 실행됐으며, 영상을 수신하는 동안에도 자체 카메라 권한은 거부 상태로 유지됨\n테스트한 iPad에서는 실시간 영상이 계속 들어오는데도 녹색 카메라 사용 표시등이 꺼졌고 제어 센터에도 카메라 사용 기록이 나타나지 않\n\n…",
+          "id": "https://news.hada.io/topic?id=39140",
+          "isoDate": "2026-12-16T21:39:39.000Z"
+        },
+        {
+          "title": "Own Your Phone - 스마트폰 부트로더 잠금 해제와 운영체제 선택권을 요구하는 시민운동",
+          "link": "https://news.hada.io/topic?id=39139&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-16T21:36:38.000Z",
+          "author": "neo",
+          "content": "<div><ul><li><strong>Own Your Phone</strong>은 모든 소비자 기기에서 부트로더 잠금 해제와 소프트웨어 선택의 자유를 법으로 보장받기 위해 <strong>유럽시민발의(ECI)</strong> 를 준비 중임</li><li>제조사 허가 없이도 제품 보증을 유지한 채 <strong>부트로더 잠금을 해제</strong>하고 사용자 지정 키로 다시 잠글 수 있어야 한다고 요구함</li><li>은행, 공공 서비스, 신원 확인 앱이 제조사 기본 운영체제 외의 환경을 배제하는 가운데, <strong>Google Play Integrity</strong>처럼 대체 운영체제를 차단하는 폐쇄형 하드웨어 증명 방식의 금지를 추진함</li><li>제조사가 업데이트를 중단한 뒤에도 <strong>대체 운영체제</strong>를 설치하면 기기를 안전</li></ul></div>…",
+          "contentSnippet": "Own Your Phone은 모든 소비자 기기에서 부트로더 잠금 해제와 소프트웨어 선택의 자유를 법으로 보장받기 위해 유럽시민발의(ECI) 를 준비 중임\n제조사 허가 없이도 제품 보증을 유지한 채 부트로더 잠금을 해제하고 사용자 지정 키로 다시 잠글 수 있어야 한다고 요구함\n은행, 공공 서비스, 신원 확인 앱이 제조사 기본 운영체제 외의 환경을 배제하는 가운데, Google Play Integrity처럼 대체 운영체제를 차단하는 폐쇄형 하드웨어 증명 방식의 금지를 추진함\n제조사가 업데이트를 중단한 뒤에도 대체 운영체제를 설치하면 기기를 안전\n\n…",
+          "id": "https://news.hada.io/topic?id=39139",
+          "isoDate": "2026-12-16T21:36:38.000Z"
+        },
+        {
+          "title": "절대반지의 유혹 - 직접 고쳐 쓸 수 없다면 자유 소프트웨어일까?",
           "link": "https://news.hada.io/topic?id=39138&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
           "pubDate": "2026-12-16T21:02:19.000Z",
           "author": "neo",
-          "content": "<div><ul><li>정확성을 형식적으로 증명한 <strong>TLS 구현</strong>을 쓰고 싶지만, 사실상 극소수만 다시 빌드할 수 있다는 점에서 <strong>자유 소프트웨어</strong>의 앞날이 걱정됨</li><li>어셈블리 코드와 증명은 사람이 작성하지 않았으며, 명세에 담긴 <strong>증명된 정리</strong>가 실질적인 소스 코드 역할을 함</li><li>명세를 변경한 뒤 코드를 다시 생성하고 증명을 갱신하려면 <strong>거의 무한한 자원</strong>을 보유한 소수의 주체에 의존해야 함</li><li>기존에 쓰던 TLS 구현은 유지보수가 끊겼다가 <strong>바이브 코딩</strong>으로 다시 관리되기 시작했고, <strong>LLM으로 출처를 알아보기 어렵게 만든 코드</strong>의 라이선스 문제까지 불거짐</li><li>오픈소스</li></ul></div>…",
-          "contentSnippet": "정확성을 형식적으로 증명한 TLS 구현을 쓰고 싶지만, 사실상 극소수만 다시 빌드할 수 있다는 점에서 자유 소프트웨어의 앞날이 걱정됨\n어셈블리 코드와 증명은 사람이 작성하지 않았으며, 명세에 담긴 증명된 정리가 실질적인 소스 코드 역할을 함\n명세를 변경한 뒤 코드를 다시 생성하고 증명을 갱신하려면 거의 무한한 자원을 보유한 소수의 주체에 의존해야 함\n기존에 쓰던 TLS 구현은 유지보수가 끊겼다가 바이브 코딩으로 다시 관리되기 시작했고, LLM으로 출처를 알아보기 어렵게 만든 코드의 라이선스 문제까지 불거짐\n오픈소스\n\n…",
+          "content": "<div><ul><li>Joey Hess는 <strong>코드가 명세대로 동작한다는 증명까지 갖춘 TLS 구현</strong>이 오히려 자유 소프트웨어의 미래를 위협할 수 있다고 봄</li><li>어셈블리 코드와 증명을 모두 기계가 만든다면, 사람이 직접 읽고 고치는 <strong>명세</strong>가 사실상 소스 코드가 됨</li><li>명세를 바꿀 때마다 <strong>새 코드와 증명을 만들 자원이 있는 극소수</strong>에게 부탁해야 한다면, 누구나 수정할 수 있다는 자유가 무슨 의미가 있느냐는 질문</li><li>Hess는 지금 쓰는 TLS 라이브러리에 다른 프로젝트의 코드를 LLM으로 변형해 가져온 사실이 드러나자 대안을 찾고 있음</li><li>그에게 가장 두려운 건 <strong>자신도 정확성</strong></li></ul></div>…",
+          "contentSnippet": "Joey Hess는 코드가 명세대로 동작한다는 증명까지 갖춘 TLS 구현이 오히려 자유 소프트웨어의 미래를 위협할 수 있다고 봄\n어셈블리 코드와 증명을 모두 기계가 만든다면, 사람이 직접 읽고 고치는 명세가 사실상 소스 코드가 됨\n명세를 바꿀 때마다 새 코드와 증명을 만들 자원이 있는 극소수에게 부탁해야 한다면, 누구나 수정할 수 있다는 자유가 무슨 의미가 있느냐는 질문\nHess는 지금 쓰는 TLS 라이브러리에 다른 프로젝트의 코드를 LLM으로 변형해 가져온 사실이 드러나자 대안을 찾고 있음\n그에게 가장 두려운 건 자신도 정확성\n\n…",
           "id": "https://news.hada.io/topic?id=39138",
           "isoDate": "2026-12-16T21:02:19.000Z"
         },
         {
-          "title": "이 가중치는 나를 설레게 하지 않는다 - 가중치를 지워 LLM 미세 조정하기",
+          "title": "설레지 않는 가중치는 버리세요 - LLM을 미세 조정하는 삭제 튜닝",
           "link": "https://news.hada.io/topic?id=39137&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
           "pubDate": "2026-12-16T20:54:03.000Z",
           "author": "neo",
-          "content": "<div><ul><li><strong>삭제 튜닝</strong>(Deletion Tuning)은 LLM의 게이트 가중치 일부를 0으로 만드는 것만으로 모델의 동작을 미세 조정하는 기법임</li><li>Lu 등의 연구에서는 전체 가중치의 <strong>0.05% 미만</strong>을 삭제해 기존 미세 조정 방식보다 작은 어댑터로 기반 모델의 기존 능력을 더 잘 보존함</li><li>Liquid의 LFM3-1.7B로 진행한 Wordle 실험에서 <strong>삭제 튜닝은 정답률 81%</strong>, 전체 미세 조정은 69%, LoRA는 68%를 기록했지만, 학습 데이터에 포함된 단어에만 효과가 있었음</li><li>권장 학습률에서는 세 방식 모두 기존 벤치마크 성능을 유지했으나, 학습률을 높이면 삭제 튜닝도 성능이 </li></ul></div>…",
-          "contentSnippet": "삭제 튜닝(Deletion Tuning)은 LLM의 게이트 가중치 일부를 0으로 만드는 것만으로 모델의 동작을 미세 조정하는 기법임\nLu 등의 연구에서는 전체 가중치의 0.05% 미만을 삭제해 기존 미세 조정 방식보다 작은 어댑터로 기반 모델의 기존 능력을 더 잘 보존함\nLiquid의 LFM3-1.7B로 진행한 Wordle 실험에서 삭제 튜닝은 정답률 81%, 전체 미세 조정은 69%, LoRA는 68%를 기록했지만, 학습 데이터에 포함된 단어에만 효과가 있었음\n권장 학습률에서는 세 방식 모두 기존 벤치마크 성능을 유지했으나, 학습률을 높이면 삭제 튜닝도 성능이 \n\n…",
+          "content": "<div><ul><li><strong>삭제 튜닝(Deletion Tuning)</strong> 은 LLM의 게이트 가중치 중 일부만 0으로 만들고 나머지는 그대로 두는 미세 조정 기법으로, <strong>어떤 가중치를 지울지</strong>를 학습함</li><li>Jack Lu 연구팀은 전체 가중치의 <strong>0.05% 미만</strong>을 0으로 만들어 전체 미세 조정에 맞먹는 성능을 냈고, 강화학습 실험에서는 전체 미세 조정이나 LoRA보다 기존 능력을 더 잘 보존함</li><li>Ian Barber가 LFM3-1.7B에 단어 맞히기 게임 Wordle을 학습시킨 결과, 학습 데이터에 등장한 단어의 정답률은 <strong>삭제 튜닝 81%</strong>, 전체 미세 조정 69%, LoRA 68%였음</li><li>Wordle 실험에서는 권장 학습률을 쓰면 </li></ul></div>…",
+          "contentSnippet": "삭제 튜닝(Deletion Tuning) 은 LLM의 게이트 가중치 중 일부만 0으로 만들고 나머지는 그대로 두는 미세 조정 기법으로, 어떤 가중치를 지울지를 학습함\nJack Lu 연구팀은 전체 가중치의 0.05% 미만을 0으로 만들어 전체 미세 조정에 맞먹는 성능을 냈고, 강화학습 실험에서는 전체 미세 조정이나 LoRA보다 기존 능력을 더 잘 보존함\nIan Barber가 LFM3-1.7B에 단어 맞히기 게임 Wordle을 학습시킨 결과, 학습 데이터에 등장한 단어의 정답률은 삭제 튜닝 81%, 전체 미세 조정 69%, LoRA 68%였음\nWordle 실험에서는 권장 학습률을 쓰면 \n\n…",
           "id": "https://news.hada.io/topic?id=39137",
           "isoDate": "2026-12-16T20:54:03.000Z"
         },
         {
-          "title": "RTX 4090 두 장으로 샤워용 물을 데우고 AI를 실행하는 월 799달러짜리 온수기",
+          "title": "RTX 4090 두 장으로 AI를 돌리고 샤워할 물을 데우는 월 799달러짜리 온수기",
           "link": "https://news.hada.io/topic?id=39136&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
           "pubDate": "2026-12-16T20:51:03.000Z",
           "author": "neo",
-          "content": "<div><ul><li>Superheat가 AI 연산 과정에서 발생하는 <strong>GPU 폐열</strong>로 가정용 온수를 만드는 <strong>I2C</strong> 시제품을 공개함</li><li>RTX 4090 두 장에서 발생하는 열이 냉각수와 열교환기를 거쳐 50갤런 물탱크로 전달돼 수온이 <strong>최대 60°C</strong>까지 올라감</li><li>사용자는 자체 AI 모델을 로컬에서 실행하거나 Superheat의 <strong>GPU 임대 마켓플레이스</strong>를 통해 수익을 얻을 수 있음</li><li>회사는 GPU 임대로 <strong>월 최대 600달러</strong>를 벌어 실질 임대료를 <strong>월 199달러</strong>까지 낮출 수 있다고 추산하지만, 수익은 보장되지 않음</li><li>매달 최대 수익을 올려도 임대료로 <strong>연간 2,388달러</strong>를 부담해야 하며, 전기요금은 별</li></ul></div>…",
-          "contentSnippet": "Superheat가 AI 연산 과정에서 발생하는 GPU 폐열로 가정용 온수를 만드는 I2C 시제품을 공개함\nRTX 4090 두 장에서 발생하는 열이 냉각수와 열교환기를 거쳐 50갤런 물탱크로 전달돼 수온이 최대 60°C까지 올라감\n사용자는 자체 AI 모델을 로컬에서 실행하거나 Superheat의 GPU 임대 마켓플레이스를 통해 수익을 얻을 수 있음\n회사는 GPU 임대로 월 최대 600달러를 벌어 실질 임대료를 월 199달러까지 낮출 수 있다고 추산하지만, 수익은 보장되지 않음\n매달 최대 수익을 올려도 임대료로 연간 2,388달러를 부담해야 하며, 전기요금은 별\n\n…",
+          "content": "<div><ul><li>Superheat가 <strong>RTX 4090 두 장</strong>이 AI 연산 중 내뿜는 열로 물을 데우는 가정용 온수기 <strong>I2C</strong> 시제품을 공개함</li><li>자체 AI 모델을 로컬에서 실행하거나 Superheat 마켓플레이스에서 다른 사람에게 GPU를 빌려주고 수익을 얻을 수 있음</li><li>50갤런(약 189L) 탱크의 물을 <strong>최대 60°C</strong>까지 데울 수 있으며, 인터넷이 끊기거나 AI 일감이 없어도 보조 히터로 온수를 공급함</li><li>월 임대료는 <strong>799달러</strong>로, 회사가 추산한 GPU 임대 수익 월 최대 600달러를 모두 얻으면 실질 부담은 월 199달러로 줄어듦</li><li>수익은 보장되지 않으며 매달 최대 수익을 올려도 <strong>연간 2,388달</strong></li></ul></div>…",
+          "contentSnippet": "Superheat가 RTX 4090 두 장이 AI 연산 중 내뿜는 열로 물을 데우는 가정용 온수기 I2C 시제품을 공개함\n자체 AI 모델을 로컬에서 실행하거나 Superheat 마켓플레이스에서 다른 사람에게 GPU를 빌려주고 수익을 얻을 수 있음\n50갤런(약 189L) 탱크의 물을 최대 60°C까지 데울 수 있으며, 인터넷이 끊기거나 AI 일감이 없어도 보조 히터로 온수를 공급함\n월 임대료는 799달러로, 회사가 추산한 GPU 임대 수익 월 최대 600달러를 모두 얻으면 실질 부담은 월 199달러로 줄어듦\n수익은 보장되지 않으며 매달 최대 수익을 올려도 연간 2,388달\n\n…",
           "id": "https://news.hada.io/topic?id=39136",
           "isoDate": "2026-12-16T20:51:03.000Z"
         },
         {
-          "title": "신형 DeepSeek Flash, Requesty 코딩 벤치마크에서 Sonnet 5.5, GPT-6 Astra와 동률, 비용 효율은 앞서",
+          "title": "DeepSeek V4.1 Flash 1214, Requesty 코딩 벤치마크에서 Sonnet 5.5 및 GPT-6 Astra와 공동 4위",
           "link": "https://news.hada.io/topic?id=39135&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
           "pubDate": "2026-12-16T20:48:03.000Z",
           "author": "neo",
-          "content": "<div><ul><li><strong>DeepSeek V4.1 Flash 1214</strong>가 실제 Go 백엔드 작업 129개 중 113개(87.6%)를 해결해 Claude Sonnet 5.5, GPT-6 Astra와 함께 36개 모델 중 <strong>공동 4위</strong>를 기록함</li><li>해결한 작업당 비용은 <strong>0.13달러</strong>로 상위 10개 모델 중 가장 저렴하며, 1~3위 모델은 같은 기준으로 7.7~30배 비쌈</li><li>이전 버전인 1017보다 해결률이 <strong>약 15%p 상승</strong>했으며, 특히 xhard 난이도에서는 46.7%에서 83.3%로 크게 개선됨</li><li>1214는 파일을 읽거나 계획을 세우는 횟수를 줄이고 <strong>명령어를 43% 더 많이 실행</strong>했으며, 두 버전 모두 해결한 작업의 턴 수 중앙값은 26회에서 22회로 줄</li></ul></div>…",
-          "contentSnippet": "DeepSeek V4.1 Flash 1214가 실제 Go 백엔드 작업 129개 중 113개(87.6%)를 해결해 Claude Sonnet 5.5, GPT-6 Astra와 함께 36개 모델 중 공동 4위를 기록함\n해결한 작업당 비용은 0.13달러로 상위 10개 모델 중 가장 저렴하며, 1~3위 모델은 같은 기준으로 7.7~30배 비쌈\n이전 버전인 1017보다 해결률이 약 15%p 상승했으며, 특히 xhard 난이도에서는 46.7%에서 83.3%로 크게 개선됨\n1214는 파일을 읽거나 계획을 세우는 횟수를 줄이고 명령어를 43% 더 많이 실행했으며, 두 버전 모두 해결한 작업의 턴 수 중앙값은 26회에서 22회로 줄\n\n…",
+          "content": "<div><ul><li>Requesty가 자사 Go 백엔드 작업 129건으로 36개 모델을 평가한 결과, <strong>DeepSeek V4.1 Flash 1214</strong>는 113건(87.6%)을 해결해 Claude Sonnet 5.5, GPT-6 Astra와 동률을 기록함</li><li><strong>해결한 작업당 비용</strong>은 0.13달러로, Sonnet 5.5의 0.59달러와 GPT-6 Astra의 2.40달러보다 낮고 상위 10개 모델 중 가장 저렴함</li><li>이전 버전 1017보다 해결률이 약 15%p 올랐으며, 난도가 가장 높은 두 등급에서 해결한 작업이 19건에서 35건으로 증가함</li><li>입력 토큰의 96.6%에 프롬프트 캐싱이 적용돼 전체 실행 비용은 14.86달러였으며, 캐싱 없이 같은 토큰을 사용했</li></ul></div>…",
+          "contentSnippet": "Requesty가 자사 Go 백엔드 작업 129건으로 36개 모델을 평가한 결과, DeepSeek V4.1 Flash 1214는 113건(87.6%)을 해결해 Claude Sonnet 5.5, GPT-6 Astra와 동률을 기록함\n해결한 작업당 비용은 0.13달러로, Sonnet 5.5의 0.59달러와 GPT-6 Astra의 2.40달러보다 낮고 상위 10개 모델 중 가장 저렴함\n이전 버전 1017보다 해결률이 약 15%p 올랐으며, 난도가 가장 높은 두 등급에서 해결한 작업이 19건에서 35건으로 증가함\n입력 토큰의 96.6%에 프롬프트 캐싱이 적용돼 전체 실행 비용은 14.86달러였으며, 캐싱 없이 같은 토큰을 사용했\n\n…",
           "id": "https://news.hada.io/topic?id=39135",
           "isoDate": "2026-12-16T20:48:03.000Z"
         },
@@ -67,12 +177,12 @@
           "isoDate": "2026-12-16T19:54:56.000Z"
         },
         {
-          "title": "AI는 효과적인 문제 해결에 관한 수십 년간의 연구 결과를 거스른다",
+          "title": "문제를 푸는 AI가 놓치는 것 - 어떤 문제를 풀어야 하는가",
           "link": "https://news.hada.io/topic?id=39132&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
           "pubDate": "2026-12-16T19:51:56.000Z",
           "author": "neo",
-          "content": "<div><ul><li>50년 넘게 이어진 연구에 따르면 대부분의 문제에서 가장 어려운 단계는 <strong>풀어야 할 문제를 찾고 정의하는 일</strong>이지만, 현재 AI 모델은 이미 명확히 정의된 문제를 풀도록 훈련됨</li><li>미술과 분자생물학 연구에서는 주어진 문제를 곧바로 풀기보다 <strong>문제를 새롭게 구성하거나 가설 자체를 탐색</strong>한 참가자들이 더 나은 결과를 얻음</li><li>복잡한 과제에서는 <strong>문제 공간과 해법 공간이 함께 진화</strong>하며, 처음 설정한 목표에만 맞춰 최적화하면 정작 필요한 해법이 탐색 범위에서 벗어날 수 있음</li><li>의도를 미리 명시할 수 있는 작업에는 <strong>자동화 에이전트</strong>가 유용하</li></ul></div>…",
-          "contentSnippet": "50년 넘게 이어진 연구에 따르면 대부분의 문제에서 가장 어려운 단계는 풀어야 할 문제를 찾고 정의하는 일이지만, 현재 AI 모델은 이미 명확히 정의된 문제를 풀도록 훈련됨\n미술과 분자생물학 연구에서는 주어진 문제를 곧바로 풀기보다 문제를 새롭게 구성하거나 가설 자체를 탐색한 참가자들이 더 나은 결과를 얻음\n복잡한 과제에서는 문제 공간과 해법 공간이 함께 진화하며, 처음 설정한 목표에만 맞춰 최적화하면 정작 필요한 해법이 탐색 범위에서 벗어날 수 있음\n의도를 미리 명시할 수 있는 작업에는 자동화 에이전트가 유용하\n\n…",
+          "content": "<div><ul><li>fast.ai 공동 창업자 Rachel Thomas는 AI가 주어진 문제를 푸는 데 집중하면서 <strong>어떤 문제를 풀지 찾는 과정</strong>과 <strong>스스로 해결하며 얻는 만족감</strong>을 놓치고 있다고 지적함</li><li>시카고 미대 실험에서는 소재와 구도를 오래 탐색한 학생들의 그림이 더 독창적이라는 평가를 받았으며, 일부는 <strong>한 시간 중 50분</strong>을 탐색에 썼음</li><li>복잡한 과제에서는 해법을 시도하면서 목표도 달라지므로, 사람과 함께 문제를 다시 정의하는 <strong>협업형 AI</strong>가 필요함</li><li>힌트 하나면 충분한 학생에게 풀이 전체를 알려주거나, 개발자가 요청하지 않은 다음 단계까지 제안하면 <strong>스스로</strong></li></ul></div>…",
+          "contentSnippet": "fast.ai 공동 창업자 Rachel Thomas는 AI가 주어진 문제를 푸는 데 집중하면서 어떤 문제를 풀지 찾는 과정과 스스로 해결하며 얻는 만족감을 놓치고 있다고 지적함\n시카고 미대 실험에서는 소재와 구도를 오래 탐색한 학생들의 그림이 더 독창적이라는 평가를 받았으며, 일부는 한 시간 중 50분을 탐색에 썼음\n복잡한 과제에서는 해법을 시도하면서 목표도 달라지므로, 사람과 함께 문제를 다시 정의하는 협업형 AI가 필요함\n힌트 하나면 충분한 학생에게 풀이 전체를 알려주거나, 개발자가 요청하지 않은 다음 단계까지 제안하면 스스로\n\n…",
           "id": "https://news.hada.io/topic?id=39132",
           "isoDate": "2026-12-16T19:51:56.000Z"
         },
@@ -95,116 +205,6 @@
           "contentSnippet": "히브리어 위키백과의 20여 년간 편집 기록을 분석한 연구에서 팔레스타인인의 역사를 지우고 이스라엘의 국제법 위반을 축소하는 편집이 반복적으로 확인됨\n‘팔레스타인인’을 ‘아랍인’으로 바꾸고, 이스라엘 마을의 역사를 다룬 문서 144개에서 과거 그 땅에 존재했던 팔레스타인 마을의 기록을 삭제함\n서안지구 정착촌 문서 175개 중 96%가 소속 국가를 이스라엘로 표기하며, 정착촌이 불법이라는 국제법적 합의는 논쟁 중인 사안으로 취급함\nGoogle AI 검색 실험에서 점령과 국제법에 관한 히브리어 질의에는 예외 없이 논쟁 중인 \n\n…",
           "id": "https://news.hada.io/topic?id=39130",
           "isoDate": "2026-12-16T19:45:55.000Z"
-        },
-        {
-          "title": "Allstate, AI 도구를 이용한 공격을 거의 끊임없이 받아",
-          "link": "https://news.hada.io/topic?id=39129&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-16T18:38:23.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Allstate는 지난 수 주간 <strong>시스템에 침입하거나 시스템을 마비시키도록 설계된 AI 도구</strong>의 공격을 거의 끊임없이 받음</li><li>사이버 방어를 강화하는 과정에서 고객 서비스 지원 시스템을 포함한 <strong>업무 시스템을 순차적으로 중단</strong>해야 했음</li><li>고객에게 미치는 영향을 최소화하기 위해 보험금 청구와 고객 서비스 업무에 <strong>비상 운영 계획</strong>을 가동함</li><li>서비스 중단과의 관련 여부를 불문하고 <strong>연체료를 취소하고 만료된 보험 계약을 복원</strong>했으며, 공격으로 인한 추가 손실도 보상할 예정</li><li>공격자가 <strong>고객의 민감 정보에 접근했는지</strong>는 밝히지 않았으며, 접근 사실</li></ul></div>…",
-          "contentSnippet": "Allstate는 지난 수 주간 시스템에 침입하거나 시스템을 마비시키도록 설계된 AI 도구의 공격을 거의 끊임없이 받음\n사이버 방어를 강화하는 과정에서 고객 서비스 지원 시스템을 포함한 업무 시스템을 순차적으로 중단해야 했음\n고객에게 미치는 영향을 최소화하기 위해 보험금 청구와 고객 서비스 업무에 비상 운영 계획을 가동함\n서비스 중단과의 관련 여부를 불문하고 연체료를 취소하고 만료된 보험 계약을 복원했으며, 공격으로 인한 추가 손실도 보상할 예정\n공격자가 고객의 민감 정보에 접근했는지는 밝히지 않았으며, 접근 사실\n\n…",
-          "id": "https://news.hada.io/topic?id=39129",
-          "isoDate": "2026-12-16T18:38:23.000Z"
-        },
-        {
-          "title": "Opensky - OpenAI Skydive의 오픈소스 대안",
-          "link": "https://news.hada.io/topic?id=39128&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-16T18:35:23.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>macOS, Windows, Linux에서 <strong>음성이나 텍스트로 데스크톱을 제어</strong>하는 무료 AI 에이전트로, 여러 창을 오가며 앱 실행, 버튼 찾기, 클릭, 스크롤, 텍스트 입력이 가능함</li><li>ChatGPT, Gemini Live 등 클라우드 모델을 연결하거나 <strong>Ollama와 Whisper</strong>를 조합해 화면 분석과 음성 제어를 완전히 오프라인으로 실행할 수 있음</li><li>기본 명령은 계정이나 API 키 없이 로컬에서 처리하며, 활성 창에서 원하는 버튼을 찾으면 <strong>새 스크린샷을 모델에 보내지 않고도</strong> 위치를 표시할 수 있음</li><li>M3 Max에서 로컬 Whisper로 음성 스크롤을 실행한 자체 테스트 결과 <strong>2</strong></li></ul></div>…",
-          "contentSnippet": "macOS, Windows, Linux에서 음성이나 텍스트로 데스크톱을 제어하는 무료 AI 에이전트로, 여러 창을 오가며 앱 실행, 버튼 찾기, 클릭, 스크롤, 텍스트 입력이 가능함\nChatGPT, Gemini Live 등 클라우드 모델을 연결하거나 Ollama와 Whisper를 조합해 화면 분석과 음성 제어를 완전히 오프라인으로 실행할 수 있음\n기본 명령은 계정이나 API 키 없이 로컬에서 처리하며, 활성 창에서 원하는 버튼을 찾으면 새 스크린샷을 모델에 보내지 않고도 위치를 표시할 수 있음\nM3 Max에서 로컬 Whisper로 음성 스크롤을 실행한 자체 테스트 결과 2\n\n…",
-          "id": "https://news.hada.io/topic?id=39128",
-          "isoDate": "2026-12-16T18:35:23.000Z"
-        },
-        {
-          "title": "Micron과 Apple, 미국산 메모리 협력 확대에 약 11조원 약정",
-          "link": "https://news.hada.io/topic?id=39127&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-16T17:44:54.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Micron과 Apple이 <strong>약 85억 달러($8.5b)</strong> 의 자금을 직접 약정하고, <strong>Apple이 자체 설계한 5G 셀룰러 모뎀</strong>에 들어갈 메모리를 공동 개발하기로 함</li><li>약정액에는 Micron의 <strong>버지니아주 매너서스 공장</strong>에서 생산하는 메모리 구매 비용이 포함됨</li><li>Micron은 <strong>1α 공정</strong>을 활용해 2028년부터 미국 최초로 <strong>LPDDR5X</strong>를 생산하고, 2030년 이후까지 생산을 이어갈 예정</li><li>매너서스 공장의 생산 능력을 확대하기 위해 Micron은 <strong>10억 달러 이상</strong>을 추가 투자할 계획임</li><li>Micron이 Apple의 <strong>미국 제조 프로그램(AMP)</strong> 에 합류해 웨이퍼부터 첨단 패키징까지 미국 내에 반</li></ul></div>…",
-          "contentSnippet": "Micron과 Apple이 약 85억 달러($8.5b) 의 자금을 직접 약정하고, Apple이 자체 설계한 5G 셀룰러 모뎀에 들어갈 메모리를 공동 개발하기로 함\n약정액에는 Micron의 버지니아주 매너서스 공장에서 생산하는 메모리 구매 비용이 포함됨\nMicron은 1α 공정을 활용해 2028년부터 미국 최초로 LPDDR5X를 생산하고, 2030년 이후까지 생산을 이어갈 예정\n매너서스 공장의 생산 능력을 확대하기 위해 Micron은 10억 달러 이상을 추가 투자할 계획임\nMicron이 Apple의 미국 제조 프로그램(AMP) 에 합류해 웨이퍼부터 첨단 패키징까지 미국 내에 반\n\n…",
-          "id": "https://news.hada.io/topic?id=39127",
-          "isoDate": "2026-12-16T17:44:54.000Z"
-        },
-        {
-          "title": "Google, FTC와 10억 달러에 합의하고 학교에 검색 AI 모드 해제 권한 부여",
-          "link": "https://news.hada.io/topic?id=39126&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-16T17:41:54.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Google이 부모 동의 없이 <strong>13세 미만 아동에게 Gemini를 제공</strong>하고 아동 개인정보 보호법을 위반한 혐의로 미국 연방거래위원회(FTC)와 합의함</li><li>전 세계 유치원부터 고등학교까지(K-12) 학교 관리자는 <strong>AI 개요, AI 모드, Google Lens가 없는 검색 버전</strong>을 선택할 수 있게 됨</li><li>부모도 자녀 보호 앱 <strong>Family Link</strong>에서 동일한 검색 설정을 적용하고 Gemini를 비활성화할 수 있게 됨</li><li>기존에는 학생 계정에서 Gemini를 기본적으로 끄더라도 <strong>Google 검색에 내장된 AI 기능</strong>은 끌 수 없었음</li><li>합의금 <strong>10억 달러</strong>는 미국 아동 온라인 개인정보 보호법(COPPA</li></ul></div>…",
-          "contentSnippet": "Google이 부모 동의 없이 13세 미만 아동에게 Gemini를 제공하고 아동 개인정보 보호법을 위반한 혐의로 미국 연방거래위원회(FTC)와 합의함\n전 세계 유치원부터 고등학교까지(K-12) 학교 관리자는 AI 개요, AI 모드, Google Lens가 없는 검색 버전을 선택할 수 있게 됨\n부모도 자녀 보호 앱 Family Link에서 동일한 검색 설정을 적용하고 Gemini를 비활성화할 수 있게 됨\n기존에는 학생 계정에서 Gemini를 기본적으로 끄더라도 Google 검색에 내장된 AI 기능은 끌 수 없었음\n합의금 10억 달러는 미국 아동 온라인 개인정보 보호법(COPPA\n\n…",
-          "id": "https://news.hada.io/topic?id=39126",
-          "isoDate": "2026-12-16T17:41:54.000Z"
-        },
-        {
-          "title": "Gemini Titanium - 취약점 탐지부터 패치, 침투 테스트까지 수행하는 Google의 사이버 보안 AI 모델",
-          "link": "https://news.hada.io/topic?id=39125&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-16T17:38:54.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Google이 범용 AI 모델로는 안전하게 제공하기 어려운 고난도 보안 테스트를 수행하도록 설계한 <strong>Gemini Titanium</strong>을 공개하고, 일부 내부 팀과 승인된 파트너에 배포하기 시작함</li><li>취약점 탐지, 악용 가능성 검증, 침투 테스트, 패치에 더해 기존 Gemini 모델이 별도로 학습하지 않았던 <strong>리버스 엔지니어링, 기업 보안 운영, AI 레드팀 테스트</strong>까지 7개 영역을 지원함</li><li>Chrome 보안팀의 Chromium 테스트에서 동급 경쟁 모델보다 <strong>5배 많은 검증된 취약점</strong>을 발견했으며, 이 중 140개는 이전까지 알려지지 않았던 취약점임</li><li>보안 연구자와 연구 그룹</li></ul></div>…",
-          "contentSnippet": "Google이 범용 AI 모델로는 안전하게 제공하기 어려운 고난도 보안 테스트를 수행하도록 설계한 Gemini Titanium을 공개하고, 일부 내부 팀과 승인된 파트너에 배포하기 시작함\n취약점 탐지, 악용 가능성 검증, 침투 테스트, 패치에 더해 기존 Gemini 모델이 별도로 학습하지 않았던 리버스 엔지니어링, 기업 보안 운영, AI 레드팀 테스트까지 7개 영역을 지원함\nChrome 보안팀의 Chromium 테스트에서 동급 경쟁 모델보다 5배 많은 검증된 취약점을 발견했으며, 이 중 140개는 이전까지 알려지지 않았던 취약점임\n보안 연구자와 연구 그룹\n\n…",
-          "id": "https://news.hada.io/topic?id=39125",
-          "isoDate": "2026-12-16T17:38:54.000Z"
-        },
-        {
-          "title": "Ubiquiti, 원격 관리 플랫폼 UniFi Remote와 하드웨어 KVM 공개",
-          "link": "https://news.hada.io/topic?id=39123&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-16T16:32:07.000Z",
-          "author": "neo",
-          "content": "<div><ul><li><strong>UniFi Remote</strong>는 화면 공유, 원격 데스크톱, 하드웨어 KVM을 Site Manager에 통합해 클라이언트 기기 모니터링부터 직접 제어까지 지원함</li><li><strong>UniFi Endpoint</strong> 사용자는 별도 애플리케이션 설치 없이 관리자와 화면을 공유하고 원격 기술 지원을 받을 수 있음</li><li><strong>UniFi Remote Agent</strong>를 배포하면 Site Manager에서 여러 사이트의 Mac과 Windows 컴퓨터에 직접 원격 접속할 수 있음</li><li><strong>PoE 기반 하드웨어 KVM</strong>은 4K 영상을 지원하며, 컴퓨터가 정상적으로 부팅되지 않아도 <strong>BIOS 수준에서 제어</strong>할 수 있음</li><li><strong>제로 트러스트</strong> 기반 원격 연결과 사용자/그룹별 세</li></ul></div>…",
-          "contentSnippet": "UniFi Remote는 화면 공유, 원격 데스크톱, 하드웨어 KVM을 Site Manager에 통합해 클라이언트 기기 모니터링부터 직접 제어까지 지원함\nUniFi Endpoint 사용자는 별도 애플리케이션 설치 없이 관리자와 화면을 공유하고 원격 기술 지원을 받을 수 있음\nUniFi Remote Agent를 배포하면 Site Manager에서 여러 사이트의 Mac과 Windows 컴퓨터에 직접 원격 접속할 수 있음\nPoE 기반 하드웨어 KVM은 4K 영상을 지원하며, 컴퓨터가 정상적으로 부팅되지 않아도 BIOS 수준에서 제어할 수 있음\n제로 트러스트 기반 원격 연결과 사용자/그룹별 세\n\n…",
-          "id": "https://news.hada.io/topic?id=39123",
-          "isoDate": "2026-12-16T16:32:07.000Z"
-        },
-        {
-          "title": "병원 폐쇄로 환자들이 더 나은 병원으로 옮겨가면서 사망률 낮아져",
-          "link": "https://news.hada.io/topic?id=39122&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-16T15:32:02.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>병원 폐쇄로 많은 환자가 진료 수준이 서로 다른 병원으로 이동하는 현상을 활용해 <strong>병원 의료 질 지표의 타당성</strong>을 검증함</li><li>20년 넘게 축적된 Medicare 보험 청구 데이터에서 흔한 질환 5가지로 입원한 <strong>환자 3,000만 명 이상</strong>의 기록을 분석함</li><li>병원이 <strong>사망률과 재입원율</strong>에 미치는 인과적 영향을 기존 지표가 과대평가한 정도는 <strong>10% 미만</strong>이었음</li><li>반면 <strong>입원 비용과 입원 기간</strong>에 미치는 영향은 실제보다 <strong>약 40%</strong> 크게 추정됨</li><li>병원 폐쇄로 환자들이 진료 수준이 더 높은 병원으로 이동하면서 <strong>평균 사망률은 낮아졌지만</strong>, 폐쇄 사례별 효과에는 큰 차</li></ul></div>…",
-          "contentSnippet": "병원 폐쇄로 많은 환자가 진료 수준이 서로 다른 병원으로 이동하는 현상을 활용해 병원 의료 질 지표의 타당성을 검증함\n20년 넘게 축적된 Medicare 보험 청구 데이터에서 흔한 질환 5가지로 입원한 환자 3,000만 명 이상의 기록을 분석함\n병원이 사망률과 재입원율에 미치는 인과적 영향을 기존 지표가 과대평가한 정도는 10% 미만이었음\n반면 입원 비용과 입원 기간에 미치는 영향은 실제보다 약 40% 크게 추정됨\n병원 폐쇄로 환자들이 진료 수준이 더 높은 병원으로 이동하면서 평균 사망률은 낮아졌지만, 폐쇄 사례별 효과에는 큰 차\n\n…",
-          "id": "https://news.hada.io/topic?id=39122",
-          "isoDate": "2026-12-16T15:32:02.000Z"
-        },
-        {
-          "title": "ilogs - LLM 기반 무손실 압축, 에이전트 로그와 위키백과에서 paq8px보다 26배 빨라",
-          "link": "https://news.hada.io/topic?id=39121&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-16T14:50:31.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Voyage AI가 소형 언어 모델과 압축 엔진을 함께 최적화한 무손실 텍스트 압축 패키지 <strong>ilogs</strong>를 공개함</li><li>자체 벤치마크에서 CPU 8코어에 H100 GPU 한 장을 추가로 쓴 <code>ilogs</code>는 CPU만 쓴 <code>paq8px -8</code> 대비 압축과 복원을 합친 추정 처리 속도가 <strong>26배</strong>, 압축률이 1.4배였음</li><li>모델이 예측한 다음 토큰의 확률로 원문을 부호화하고, 복원할 때는 반복 명령 뒤에 나올 토큰을 최대 8개까지 미리 추려 GPU에서 한 번에 검증함</li><li>H100에서 기본 모델로 위키백과 텍스트 1GB를 직접 처리한 결과, 압축에 9.3분, 복원에 15.4분이 걸림</li><li>여전히 gzip보다 훨씬</li></ul></div>…",
-          "contentSnippet": "Voyage AI가 소형 언어 모델과 압축 엔진을 함께 최적화한 무손실 텍스트 압축 패키지 ilogs를 공개함\n자체 벤치마크에서 CPU 8코어에 H100 GPU 한 장을 추가로 쓴 ilogs는 CPU만 쓴 paq8px -8 대비 압축과 복원을 합친 추정 처리 속도가 26배, 압축률이 1.4배였음\n모델이 예측한 다음 토큰의 확률로 원문을 부호화하고, 복원할 때는 반복 명령 뒤에 나올 토큰을 최대 8개까지 미리 추려 GPU에서 한 번에 검증함\nH100에서 기본 모델로 위키백과 텍스트 1GB를 직접 처리한 결과, 압축에 9.3분, 복원에 15.4분이 걸림\n여전히 gzip보다 훨씬\n\n…",
-          "id": "https://news.hada.io/topic?id=39121",
-          "isoDate": "2026-12-16T14:50:31.000Z"
-        },
-        {
-          "title": "TRM Labs 보고서: 북한이 2026년 전 세계 암호화폐 탈취액의 83% 차지",
-          "link": "https://news.hada.io/topic?id=39120&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-16T14:47:31.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>블록체인 분석 기업 TRM Labs에 따르면 2026년 북한 해커들의 암호화폐 탈취액은 전년의 4배를 넘어 <strong>사상 최대인 74억 달러</strong>를 기록함</li><li>피해 급증의 주원인은 10월 <strong>Binance에서 발생한 63억 6,000만 달러 탈취 사건</strong>으로, FBI는 북한 정부가 지원하는 해커들의 소행으로 판단했으나 북한은 부인함</li><li>해커들은 Binance의 <strong>온라인 지갑 송금 승인 시스템</strong>을 침해한 것으로 보이며, 탈취 대부분이 <strong>20분 만에</strong> 이뤄짐</li><li>Binance 사건을 제외해도 북한 해커들의 탈취액은 약 <strong>10억 5,000만 달러</strong>로, 나머지 전 세계 피해액의 40%를 차지함</li><li>해커들이 탈취 자</li></ul></div>…",
-          "contentSnippet": "블록체인 분석 기업 TRM Labs에 따르면 2026년 북한 해커들의 암호화폐 탈취액은 전년의 4배를 넘어 사상 최대인 74억 달러를 기록함\n피해 급증의 주원인은 10월 Binance에서 발생한 63억 6,000만 달러 탈취 사건으로, FBI는 북한 정부가 지원하는 해커들의 소행으로 판단했으나 북한은 부인함\n해커들은 Binance의 온라인 지갑 송금 승인 시스템을 침해한 것으로 보이며, 탈취 대부분이 20분 만에 이뤄짐\nBinance 사건을 제외해도 북한 해커들의 탈취액은 약 10억 5,000만 달러로, 나머지 전 세계 피해액의 40%를 차지함\n해커들이 탈취 자\n\n…",
-          "id": "https://news.hada.io/topic?id=39120",
-          "isoDate": "2026-12-16T14:47:31.000Z"
-        },
-        {
-          "title": "L[1/2] 시간에 타원곡선 이산로그 구하기",
-          "link": "https://news.hada.io/topic?id=39119&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-16T14:44:30.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>유한체 위의 타원곡선에서 점의 <strong>위수나 소인수분해 정보 없이</strong> 이산로그를 구하거나 해가 없다고 판정하는 결정론적 알고리듬을 제안함</li><li>사전 공개 논문에는 단일 테이프 결정론적 계산 모델에서 최악의 경우 시간 복잡도가 <strong>$L_q[1/2,\\sqrt{12}]$</strong> 임을 보이는 수학적 증명이 담겨 있음</li><li>자릿수 벡터로 이루어진 구면 위에서 <strong>타원 네트(elliptic net) 가중치</strong>를 합산하고, 이 합을 격자 가우스 합으로 환원해 해를 분리함</li><li>상수를 특정하지 않은 기존 결과는 <strong>Lean 4</strong>로 전체 계산 기계를 검증했지만, √12 상수를 적용한 새 알고리듬은 일부 논리</li></ul></div>…",
-          "contentSnippet": "유한체 위의 타원곡선에서 점의 위수나 소인수분해 정보 없이 이산로그를 구하거나 해가 없다고 판정하는 결정론적 알고리듬을 제안함\n사전 공개 논문에는 단일 테이프 결정론적 계산 모델에서 최악의 경우 시간 복잡도가 $L_q[1/2,\\sqrt{12}]$ 임을 보이는 수학적 증명이 담겨 있음\n자릿수 벡터로 이루어진 구면 위에서 타원 네트(elliptic net) 가중치를 합산하고, 이 합을 격자 가우스 합으로 환원해 해를 분리함\n상수를 특정하지 않은 기존 결과는 Lean 4로 전체 계산 기계를 검증했지만, √12 상수를 적용한 새 알고리듬은 일부 논리\n\n…",
-          "id": "https://news.hada.io/topic?id=39119",
-          "isoDate": "2026-12-16T14:44:30.000Z"
-        },
-        {
-          "title": "러트닉, 지난해 한미 정상회담 앞두고 삼성 지분 15% 요구",
-          "link": "https://news.hada.io/topic?id=39118&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-16T14:41:30.000Z",
-          "author": "neo",
-          "content": "러트닉, 지난해 한미 정상회담 앞두고 삼성 지분 15% 요구",
-          "contentSnippet": "러트닉, 지난해 한미 정상회담 앞두고 삼성 지분 15% 요구",
-          "id": "https://news.hada.io/topic?id=39118",
-          "isoDate": "2026-12-16T14:41:30.000Z"
         }
       ]
     },
@@ -381,235 +381,235 @@
       "category": "news",
       "data": [
         {
-          "creator": "장효인",
-          "title": "베선트 \"中에 저사양 반도체 팔아 재투자하면 좋은 일\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261217072703mRS",
-          "pubDate": "Thu, 17 Dec 2026 07:27:05 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261216/AKR20261217072703mRS_01_i.jpg\" alt=\"\"><span class=\"yna_title\">베선트 장관</span><span class=\"yna_caption\">[AFP=연합뉴스 제공]</span><span class=\"yna_description\">[AFP=연합뉴스 제공]</span></div>\n스콧 베선트 미국 재무부 장관은 자국 기업들이 중국에 저사양 인공지능(AI) 반도체를 판매하는 것에 긍정적인 입장을 보였습니다.\n\n베선트 장관은 현지시간 16일 미 플로리다주 마이애미에서 열린 '아메리카 비즈니스 포럼' 대담에서 \"미국 기업들이 그들(중국)에게 저사양 반도체를 판매해 이익을 내고, 그 이익을 고사양 반도체 개발에 재투자하는 것은 우리에게 좋은 일\"이라고 말했습니다.\n\n베선트 장관은 중국에 대한 엄격한 반도체 수출 통제를 강조해 온 대중 매파로 분류됩니다.\n\n이번 발언은 기존의 강경한 태도와 비교하면 한발 물러난 것으로 보입니다.\n\n트럼프 대통령이 지난 14일 마이애미 주요 20개국(G20) 정상회의 행사장에서 첨단 AI 반도체의 대중국 수출 통제가 \"매우 어렵다\"고 말한 것에 보조를 맞춘 셈입니다.\n\n베선트 장관은 \"어느 시점이 되면 현재 수출이 금지돼 있거나 중국이 불법적인 방법으로만 입수할 수 있는 반도체들도 수출 허용 목록으로 옮겨갈 것\"이라고 설명했습니다.\n\n엔비디아의 첨단 반도체가 차세대로 옮겨감에 따라 현재 H200보다 고사양의 반도체들이 향후 어느 시점에는 중국 수출이 허용될 것이라는 취지입니다.\n\n#미중경쟁 #수출통제 #AI반도체 #베선트\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장효인(hijang@yna.co.kr)",
-          "content:encodedSnippet": "베선트 장관[AFP=연합뉴스 제공][AFP=연합뉴스 제공]\n스콧 베선트 미국 재무부 장관은 자국 기업들이 중국에 저사양 인공지능(AI) 반도체를 판매하는 것에 긍정적인 입장을 보였습니다.\n\n베선트 장관은 현지시간 16일 미 플로리다주 마이애미에서 열린 '아메리카 비즈니스 포럼' 대담에서 \"미국 기업들이 그들(중국)에게 저사양 반도체를 판매해 이익을 내고, 그 이익을 고사양 반도체 개발에 재투자하는 것은 우리에게 좋은 일\"이라고 말했습니다.\n\n베선트 장관은 중국에 대한 엄격한 반도체 수출 통제를 강조해 온 대중 매파로 분류됩니다.\n\n이번 발언은 기존의 강경한 태도와 비교하면 한발 물러난 것으로 보입니다.\n\n트럼프 대통령이 지난 14일 마이애미 주요 20개국(G20) 정상회의 행사장에서 첨단 AI 반도체의 대중국 수출 통제가 \"매우 어렵다\"고 말한 것에 보조를 맞춘 셈입니다.\n\n베선트 장관은 \"어느 시점이 되면 현재 수출이 금지돼 있거나 중국이 불법적인 방법으로만 입수할 수 있는 반도체들도 수출 허용 목록으로 옮겨갈 것\"이라고 설명했습니다.\n\n엔비디아의 첨단 반도체가 차세대로 옮겨감에 따라 현재 H200보다 고사양의 반도체들이 향후 어느 시점에는 중국 수출이 허용될 것이라는 취지입니다.\n\n#미중경쟁 #수출통제 #AI반도체 #베선트\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장효인(hijang@yna.co.kr)",
+          "creator": "신선재",
+          "title": "반복되는 고령 운전자 교통사고…대책은 '제자리'",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH2026121710335692r",
+          "pubDate": "Thu, 17 Dec 2026 10:33:57 +0900",
+          "content:encoded": "[앵커]\n\n최근 고령 운전자들의 교통 사망사고가 잇따르고 있습니다.\n\n가파른 인구 고령화로 관련 사고도 점차 늘어나는 추세인데, 큰 사고 때마다 각종 대책이 논의되지만 아직 뾰족한 수는 없어보입니다.\n\n신선재 기자입니다.\n\n[기자]\n\n지난 14일, 강원 평창에서 승용차를 몰고 초등학교 후문 인도로 돌진한 건 74살 운전자였습니다.\n\n9살 어린이가 크게 다쳤고, 운전자도 결국 숨졌습니다.\n\n서울 약수역 인근에서는 60대 운전자가 몰던 차량이 인도를 덮쳐 길을 걷던 시민 2명이 목숨을 잃었습니다.\n\n영동고속도로에서 82살 운전자가 역주행하다 버스 등을 잇따라 들이받고 숨지는 사고도 벌어졌습니다.\n\n최근 5년간 전체 교통사고는 5%가량 줄었지만, 65살 이상 고령 운전자가 낸 사고는 반대로 44%나 늘었습니다.\n\n지난해 전체 교통사고 4건 중 1건을 차지할 정도입니다.\n\n가파른 고령화로 노인 운전면허 소지자도 늘었기 때문인데, 대책은 아직제자리걸음입니다.\n\n사고 대부분이 페달을 헷갈려 발생한 걸로 나타나면서 오조작 방지장치 보급이 확대되고 있지만, 의무 설치는 2029년 생산 신차부터가 대상이라 아직 속도를 못 내고 있습니다.\n\n&lt;김필수 / 대림대 미래자동차학부 교수&gt; \"효과가 가장 큰 것부터 먼저 극대화시켜야 해요. 일본은 전체 고령 운전자 차량의 90%까지 (장치를) 탑재했더니 전체 고령 운전자 사고의 45%가 줄었어요.\"\n\n일하는 노인이 많은 우리나라 특성상 면허 반납을 강제하기도 어렵습니다.\n\n또 자진 반납을 유도하기 위해 지원금 제도를 뒀지만, 일회성인데다 많아도 몇십만 원 수준에 그쳐 실제 반납률은 미미한 수준입니다.\n\n경찰은 운전능력에 따라 면허를 소지하도록 하는 조건부 면허제 도입을 내년 하반기를 목표로 추진 중인데, 평가기준 마련이 관건입니다.\n\n국민건강보험 기록과 운전면허 전산 시스템을 연동해 운전이 어려운 질병 환자를 미리 걸러내는 방안 등이 대안으로 제시되고 있습니다.\n\n연합뉴스TV 신선재입니다.\n\n[영상편집 이예림]\n\n[그래픽 강성훈]\n\n#교통사고 #고령운전자\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신선재(freshash@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n최근 고령 운전자들의 교통 사망사고가 잇따르고 있습니다.\n\n가파른 인구 고령화로 관련 사고도 점차 늘어나는 추세인데, 큰 사고 때마다 각종 대책이 논의되지만 아직 뾰족한 수는 없어보입니다.\n\n신선재 기자입니다.\n\n[기자]\n\n지난 14일, 강원 평창에서 승용차를 몰고 초등학교 후문 인도로 돌진한 건 74살 운전자였습니다.\n\n9살 어린이가 크게 다쳤고, 운전자도 결국 숨졌습니다.\n\n서울 약수역 인근에서는 60대 운전자가 몰던 차량이 인도를 덮쳐 길을 걷던 시민 2명이 목숨을 잃었습니다.\n\n영동고속도로에서 82살 운전자가 역주행하다 버스 등을 잇따라 들이받고 숨지는 사고도 벌어졌습니다.\n\n최근 5년간 전체 교통사고는 5%가량 줄었지만, 65살 이상 고령 운전자가 낸 사고는 반대로 44%나 늘었습니다.\n\n지난해 전체 교통사고 4건 중 1건을 차지할 정도입니다.\n\n가파른 고령화로 노인 운전면허 소지자도 늘었기 때문인데, 대책은 아직제자리걸음입니다.\n\n사고 대부분이 페달을 헷갈려 발생한 걸로 나타나면서 오조작 방지장치 보급이 확대되고 있지만, 의무 설치는 2029년 생산 신차부터가 대상이라 아직 속도를 못 내고 있습니다.\n\n<김필수 / 대림대 미래자동차학부 교수> \"효과가 가장 큰 것부터 먼저 극대화시켜야 해요. 일본은 전체 고령 운전자 차량의 90%까지 (장치를) 탑재했더니 전체 고령 운전자 사고의 45%가 줄었어요.\"\n\n일하는 노인이 많은 우리나라 특성상 면허 반납을 강제하기도 어렵습니다.\n\n또 자진 반납을 유도하기 위해 지원금 제도를 뒀지만, 일회성인데다 많아도 몇십만 원 수준에 그쳐 실제 반납률은 미미한 수준입니다.\n\n경찰은 운전능력에 따라 면허를 소지하도록 하는 조건부 면허제 도입을 내년 하반기를 목표로 추진 중인데, 평가기준 마련이 관건입니다.\n\n국민건강보험 기록과 운전면허 전산 시스템을 연동해 운전이 어려운 질병 환자를 미리 걸러내는 방안 등이 대안으로 제시되고 있습니다.\n\n연합뉴스TV 신선재입니다.\n\n[영상편집 이예림]\n\n[그래픽 강성훈]\n\n#교통사고 #고령운전자\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신선재(freshash@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261216/AKR20261217072703mRS_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261217/MYH2026121710335692r.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "장효인",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261217072703mRS#comments",
-          "content": "베선트 장관[AFP=연합뉴스 제공][AFP=연합뉴스 제공] 스콧 베선트 미국 재무부 장관은 자국 기업들이 중국에 저사양 인공지능(AI) 반도체를 판매하는 것에 긍정적인 입장을 보였습니다. 베선트 장관은 현지시간 16일 미 플로리다주 마이애미에서 열린 '아메리카 비즈니스 포럼' 대담에서 \"미국 기업들이 그들(중국)에게 저사양 반도체를 판매해 이익을 내고, 그 이익을 고사양 반도체 개발에 재투자하는 것은 우리에게 좋은 일\"이라고 말했습니다. ...",
-          "contentSnippet": "베선트 장관[AFP=연합뉴스 제공][AFP=연합뉴스 제공] 스콧 베선트 미국 재무부 장관은 자국 기업들이 중국에 저사양 인공지능(AI) 반도체를 판매하는 것에 긍정적인 입장을 보였습니다. 베선트 장관은 현지시간 16일 미 플로리다주 마이애미에서 열린 '아메리카 비즈니스 포럼' 대담에서 \"미국 기업들이 그들(중국)에게 저사양 반도체를 판매해 이익을 내고, 그 이익을 고사양 반도체 개발에 재투자하는 것은 우리에게 좋은 일\"이라고 말했습니다. ...",
-          "guid": "AKR20261217072703mRS",
+          "dc:creator": "신선재",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH2026121710335692r#comments",
+          "content": "[앵커] 최근 고령 운전자들의 교통 사망사고가 잇따르고 있습니다. 가파른 인구 고령화로 관련 사고도 점차 늘어나는 추세인데, 큰 사고 때마다 각종 대책이 논의되지만 아직 뾰족한 수는 없어보입니다. 신선재 기자입니다. [기자] 지난 14일, 강원 평창에서 승용차를 몰고 초등학교 후문 인도로 돌진한 건 74살 운전자였습니다. 9살 어린이가 크게 다쳤고, 운전자도 결국 숨졌습니다. 서울 약수역 인근에서는 60대 운전자가 몰던 차량이 인도를 덮쳐...",
+          "contentSnippet": "[앵커] 최근 고령 운전자들의 교통 사망사고가 잇따르고 있습니다. 가파른 인구 고령화로 관련 사고도 점차 늘어나는 추세인데, 큰 사고 때마다 각종 대책이 논의되지만 아직 뾰족한 수는 없어보입니다. 신선재 기자입니다. [기자] 지난 14일, 강원 평창에서 승용차를 몰고 초등학교 후문 인도로 돌진한 건 74살 운전자였습니다. 9살 어린이가 크게 다쳤고, 운전자도 결국 숨졌습니다. 서울 약수역 인근에서는 60대 운전자가 몰던 차량이 인도를 덮쳐...",
+          "guid": "MYH2026121710335692r",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-16T22:27:05.000Z"
+          "isoDate": "2026-12-17T01:33:57.000Z"
         },
         {
-          "creator": "임민형",
-          "title": "[글로벌증시] 반도체 반등에 뉴욕증시 일제 상승",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261217072049ddr",
-          "pubDate": "Thu, 17 Dec 2026 07:20:50 +0900",
-          "content:encoded": "&lt;전화연결 : 염승환 LS증권 이사&gt;\n\n세계 증시 소식을 빠르게 새벽 배송해 드리는 &lt;글로벌 증시&gt; 시간입니다.\n\n염승환 LS증권 이사와 함께합니다.\n\n&lt;질문 1&gt; 뉴욕증시가 일제히 상승했습니다. 이틀만의 반등인데, 간밤 증시 현황 먼저 짚어주신다면요.\n\n&lt;질문 2&gt; 반도체주 급등세가 눈에 띕니다. 트럼프 미 대통령이 시진핑 중국 국가주석과 만난 자리에서 대중 반도체 수출을 늘릴 의향을 밝혔다는 소식이 호재로 작용한 것이란 분석도 있는데요. 실적 발표를 앞둔 마이크론이 8% 가까이 뛰었네요.\n\n&lt;질문 3&gt; 어제 이 시간, 국제유가가 4개월 만에 최저를 기록했다는 이야기 나눴는데, 무색하게 오늘 유가, 3% 안팎 급등했습니다. 중동 유조선 피격 소식이 알려지면서 유가를 다시 자극한 것으로 보이는데요. 일시적 현상으로 봐야 할까요?\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n임민형(nhm3115@yna.co.kr)",
-          "content:encodedSnippet": "<전화연결 : 염승환 LS증권 이사>\n\n세계 증시 소식을 빠르게 새벽 배송해 드리는 <글로벌 증시> 시간입니다.\n\n염승환 LS증권 이사와 함께합니다.\n\n<질문 1> 뉴욕증시가 일제히 상승했습니다. 이틀만의 반등인데, 간밤 증시 현황 먼저 짚어주신다면요.\n\n<질문 2> 반도체주 급등세가 눈에 띕니다. 트럼프 미 대통령이 시진핑 중국 국가주석과 만난 자리에서 대중 반도체 수출을 늘릴 의향을 밝혔다는 소식이 호재로 작용한 것이란 분석도 있는데요. 실적 발표를 앞둔 마이크론이 8% 가까이 뛰었네요.\n\n<질문 3> 어제 이 시간, 국제유가가 4개월 만에 최저를 기록했다는 이야기 나눴는데, 무색하게 오늘 유가, 3% 안팎 급등했습니다. 중동 유조선 피격 소식이 알려지면서 유가를 다시 자극한 것으로 보이는데요. 일시적 현상으로 봐야 할까요?\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n임민형(nhm3115@yna.co.kr)",
+          "creator": "강서연",
+          "title": "상주 모습까지 SNS에…한지일, 나영희 모친상 빈소 공개 사과",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261217103058xvW",
+          "pubDate": "Thu, 17 Dec 2026 10:31:00 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261217/AKR20261217103058xvW_01_i.jpg\" alt=\"\"><span class=\"yna_title\">배우 나영희(왼쪽)와 한지일(오른쪽)의 모습.</span><span class=\"yna_caption\">[사진=한지일 SNS 갈무리]</span><span class=\"yna_description\">[사진=한지일 SNS 갈무리]</span></div>\n배우 한지일이 동료 배우 나영희의 모친상 빈소 모습을 SNS에 올렸다가 논란이 일자 사과했습니다.\n\n한지일은 오늘(17일) 자신의 SNS를 통해 \"어제(16일) 후배 배우 나영희 어머님 빈소를 찾아 명복을 빌어드리고 상주인 나영희의 모습을 SNS에 올린 것으로 논란을 일으켰다\"며 \"소속사 대표와 나영희 가족 여러분께 심려를 끼친 점 진심으로 사과드린다\"고 밝혔습니다.\n\n앞서 한지일은 SNS에 나영희 모친의 빈소를 찾았다는 글과 함께 현장 사진과 영상을 올렸습니다.\n\n영상에는 상주인 나영희의 모습과 조문객들이 이야기를 나누는 장면 등이 담겼습니다.\n\n그는 글에서 \"(나영희가) '선배님'이 아니라 수십 년 변함없이 '오빠'라고 불러주는 유일한 여동생\"이라며 오랜 친분을 드러냈습니다.\n\n두 사람은 1983년 영화 '나비 품에서 울었다'에 함께 출연했고, 봉사활동도 함께하며 인연을 이어왔습니다.\n\n이를 두고 일부 누리꾼들 사이에서 고인과 유족에 대한 배려가 부족했다는 지적이 나왔습니다.\n\n논란이 확산하자 한지일은 해당 게시물을 삭제하고 사과했습니다.\n\n나영희의 모친 고(故) 한순안 씨는 지난 15일 향년 90세로 별세했습니다.\n\n\n#한지일 #나영희 #빈소 #모친상\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강서연(yeon03@yna.co.kr)",
+          "content:encodedSnippet": "배우 나영희(왼쪽)와 한지일(오른쪽)의 모습.[사진=한지일 SNS 갈무리][사진=한지일 SNS 갈무리]\n배우 한지일이 동료 배우 나영희의 모친상 빈소 모습을 SNS에 올렸다가 논란이 일자 사과했습니다.\n\n한지일은 오늘(17일) 자신의 SNS를 통해 \"어제(16일) 후배 배우 나영희 어머님 빈소를 찾아 명복을 빌어드리고 상주인 나영희의 모습을 SNS에 올린 것으로 논란을 일으켰다\"며 \"소속사 대표와 나영희 가족 여러분께 심려를 끼친 점 진심으로 사과드린다\"고 밝혔습니다.\n\n앞서 한지일은 SNS에 나영희 모친의 빈소를 찾았다는 글과 함께 현장 사진과 영상을 올렸습니다.\n\n영상에는 상주인 나영희의 모습과 조문객들이 이야기를 나누는 장면 등이 담겼습니다.\n\n그는 글에서 \"(나영희가) '선배님'이 아니라 수십 년 변함없이 '오빠'라고 불러주는 유일한 여동생\"이라며 오랜 친분을 드러냈습니다.\n\n두 사람은 1983년 영화 '나비 품에서 울었다'에 함께 출연했고, 봉사활동도 함께하며 인연을 이어왔습니다.\n\n이를 두고 일부 누리꾼들 사이에서 고인과 유족에 대한 배려가 부족했다는 지적이 나왔습니다.\n\n논란이 확산하자 한지일은 해당 게시물을 삭제하고 사과했습니다.\n\n나영희의 모친 고(故) 한순안 씨는 지난 15일 향년 90세로 별세했습니다.\n\n\n#한지일 #나영희 #빈소 #모친상\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강서연(yeon03@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261216/MYH20261217072049ddr.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261217/AKR20261217103058xvW_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "임민형",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261217072049ddr#comments",
-          "content": "&lt;전화연결 : 염승환 LS증권 이사&gt; 세계 증시 소식을 빠르게 새벽 배송해 드리는 &lt;글로벌 증시&gt; 시간입니다. 염승환 LS증권 이사와 함께합니다. &lt;질문 1&gt; 뉴욕증시가 일제히 상승했습니다. 이틀만의 반등인데, 간밤 증시 현황 먼저 짚어주신다면요. &lt;질문 2&gt; 반도체주 급등세가 눈에 띕니다. 트럼프 미 대통령이 시진핑 중국 국가주석과 만난 자리에서 대중 반도체 수출을 늘릴 의향을 밝혔다는 소식이 ...",
-          "contentSnippet": "<전화연결 : 염승환 LS증권 이사> 세계 증시 소식을 빠르게 새벽 배송해 드리는 <글로벌 증시> 시간입니다. 염승환 LS증권 이사와 함께합니다. <질문 1> 뉴욕증시가 일제히 상승했습니다. 이틀만의 반등인데, 간밤 증시 현황 먼저 짚어주신다면요. <질문 2> 반도체주 급등세가 눈에 띕니다. 트럼프 미 대통령이 시진핑 중국 국가주석과 만난 자리에서 대중 반도체 수출을 늘릴 의향을 밝혔다는 소식이 ...",
-          "guid": "MYH20261217072049ddr",
+          "dc:creator": "강서연",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261217103058xvW#comments",
+          "content": "배우 나영희(왼쪽)와 한지일(오른쪽)의 모습.[사진=한지일 SNS 갈무리][사진=한지일 SNS 갈무리] 배우 한지일이 동료 배우 나영희의 모친상 빈소 모습을 SNS에 올렸다가 논란이 일자 사과했습니다. 한지일은 오늘(17일) 자신의 SNS를 통해 \"어제(16일) 후배 배우 나영희 어머님 빈소를 찾아 명복을 빌어드리고 상주인 나영희의 모습을 SNS에 올린 것으로 논란을 일으켰다\"며 \"소속사 대표와 나영희 가족 여러분께 심려를 끼친 점 진심으...",
+          "contentSnippet": "배우 나영희(왼쪽)와 한지일(오른쪽)의 모습.[사진=한지일 SNS 갈무리][사진=한지일 SNS 갈무리] 배우 한지일이 동료 배우 나영희의 모친상 빈소 모습을 SNS에 올렸다가 논란이 일자 사과했습니다. 한지일은 오늘(17일) 자신의 SNS를 통해 \"어제(16일) 후배 배우 나영희 어머님 빈소를 찾아 명복을 빌어드리고 상주인 나영희의 모습을 SNS에 올린 것으로 논란을 일으켰다\"며 \"소속사 대표와 나영희 가족 여러분께 심려를 끼친 점 진심으...",
+          "guid": "AKR20261217103058xvW",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-16T22:20:50.000Z"
+          "isoDate": "2026-12-17T01:31:00.000Z"
         },
         {
-          "creator": "이혜선",
-          "title": "[속보] 이 대통령, 임웅순 외교장관 임명안 재가",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261217071945Ahr",
-          "pubDate": "Thu, 17 Dec 2026 07:19:46 +0900",
-          "content:encoded": "페루를 공식방문 중인 이재명 대통령이 임웅순 외교장관 후보자에 대한 임명안을 재가했습니다.\n\n성기홍 청와대 홍보소통수석은 공지를 통해 이같이 밝혔는데요.\n\n앞서 이 대통령은 인사청문 기한인 15일까지 인사청문보고서가 채택되지 않자 19일 한미 정상회담에 외교장관으로 참석해야 한다며 임 후보자에 대해 16일까지 인사청문보고서를 재송부 해줄 것을 국회에 요청한 바 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이혜선(youstina@yna.co.kr)",
-          "content:encodedSnippet": "페루를 공식방문 중인 이재명 대통령이 임웅순 외교장관 후보자에 대한 임명안을 재가했습니다.\n\n성기홍 청와대 홍보소통수석은 공지를 통해 이같이 밝혔는데요.\n\n앞서 이 대통령은 인사청문 기한인 15일까지 인사청문보고서가 채택되지 않자 19일 한미 정상회담에 외교장관으로 참석해야 한다며 임 후보자에 대해 16일까지 인사청문보고서를 재송부 해줄 것을 국회에 요청한 바 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이혜선(youstina@yna.co.kr)",
+          "creator": "손성훈",
+          "title": "[뉴스초점] 마러라고 가는 이 대통령…안보·통상 해법 모색",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261217102634HdY",
+          "pubDate": "Thu, 17 Dec 2026 10:26:36 +0900",
+          "content:encoded": "&lt;출연 : 조한범 통일연구원 석좌연구위원&gt;\n\nG20 일정을 마친 이재명 대통령은 페루를 공식 방문하고 있습니다.\n\n1박 2일 페루 방문을 마친 이후 한국시간으로 토요일 아침에는 트럼프 대통령의 별장 마러라고에서 한미 정상회담을 갖는데요.\n\n트럼프 2기 들어 아시아 정상이 마러라고에서 회담을 하는 건 처음입니다.\n\n3개월 만에 다시 열리는 이번 한미 정상회담에서는 전작권 전환과 대미 투자, 북미 대화 같은 현안이 테이블에 오를 전망인데요.\n\n관련 내용들, 조한범 통일연구원 석좌연구위원과 함께 이야기 나눠보겠습니다.\n\n&lt;질문 1&gt; 이대통령은 G20 정상회의 일정을 마치고 오늘 새벽 페루의 수도 리마에 도착했습니다. 페루 신정부 출범 이후 페루 대통령의 초청에 따른 공식방문으로 페루 신정부와 정상회담을 갖게 되는데요. 페루는 중남미 최대 방산 파트너이자 구리·아연·은이 풍부한 자원 부국입니다. 이번 페루 방한에서 어떤 성과를 기대해 볼 수 있을까요?\n\n&lt;질문 1-1&gt; 페루는 중국이 지은 창카이 항구를 비롯해 중국의 영향력이 빠르게 커지고 있는 나라인데요. 미중 경쟁이 중남미로까지 번진 상황에서 우리 기업에는 어떤 기회가 있고, 또 방산 수출 거점으로서 페루는 어떤 의미가 있을까요?\n\n&lt;질문 2&gt; G20 정상회의가 '도럴 선언'을 채택하고 막을 내렸습니다. 이번 정상회의를 두고 '트럼프 쇼'였다거나, G20이 아니라 미국과 중국 두 나라만의 'G2 정상회의' 아니었느냐는 이야기도 나왔는데요. 이번 G20, 어떻게 평가하십니까?\n\n&lt;질문 2-1&gt; G20이 끝난 이후 미중 정상회담이 있었습니다. 중국은 미중 정상이 반도체 협력에 합의했고 한반도 문제도 논의했다고 밝힌 반면, 미국은 별도 발표를 하지 않았는데요. 오늘 아침 외신에 따르면 트럼프 대통령이 시진핑과 북한에 대해 논의했다고 밝혔습니다. 미국 정부가 미중정상회담 내용을 발표하지 않은 이유와 트럼프 대통령이 따로 북한에 대해 논의했다고 밝힌 점, 어떻게 보세요?\n\n&lt;질문 3&gt; 페루 1박2일 일정을 마치고 이대통령은 다시 미국 플로리다주에 있는 트럼프 대통령의 별장이 있는 마러라고 리조트로 날아가 트럼프 대통령과 정상회담을 갖습니다. 트럼프 2기 들어 아시아 정상이 이곳에 방문하는 건 처음이고, 한미 정상이 미국 대통령 별장에서 만나는 건 2008년 캠프데이비드 이후 18년 만인데요. 장소에 담긴 의미를 어떻게 보십니까?\n\n&lt;질문 3-1&gt; 이대통령 취임 이후 벌써 트럼프 대통령과 4번째 정상회담인데요. 오늘 아침 이대통령은 임웅순 외교부 장관에 대한 임명안을 재가했습니다. 한미정상회담을 외교부 장관의 부재 상태에서 진행하는 것이 이상하다는 판단 아래 임명안을 재가한 것이라고 하는데, 정상회담에 외교부 장관이 배석하지 않는 경우는 결례가 되는 건가요?\n\n&lt;질문 4&gt; 이번 만남을 통해 핵추진 잠수함 건조, 농축·재처리 권한 확대, 전작권 전환 등 우리가 해결해야 할 의제들이 굉장히 많습니다. 정상 간 신뢰를 앞세워 그동안 안보 현안들이 정체되어 있었던 게 사실인데, 위에서부터 결단하는 '톱다운' 방식의 돌파구가 나올 수 있을거라 보세요?\n\n&lt;질문 4-1&gt; 앞서 열린 한미 국방장관회담에서는 전작권 문제에 대해 원론적인 입장만 확인했고, 전환 목표연도 발표는 내년 초 SCM으로 넘겼습니다. SCM이 해를 넘겨 열리는 건 28년 만인데요. 정상회담에서 전작권 전환 시점에 대한 큰 틀의 결론이 나올 수 있을까요?\n\n&lt;질문 4-2&gt; 최근 한미가 전작권 전환 이후의 지휘구조로 한미가 각자 군을 지휘하는 '병렬형' 등을 검토하고 있다는 보도가 나왔습니다. 그런데 이번 국방장관 공동발표문에는 지휘구조에 대한 언급이 없었는데요. 아직 양국 사이에 이견이 남아 있다고 봐야 할까요?\n\n&lt;질문 5&gt; 석 달 만의 정상회담을 두고 낙관론이 나오지만, 트럼프 대통령이 '돌발 청구서'를 내밀 수 있다는 경계도 있습니다. 이미 트럼프 대통령이 G20 정상회의서 이대통령과 다카이치 일본 총리를 앞에 두고 알래스카 LNG 개발사업을 언급하기도 했고, 지난해 첫 회담 직전에도 트럼프 대통령의 SNS 글로 긴장이 높아지기도 했는데요. 앞으로 어떤 변수를 가장 경계해야 할까요?\n\n&lt;질문 5-1&gt; 회담을 앞두고 파이낸셜타임스가 러트닉 상무장관이 지난해 8월 첫 정상회담 직전 이 대통령에게 삼성전자 지분 15%를 요구했다고 보도했습니다. 이 대통령이 격분해 방미 취소까지 경고했다는 내용인데요. 청와대는 사실무근이라고 했고, 러트닉 장관은 김정관 장관의 메시지를 공개하며 기사 철회를 요구했습니다. 양측 모두 부인을 하고 있는 상황인데, 이러한 보도가 나온 이유는 무엇이며, 이번 보도는 회담에 어떤 영향을 줄까요?\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n손성훈(sunghun906@yna.co.kr)",
+          "content:encodedSnippet": "<출연 : 조한범 통일연구원 석좌연구위원>\n\nG20 일정을 마친 이재명 대통령은 페루를 공식 방문하고 있습니다.\n\n1박 2일 페루 방문을 마친 이후 한국시간으로 토요일 아침에는 트럼프 대통령의 별장 마러라고에서 한미 정상회담을 갖는데요.\n\n트럼프 2기 들어 아시아 정상이 마러라고에서 회담을 하는 건 처음입니다.\n\n3개월 만에 다시 열리는 이번 한미 정상회담에서는 전작권 전환과 대미 투자, 북미 대화 같은 현안이 테이블에 오를 전망인데요.\n\n관련 내용들, 조한범 통일연구원 석좌연구위원과 함께 이야기 나눠보겠습니다.\n\n<질문 1> 이대통령은 G20 정상회의 일정을 마치고 오늘 새벽 페루의 수도 리마에 도착했습니다. 페루 신정부 출범 이후 페루 대통령의 초청에 따른 공식방문으로 페루 신정부와 정상회담을 갖게 되는데요. 페루는 중남미 최대 방산 파트너이자 구리·아연·은이 풍부한 자원 부국입니다. 이번 페루 방한에서 어떤 성과를 기대해 볼 수 있을까요?\n\n<질문 1-1> 페루는 중국이 지은 창카이 항구를 비롯해 중국의 영향력이 빠르게 커지고 있는 나라인데요. 미중 경쟁이 중남미로까지 번진 상황에서 우리 기업에는 어떤 기회가 있고, 또 방산 수출 거점으로서 페루는 어떤 의미가 있을까요?\n\n<질문 2> G20 정상회의가 '도럴 선언'을 채택하고 막을 내렸습니다. 이번 정상회의를 두고 '트럼프 쇼'였다거나, G20이 아니라 미국과 중국 두 나라만의 'G2 정상회의' 아니었느냐는 이야기도 나왔는데요. 이번 G20, 어떻게 평가하십니까?\n\n<질문 2-1> G20이 끝난 이후 미중 정상회담이 있었습니다. 중국은 미중 정상이 반도체 협력에 합의했고 한반도 문제도 논의했다고 밝힌 반면, 미국은 별도 발표를 하지 않았는데요. 오늘 아침 외신에 따르면 트럼프 대통령이 시진핑과 북한에 대해 논의했다고 밝혔습니다. 미국 정부가 미중정상회담 내용을 발표하지 않은 이유와 트럼프 대통령이 따로 북한에 대해 논의했다고 밝힌 점, 어떻게 보세요?\n\n<질문 3> 페루 1박2일 일정을 마치고 이대통령은 다시 미국 플로리다주에 있는 트럼프 대통령의 별장이 있는 마러라고 리조트로 날아가 트럼프 대통령과 정상회담을 갖습니다. 트럼프 2기 들어 아시아 정상이 이곳에 방문하는 건 처음이고, 한미 정상이 미국 대통령 별장에서 만나는 건 2008년 캠프데이비드 이후 18년 만인데요. 장소에 담긴 의미를 어떻게 보십니까?\n\n<질문 3-1> 이대통령 취임 이후 벌써 트럼프 대통령과 4번째 정상회담인데요. 오늘 아침 이대통령은 임웅순 외교부 장관에 대한 임명안을 재가했습니다. 한미정상회담을 외교부 장관의 부재 상태에서 진행하는 것이 이상하다는 판단 아래 임명안을 재가한 것이라고 하는데, 정상회담에 외교부 장관이 배석하지 않는 경우는 결례가 되는 건가요?\n\n<질문 4> 이번 만남을 통해 핵추진 잠수함 건조, 농축·재처리 권한 확대, 전작권 전환 등 우리가 해결해야 할 의제들이 굉장히 많습니다. 정상 간 신뢰를 앞세워 그동안 안보 현안들이 정체되어 있었던 게 사실인데, 위에서부터 결단하는 '톱다운' 방식의 돌파구가 나올 수 있을거라 보세요?\n\n<질문 4-1> 앞서 열린 한미 국방장관회담에서는 전작권 문제에 대해 원론적인 입장만 확인했고, 전환 목표연도 발표는 내년 초 SCM으로 넘겼습니다. SCM이 해를 넘겨 열리는 건 28년 만인데요. 정상회담에서 전작권 전환 시점에 대한 큰 틀의 결론이 나올 수 있을까요?\n\n<질문 4-2> 최근 한미가 전작권 전환 이후의 지휘구조로 한미가 각자 군을 지휘하는 '병렬형' 등을 검토하고 있다는 보도가 나왔습니다. 그런데 이번 국방장관 공동발표문에는 지휘구조에 대한 언급이 없었는데요. 아직 양국 사이에 이견이 남아 있다고 봐야 할까요?\n\n<질문 5> 석 달 만의 정상회담을 두고 낙관론이 나오지만, 트럼프 대통령이 '돌발 청구서'를 내밀 수 있다는 경계도 있습니다. 이미 트럼프 대통령이 G20 정상회의서 이대통령과 다카이치 일본 총리를 앞에 두고 알래스카 LNG 개발사업을 언급하기도 했고, 지난해 첫 회담 직전에도 트럼프 대통령의 SNS 글로 긴장이 높아지기도 했는데요. 앞으로 어떤 변수를 가장 경계해야 할까요?\n\n<질문 5-1> 회담을 앞두고 파이낸셜타임스가 러트닉 상무장관이 지난해 8월 첫 정상회담 직전 이 대통령에게 삼성전자 지분 15%를 요구했다고 보도했습니다. 이 대통령이 격분해 방미 취소까지 경고했다는 내용인데요. 청와대는 사실무근이라고 했고, 러트닉 장관은 김정관 장관의 메시지를 공개하며 기사 철회를 요구했습니다. 양측 모두 부인을 하고 있는 상황인데, 이러한 보도가 나온 이유는 무엇이며, 이번 보도는 회담에 어떤 영향을 줄까요?\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n손성훈(sunghun906@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261216/MYH20261217071945Ahr.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261217/MYH20261217102634HdY.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "이혜선",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261217071945Ahr#comments",
-          "content": "페루를 공식방문 중인 이재명 대통령이 임웅순 외교장관 후보자에 대한 임명안을 재가했습니다. 성기홍 청와대 홍보소통수석은 공지를 통해 이같이 밝혔는데요. 앞서 이 대통령은 인사청문 기한인 15일까지 인사청문보고서가 채택되지 않자 19일 한미 정상회담에 외교장관으로 참석해야 한다며 임 후보자에 대해 16일까지 인사청문보고서를 재송부 해줄 것을 국회에 요청한 바 있습니다. 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 이혜선(yous...",
-          "contentSnippet": "페루를 공식방문 중인 이재명 대통령이 임웅순 외교장관 후보자에 대한 임명안을 재가했습니다. 성기홍 청와대 홍보소통수석은 공지를 통해 이같이 밝혔는데요. 앞서 이 대통령은 인사청문 기한인 15일까지 인사청문보고서가 채택되지 않자 19일 한미 정상회담에 외교장관으로 참석해야 한다며 임 후보자에 대해 16일까지 인사청문보고서를 재송부 해줄 것을 국회에 요청한 바 있습니다. 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 이혜선(yous...",
-          "guid": "MYH20261217071945Ahr",
+          "dc:creator": "손성훈",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261217102634HdY#comments",
+          "content": "&lt;출연 : 조한범 통일연구원 석좌연구위원&gt; G20 일정을 마친 이재명 대통령은 페루를 공식 방문하고 있습니다. 1박 2일 페루 방문을 마친 이후 한국시간으로 토요일 아침에는 트럼프 대통령의 별장 마러라고에서 한미 정상회담을 갖는데요. 트럼프 2기 들어 아시아 정상이 마러라고에서 회담을 하는 건 처음입니다. 3개월 만에 다시 열리는 이번 한미 정상회담에서는 전작권 전환과 대미 투자, 북미 대화 같은 현안이 테이블에 오를 전망인데요...",
+          "contentSnippet": "<출연 : 조한범 통일연구원 석좌연구위원> G20 일정을 마친 이재명 대통령은 페루를 공식 방문하고 있습니다. 1박 2일 페루 방문을 마친 이후 한국시간으로 토요일 아침에는 트럼프 대통령의 별장 마러라고에서 한미 정상회담을 갖는데요. 트럼프 2기 들어 아시아 정상이 마러라고에서 회담을 하는 건 처음입니다. 3개월 만에 다시 열리는 이번 한미 정상회담에서는 전작권 전환과 대미 투자, 북미 대화 같은 현안이 테이블에 오를 전망인데요...",
+          "guid": "MYH20261217102634HdY",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-16T22:19:46.000Z"
-        },
-        {
-          "creator": "임혜준",
-          "title": "[이시각헤드라인] 12월 17일 라이브투데이",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH202612170719129El",
-          "pubDate": "Thu, 17 Dec 2026 07:19:13 +0900",
-          "content:encoded": "■오늘까지 눈·비…찬바람에 체감온도 '뚝'■\n\n오늘 오전까지 전국에 5~20mm의 비가 이어지겠습니다.\n\n강원산지에는 최고 10cm의 눈이 더 쏟아질 전망입니다.\n\n찬 바람이 강하게 불면서 오늘 체감온도는 더 낮겠습니다.\n\n■이 대통령, 페루 방문…19일 한미정상회담■\n\nG20 일정을 소화한 이재명 대통령이 페루로 이동해 공식방문 일정을 소화합니다.\n\n페루 방문을 마친 뒤엔 미국으로 다시 이동해 오는 19일 트럼프 미 대통령과 정상회담을 가질 예정입니다.\n\n■재판관 9명 첫 평의…소추 쟁점 등 논의■\n\n헌법재판소가 오늘 재판관 9명 전원이 참석하는 첫 평의를 열고 조희대 대법원장 탄핵심판의 주요 쟁점과 심리 방향을 논의합니다.\n\n오는 29일 첫 변론준비기일을 앞두고 정식 재판을 위한 준비 절차에도 속도를 내고 있습니다.\n\n■'탄핵' 여론전…與 청년민심 간담회·野 현장최고위■\n\n조희대 대법원장 탄핵을 두고 여야가 여론전에 박차를 가하고 있습니다.\n\n민주당은 청년 민심 간담회와 탄핵 국민소통위원회 기자간담회를 예고했고, 국민의힘은 출근길 탄핵 기각 촉구 1인 시위에 이어 헌법재판소 앞에서 현장 최고위원회를 열기로 했습니다.\n\n■반도체주 강세에 뉴욕증시 일제 상승 마감■\n\n인공지능 관련 반도체주가 큰 폭 반등하면서 뉴욕증시 3대 지수가 일제히 상승 마감했습니다.\n\n실적 발표를 앞둔 마이크론이 8% 넘게 뛰며 전체 지수상승을 견인했습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n임혜준(junelim@yna.co.kr)",
-          "content:encodedSnippet": "■오늘까지 눈·비…찬바람에 체감온도 '뚝'■\n\n오늘 오전까지 전국에 5~20mm의 비가 이어지겠습니다.\n\n강원산지에는 최고 10cm의 눈이 더 쏟아질 전망입니다.\n\n찬 바람이 강하게 불면서 오늘 체감온도는 더 낮겠습니다.\n\n■이 대통령, 페루 방문…19일 한미정상회담■\n\nG20 일정을 소화한 이재명 대통령이 페루로 이동해 공식방문 일정을 소화합니다.\n\n페루 방문을 마친 뒤엔 미국으로 다시 이동해 오는 19일 트럼프 미 대통령과 정상회담을 가질 예정입니다.\n\n■재판관 9명 첫 평의…소추 쟁점 등 논의■\n\n헌법재판소가 오늘 재판관 9명 전원이 참석하는 첫 평의를 열고 조희대 대법원장 탄핵심판의 주요 쟁점과 심리 방향을 논의합니다.\n\n오는 29일 첫 변론준비기일을 앞두고 정식 재판을 위한 준비 절차에도 속도를 내고 있습니다.\n\n■'탄핵' 여론전…與 청년민심 간담회·野 현장최고위■\n\n조희대 대법원장 탄핵을 두고 여야가 여론전에 박차를 가하고 있습니다.\n\n민주당은 청년 민심 간담회와 탄핵 국민소통위원회 기자간담회를 예고했고, 국민의힘은 출근길 탄핵 기각 촉구 1인 시위에 이어 헌법재판소 앞에서 현장 최고위원회를 열기로 했습니다.\n\n■반도체주 강세에 뉴욕증시 일제 상승 마감■\n\n인공지능 관련 반도체주가 큰 폭 반등하면서 뉴욕증시 3대 지수가 일제히 상승 마감했습니다.\n\n실적 발표를 앞둔 마이크론이 8% 넘게 뛰며 전체 지수상승을 견인했습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n임혜준(junelim@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261216/MYH202612170719129El.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "임혜준",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH202612170719129El#comments",
-          "content": "■오늘까지 눈·비…찬바람에 체감온도 '뚝'■ 오늘 오전까지 전국에 5~20mm의 비가 이어지겠습니다. 강원산지에는 최고 10cm의 눈이 더 쏟아질 전망입니다. 찬 바람이 강하게 불면서 오늘 체감온도는 더 낮겠습니다. ■이 대통령, 페루 방문…19일 한미정상회담■ G20 일정을 소화한 이재명 대통령이 페루로 이동해 공식방문 일정을 소화합니다. 페루 방문을 마친 뒤엔 미국으로 다시 이동해 오는 19일 트럼프 미 대통령과 정상회담을 가질 예정입...",
-          "contentSnippet": "■오늘까지 눈·비…찬바람에 체감온도 '뚝'■ 오늘 오전까지 전국에 5~20mm의 비가 이어지겠습니다. 강원산지에는 최고 10cm의 눈이 더 쏟아질 전망입니다. 찬 바람이 강하게 불면서 오늘 체감온도는 더 낮겠습니다. ■이 대통령, 페루 방문…19일 한미정상회담■ G20 일정을 소화한 이재명 대통령이 페루로 이동해 공식방문 일정을 소화합니다. 페루 방문을 마친 뒤엔 미국으로 다시 이동해 오는 19일 트럼프 미 대통령과 정상회담을 가질 예정입...",
-          "guid": "MYH202612170719129El",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-16T22:19:13.000Z"
-        },
-        {
-          "creator": "이채연",
-          "title": "[AM-PM] 헌재, '조희대 탄핵심판' 재판관 전원 첫 평의",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261217071819I7O",
-          "pubDate": "Thu, 17 Dec 2026 07:18:19 +0900",
-          "content:encoded": "오늘(17일) 하루 주요 일정을 살펴보는 보도국 AM-PM입니다.\n\n어떤 일정이 있는지 함께 보시죠.\n\n▶ 헌재, '조희대 탄핵심판' 재판관 전원 첫 평의 (헌재)\n\n헌법재판소가 재판관 9명 전원이 참석하는 평의를 엽니다.\n\n조희대 대법원장 탄핵심판 절차 개시 뒤 첫 회의로 사건 쟁점과 법리, 심리 방향 등을 논의하는 비공개 절차로 이뤄지는데요.\n\n일부 재판관의 이해충돌 논란 등이 논의될 지 관심인 가운데, 정식 재판을 위한 준비 절차에도 속도가 붙고 있습니다.\n\n헌재는 오는 29일 첫 변론준비기일을 앞두고 조 대법원장 측과 국회 측에 22일까지 입증 계획과 증거 목록을 내라고 했습니다.\n\n▶ 페루 일정 소화 뒤 재방미…19일 한미정상회담 (남미 페루)\n\nG20 일정을 마친 이 대통령이 페루로 이동해 공식방문 일정을 소화합니다.\n\n현지시간 16일부터 1박 2일간 동포 만찬 간담회를 비롯해 정상회담을 갖고, 한미회담을 위해 다시 미국으로 돌아오는데요.\n\n한미정상회담은 우리 시간으로 오는 19일 아침 플로리다 마러라고 리조트에서 열리며, 핵추진잠수함 건조와 핵연료 농축·재처리, 전작권 전환 같은 안보 협의가 주요 의제가 될 전망입니다.\n\n▶ 한준호, 오늘 취임식…조직 운영방향 제시 (AM 10:00 정부세종청사)\n\n한준호 핸정안전부 장관이 공식 업무를 시작한지 사흘 째인 오늘 오전 10시 정부세종청사에서 공식 취임식을 엽니다.\n\n조직 운영방향과 정책 구상 등을 제시할 것으로 예상되는 가운데, 인사검증 과정에서 학력, 경력 부풀리기 논란이 불거진 만큼 조직 내부 신뢰를 확보하기 위한 메시지를 내놓을지도 주목됩니다.\n\n한 장관은 장관 임명 이후 취임식을 건너 뛴 채 연이틀 재난 대응 태세를 점검하는 현장 행보를 이어갔습니다.\n\n오늘의 주요 일정은 여기까지입니다.\n\n지금까지 보도국 AM-PM이었습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이채연(touche@yna.co.kr)",
-          "content:encodedSnippet": "오늘(17일) 하루 주요 일정을 살펴보는 보도국 AM-PM입니다.\n\n어떤 일정이 있는지 함께 보시죠.\n\n▶ 헌재, '조희대 탄핵심판' 재판관 전원 첫 평의 (헌재)\n\n헌법재판소가 재판관 9명 전원이 참석하는 평의를 엽니다.\n\n조희대 대법원장 탄핵심판 절차 개시 뒤 첫 회의로 사건 쟁점과 법리, 심리 방향 등을 논의하는 비공개 절차로 이뤄지는데요.\n\n일부 재판관의 이해충돌 논란 등이 논의될 지 관심인 가운데, 정식 재판을 위한 준비 절차에도 속도가 붙고 있습니다.\n\n헌재는 오는 29일 첫 변론준비기일을 앞두고 조 대법원장 측과 국회 측에 22일까지 입증 계획과 증거 목록을 내라고 했습니다.\n\n▶ 페루 일정 소화 뒤 재방미…19일 한미정상회담 (남미 페루)\n\nG20 일정을 마친 이 대통령이 페루로 이동해 공식방문 일정을 소화합니다.\n\n현지시간 16일부터 1박 2일간 동포 만찬 간담회를 비롯해 정상회담을 갖고, 한미회담을 위해 다시 미국으로 돌아오는데요.\n\n한미정상회담은 우리 시간으로 오는 19일 아침 플로리다 마러라고 리조트에서 열리며, 핵추진잠수함 건조와 핵연료 농축·재처리, 전작권 전환 같은 안보 협의가 주요 의제가 될 전망입니다.\n\n▶ 한준호, 오늘 취임식…조직 운영방향 제시 (AM 10:00 정부세종청사)\n\n한준호 핸정안전부 장관이 공식 업무를 시작한지 사흘 째인 오늘 오전 10시 정부세종청사에서 공식 취임식을 엽니다.\n\n조직 운영방향과 정책 구상 등을 제시할 것으로 예상되는 가운데, 인사검증 과정에서 학력, 경력 부풀리기 논란이 불거진 만큼 조직 내부 신뢰를 확보하기 위한 메시지를 내놓을지도 주목됩니다.\n\n한 장관은 장관 임명 이후 취임식을 건너 뛴 채 연이틀 재난 대응 태세를 점검하는 현장 행보를 이어갔습니다.\n\n오늘의 주요 일정은 여기까지입니다.\n\n지금까지 보도국 AM-PM이었습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이채연(touche@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261216/MYH20261217071819I7O.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "이채연",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261217071819I7O#comments",
-          "content": "오늘(17일) 하루 주요 일정을 살펴보는 보도국 AM-PM입니다. 어떤 일정이 있는지 함께 보시죠. ▶ 헌재, '조희대 탄핵심판' 재판관 전원 첫 평의 (헌재) 헌법재판소가 재판관 9명 전원이 참석하는 평의를 엽니다. 조희대 대법원장 탄핵심판 절차 개시 뒤 첫 회의로 사건 쟁점과 법리, 심리 방향 등을 논의하는 비공개 절차로 이뤄지는데요. 일부 재판관의 이해충돌 논란 등이 논의될 지 관심인 가운데, 정식 재판을 위한 준비 절차에도 속도가 ...",
-          "contentSnippet": "오늘(17일) 하루 주요 일정을 살펴보는 보도국 AM-PM입니다. 어떤 일정이 있는지 함께 보시죠. ▶ 헌재, '조희대 탄핵심판' 재판관 전원 첫 평의 (헌재) 헌법재판소가 재판관 9명 전원이 참석하는 평의를 엽니다. 조희대 대법원장 탄핵심판 절차 개시 뒤 첫 회의로 사건 쟁점과 법리, 심리 방향 등을 논의하는 비공개 절차로 이뤄지는데요. 일부 재판관의 이해충돌 논란 등이 논의될 지 관심인 가운데, 정식 재판을 위한 준비 절차에도 속도가 ...",
-          "guid": "MYH20261217071819I7O",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-16T22:18:19.000Z"
+          "isoDate": "2026-12-17T01:26:36.000Z"
         },
         {
           "creator": "장효인",
-          "title": "미 청문회서 \"中 경쟁하려면 한국·일본과 조선 협력 강화해야\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261217071655ILO",
-          "pubDate": "Thu, 17 Dec 2026 07:16:57 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261216/AKR20261217071655ILO_01_i.jpg\" alt=\"\"><span class=\"yna_title\">제이크 설리번 전 백악관 국가안보보좌관</span><span class=\"yna_caption\">[AP=연합뉴스 제공]</span><span class=\"yna_description\">[AP=연합뉴스 제공]</span></div>\n미국 의회의 대중국 전략 관련 청문회에서 중국에 대한 경쟁 우위를 확보하기 위해 한국·일본과의 조선업 협력을 강화해야 한다는 목소리가 나왔습니다.\n\n현지시간 16일 미 연방 하원 중국특위는 미중 전략 경쟁의 현주소와 향후 대응 방향을 논의하는 청문회를 열었습니다.\n\n공화당 소속 케빈 매카시 전 하원의장과 민주당 조 바이든 행정부에서 백악관 국가안보보좌관을 지낸 제이크 설리번이 증인으로 참석했습니다.\n\n설리번 전 보좌관은 \"동맹과 파트너십에 투자하는 것은 향후 우리 전략의 최우선 요소가 돼야 한다\"며 \"이는 중국이 결코 따라올 수 없는 미국의 강점\"이라고 강조했습니다.\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261216/AKR20261217071655ILO_02_i.jpg\" alt=\"\"><span class=\"yna_title\">케빈 매카시 전 하원의장</span><span class=\"yna_caption\">[AP=연합뉴스 제공]</span><span class=\"yna_description\">[AP=연합뉴스 제공]</span></div>\n매카시 전 의장도 설리번 전 보좌관의 발언에 공감하면서 \"동맹국들은 특히 선박 등의 생산 역량을 갖추고 있다\"며 \"바로 이런 분야에서 우리가 한국 및 일본과 협력해야 한다\"고 밝혔습니다.\n\n이어 \"그들은 선박을 더 빨리 건조하기도 한다\"며 \"이러한 역량을 결합하면 (중국과) 경쟁할 수 있다\"고 덧붙였습니다.\n\n설리번 전 보좌관은 미국이 희토류와 의약품 원료 등에서 중국에 의존하는 상황을 지적하면서 미국 자체의 제조업 기반 강화와 동맹국과의 산업 협력을 병행해야 한다고 말했습니다.\n\n그는 \"우리가 모든 것을 생산할 필요는 없다\"며 \"동맹국들도 역동적이고 생산적인 산업 기반을 갖춰야 하며 우리는 그들과 협력할 수 있다. 조선업이 그 좋은 사례\"라고 했습니다.\n\n트럼프 행정부가 한국 등 핵심 동맹국에까지 첨단 인공지능(AI) 기술에 대한 수출 통제를 적용하는 것이 오히려 이들 국가의 중국 기술 이용을 부추길 수 있다는 지적도 나왔습니다.\n\n설리번 전 보좌관은 중국의 미국 동맹 약화 시도에 관한 한국계 영 김 하원의원의 질의에 \"동맹국들은 어느 정도 위험을 분산해야 한다고 생각하고 있다\"며 \"그 이유 중 하나는 과거만큼 미국을 신뢰할 수 없다는 우려 때문\"이라고 답했습니다.\n\n그러면서 트럼프 행정부가 미국 AI 기업 앤트로픽의 첨단 AI 모델인 '페이블'에 대한 수출 통제를 가장 가까운 동맹국들에까지 적용했던 것을 사례로 들었습니다.\n\n앞서 트럼프 행정부는 지난 6월 안보상 우려를 이유로 앤트로픽의 AI 모델인 페이블과 미토스에 대한 수출 통제에 나섰다가 18일 만에 해당 조치를 해제했습니다.\n\n설리번 전 보좌관은 \"단 한 번의 서명으로 유럽 국가들과 일본, 한국이 첨단 AI 역량에 접근할 수 없게 됐다\"며 \"이들 국가는 '미국의 AI 모델에 의존할 수 없다면 대신 중국의 오픈웨이트(가중치 공개형) 모델을 이용해야 하는 것 아닌가'라고 생각하게 될 것\"이라고 말했습니다.\n\n#미중경쟁 #조선업\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장효인(hijang@yna.co.kr)",
-          "content:encodedSnippet": "제이크 설리번 전 백악관 국가안보보좌관[AP=연합뉴스 제공][AP=연합뉴스 제공]\n케빈 매카시 전 하원의장[AP=연합뉴스 제공][AP=연합뉴스 제공]\n매카시 전 의장도 설리번 전 보좌관의 발언에 공감하면서 \"동맹국들은 특히 선박 등의 생산 역량을 갖추고 있다\"며 \"바로 이런 분야에서 우리가 한국 및 일본과 협력해야 한다\"고 밝혔습니다.\n\n이어 \"그들은 선박을 더 빨리 건조하기도 한다\"며 \"이러한 역량을 결합하면 (중국과) 경쟁할 수 있다\"고 덧붙였습니다.\n\n설리번 전 보좌관은 미국이 희토류와 의약품 원료 등에서 중국에 의존하는 상황을 지적하면서 미국 자체의 제조업 기반 강화와 동맹국과의 산업 협력을 병행해야 한다고 말했습니다.\n\n그는 \"우리가 모든 것을 생산할 필요는 없다\"며 \"동맹국들도 역동적이고 생산적인 산업 기반을 갖춰야 하며 우리는 그들과 협력할 수 있다. 조선업이 그 좋은 사례\"라고 했습니다.\n\n트럼프 행정부가 한국 등 핵심 동맹국에까지 첨단 인공지능(AI) 기술에 대한 수출 통제를 적용하는 것이 오히려 이들 국가의 중국 기술 이용을 부추길 수 있다는 지적도 나왔습니다.\n\n설리번 전 보좌관은 중국의 미국 동맹 약화 시도에 관한 한국계 영 김 하원의원의 질의에 \"동맹국들은 어느 정도 위험을 분산해야 한다고 생각하고 있다\"며 \"그 이유 중 하나는 과거만큼 미국을 신뢰할 수 없다는 우려 때문\"이라고 답했습니다.\n\n그러면서 트럼프 행정부가 미국 AI 기업 앤트로픽의 첨단 AI 모델인 '페이블'에 대한 수출 통제를 가장 가까운 동맹국들에까지 적용했던 것을 사례로 들었습니다.\n\n앞서 트럼프 행정부는 지난 6월 안보상 우려를 이유로 앤트로픽의 AI 모델인 페이블과 미토스에 대한 수출 통제에 나섰다가 18일 만에 해당 조치를 해제했습니다.\n\n설리번 전 보좌관은 \"단 한 번의 서명으로 유럽 국가들과 일본, 한국이 첨단 AI 역량에 접근할 수 없게 됐다\"며 \"이들 국가는 '미국의 AI 모델에 의존할 수 없다면 대신 중국의 오픈웨이트(가중치 공개형) 모델을 이용해야 하는 것 아닌가'라고 생각하게 될 것\"이라고 말했습니다.\n\n#미중경쟁 #조선업\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장효인(hijang@yna.co.kr)",
+          "title": "반토막난 비트코인…\"주요 자산군 중 수익률 최악\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261217102404Us9",
+          "pubDate": "Thu, 17 Dec 2026 10:24:05 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261217/AKR20261217102404Us9_01_i.jpg\" alt=\"\"><span class=\"yna_title\">비트코인</span><span class=\"yna_caption\">[연합뉴스 자료사진 제공]</span><span class=\"yna_description\">[연합뉴스 자료사진 제공]</span></div>\n암호화폐 대장주 격인 비트코인이 전통적 자산보다 더 나쁜 성적으로 올 한 해를 마감하고 있습니다.\n\n그동안 '디지털 금'으로 불렸던 불확실성 헤지 수단이 '탄광 속 카나리아'로 전락한 모습입니다.\n\n블룸버그 통신에 따르면 비트코인 가격은 현지시간 16일 한때 6%까지 하락하며 4만 3,900달러 선에서 거래됐습니다.\n\n지난해 10월 기록한 사상 최고점인 12만 6천 달러에서 약 65% 떨어진 수치입니다.\n\n올해 초 8만 7,647달러와 비교해서도 50% 정도 급락해 반토막이 난 것으로, 3년 만의 최저 수준입니다.\n\n올해는 이란 전쟁과 도널드 트럼프 미국 대통령의 관세 정책, 금리 상승, 인공지능(AI) 거품 우려 등이 겹치며 세계 시장이 크게 요동쳤습니다.\n\n그럼에도 주요 투자 대상 가운데 비트코인만큼 부진한 성적을 낸 자산은 드뭅니다.\n\n가장 큰 변동성을 겪은 금값도 15% 하락에 머무르며 비트코인보다 훨씬 양호한 성적을 거뒀습니다.\n\n가상자산 세무 플랫폼 코인리의 로빈 싱 최고경영자(CEO)는 \"보안 우려가 여전히 투자 심리를 짓누른다\"며 \"새해까지 비트코인 매도세가 이어질 위험이 있다\"고 전망했습니다.\n\n웨이브 디지털 애셋의 라지브 소니 국제 포트폴리오 운용 책임자는 \"이제 비트코인은 불확실성 헤지 수단이라기보다 위험 회피·선호 심리를 조기에 보여주는 지표로 작동한다\"고 분석했습니다.\n\n가상자산 시장 전체도 크게 위축됐습니다.\n\n코인게코 집계에 따르면 올해 전체 가상자산 시가총액에서 1조 3천억 달러 이상이 증발했습니다.\n\n#비트코인 #암호화폐 #가상자산\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장효인(hijang@yna.co.kr)",
+          "content:encodedSnippet": "비트코인[연합뉴스 자료사진 제공][연합뉴스 자료사진 제공]\n암호화폐 대장주 격인 비트코인이 전통적 자산보다 더 나쁜 성적으로 올 한 해를 마감하고 있습니다.\n\n그동안 '디지털 금'으로 불렸던 불확실성 헤지 수단이 '탄광 속 카나리아'로 전락한 모습입니다.\n\n블룸버그 통신에 따르면 비트코인 가격은 현지시간 16일 한때 6%까지 하락하며 4만 3,900달러 선에서 거래됐습니다.\n\n지난해 10월 기록한 사상 최고점인 12만 6천 달러에서 약 65% 떨어진 수치입니다.\n\n올해 초 8만 7,647달러와 비교해서도 50% 정도 급락해 반토막이 난 것으로, 3년 만의 최저 수준입니다.\n\n올해는 이란 전쟁과 도널드 트럼프 미국 대통령의 관세 정책, 금리 상승, 인공지능(AI) 거품 우려 등이 겹치며 세계 시장이 크게 요동쳤습니다.\n\n그럼에도 주요 투자 대상 가운데 비트코인만큼 부진한 성적을 낸 자산은 드뭅니다.\n\n가장 큰 변동성을 겪은 금값도 15% 하락에 머무르며 비트코인보다 훨씬 양호한 성적을 거뒀습니다.\n\n가상자산 세무 플랫폼 코인리의 로빈 싱 최고경영자(CEO)는 \"보안 우려가 여전히 투자 심리를 짓누른다\"며 \"새해까지 비트코인 매도세가 이어질 위험이 있다\"고 전망했습니다.\n\n웨이브 디지털 애셋의 라지브 소니 국제 포트폴리오 운용 책임자는 \"이제 비트코인은 불확실성 헤지 수단이라기보다 위험 회피·선호 심리를 조기에 보여주는 지표로 작동한다\"고 분석했습니다.\n\n가상자산 시장 전체도 크게 위축됐습니다.\n\n코인게코 집계에 따르면 올해 전체 가상자산 시가총액에서 1조 3천억 달러 이상이 증발했습니다.\n\n#비트코인 #암호화폐 #가상자산\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장효인(hijang@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261216/AKR20261217071655ILO_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261217/AKR20261217102404Us9_01_i.jpg",
             "type": "image/jpeg"
           },
           "dc:creator": "장효인",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261217071655ILO#comments",
-          "content": "제이크 설리번 전 백악관 국가안보보좌관[AP=연합뉴스 제공][AP=연합뉴스 제공] 미국 의회의 대중국 전략 관련 청문회에서 중국에 대한 경쟁 우위를 확보하기 위해 한국·일본과의 조선업 협력을 강화해야 한다는 목소리가 나왔습니다. 현지시간 16일 미 연방 하원 중국특위는 미중 전략 경쟁의 현주소와 향후 대응 방향을 논의하는 청문회를 열었습니다. 공화당 소속 케빈 매카시 전 하원의장과 민주당 조 바이든 행정부에서 백악관 국가안보보좌관을 지낸 ...",
-          "contentSnippet": "제이크 설리번 전 백악관 국가안보보좌관[AP=연합뉴스 제공][AP=연합뉴스 제공] 미국 의회의 대중국 전략 관련 청문회에서 중국에 대한 경쟁 우위를 확보하기 위해 한국·일본과의 조선업 협력을 강화해야 한다는 목소리가 나왔습니다. 현지시간 16일 미 연방 하원 중국특위는 미중 전략 경쟁의 현주소와 향후 대응 방향을 논의하는 청문회를 열었습니다. 공화당 소속 케빈 매카시 전 하원의장과 민주당 조 바이든 행정부에서 백악관 국가안보보좌관을 지낸 ...",
-          "guid": "AKR20261217071655ILO",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261217102404Us9#comments",
+          "content": "비트코인[연합뉴스 자료사진 제공][연합뉴스 자료사진 제공] 암호화폐 대장주 격인 비트코인이 전통적 자산보다 더 나쁜 성적으로 올 한 해를 마감하고 있습니다. 그동안 '디지털 금'으로 불렸던 불확실성 헤지 수단이 '탄광 속 카나리아'로 전락한 모습입니다. 블룸버그 통신에 따르면 비트코인 가격은 현지시간 16일 한때 6%까지 하락하며 4만 3,900달러 선에서 거래됐습니다. 지난해 10월 기록한 사상 최고점인 12만 6천 달러에서 약 65% ...",
+          "contentSnippet": "비트코인[연합뉴스 자료사진 제공][연합뉴스 자료사진 제공] 암호화폐 대장주 격인 비트코인이 전통적 자산보다 더 나쁜 성적으로 올 한 해를 마감하고 있습니다. 그동안 '디지털 금'으로 불렸던 불확실성 헤지 수단이 '탄광 속 카나리아'로 전락한 모습입니다. 블룸버그 통신에 따르면 비트코인 가격은 현지시간 16일 한때 6%까지 하락하며 4만 3,900달러 선에서 거래됐습니다. 지난해 10월 기록한 사상 최고점인 12만 6천 달러에서 약 65% ...",
+          "guid": "AKR20261217102404Us9",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-16T22:16:57.000Z"
+          "isoDate": "2026-12-17T01:24:05.000Z"
         },
         {
-          "creator": "노수미",
-          "title": "[날씨] 오전까지 전국 비, 강원 눈…비 그치고 내일 기온 '뚝'",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261217071543PO0",
-          "pubDate": "Thu, 17 Dec 2026 07:15:45 +0900",
-          "content:encoded": "[앵커]\n\n전국에 내리는 비는 오전까지 이어지겠고, 강원에는 낮까지 눈이 더 내리겠습니다.\n\n비와 눈이 그친 뒤, 내일은 기온이 영하권으로 뚝 떨어질 텐데요.\n\n자세한 날씨는 기상캐스터 연결해 알아보겠습니다.\n\n양윤진 캐스터!\n\n[캐스터]\n\n겨울답지 않게 비 오는 날이 많은 요즘이죠.\n\n지금 서울의 비는 그치고 약한 빗방울만 떨어지는데요.\n\n어제서부터 오늘도 비가 이어지는 곳이 있어 아침 출근길까지는 우산 챙기셔야겠고요.\n\n빗길과 눈길 미끄럼 사고에 주의가 필요합니다.\n\n이번 비는 오전이면 그치겠습니다.\n\n대부분 지역에 5mm 미만, 강원은 최대 10mm 더 내리겠습니다.\n\n기온이 낮은 일부 내륙과 산지로는 눈이 내리고 있습니다.\n\n특히, 대설주의보가 발령 중인 강원에는 낮까지 산간 지역에 3~10cm, 내륙 지역에 2~7cm가 더 내려 쌓이겠습니다.\n\n비와 눈이 그치고 늦은 오후부터는 날이 차츰 맑아지겠습니다.\n\n날은 종일 쌀쌀하겠습니다.\n\n현재 이 시각 서울 4도, 광주 6.4도로 출발하고 있고요, 한낮엔 서울 6도, 춘천 4도, 대구 9도 예상됩니다.\n\n비구름이 물러간 자리에는 찬 공기가 밀려 내려와 내일부터 추워지겠습니다.\n\n전국 대부분 지역의 아침 기온이 영하로 떨어지겠고, 주말엔 서울 영하 4도까지 내려가면서 이맘때 겨울 추위가 이어지겠습니다.\n\n최근 평년보다 포근했다가 갑자기 추워지는 만큼, 추위 대비 잘 해주셔야겠습니다.\n\n지금까지 날씨 전해드렸습니다.\n\n(양윤진 기상캐스터)\n\n[현장연결 김태현]\n\n#날씨 #눈 #전국비 #내일기온뚝 #강원대설주의보\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n노수미(luxiumei88@yna.co.kr)",
-          "content:encodedSnippet": "[앵커]\n\n전국에 내리는 비는 오전까지 이어지겠고, 강원에는 낮까지 눈이 더 내리겠습니다.\n\n비와 눈이 그친 뒤, 내일은 기온이 영하권으로 뚝 떨어질 텐데요.\n\n자세한 날씨는 기상캐스터 연결해 알아보겠습니다.\n\n양윤진 캐스터!\n\n[캐스터]\n\n겨울답지 않게 비 오는 날이 많은 요즘이죠.\n\n지금 서울의 비는 그치고 약한 빗방울만 떨어지는데요.\n\n어제서부터 오늘도 비가 이어지는 곳이 있어 아침 출근길까지는 우산 챙기셔야겠고요.\n\n빗길과 눈길 미끄럼 사고에 주의가 필요합니다.\n\n이번 비는 오전이면 그치겠습니다.\n\n대부분 지역에 5mm 미만, 강원은 최대 10mm 더 내리겠습니다.\n\n기온이 낮은 일부 내륙과 산지로는 눈이 내리고 있습니다.\n\n특히, 대설주의보가 발령 중인 강원에는 낮까지 산간 지역에 3~10cm, 내륙 지역에 2~7cm가 더 내려 쌓이겠습니다.\n\n비와 눈이 그치고 늦은 오후부터는 날이 차츰 맑아지겠습니다.\n\n날은 종일 쌀쌀하겠습니다.\n\n현재 이 시각 서울 4도, 광주 6.4도로 출발하고 있고요, 한낮엔 서울 6도, 춘천 4도, 대구 9도 예상됩니다.\n\n비구름이 물러간 자리에는 찬 공기가 밀려 내려와 내일부터 추워지겠습니다.\n\n전국 대부분 지역의 아침 기온이 영하로 떨어지겠고, 주말엔 서울 영하 4도까지 내려가면서 이맘때 겨울 추위가 이어지겠습니다.\n\n최근 평년보다 포근했다가 갑자기 추워지는 만큼, 추위 대비 잘 해주셔야겠습니다.\n\n지금까지 날씨 전해드렸습니다.\n\n(양윤진 기상캐스터)\n\n[현장연결 김태현]\n\n#날씨 #눈 #전국비 #내일기온뚝 #강원대설주의보\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n노수미(luxiumei88@yna.co.kr)",
+          "creator": "정호진",
+          "title": "정점식 \"대법원장 탄핵이 민주당 단합대회 행사인가\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261217102354PYD",
+          "pubDate": "Thu, 17 Dec 2026 10:23:56 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261217/AKR20261217102354PYD_01_i.jpg\" alt=\"\"><span class=\"yna_title\">국민의힘 정점식 원내대표</span><span class=\"yna_caption\">[연합뉴스 자료사진]</span><span class=\"yna_description\">[연합뉴스 자료사진]</span></div>\n더불어민주당 정청래 전 대표가 '당내 통합을 위해 조희대 대법원장 탄핵을 추진했다'는 취지로 발언을 한 것을 두고 국민의힘 정점식 원내대표는 \"탄핵이 민주당 단합대회, 레크리에이션 행사인가\"라고 비판했습니다.\n\n정 원내대표는 오늘(17일) 서울 종로구 헌법재판소 앞에서 연 국민의힘 현장 최고위원회의에서 \"더불어민주당 정청래 전 대표가 민주당의 통합 분위기를 위해 탄핵 소추를 강하게 주장했다고 실토했다\"며 이 같이 밝혔습니다.\n\n그러면서 \"앞으로 민주당 내부 갈등이 있을 때마다 탄핵을 남발하며 헌정 질서를 파괴하겠다는 선언이나 다름없다. 민주당은 자타공인 위헌 정당\"이라고 날을 세웠습니다.\n\n이어 \"이따위 탄핵이 인용된다면 앞으로 권력은 마음대로 법관을 쥐고 흔들 수 있게 된다\"며 \"민주당의 탄핵소추안은 권력이 사법부에 내미는 노비 문서\"라고 지적했습니다.\n\n앞서 정청래 전 대표는 어제(16일) 한 유튜브 방송에 출연해 \"통합행보를 하려면 당원들이나 당의 의원들이 같이 할 수 있는 무언가가 있어야 한다\"며 \"저는 그게 조희대 탄핵과 조국혁신당과의 합당이라고 봤다\"고 말한 바 있습니다.\n\n한편 정 원내대표는 헌법재판소를 향해 \"탄핵 기각을 기대한다\"고도 말했습니다.\n\n그는 \"최근 이재명 대통령의 지지율이 20%대로 급락했다. 탈옥 설계를 위한 대법원장 불법 탄핵에 전 국민이 분노하고 있다\"며 \"국민은 명백하게 기각을 요구하고 있다. 부디 헌법 재판관들이 양심에 따라 신속히 탄핵을 기각해주길 기대한다\"고 전했습니다.\n\n이어 \"무엇보다 헌재는 문재인 전 대통령 유튜브에 출연해 윤석열 전 대통령에 대한 탄핵 심판을 회고하면서 '나를 임명해 놓고 왜 못 믿었느냐'는 방담을 한 문형배 전 헌법재판관을 반면교사로 삼길 바란다\"며 \"헌법재판관 그 누구라도 문형배 전 헌재 소장 대행처럼 권력을 추종하고 진영 논리에 경도됐던 우를 범하지 말아야 한다\"고 덧붙였습니다.\n\n#정점식 #국민의힘 #정청래 #조희대 #대법원장 #탄핵\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정호진(hojeans@yna.co.kr)",
+          "content:encodedSnippet": "국민의힘 정점식 원내대표[연합뉴스 자료사진][연합뉴스 자료사진]\n더불어민주당 정청래 전 대표가 '당내 통합을 위해 조희대 대법원장 탄핵을 추진했다'는 취지로 발언을 한 것을 두고 국민의힘 정점식 원내대표는 \"탄핵이 민주당 단합대회, 레크리에이션 행사인가\"라고 비판했습니다.\n\n정 원내대표는 오늘(17일) 서울 종로구 헌법재판소 앞에서 연 국민의힘 현장 최고위원회의에서 \"더불어민주당 정청래 전 대표가 민주당의 통합 분위기를 위해 탄핵 소추를 강하게 주장했다고 실토했다\"며 이 같이 밝혔습니다.\n\n그러면서 \"앞으로 민주당 내부 갈등이 있을 때마다 탄핵을 남발하며 헌정 질서를 파괴하겠다는 선언이나 다름없다. 민주당은 자타공인 위헌 정당\"이라고 날을 세웠습니다.\n\n이어 \"이따위 탄핵이 인용된다면 앞으로 권력은 마음대로 법관을 쥐고 흔들 수 있게 된다\"며 \"민주당의 탄핵소추안은 권력이 사법부에 내미는 노비 문서\"라고 지적했습니다.\n\n앞서 정청래 전 대표는 어제(16일) 한 유튜브 방송에 출연해 \"통합행보를 하려면 당원들이나 당의 의원들이 같이 할 수 있는 무언가가 있어야 한다\"며 \"저는 그게 조희대 탄핵과 조국혁신당과의 합당이라고 봤다\"고 말한 바 있습니다.\n\n한편 정 원내대표는 헌법재판소를 향해 \"탄핵 기각을 기대한다\"고도 말했습니다.\n\n그는 \"최근 이재명 대통령의 지지율이 20%대로 급락했다. 탈옥 설계를 위한 대법원장 불법 탄핵에 전 국민이 분노하고 있다\"며 \"국민은 명백하게 기각을 요구하고 있다. 부디 헌법 재판관들이 양심에 따라 신속히 탄핵을 기각해주길 기대한다\"고 전했습니다.\n\n이어 \"무엇보다 헌재는 문재인 전 대통령 유튜브에 출연해 윤석열 전 대통령에 대한 탄핵 심판을 회고하면서 '나를 임명해 놓고 왜 못 믿었느냐'는 방담을 한 문형배 전 헌법재판관을 반면교사로 삼길 바란다\"며 \"헌법재판관 그 누구라도 문형배 전 헌재 소장 대행처럼 권력을 추종하고 진영 논리에 경도됐던 우를 범하지 말아야 한다\"고 덧붙였습니다.\n\n#정점식 #국민의힘 #정청래 #조희대 #대법원장 #탄핵\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정호진(hojeans@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261216/MYH20261217071543PO0.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261217/AKR20261217102354PYD_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "노수미",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261217071543PO0#comments",
-          "content": "[앵커] 전국에 내리는 비는 오전까지 이어지겠고, 강원에는 낮까지 눈이 더 내리겠습니다. 비와 눈이 그친 뒤, 내일은 기온이 영하권으로 뚝 떨어질 텐데요. 자세한 날씨는 기상캐스터 연결해 알아보겠습니다. 양윤진 캐스터! [캐스터] 겨울답지 않게 비 오는 날이 많은 요즘이죠. 지금 서울의 비는 그치고 약한 빗방울만 떨어지는데요. 어제서부터 오늘도 비가 이어지는 곳이 있어 아침 출근길까지는 우산 챙기셔야겠고요. 빗길과 눈길 미끄럼 사고에 주의...",
-          "contentSnippet": "[앵커] 전국에 내리는 비는 오전까지 이어지겠고, 강원에는 낮까지 눈이 더 내리겠습니다. 비와 눈이 그친 뒤, 내일은 기온이 영하권으로 뚝 떨어질 텐데요. 자세한 날씨는 기상캐스터 연결해 알아보겠습니다. 양윤진 캐스터! [캐스터] 겨울답지 않게 비 오는 날이 많은 요즘이죠. 지금 서울의 비는 그치고 약한 빗방울만 떨어지는데요. 어제서부터 오늘도 비가 이어지는 곳이 있어 아침 출근길까지는 우산 챙기셔야겠고요. 빗길과 눈길 미끄럼 사고에 주의...",
-          "guid": "MYH20261217071543PO0",
+          "dc:creator": "정호진",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261217102354PYD#comments",
+          "content": "국민의힘 정점식 원내대표[연합뉴스 자료사진][연합뉴스 자료사진] 더불어민주당 정청래 전 대표가 '당내 통합을 위해 조희대 대법원장 탄핵을 추진했다'는 취지로 발언을 한 것을 두고 국민의힘 정점식 원내대표는 \"탄핵이 민주당 단합대회, 레크리에이션 행사인가\"라고 비판했습니다. 정 원내대표는 오늘(17일) 서울 종로구 헌법재판소 앞에서 연 국민의힘 현장 최고위원회의에서 \"더불어민주당 정청래 전 대표가 민주당의 통합 분위기를 위해 탄핵 소추를 강...",
+          "contentSnippet": "국민의힘 정점식 원내대표[연합뉴스 자료사진][연합뉴스 자료사진] 더불어민주당 정청래 전 대표가 '당내 통합을 위해 조희대 대법원장 탄핵을 추진했다'는 취지로 발언을 한 것을 두고 국민의힘 정점식 원내대표는 \"탄핵이 민주당 단합대회, 레크리에이션 행사인가\"라고 비판했습니다. 정 원내대표는 오늘(17일) 서울 종로구 헌법재판소 앞에서 연 국민의힘 현장 최고위원회의에서 \"더불어민주당 정청래 전 대표가 민주당의 통합 분위기를 위해 탄핵 소추를 강...",
+          "guid": "AKR20261217102354PYD",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-16T22:15:45.000Z"
+          "isoDate": "2026-12-17T01:23:56.000Z"
         },
         {
-          "creator": "우준성",
-          "title": "김정은, 핵무기기지 이어 군수공장 시찰…생산능력 확대 지시",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261217070009ZQo",
-          "pubDate": "Thu, 17 Dec 2026 07:00:11 +0900",
-          "content:encoded": "\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261216/AKR20261217070009ZQo_01_i.jpg\" alt=\"\"><span class=\"yna_title\">김정은, 군수공장 시찰</span><span class=\"yna_caption\">(평양 조선중앙통신=연합뉴스) 김정은 북한 국무위원장이 지난 16~18일 중요 군수공업기업소들의 생산 실태를 료해(점검)했다고 조선중앙통신이 19일 보도했다. 2026.9.19\n[국내에서만 사용가능. 재배포 금지. For Use Only in the Republic of Korea. No Redistribution] nkphoto@yna.co.kr</span><span class=\"yna_description\">(평양 조선중앙통신=연합뉴스) 김정은 북한 국무위원장이 지난 16~18일 중요 군수공업기업소들의 생산 실태를 료해(점검)했다고 조선중앙통신이 19일 보도했다. 2026.9.19\n[국내에서만 사용가능. 재배포 금지. For Use Only in the Republic of Korea. No Redistribution] nkphoto@yna.co.kr</span></div>\n김정은 북한 국무위원장이 주요 군수공장을 방문해 군수물자 생산능력 확대와 품질관리 강화를 주문했습니다.\n\n조선중앙통신은 어제(16일) 김 위원장이 전날 노동당과 군수공업 부문 간부들을 대동하고 제2경제위원회 산하 주요 군수공업기업소를 시찰했다고 보도했습니다.\n\n김 위원장은 해당 기업소가 \"생산공정들의 현대화 수준을 혁신적인 높이에 올렸다\"면서 \"방대한 군수생산 과제들의 완벽한 집행으로 무력 발전에 커다란 공헌을 하고 있다\"고 평가했습니다.\n\n김 위원장은 품질관리를 강조하면서 \"군수공업 부문에서 첨단화된 새 세기 국방공업구조를 확립하고, 중요지표들의 생산능력을 부단히 확대하기 위한 계획사업들을 과학적으로 타산해 적극 실현해 나가야 한다\"며 생산력 확대를 주문했습니다.\n\n또 해당 기업소의 내년도 생산계획을 제시하고 주요 과업을 부여했습니다.\n\n다만 김 위원장이 방문한 군수공장의 구체적인 명칭과 위치는 공개되지 않았습니다.\n\n지난 14일 핵무기기지를 방문한 김 위원장은 이달 하순 예정된 노동당 전원회의를 앞두고 엿새 연속 공개 행보를 이어가고 있습니다.\n\n올해 국정 성과를 부각하는 동시에 국방력 강화 의지를 드러내려는 행보로 풀이됩니다.\n\n#김정은 #북한 #군수공장\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n우준성(Spaceship@yna.co.kr)",
-          "content:encodedSnippet": "김정은, 군수공장 시찰(평양 조선중앙통신=연합뉴스) 김정은 북한 국무위원장이 지난 16~18일 중요 군수공업기업소들의 생산 실태를 료해(점검)했다고 조선중앙통신이 19일 보도했다. 2026.9.19\n[국내에서만 사용가능. 재배포 금지. For Use Only in the Republic of Korea. No Redistribution] nkphoto@yna.co.kr(평양 조선중앙통신=연합뉴스) 김정은 북한 국무위원장이 지난 16~18일 중요 군수공업기업소들의 생산 실태를 료해(점검)했다고 조선중앙통신이 19일 보도했다. 2026.9.19\n[국내에서만 사용가능. 재배포 금지. For Use Only in the Republic of Korea. No Redistribution] nkphoto@yna.co.kr\n김정은 북한 국무위원장이 주요 군수공장을 방문해 군수물자 생산능력 확대와 품질관리 강화를 주문했습니다.\n\n조선중앙통신은 어제(16일) 김 위원장이 전날 노동당과 군수공업 부문 간부들을 대동하고 제2경제위원회 산하 주요 군수공업기업소를 시찰했다고 보도했습니다.\n\n김 위원장은 해당 기업소가 \"생산공정들의 현대화 수준을 혁신적인 높이에 올렸다\"면서 \"방대한 군수생산 과제들의 완벽한 집행으로 무력 발전에 커다란 공헌을 하고 있다\"고 평가했습니다.\n\n김 위원장은 품질관리를 강조하면서 \"군수공업 부문에서 첨단화된 새 세기 국방공업구조를 확립하고, 중요지표들의 생산능력을 부단히 확대하기 위한 계획사업들을 과학적으로 타산해 적극 실현해 나가야 한다\"며 생산력 확대를 주문했습니다.\n\n또 해당 기업소의 내년도 생산계획을 제시하고 주요 과업을 부여했습니다.\n\n다만 김 위원장이 방문한 군수공장의 구체적인 명칭과 위치는 공개되지 않았습니다.\n\n지난 14일 핵무기기지를 방문한 김 위원장은 이달 하순 예정된 노동당 전원회의를 앞두고 엿새 연속 공개 행보를 이어가고 있습니다.\n\n올해 국정 성과를 부각하는 동시에 국방력 강화 의지를 드러내려는 행보로 풀이됩니다.\n\n#김정은 #북한 #군수공장\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n우준성(Spaceship@yna.co.kr)",
+          "creator": "박준혁",
+          "title": "장동혁 \"헌법·양심 따라 조희대 탄핵안 즉시 기각\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR202612171023230ma",
+          "pubDate": "Thu, 17 Dec 2026 10:23:26 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261217/AKR202612171023230ma_01_i.jpg\" alt=\"\"><span class=\"yna_title\">국민의힘 장동혁 대표 (가운데)</span><span class=\"yna_caption\">[연합뉴스 제공]</span><span class=\"yna_description\">[연합뉴스 제공]</span></div>\n국민의힘 장동혁 대표는 여권 주도로 처리된 조희대 대법원장 탄핵소추안과 관련해 \"헌법재판소는 당당하게 조 대법원장 탄핵안에 대해 즉시 기각 결정을 함으로써 헌재가 오로지 헌법과 양심에 따라 재판한다는 것을 국민 앞에 보여야 할 것\"이라고 촉구했습니다.\n\n장 대표는 오늘(17일) 서울 종로구 헌법재판소 앞에서 연 현장 최고위원회의에서 \"많은 국민이 이번에도 헌재가 정치적 고려를 하면서 조 대법원장 임기가 끝나길 기다리지 않을까 우려하고 있다\"며 이같이 말했습니다.\n\n그는 문형배 전 헌재 소장의 '헌법재판관 설득' 발언을 비판하며 \"제발 많은 국민이 지금 우려하는 것이 기우에 불과하다는 결론으로 끝나길 바란다\"고 덧붙였습니다.\n\n또 민주당 정청래 전 대표의 탄핵 관련 발언을 언급하며 \"민주당이 밀어붙인 대법원장 탄핵이 내부 단속용이라는 걸 국민 앞에서 스스로 인정한 것\"이라고 지적했습니다.\n\n앞서 정 전 대표는 어제 한 유튜브 방송에서 \"탄핵소추안이 헌재에서 인용 안 돼도 당 분위기 일신에 좋겠다고 생각했다\"고 언급했습니다.\n\n이어 \"민주당이 주최한 외신기자 간담회에서 한 외신 기자는 '들으면 들을수록 정치 보복용 탄핵이라는 생각이 든다'고 했다. 우리 국민 생각도 이와 다르지 않을 것이며 국제 사회의 인식도 이와 크게 다르지 않다\"며 \"이 대통령과 민주당만 딴 세상에 살고 있다\"고 꼬집었습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박준혁(baktoyou@yna.co.kr)",
+          "content:encodedSnippet": "국민의힘 장동혁 대표 (가운데)[연합뉴스 제공][연합뉴스 제공]\n국민의힘 장동혁 대표는 여권 주도로 처리된 조희대 대법원장 탄핵소추안과 관련해 \"헌법재판소는 당당하게 조 대법원장 탄핵안에 대해 즉시 기각 결정을 함으로써 헌재가 오로지 헌법과 양심에 따라 재판한다는 것을 국민 앞에 보여야 할 것\"이라고 촉구했습니다.\n\n장 대표는 오늘(17일) 서울 종로구 헌법재판소 앞에서 연 현장 최고위원회의에서 \"많은 국민이 이번에도 헌재가 정치적 고려를 하면서 조 대법원장 임기가 끝나길 기다리지 않을까 우려하고 있다\"며 이같이 말했습니다.\n\n그는 문형배 전 헌재 소장의 '헌법재판관 설득' 발언을 비판하며 \"제발 많은 국민이 지금 우려하는 것이 기우에 불과하다는 결론으로 끝나길 바란다\"고 덧붙였습니다.\n\n또 민주당 정청래 전 대표의 탄핵 관련 발언을 언급하며 \"민주당이 밀어붙인 대법원장 탄핵이 내부 단속용이라는 걸 국민 앞에서 스스로 인정한 것\"이라고 지적했습니다.\n\n앞서 정 전 대표는 어제 한 유튜브 방송에서 \"탄핵소추안이 헌재에서 인용 안 돼도 당 분위기 일신에 좋겠다고 생각했다\"고 언급했습니다.\n\n이어 \"민주당이 주최한 외신기자 간담회에서 한 외신 기자는 '들으면 들을수록 정치 보복용 탄핵이라는 생각이 든다'고 했다. 우리 국민 생각도 이와 다르지 않을 것이며 국제 사회의 인식도 이와 크게 다르지 않다\"며 \"이 대통령과 민주당만 딴 세상에 살고 있다\"고 꼬집었습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n박준혁(baktoyou@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261216/AKR20261217070009ZQo_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261217/AKR202612171023230ma_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "우준성",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261217070009ZQo#comments",
-          "content": "김정은, 군수공장 시찰(평양 조선중앙통신=연합뉴스) 김정은 북한 국무위원장이 지난 16~18일 중요 군수공업기업소들의 생산 실태를 료해(점검)했다고 조선중앙통신이 19일 보도했다. 2026.9.19 [국내에서만 사용가능. 재배포 금지. For Use Only in the Republic of Korea. No Redistribution] nkphoto@yna.co.kr(평양 조선중앙통신=연합뉴스) 김정은 북한 국무위원장이 지난 16~18일...",
-          "contentSnippet": "김정은, 군수공장 시찰(평양 조선중앙통신=연합뉴스) 김정은 북한 국무위원장이 지난 16~18일 중요 군수공업기업소들의 생산 실태를 료해(점검)했다고 조선중앙통신이 19일 보도했다. 2026.9.19 [국내에서만 사용가능. 재배포 금지. For Use Only in the Republic of Korea. No Redistribution] nkphoto@yna.co.kr(평양 조선중앙통신=연합뉴스) 김정은 북한 국무위원장이 지난 16~18일...",
-          "guid": "AKR20261217070009ZQo",
+          "dc:creator": "박준혁",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR202612171023230ma#comments",
+          "content": "국민의힘 장동혁 대표 (가운데)[연합뉴스 제공][연합뉴스 제공] 국민의힘 장동혁 대표는 여권 주도로 처리된 조희대 대법원장 탄핵소추안과 관련해 \"헌법재판소는 당당하게 조 대법원장 탄핵안에 대해 즉시 기각 결정을 함으로써 헌재가 오로지 헌법과 양심에 따라 재판한다는 것을 국민 앞에 보여야 할 것\"이라고 촉구했습니다. 장 대표는 오늘(17일) 서울 종로구 헌법재판소 앞에서 연 현장 최고위원회의에서 \"많은 국민이 이번에도 헌재가 정치적 고려를 ...",
+          "contentSnippet": "국민의힘 장동혁 대표 (가운데)[연합뉴스 제공][연합뉴스 제공] 국민의힘 장동혁 대표는 여권 주도로 처리된 조희대 대법원장 탄핵소추안과 관련해 \"헌법재판소는 당당하게 조 대법원장 탄핵안에 대해 즉시 기각 결정을 함으로써 헌재가 오로지 헌법과 양심에 따라 재판한다는 것을 국민 앞에 보여야 할 것\"이라고 촉구했습니다. 장 대표는 오늘(17일) 서울 종로구 헌법재판소 앞에서 연 현장 최고위원회의에서 \"많은 국민이 이번에도 헌재가 정치적 고려를 ...",
+          "guid": "AKR202612171023230ma",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-16T22:00:11.000Z"
+          "isoDate": "2026-12-17T01:23:26.000Z"
         },
         {
-          "creator": "성승환",
-          "title": "[속보] 이 대통령, 순방 중 임웅순 외교장관 임명안 재가",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261217065220MUd",
-          "pubDate": "Thu, 17 Dec 2026 07:00:03 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261216/AKR20261217065220MUd_01_i.jpg\" alt=\"\"><span class=\"yna_title\">연합뉴스TV 속보(CG)</span><span class=\"yna_caption\"></span><span class=\"yna_description\"></span></div>\n\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n성승환(ssh82@yna.co.kr)",
-          "content:encodedSnippet": "연합뉴스TV 속보(CG)\n\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n성승환(ssh82@yna.co.kr)",
+          "creator": "홍서현",
+          "title": "한병도 \"국힘, 대통령 흠집내기 여념없어…나라 잘못되라고 기우제\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261217102202pFl",
+          "pubDate": "Thu, 17 Dec 2026 10:22:04 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261217/AKR20261217102202pFl_01_i.jpg\" alt=\"\"><span class=\"yna_title\">더불어민주당 한병도 원내대표(가운데)</span><span class=\"yna_caption\">[연합뉴스 자료 제공]</span><span class=\"yna_description\">[연합뉴스 자료 제공]</span></div>\n더불어민주당 한병도 원내대표가 국회 의사일정을 보이콧하고 있는 국민의힘을 향해 \"이쯤 되면 나라가 잘못되라고 기우제를 지내는 것 같다\"고 비판했습니다.\n\n한 원내대표는 오늘(17일) 국회에서 열린 정책조정회의에서 \"대통령과 정부는 국익을 위해 동분서주하는데, 국민의힘은 대통령 흠집내기에 여념이 없다\"며 이같이 밝혔습니다.\n\n한 원내대표는 \"국민의힘은 G20 정상회의가 끝나기 무섭게 트럼프 대통령과 골프 한번 치지 못했다며 골프 논란 변명 TF였다고 비아냥댔다\"며 \"그런데 얼마 지나지 않아 트럼프 대통령의 공식 초청으로 오는 19일 마러라고에서 한미 정상회담이 열린다는 소식이 전해졌다\"고 말했습니다.\n\n이어 \"어떤 꼬투리라도 잡아 대통령을 깎아내리지 못해 안달이 나니, 이처럼 민망한 일이 벌어지는 것\"이라며 \"국민의힘에 묻는다. 대통령의 정상외교를 폄훼하는 것 말고 대한민국의 외교와 안보를 위해 무엇을 하고 있나\"라고 지적했습니다.\n\n또 \"국민의힘의 국회 보이콧으로 외교부 장관, 통일부 장관, 국가정보원장에 대한 인사청문 경과보고서가 법정 기한을 넘기도록 채택이 지연되며 외교안보 진용을 갖추는 데 차질을 빚고 있다\"며 \"정상외교에 재를 뿌리는 것도 모자라 외교안보 수장 임명까지 가로막으니, 이쯤 되면 나라가 잘못되라고 기우제라도 지내는 것 같다\"고 비판했습니다.\n\n그러면서 이재명 대통령이 임웅순 외교부 장관에 대한 임명안을 재가한 데 대해 \"국익과 외교적 엄중함을 고려했을 때 불가피한 선택이며 민주당은 대통령의 결단을 존중한다\"고 말했습니다.\n\n국민의힘이 조희대 대법원장 탄핵에 반발하며 장외 여론전을 이어가는 데 대해선 \"지난 2월 윤석열 전 대통령 탄핵 심판 당시 헌법재판소가 졸속 심리를 한다며 과속 페달 운운하던 그 정당이 맞나 싶다\"고 비판했습니다.\n\n이어 \"내란수괴 윤석열을 배출하고도 제대로 된 반성도, 사죄도 없는 정당이 헌법이 부여한 국회의 권한 행사를 내란이라고 하니, 이보다 더한 궤변이 어디 있나\"라며 \"오죽하면 국민의힘 내부에서조차 장외 투쟁이 아니라 장동혁 투쟁이라는 탄식이 나오겠나\"라고 쏘아붙였습니다.\n\n한 원내대표는 \"싸우더라도 국회 안에서 할 일을 하면서 싸우라. 지금 국회엔 당장 올해 말 효력이 만료되는 일몰 법안이 쌓여있다\"라며 \"민주당은 오는 22일과 29일 본회의를 열어 일몰 법안과 시급한 민생법안을 연내에 책임있게 처리하겠다\"고 강조했습니다.\n\n#더불어민주당 #한병도 #국민의힘 #G20정상회의 #임웅순 #조희대\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n홍서현(hsseo@yna.co.kr)",
+          "content:encodedSnippet": "더불어민주당 한병도 원내대표(가운데)[연합뉴스 자료 제공][연합뉴스 자료 제공]\n더불어민주당 한병도 원내대표가 국회 의사일정을 보이콧하고 있는 국민의힘을 향해 \"이쯤 되면 나라가 잘못되라고 기우제를 지내는 것 같다\"고 비판했습니다.\n\n한 원내대표는 오늘(17일) 국회에서 열린 정책조정회의에서 \"대통령과 정부는 국익을 위해 동분서주하는데, 국민의힘은 대통령 흠집내기에 여념이 없다\"며 이같이 밝혔습니다.\n\n한 원내대표는 \"국민의힘은 G20 정상회의가 끝나기 무섭게 트럼프 대통령과 골프 한번 치지 못했다며 골프 논란 변명 TF였다고 비아냥댔다\"며 \"그런데 얼마 지나지 않아 트럼프 대통령의 공식 초청으로 오는 19일 마러라고에서 한미 정상회담이 열린다는 소식이 전해졌다\"고 말했습니다.\n\n이어 \"어떤 꼬투리라도 잡아 대통령을 깎아내리지 못해 안달이 나니, 이처럼 민망한 일이 벌어지는 것\"이라며 \"국민의힘에 묻는다. 대통령의 정상외교를 폄훼하는 것 말고 대한민국의 외교와 안보를 위해 무엇을 하고 있나\"라고 지적했습니다.\n\n또 \"국민의힘의 국회 보이콧으로 외교부 장관, 통일부 장관, 국가정보원장에 대한 인사청문 경과보고서가 법정 기한을 넘기도록 채택이 지연되며 외교안보 진용을 갖추는 데 차질을 빚고 있다\"며 \"정상외교에 재를 뿌리는 것도 모자라 외교안보 수장 임명까지 가로막으니, 이쯤 되면 나라가 잘못되라고 기우제라도 지내는 것 같다\"고 비판했습니다.\n\n그러면서 이재명 대통령이 임웅순 외교부 장관에 대한 임명안을 재가한 데 대해 \"국익과 외교적 엄중함을 고려했을 때 불가피한 선택이며 민주당은 대통령의 결단을 존중한다\"고 말했습니다.\n\n국민의힘이 조희대 대법원장 탄핵에 반발하며 장외 여론전을 이어가는 데 대해선 \"지난 2월 윤석열 전 대통령 탄핵 심판 당시 헌법재판소가 졸속 심리를 한다며 과속 페달 운운하던 그 정당이 맞나 싶다\"고 비판했습니다.\n\n이어 \"내란수괴 윤석열을 배출하고도 제대로 된 반성도, 사죄도 없는 정당이 헌법이 부여한 국회의 권한 행사를 내란이라고 하니, 이보다 더한 궤변이 어디 있나\"라며 \"오죽하면 국민의힘 내부에서조차 장외 투쟁이 아니라 장동혁 투쟁이라는 탄식이 나오겠나\"라고 쏘아붙였습니다.\n\n한 원내대표는 \"싸우더라도 국회 안에서 할 일을 하면서 싸우라. 지금 국회엔 당장 올해 말 효력이 만료되는 일몰 법안이 쌓여있다\"라며 \"민주당은 오는 22일과 29일 본회의를 열어 일몰 법안과 시급한 민생법안을 연내에 책임있게 처리하겠다\"고 강조했습니다.\n\n#더불어민주당 #한병도 #국민의힘 #G20정상회의 #임웅순 #조희대\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n홍서현(hsseo@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261216/AKR20261217065220MUd_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261217/AKR20261217102202pFl_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "성승환",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261217065220MUd#comments",
-          "content": "연합뉴스TV 속보(CG) 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 성승환(ssh82@yna.co.kr)",
-          "contentSnippet": "연합뉴스TV 속보(CG) 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 성승환(ssh82@yna.co.kr)",
-          "guid": "AKR20261217065220MUd",
+          "dc:creator": "홍서현",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261217102202pFl#comments",
+          "content": "더불어민주당 한병도 원내대표(가운데)[연합뉴스 자료 제공][연합뉴스 자료 제공] 더불어민주당 한병도 원내대표가 국회 의사일정을 보이콧하고 있는 국민의힘을 향해 \"이쯤 되면 나라가 잘못되라고 기우제를 지내는 것 같다\"고 비판했습니다. 한 원내대표는 오늘(17일) 국회에서 열린 정책조정회의에서 \"대통령과 정부는 국익을 위해 동분서주하는데, 국민의힘은 대통령 흠집내기에 여념이 없다\"며 이같이 밝혔습니다. 한 원내대표는 \"국민의힘은 G20 정상회...",
+          "contentSnippet": "더불어민주당 한병도 원내대표(가운데)[연합뉴스 자료 제공][연합뉴스 자료 제공] 더불어민주당 한병도 원내대표가 국회 의사일정을 보이콧하고 있는 국민의힘을 향해 \"이쯤 되면 나라가 잘못되라고 기우제를 지내는 것 같다\"고 비판했습니다. 한 원내대표는 오늘(17일) 국회에서 열린 정책조정회의에서 \"대통령과 정부는 국익을 위해 동분서주하는데, 국민의힘은 대통령 흠집내기에 여념이 없다\"며 이같이 밝혔습니다. 한 원내대표는 \"국민의힘은 G20 정상회...",
+          "guid": "AKR20261217102202pFl",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-16T22:00:03.000Z"
+          "isoDate": "2026-12-17T01:22:04.000Z"
         },
         {
-          "creator": "장효인",
-          "title": "트럭째 털린 2,700억원짜리 엔비디아칩…美고속도로 한복판서 회수",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261217065910hki",
-          "pubDate": "Thu, 17 Dec 2026 06:59:11 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261216/AKR20261217065910hki_01_i.jpg\" alt=\"\"><span class=\"yna_title\">엔비디아</span><span class=\"yna_caption\">[로이터=연합뉴스 제공]</span><span class=\"yna_description\">[로이터=연합뉴스 제공]</span></div>\n미국에서 약 2,700억 원짜리 엔비디아 칩이 트럭째 도난당했다가 경찰이 고속도로 한복판에서 이를 되찾는 일이 벌어졌습니다.\n\n현지시간 16일 미 일간 뉴욕타임스(NYT)는 캘리포니아주 온타리오 경찰이 고속도로에서 도난 트레일러를 발견·추적하고, 수사를 통해 총 2억 달러(약 2,700억 원) 상당의 엔비디아 칩을 회수했다고 보도했습니다.\n\n지난 9일 엔비디아 칩을 실은 트레일러가 도난당했다는 신고가 접수됐고, 경찰이 고속도로에서 도주 중인 트레일러를 발견해 멈춰 세웠습니다.\n\n또 해당 트레일러를 뒤따르던 차량 2대를 포착한 뒤 수사 끝에 팜데일에서 엔비디아 칩이 가득 실린 두 번째 트레일러까지 찾아냈습니다.\n\n경찰은 두 트레일러의 운전자를 체포했으며, 이번 범죄를 치밀하게 계획된 범죄 조직의 소행으로 보고 추가 공범을 확인하고 있습니다.\n\n#엔비디아\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장효인(hijang@yna.co.kr)",
-          "content:encodedSnippet": "엔비디아[로이터=연합뉴스 제공][로이터=연합뉴스 제공]\n미국에서 약 2,700억 원짜리 엔비디아 칩이 트럭째 도난당했다가 경찰이 고속도로 한복판에서 이를 되찾는 일이 벌어졌습니다.\n\n현지시간 16일 미 일간 뉴욕타임스(NYT)는 캘리포니아주 온타리오 경찰이 고속도로에서 도난 트레일러를 발견·추적하고, 수사를 통해 총 2억 달러(약 2,700억 원) 상당의 엔비디아 칩을 회수했다고 보도했습니다.\n\n지난 9일 엔비디아 칩을 실은 트레일러가 도난당했다는 신고가 접수됐고, 경찰이 고속도로에서 도주 중인 트레일러를 발견해 멈춰 세웠습니다.\n\n또 해당 트레일러를 뒤따르던 차량 2대를 포착한 뒤 수사 끝에 팜데일에서 엔비디아 칩이 가득 실린 두 번째 트레일러까지 찾아냈습니다.\n\n경찰은 두 트레일러의 운전자를 체포했으며, 이번 범죄를 치밀하게 계획된 범죄 조직의 소행으로 보고 추가 공범을 확인하고 있습니다.\n\n#엔비디아\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장효인(hijang@yna.co.kr)",
+          "creator": "김민아",
+          "title": "이 대통령 \"병아리 감별사 동포들 처음 페루 땅 밟아…광물·방산 협력 확장\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261217102148uFS",
+          "pubDate": "Thu, 17 Dec 2026 10:21:49 +0900",
+          "content:encoded": "<b>\"재외선거 제도 개선 추진…세계 어디서나 주권자 권리 행사\"</b>\n\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261217/AKR20261217102148uFS_01_i.jpg\" alt=\"\"><span class=\"yna_title\">이재명 대통령 페루 동포간담회 인사말</span><span class=\"yna_caption\">이재명 대통령 페루 동포간담회 인사말\n(리마=연합뉴스) 황광모 기자 = 이재명 대통령이 16일(현지시간) 페루의 수도 리마 시내 한 호텔에서 열린 동포간담회에 참석, 인사말을 하고 있다. 2026.12.17\nhkmpooh@yna.co.kr\n(끝)\n\n\n<저작권자(c) 연합뉴스, 무단 전재-재배포, AI 학습 및 활용 금지></span><span class=\"yna_description\">이재명 대통령 페루 동포간담회 인사말\n(리마=연합뉴스) 황광모 기자 = 이재명 대통령이 16일(현지시간) 페루의 수도 리마 시내 한 호텔에서 열린 동포간담회에 참석, 인사말을 하고 있다. 2026.12.17\nhkmpooh@yna.co.kr\n(끝)\n\n\n<저작권자(c) 연합뉴스, 무단 전재-재배포, AI 학습 및 활용 금지></span></div>\n페루를 공식 방문 중인 이재명 대통령이 \"2011년 자유무역협정을 체결한 이래 (한국과 페루) 양국은 광물, 에너지, 과학기술, 방위산업까지 협력의 지평을 크게 넓혀가고 있다\"고 말했습니다.\n\n이 대통령은 현지시간 16일 오후, 페루 도착 후 첫 일정으로 수도 리마에서 동포들과 만찬 간담회를 갖고 페루가 중남미 국가 중 \"유일하게 포괄적 전략적 동반자 관계를 맺고 있는 나라\"라며 이같이 밝혔습니다.\n\n페루 동포 사회가 척박한 환경 속 도전의 여정이었다며 \"1970년대 10여 명 정도 되는 병아리 감별사들과 그 가족들이 페루 땅을 처음 밟았다고 한다\"고 동포들을 격려했습니다.\n\n이 대통령은 박만복 페루 여자배구 대표팀 감독, 이기영 태권도 사범 등 동포들과 K-팝 등 K-컬처 열풍을 언급하면서 \"여러분들이 일상 속에서 자연스럽고 진정성 있는 방식으로 대한민국과 대한민국 문화를 알려오신 덕분\"이라고 감사를 표했습니다.\n\n이와 함께 재외국민 선거제도 개편 추진도 다시금 강조했습니다. 이 대통령은 \"세계 어디에 계시든 주권자로서 그 권리를 제대로 행사하실 수 있게 적극적으로 뒷받침할 것\"이라고 밝혔습니다.\n\n#이재명대통령 #페루 #공식방문 #리마 #동포간담회\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김민아(goldmina@yna.co.kr)",
+          "content:encodedSnippet": "\"재외선거 제도 개선 추진…세계 어디서나 주권자 권리 행사\"\n\n\n이재명 대통령 페루 동포간담회 인사말이재명 대통령 페루 동포간담회 인사말\n(리마=연합뉴스) 황광모 기자 = 이재명 대통령이 16일(현지시간) 페루의 수도 리마 시내 한 호텔에서 열린 동포간담회에 참석, 인사말을 하고 있다. 2026.12.17\nhkmpooh@yna.co.kr\n(끝)\n\n\n이재명 대통령 페루 동포간담회 인사말\n(리마=연합뉴스) 황광모 기자 = 이재명 대통령이 16일(현지시간) 페루의 수도 리마 시내 한 호텔에서 열린 동포간담회에 참석, 인사말을 하고 있다. 2026.12.17\nhkmpooh@yna.co.kr\n(끝)\n\n\n\n페루를 공식 방문 중인 이재명 대통령이 \"2011년 자유무역협정을 체결한 이래 (한국과 페루) 양국은 광물, 에너지, 과학기술, 방위산업까지 협력의 지평을 크게 넓혀가고 있다\"고 말했습니다.\n\n이 대통령은 현지시간 16일 오후, 페루 도착 후 첫 일정으로 수도 리마에서 동포들과 만찬 간담회를 갖고 페루가 중남미 국가 중 \"유일하게 포괄적 전략적 동반자 관계를 맺고 있는 나라\"라며 이같이 밝혔습니다.\n\n페루 동포 사회가 척박한 환경 속 도전의 여정이었다며 \"1970년대 10여 명 정도 되는 병아리 감별사들과 그 가족들이 페루 땅을 처음 밟았다고 한다\"고 동포들을 격려했습니다.\n\n이 대통령은 박만복 페루 여자배구 대표팀 감독, 이기영 태권도 사범 등 동포들과 K-팝 등 K-컬처 열풍을 언급하면서 \"여러분들이 일상 속에서 자연스럽고 진정성 있는 방식으로 대한민국과 대한민국 문화를 알려오신 덕분\"이라고 감사를 표했습니다.\n\n이와 함께 재외국민 선거제도 개편 추진도 다시금 강조했습니다. 이 대통령은 \"세계 어디에 계시든 주권자로서 그 권리를 제대로 행사하실 수 있게 적극적으로 뒷받침할 것\"이라고 밝혔습니다.\n\n#이재명대통령 #페루 #공식방문 #리마 #동포간담회\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김민아(goldmina@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261216/AKR20261217065910hki_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261217/AKR20261217102148uFS_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "장효인",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261217065910hki#comments",
-          "content": "엔비디아[로이터=연합뉴스 제공][로이터=연합뉴스 제공] 미국에서 약 2,700억 원짜리 엔비디아 칩이 트럭째 도난당했다가 경찰이 고속도로 한복판에서 이를 되찾는 일이 벌어졌습니다. 현지시간 16일 미 일간 뉴욕타임스(NYT)는 캘리포니아주 온타리오 경찰이 고속도로에서 도난 트레일러를 발견·추적하고, 수사를 통해 총 2억 달러(약 2,700억 원) 상당의 엔비디아 칩을 회수했다고 보도했습니다. 지난 9일 엔비디아 칩을 실은 트레일러가 도난당...",
-          "contentSnippet": "엔비디아[로이터=연합뉴스 제공][로이터=연합뉴스 제공] 미국에서 약 2,700억 원짜리 엔비디아 칩이 트럭째 도난당했다가 경찰이 고속도로 한복판에서 이를 되찾는 일이 벌어졌습니다. 현지시간 16일 미 일간 뉴욕타임스(NYT)는 캘리포니아주 온타리오 경찰이 고속도로에서 도난 트레일러를 발견·추적하고, 수사를 통해 총 2억 달러(약 2,700억 원) 상당의 엔비디아 칩을 회수했다고 보도했습니다. 지난 9일 엔비디아 칩을 실은 트레일러가 도난당...",
-          "guid": "AKR20261217065910hki",
+          "dc:creator": "김민아",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261217102148uFS#comments",
+          "content": "\"재외선거 제도 개선 추진…세계 어디서나 주권자 권리 행사\" 이재명 대통령 페루 동포간담회 인사말이재명 대통령 페루 동포간담회 인사말 (리마=연합뉴스) 황광모 기자 = 이재명 대통령이 16일(현지시간) 페루의 수도 리마 시내 한 호텔에서 열린 동포간담회에 참석, 인사말을 하고 있다. 2026.12.17 hkmpooh@yna.co.kr (끝) 이재명 대통령 페루 동포간담회 인사말 (리마=연합뉴스) 황광모 기자 = 이재명 대통령이 16일(현지...",
+          "contentSnippet": "\"재외선거 제도 개선 추진…세계 어디서나 주권자 권리 행사\" 이재명 대통령 페루 동포간담회 인사말이재명 대통령 페루 동포간담회 인사말 (리마=연합뉴스) 황광모 기자 = 이재명 대통령이 16일(현지시간) 페루의 수도 리마 시내 한 호텔에서 열린 동포간담회에 참석, 인사말을 하고 있다. 2026.12.17 hkmpooh@yna.co.kr (끝) 이재명 대통령 페루 동포간담회 인사말 (리마=연합뉴스) 황광모 기자 = 이재명 대통령이 16일(현지...",
+          "guid": "AKR20261217102148uFS",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-16T21:59:11.000Z"
+          "isoDate": "2026-12-17T01:21:49.000Z"
         },
         {
-          "creator": "장효인",
-          "title": "한국산 자동차 부품, '메이드 인 EU' 인정 빨간불",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261217065531zzU",
-          "pubDate": "Thu, 17 Dec 2026 06:55:31 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261216/AKR20261217065531zzU_01_i.jpg\" alt=\"\"><span class=\"yna_title\">프랑스의 도요타 공장</span><span class=\"yna_caption\">[로이=연합뉴스 제공]</span><span class=\"yna_description\">[로이=연합뉴스 제공]</span></div>\n유럽연합(EU)이 역내 산업과 일자리 보호를 위해 추진 중인 '메이드 인 EU' 규정 적용 대상으로 한국산 자동차 부품이 인정받는 데 빨간불이 켜졌습니다.\n\n로이터통신과 EU 통상 관계자에 따르면 EU 순회 의장국인 아일랜드는 산업가속화법(IAA)의 기존 제안을 놓고 회원국 간 교착이 풀릴 기미가 보이지 않자 '메이드 인 유럽' 자동차 부품의 규정 적용 대상국에서 한국과 일본을 빼고, 자동차 제조업체들에 내연 기관 생산에서 더 큰 유연성을 부여하는 수정안을 현지시간 16일 내놨습니다.\n\nEU 회원국들은 지난 9일 한국·일본산 부품과 영국산 차량을 EU의 역내 생산 기준인 '메이드 인 유럽'에 포함해 우대하는 방안과 자동차 제작사들의 신차 이산화탄소 배출량 감축 목표 완화 방안을 논의했지만, 견해차를 좁히지 못해 이번주 재차 회의를 소집했습니다.\n\n특히 프랑스가 한국과 일본산 부품을 EU산으로 인정하는 방안을 앞장서 반대해 왔습니다.\n\n새로운 수정안에 따르면, 한국·일본산 자동차 부품은 'EU산' 인정 대상에서 제외됐고, 영국과 유럽자유무역연합(EFTA) 회원국인 아이슬란드, 리히텐슈타인, 노르웨이, 스위스에서 생산된 전기차는 유럽산으로 인정됩니다.\n\n차량 배출가스 규제와 관련해서는 이탈리아와 폴란드 등의 요구를 반영해 배출가스 감축 목표를 일부 완화하기로 한 것으로 전해졌습니다.\n\n아일랜드는 회원국 간 이견을 좁히기 위해 새 수정안을 배포해 회람토록 한 뒤 오는 17일 이를 회원국 공동 의견으로 채택할지 결정할 방침입니다.\n\nIAA는 공공조달이나 보조금 지원을 위해 제품의 역내 생산과 부품 조달 요건 등을 규정하는 법안입니다.\n\nEU산 적용 대상에서 한국산이 빠지면 자동차 업계의 타격이 불가피할 것으로 보이는데, 아직 IAA 최종 법안이 정해지지 않은 만큼 한국 통상 당국과 산업계는 개별 국가들의 입장 변화를 끌어내는 등 끝까지 설득전에 나설 방침인 것으로 전해졌습니다.\n\n#EU #자동차부품\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장효인(hijang@yna.co.kr)",
-          "content:encodedSnippet": "프랑스의 도요타 공장[로이=연합뉴스 제공][로이=연합뉴스 제공]\n유럽연합(EU)이 역내 산업과 일자리 보호를 위해 추진 중인 '메이드 인 EU' 규정 적용 대상으로 한국산 자동차 부품이 인정받는 데 빨간불이 켜졌습니다.\n\n로이터통신과 EU 통상 관계자에 따르면 EU 순회 의장국인 아일랜드는 산업가속화법(IAA)의 기존 제안을 놓고 회원국 간 교착이 풀릴 기미가 보이지 않자 '메이드 인 유럽' 자동차 부품의 규정 적용 대상국에서 한국과 일본을 빼고, 자동차 제조업체들에 내연 기관 생산에서 더 큰 유연성을 부여하는 수정안을 현지시간 16일 내놨습니다.\n\nEU 회원국들은 지난 9일 한국·일본산 부품과 영국산 차량을 EU의 역내 생산 기준인 '메이드 인 유럽'에 포함해 우대하는 방안과 자동차 제작사들의 신차 이산화탄소 배출량 감축 목표 완화 방안을 논의했지만, 견해차를 좁히지 못해 이번주 재차 회의를 소집했습니다.\n\n특히 프랑스가 한국과 일본산 부품을 EU산으로 인정하는 방안을 앞장서 반대해 왔습니다.\n\n새로운 수정안에 따르면, 한국·일본산 자동차 부품은 'EU산' 인정 대상에서 제외됐고, 영국과 유럽자유무역연합(EFTA) 회원국인 아이슬란드, 리히텐슈타인, 노르웨이, 스위스에서 생산된 전기차는 유럽산으로 인정됩니다.\n\n차량 배출가스 규제와 관련해서는 이탈리아와 폴란드 등의 요구를 반영해 배출가스 감축 목표를 일부 완화하기로 한 것으로 전해졌습니다.\n\n아일랜드는 회원국 간 이견을 좁히기 위해 새 수정안을 배포해 회람토록 한 뒤 오는 17일 이를 회원국 공동 의견으로 채택할지 결정할 방침입니다.\n\nIAA는 공공조달이나 보조금 지원을 위해 제품의 역내 생산과 부품 조달 요건 등을 규정하는 법안입니다.\n\nEU산 적용 대상에서 한국산이 빠지면 자동차 업계의 타격이 불가피할 것으로 보이는데, 아직 IAA 최종 법안이 정해지지 않은 만큼 한국 통상 당국과 산업계는 개별 국가들의 입장 변화를 끌어내는 등 끝까지 설득전에 나설 방침인 것으로 전해졌습니다.\n\n#EU #자동차부품\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장효인(hijang@yna.co.kr)",
+          "creator": "신현정",
+          "title": "미국발 반도체주 훈풍…코스피 5,100선 재탈환",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261217102025jC3",
+          "pubDate": "Thu, 17 Dec 2026 10:20:27 +0900",
+          "content:encoded": "[ 앵커 ]\n\n억눌렸던 반도체 투자 심리가 회복되면서 코스피 지수는 5,200선 턱밑에서 상승 출발했습니다.\n\n반도체 훈풍 소식이 잇따르면서 국내 대장주들도 상승세를 타고 있습니다.\n\n자세한 개장 시황, 취재기자 연결해 알아보겠습니다.\n\n신현정 기자.\n\n[ 기자 ]\n\n네, 서울 을지로 하나은행 딜링룸에 나와 있습니다.\n\n현재 코스피 지수는 5,100선에서 등락을 반복하고 있습니다.\n\n하락 출발했던 전거래일과 달리 오늘(17일) 코스피는 3.03% 오른 5,192.30에 거래를 시작했습니다.\n\n수급별로는 외국인과 개인이 순매도에 나선 가운데 기관이 지수 상승을 이끌고 있습니다.\n\n오늘(17일) 코스피가 상승 출발한 배경으로는 미국발 반도체주 훈풍이 국내 증시에 긍정적인 영향을 끼친 것으로 풀이됩니다.\n\n간밤 뉴욕 증시 3대 지수는 국제유가 상승에도 반도체주 강세에 힘입어 모두 상승 마감했습니다.\n\n애플과 마이크론이 약 85억 달러 규모의 메모리 공급 계약을 체결한다는 소식과 미국의 중국 반도체 수출 증가 기대가 맞물린 겁니다.\n\n최근 미국 민주당이 공개한 '인공지능 권리장전'에 데이터센터 건설 중단 관련 내용이 포함되지 않은 점도 호재로 작용했습니다.\n\n이에 따라 전날 1% 상승대를 기록하며 거래를 마쳤던 국내 반도체 대장주들도 상승세를 탔습니다.\n\n삼성전자는 2%대, SK하이닉스는 4%대 상승 중입니다.\n\n전날 하락 출발했던 코스닥은 전거래일 대비 1.28% 상승한 741.91에 거래를 시작했습니다.\n\n한편, 서울 외환시장에서 원·달러 환율은 현재 1,350원 초반대에서 거래되고 있습니다.\n\n지금까지 서울 을지로 하나은행 딜링룸에서 연합뉴스TV 신현정입니다.\n\n[현장연결 이호진]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신현정(hyunspirit@yna.co.kr)",
+          "content:encodedSnippet": "[ 앵커 ]\n\n억눌렸던 반도체 투자 심리가 회복되면서 코스피 지수는 5,200선 턱밑에서 상승 출발했습니다.\n\n반도체 훈풍 소식이 잇따르면서 국내 대장주들도 상승세를 타고 있습니다.\n\n자세한 개장 시황, 취재기자 연결해 알아보겠습니다.\n\n신현정 기자.\n\n[ 기자 ]\n\n네, 서울 을지로 하나은행 딜링룸에 나와 있습니다.\n\n현재 코스피 지수는 5,100선에서 등락을 반복하고 있습니다.\n\n하락 출발했던 전거래일과 달리 오늘(17일) 코스피는 3.03% 오른 5,192.30에 거래를 시작했습니다.\n\n수급별로는 외국인과 개인이 순매도에 나선 가운데 기관이 지수 상승을 이끌고 있습니다.\n\n오늘(17일) 코스피가 상승 출발한 배경으로는 미국발 반도체주 훈풍이 국내 증시에 긍정적인 영향을 끼친 것으로 풀이됩니다.\n\n간밤 뉴욕 증시 3대 지수는 국제유가 상승에도 반도체주 강세에 힘입어 모두 상승 마감했습니다.\n\n애플과 마이크론이 약 85억 달러 규모의 메모리 공급 계약을 체결한다는 소식과 미국의 중국 반도체 수출 증가 기대가 맞물린 겁니다.\n\n최근 미국 민주당이 공개한 '인공지능 권리장전'에 데이터센터 건설 중단 관련 내용이 포함되지 않은 점도 호재로 작용했습니다.\n\n이에 따라 전날 1% 상승대를 기록하며 거래를 마쳤던 국내 반도체 대장주들도 상승세를 탔습니다.\n\n삼성전자는 2%대, SK하이닉스는 4%대 상승 중입니다.\n\n전날 하락 출발했던 코스닥은 전거래일 대비 1.28% 상승한 741.91에 거래를 시작했습니다.\n\n한편, 서울 외환시장에서 원·달러 환율은 현재 1,350원 초반대에서 거래되고 있습니다.\n\n지금까지 서울 을지로 하나은행 딜링룸에서 연합뉴스TV 신현정입니다.\n\n[현장연결 이호진]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신현정(hyunspirit@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261216/AKR20261217065531zzU_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261217/MYH20261217102025jC3.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "장효인",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261217065531zzU#comments",
-          "content": "프랑스의 도요타 공장[로이=연합뉴스 제공][로이=연합뉴스 제공] 유럽연합(EU)이 역내 산업과 일자리 보호를 위해 추진 중인 '메이드 인 EU' 규정 적용 대상으로 한국산 자동차 부품이 인정받는 데 빨간불이 켜졌습니다. 로이터통신과 EU 통상 관계자에 따르면 EU 순회 의장국인 아일랜드는 산업가속화법(IAA)의 기존 제안을 놓고 회원국 간 교착이 풀릴 기미가 보이지 않자 '메이드 인 유럽' 자동차 부품의 규정 적용 대상국에서 한국과 일본을...",
-          "contentSnippet": "프랑스의 도요타 공장[로이=연합뉴스 제공][로이=연합뉴스 제공] 유럽연합(EU)이 역내 산업과 일자리 보호를 위해 추진 중인 '메이드 인 EU' 규정 적용 대상으로 한국산 자동차 부품이 인정받는 데 빨간불이 켜졌습니다. 로이터통신과 EU 통상 관계자에 따르면 EU 순회 의장국인 아일랜드는 산업가속화법(IAA)의 기존 제안을 놓고 회원국 간 교착이 풀릴 기미가 보이지 않자 '메이드 인 유럽' 자동차 부품의 규정 적용 대상국에서 한국과 일본을...",
-          "guid": "AKR20261217065531zzU",
+          "dc:creator": "신현정",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261217102025jC3#comments",
+          "content": "[ 앵커 ] 억눌렸던 반도체 투자 심리가 회복되면서 코스피 지수는 5,200선 턱밑에서 상승 출발했습니다. 반도체 훈풍 소식이 잇따르면서 국내 대장주들도 상승세를 타고 있습니다. 자세한 개장 시황, 취재기자 연결해 알아보겠습니다. 신현정 기자. [ 기자 ] 네, 서울 을지로 하나은행 딜링룸에 나와 있습니다. 현재 코스피 지수는 5,100선에서 등락을 반복하고 있습니다. 하락 출발했던 전거래일과 달리 오늘(17일) 코스피는 3.03% 오른 ...",
+          "contentSnippet": "[ 앵커 ] 억눌렸던 반도체 투자 심리가 회복되면서 코스피 지수는 5,200선 턱밑에서 상승 출발했습니다. 반도체 훈풍 소식이 잇따르면서 국내 대장주들도 상승세를 타고 있습니다. 자세한 개장 시황, 취재기자 연결해 알아보겠습니다. 신현정 기자. [ 기자 ] 네, 서울 을지로 하나은행 딜링룸에 나와 있습니다. 현재 코스피 지수는 5,100선에서 등락을 반복하고 있습니다. 하락 출발했던 전거래일과 달리 오늘(17일) 코스피는 3.03% 오른 ...",
+          "guid": "MYH20261217102025jC3",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-16T21:55:31.000Z"
+          "isoDate": "2026-12-17T01:20:27.000Z"
+        },
+        {
+          "creator": "권정상",
+          "title": "아이들 계정에 '못 끄는 AI' 깔았다가…구글이 치른 '역대급 대가'",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261217101419g7G",
+          "pubDate": "Thu, 17 Dec 2026 10:14:20 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261217/AKR20261217101419g7G_01_i.jpg\" alt=\"\"><span class=\"yna_title\">구글 제미나이</span><span class=\"yna_caption\">[로이터=연합뉴스 자료사진]</span><span class=\"yna_description\">[로이터=연합뉴스 자료사진]</span></div>\n\n구글이 아동 계정에 인공지능(AI)을 기본으로 설정했다가 역대 최대 규모인 10억 달러(약 1조 4,000억 원)의 벌금을 물게 됐습니다.\n\n현지시간 16일 로이터통신 등에 따르면 구글은 미국 연방거래위원회(FTC)와의 합의에 따라 10억 달러의 벌금과 함께 전 세계 학교와 가정에서 구글 검색의 AI 기능을 끌 수 있는 옵션을 제공하기로 했습니다.\n\n부모 동의 없이 제미나이로 수집한 아동의 개인정보는 모두 삭제하고, AI 기능을 끈 이용자에게 가격 인상 등 불이익을 주는 행위도 하지 않기로 했습니다.\n\n구글이 이번에 부담하는 벌금은 아동온라인개인정보보호법(COPPA) 위반 사례 중 역대 최대 규모로, 기존 최고치였던 지난 8월 틱톡의 4억 달러(약 5,400억 원)를 갑절 이상 뛰어넘은 금액입니다.\n\nFTC는 이런 내용이 담긴 구글과의 합의문과 함께 캘리포니아 북부연방지법에 제출한 소장에서 구글이 부모의 명확한 동의 없이 13세 미만 아동 계정이나 구글 검색에 AI 챗봇을 적용해 COPPA를 위반했다고 밝혔습니다.\n\n구글이 아동 계정에서 제미나이 챗봇을 이용할 수 있도록 했고 구글 검색 창에서도 'AI 모드' 등 챗봇이 활성화돼 있었으나, 부모나 학교가 이를 비활성화할 수 없도록 했다는 것입니다.\n\n소장은 특히 구글이 AI 시장 점유율 경쟁에서 이기기 위해 챗봇에 아동용 추가 안전장치 없이 모델을 배포했으며, 이 과정에서 직원들의 내부 경고도 무시했다고 지적했습니다.\n\n실제로 어린이·청소년들에게 제공되는 제미나이에서 전자 담배나 성적 접촉 등 해롭거나 민감한 주제에 대한 대화를 할 수 있었다는 점도 적시됐습니다.\n\n크리스토퍼 무파리지 FTC 소비자 보호국장은 \"자녀가 새로운 기술을 이용하는 시기와 방식은 기업이 아니라 부모가 결정해야 한다\"라며 \"오늘의 역사적 합의는 부모에게서 자녀의 온라인 활동에 대한 통제권을 빼앗으려 한 기업이 치러야 할 대가가 얼마나 높은지 보여준다\"라고 강조했습니다.\n\n다만 구글은 FTC가 소장에서 제기한 의혹에 대해 인정하지도, 부인하지도 않는 조건으로 합의에 응했습니다.\n\n크리스 필립스 구글 교육 담당 부사장은 \"책임 있게 설계된 AI 기능이 학습에 긍정적 영향을 줄 수 있다고 여전히 생각한다\"라며 학생용 AI에 정답을 곧바로 제시하는 대신 비판적으로 사고할 수 있도록 돕는 장치를 마련하고 있다고 밝혔습니다.\n\n그러면서 이와 같은 AI 보조 기능을 사용할지를 결정하는 선택권은 학교에 부여하겠다고 덧붙였습니다.\n\n구글은 학생용 계정에서 AI 기능을 선택하지 않으면 구글 검색도 이용할 수 없도록 하는 방침을 최근까지 유지해 학부모 단체에 소송을 당하고 교육기관 등과도 갈등을 빚어왔습니다.\n\n\n\n#구글 #COPPA #벌금 #아동 #AI\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n권정상(jusang@yna.co.kr)",
+          "content:encodedSnippet": "구글 제미나이[로이터=연합뉴스 자료사진][로이터=연합뉴스 자료사진]\n\n구글이 아동 계정에 인공지능(AI)을 기본으로 설정했다가 역대 최대 규모인 10억 달러(약 1조 4,000억 원)의 벌금을 물게 됐습니다.\n\n현지시간 16일 로이터통신 등에 따르면 구글은 미국 연방거래위원회(FTC)와의 합의에 따라 10억 달러의 벌금과 함께 전 세계 학교와 가정에서 구글 검색의 AI 기능을 끌 수 있는 옵션을 제공하기로 했습니다.\n\n부모 동의 없이 제미나이로 수집한 아동의 개인정보는 모두 삭제하고, AI 기능을 끈 이용자에게 가격 인상 등 불이익을 주는 행위도 하지 않기로 했습니다.\n\n구글이 이번에 부담하는 벌금은 아동온라인개인정보보호법(COPPA) 위반 사례 중 역대 최대 규모로, 기존 최고치였던 지난 8월 틱톡의 4억 달러(약 5,400억 원)를 갑절 이상 뛰어넘은 금액입니다.\n\nFTC는 이런 내용이 담긴 구글과의 합의문과 함께 캘리포니아 북부연방지법에 제출한 소장에서 구글이 부모의 명확한 동의 없이 13세 미만 아동 계정이나 구글 검색에 AI 챗봇을 적용해 COPPA를 위반했다고 밝혔습니다.\n\n구글이 아동 계정에서 제미나이 챗봇을 이용할 수 있도록 했고 구글 검색 창에서도 'AI 모드' 등 챗봇이 활성화돼 있었으나, 부모나 학교가 이를 비활성화할 수 없도록 했다는 것입니다.\n\n소장은 특히 구글이 AI 시장 점유율 경쟁에서 이기기 위해 챗봇에 아동용 추가 안전장치 없이 모델을 배포했으며, 이 과정에서 직원들의 내부 경고도 무시했다고 지적했습니다.\n\n실제로 어린이·청소년들에게 제공되는 제미나이에서 전자 담배나 성적 접촉 등 해롭거나 민감한 주제에 대한 대화를 할 수 있었다는 점도 적시됐습니다.\n\n크리스토퍼 무파리지 FTC 소비자 보호국장은 \"자녀가 새로운 기술을 이용하는 시기와 방식은 기업이 아니라 부모가 결정해야 한다\"라며 \"오늘의 역사적 합의는 부모에게서 자녀의 온라인 활동에 대한 통제권을 빼앗으려 한 기업이 치러야 할 대가가 얼마나 높은지 보여준다\"라고 강조했습니다.\n\n다만 구글은 FTC가 소장에서 제기한 의혹에 대해 인정하지도, 부인하지도 않는 조건으로 합의에 응했습니다.\n\n크리스 필립스 구글 교육 담당 부사장은 \"책임 있게 설계된 AI 기능이 학습에 긍정적 영향을 줄 수 있다고 여전히 생각한다\"라며 학생용 AI에 정답을 곧바로 제시하는 대신 비판적으로 사고할 수 있도록 돕는 장치를 마련하고 있다고 밝혔습니다.\n\n그러면서 이와 같은 AI 보조 기능을 사용할지를 결정하는 선택권은 학교에 부여하겠다고 덧붙였습니다.\n\n구글은 학생용 계정에서 AI 기능을 선택하지 않으면 구글 검색도 이용할 수 없도록 하는 방침을 최근까지 유지해 학부모 단체에 소송을 당하고 교육기관 등과도 갈등을 빚어왔습니다.\n\n\n\n#구글 #COPPA #벌금 #아동 #AI\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n권정상(jusang@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261217/AKR20261217101419g7G_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "권정상",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261217101419g7G#comments",
+          "content": "구글 제미나이[로이터=연합뉴스 자료사진][로이터=연합뉴스 자료사진] 구글이 아동 계정에 인공지능(AI)을 기본으로 설정했다가 역대 최대 규모인 10억 달러(약 1조 4,000억 원)의 벌금을 물게 됐습니다. 현지시간 16일 로이터통신 등에 따르면 구글은 미국 연방거래위원회(FTC)와의 합의에 따라 10억 달러의 벌금과 함께 전 세계 학교와 가정에서 구글 검색의 AI 기능을 끌 수 있는 옵션을 제공하기로 했습니다. 부모 동의 없이 제미나이로...",
+          "contentSnippet": "구글 제미나이[로이터=연합뉴스 자료사진][로이터=연합뉴스 자료사진] 구글이 아동 계정에 인공지능(AI)을 기본으로 설정했다가 역대 최대 규모인 10억 달러(약 1조 4,000억 원)의 벌금을 물게 됐습니다. 현지시간 16일 로이터통신 등에 따르면 구글은 미국 연방거래위원회(FTC)와의 합의에 따라 10억 달러의 벌금과 함께 전 세계 학교와 가정에서 구글 검색의 AI 기능을 끌 수 있는 옵션을 제공하기로 했습니다. 부모 동의 없이 제미나이로...",
+          "guid": "AKR20261217101419g7G",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-17T01:14:20.000Z"
+        },
+        {
+          "creator": "최덕재",
+          "title": "[속보] 한준호 \"국정운영 중추부처 장관, 무거운 책임감\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261217101249bWB",
+          "pubDate": "Thu, 17 Dec 2026 10:12:50 +0900",
+          "content:encoded": "<b>업무 시작 이틀 만에 취임식…\"국민께 필요한 일 제때 하는 실용행정 펼 것\"</b>\n\n<b>\"국민 신뢰·안심할 수 있는 형사사법체계 확립\"</b>\n\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261217/AKR20261217101249bWB_01_i.jpg\" alt=\"\"><span class=\"yna_title\">한준호 행정안전부 장관, 정부세종청사 출근</span><span class=\"yna_caption\">한준호 행정안전부 장관, 정부세종청사 출근\n(세종=연합뉴스) 신현우 기자 = 한준호 행정안전부 장관이 17일 세종시 정부세종청사로 출근하고 있다. 2026.12.17\nnowwego@yna.co.kr\n(끝)\n\n\n<저작권자(c) 연합뉴스, 무단 전재-재배포, AI 학습 및 활용 금지></span><span class=\"yna_description\">한준호 행정안전부 장관, 정부세종청사 출근\n(세종=연합뉴스) 신현우 기자 = 한준호 행정안전부 장관이 17일 세종시 정부세종청사로 출근하고 있다. 2026.12.17\nnowwego@yna.co.kr\n(끝)\n\n\n<저작권자(c) 연합뉴스, 무단 전재-재배포, AI 학습 및 활용 금지></span></div>\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n최덕재(DJY@yna.co.kr)",
+          "content:encodedSnippet": "업무 시작 이틀 만에 취임식…\"국민께 필요한 일 제때 하는 실용행정 펼 것\"\n\n\"국민 신뢰·안심할 수 있는 형사사법체계 확립\"\n\n\n한준호 행정안전부 장관, 정부세종청사 출근한준호 행정안전부 장관, 정부세종청사 출근\n(세종=연합뉴스) 신현우 기자 = 한준호 행정안전부 장관이 17일 세종시 정부세종청사로 출근하고 있다. 2026.12.17\nnowwego@yna.co.kr\n(끝)\n\n\n한준호 행정안전부 장관, 정부세종청사 출근\n(세종=연합뉴스) 신현우 기자 = 한준호 행정안전부 장관이 17일 세종시 정부세종청사로 출근하고 있다. 2026.12.17\nnowwego@yna.co.kr\n(끝)\n\n\n\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n최덕재(DJY@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261217/AKR20261217101249bWB_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "최덕재",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261217101249bWB#comments",
+          "content": "업무 시작 이틀 만에 취임식…\"국민께 필요한 일 제때 하는 실용행정 펼 것\" \"국민 신뢰·안심할 수 있는 형사사법체계 확립\" 한준호 행정안전부 장관, 정부세종청사 출근한준호 행정안전부 장관, 정부세종청사 출근 (세종=연합뉴스) 신현우 기자 = 한준호 행정안전부 장관이 17일 세종시 정부세종청사로 출근하고 있다. 2026.12.17 nowwego@yna.co.kr (끝) 한준호 행정안전부 장관, 정부세종청사 출근 (세종=연합뉴스) 신현우 기...",
+          "contentSnippet": "업무 시작 이틀 만에 취임식…\"국민께 필요한 일 제때 하는 실용행정 펼 것\" \"국민 신뢰·안심할 수 있는 형사사법체계 확립\" 한준호 행정안전부 장관, 정부세종청사 출근한준호 행정안전부 장관, 정부세종청사 출근 (세종=연합뉴스) 신현우 기자 = 한준호 행정안전부 장관이 17일 세종시 정부세종청사로 출근하고 있다. 2026.12.17 nowwego@yna.co.kr (끝) 한준호 행정안전부 장관, 정부세종청사 출근 (세종=연합뉴스) 신현우 기...",
+          "guid": "AKR20261217101249bWB",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-17T01:12:50.000Z"
         }
       ]
     }
