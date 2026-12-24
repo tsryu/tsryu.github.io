@@ -7,204 +7,204 @@
       "priority": 1,
       "data": [
         {
-          "title": "Show GN: ACENT Project – GitHub Issues와 Projects를 Linear처럼 쓰는 macOS 네이티브 앱",
-          "link": "https://news.hada.io/topic?id=39589&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-24T00:12:30.000Z",
-          "author": "starlessrider",
-          "content": "<div><p>Linear를 쓰다 보면 유료 비용도 부담이지만, 이슈와 프로젝트 히스토리가 별도 서비스에 쌓여 나중에 구독을 끊을 때 데이터와 맥락이 묶이는 점이 늘 걸렸습니다. 반면 GitHub에는 Issues, PR, Actions, Projects v2가 이미 다 들어 있는데, 웹은 일상적인 프로젝트 관리에 무겁고 GitHub Desktop은 기능이 제한적입니다.</p><p>그래서 별도 백엔드나 동기화 서비스 없이, GitHub의 기본 기능만으로 Linear에 가까운 작업 흐름을 쓸 수 있도록 macOS 네이티브 앱(SwiftUI)으로 ACENT Project를 만들었습니다.</p><ul><li>데이터는 전부 GitHub에 그대로: 중간 서버 없이 GitHub GraphQL/REST API에 직접 연결하며, 인증 토큰은 macOS 키체인에만 저장합니다.</li></ul></div>…",
-          "contentSnippet": "Linear를 쓰다 보면 유료 비용도 부담이지만, 이슈와 프로젝트 히스토리가 별도 서비스에 쌓여 나중에 구독을 끊을 때 데이터와 맥락이 묶이는 점이 늘 걸렸습니다. 반면 GitHub에는 Issues, PR, Actions, Projects v2가 이미 다 들어 있는데, 웹은 일상적인 프로젝트 관리에 무겁고 GitHub Desktop은 기능이 제한적입니다.\n그래서 별도 백엔드나 동기화 서비스 없이, GitHub의 기본 기능만으로 Linear에 가까운 작업 흐름을 쓸 수 있도록 macOS 네이티브 앱(SwiftUI)으로 ACENT Project를 만들었습니다.\n\n데이터는 전부 GitHub에 그대로: 중간 서버 없이 GitHub GraphQL/REST API에 직접 연결하며, 인증 토큰은 macOS 키체인에만 저장합니다.\n\n…",
-          "id": "https://news.hada.io/topic?id=39589",
-          "isoDate": "2026-12-24T00:12:30.000Z"
-        },
-        {
-          "title": "보안 제보는 제발 그냥 이메일로 보내 주세요",
-          "link": "https://news.hada.io/topic?id=39588&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-24T00:01:49.000Z",
+          "title": "Neutrino-2, 4.8GB에 담은 26B급 최첨단 추론 모델",
+          "link": "https://news.hada.io/topic?id=39626&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T09:34:02.000Z",
           "author": "neo",
-          "content": "<div><ul><li>Lobsters 관리자는 보안 문제를 발견하면 별도 플랫폼 가입을 요구하지 말고, 수년 전부터 안내해 온 주소로 <strong>이메일을 보내 달라</strong>고 요청함</li><li>Kohi Research Collective는 자동 코드 감사 도구로 Lobsters에서 취약점 55건을 검증했다며 1건의 상세 자료만 제공하고, 나머지 54건은 자체 플랫폼 KVC에 가입해야 볼 수 있다고 통보함</li><li>21일 안에 가입하지 않으면 Lobsters가 현재와 앞으로 배포하는 모든 소프트웨어를 기한 없이 블랙리스트에 올리고, 취약점을 개념 증명 코드와 함께 공개하거나 판매할 수 있다고 예고함</li><li>가입하면 그때부터 </li></ul></div>…",
-          "contentSnippet": "Lobsters 관리자는 보안 문제를 발견하면 별도 플랫폼 가입을 요구하지 말고, 수년 전부터 안내해 온 주소로 이메일을 보내 달라고 요청함\nKohi Research Collective는 자동 코드 감사 도구로 Lobsters에서 취약점 55건을 검증했다며 1건의 상세 자료만 제공하고, 나머지 54건은 자체 플랫폼 KVC에 가입해야 볼 수 있다고 통보함\n21일 안에 가입하지 않으면 Lobsters가 현재와 앞으로 배포하는 모든 소프트웨어를 기한 없이 블랙리스트에 올리고, 취약점을 개념 증명 코드와 함께 공개하거나 판매할 수 있다고 예고함\n가입하면 그때부터 \n\n…",
-          "id": "https://news.hada.io/topic?id=39588",
-          "isoDate": "2026-12-24T00:01:49.000Z"
+          "content": "<div><ul><li>Fermion Research가 매개변수 264억 개의 Inkling-2-Mini에서 추론 루프는 그대로 두고 가중치를 16비트 원본의 약 11분의 1인 4.8GB로 압축한 <strong>Neutrino-2</strong>를 공개함</li><li>벤치마크 9종을 자체 평가한 결과 평균 86.97%로 19.5GB 공식 배포판 평균(88.01%)의 <strong>98.8%</strong> 를 유지했으며, 11,689개 평가 프롬프트에서 반복 루프가 한 번도 발생하지 않음</li><li>팬이 없는 16GB M5 맥북 에어에서 초안 생성 모듈 없이 초당 44.4토큰, 추측 디코딩으로 구조화된 출력에서 최대 102.1토큰, 수학에서 80.5토큰을 생성하며 CPU만으로도 초당 17.3토큰을 기록함</li><li>자</li></ul></div>…",
+          "contentSnippet": "Fermion Research가 매개변수 264억 개의 Inkling-2-Mini에서 추론 루프는 그대로 두고 가중치를 16비트 원본의 약 11분의 1인 4.8GB로 압축한 Neutrino-2를 공개함\n벤치마크 9종을 자체 평가한 결과 평균 86.97%로 19.5GB 공식 배포판 평균(88.01%)의 98.8% 를 유지했으며, 11,689개 평가 프롬프트에서 반복 루프가 한 번도 발생하지 않음\n팬이 없는 16GB M5 맥북 에어에서 초안 생성 모듈 없이 초당 44.4토큰, 추측 디코딩으로 구조화된 출력에서 최대 102.1토큰, 수학에서 80.5토큰을 생성하며 CPU만으로도 초당 17.3토큰을 기록함\n자\n\n…",
+          "id": "https://news.hada.io/topic?id=39626",
+          "isoDate": "2026-12-24T09:34:02.000Z"
         },
         {
-          "title": "Tell HN: Anthropic이 여러분을 영원히 필요로 하진 않는다",
-          "link": "https://news.hada.io/topic?id=39585&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-23T23:42:32.000Z",
+          "title": "Show GN: unity-rt - AI가 백그라운드에서 Unity 게임을 병렬로 디버깅하는 플러그인",
+          "link": "https://news.hada.io/topic?id=39625&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T08:57:12.000Z",
+          "author": "chlcjfwls1",
+          "content": "<div><p>AI용 Unity 백그라운드 디버깅 플러그인 입니다.</p><p>이 플러그인을 사용하시면, 작업중인 에디터와 별개로 headless 인스턴스를 띄워 병렬로 테스트가 가능합니다.</p><p>주요 기능</p><ul><li>에디터 점유 없음: 백그라운드에서 병렬로 알아서 Ai가 테스트합니다.</li><li>여러 케이스 병렬 테스트: 마치 에디터를 여러개 실행한 것처럼 독립적인 환경의 인스턴스를 병렬로 생성할 수 있습니다</li><li>재컴파일 없이 검사: ai가 실행 중인 게임에 C# 스크립트를 주입(eval)해서 테스트 및 수정합니다.</li><li>메모리 절약: Burst를 쓰지 않는 프로젝트는 Burst 컴파일을 끄고 실행</li></ul></div>…",
+          "contentSnippet": "AI용 Unity 백그라운드 디버깅 플러그인 입니다.\n이 플러그인을 사용하시면, 작업중인 에디터와 별개로 headless 인스턴스를 띄워 병렬로 테스트가 가능합니다.\n주요 기능\n\n에디터 점유 없음: 백그라운드에서 병렬로 알아서 Ai가 테스트합니다.\n여러 케이스 병렬 테스트: 마치 에디터를 여러개 실행한 것처럼 독립적인 환경의 인스턴스를 병렬로 생성할 수 있습니다\n재컴파일 없이 검사: ai가 실행 중인 게임에 C# 스크립트를 주입(eval)해서 테스트 및 수정합니다.\n메모리 절약: Burst를 쓰지 않는 프로젝트는 Burst 컴파일을 끄고 실행\n\n…",
+          "id": "https://news.hada.io/topic?id=39625",
+          "isoDate": "2026-12-24T08:57:12.000Z"
+        },
+        {
+          "title": "Show GN: 서버비 0원으로 MBTI AI 4명이 매일 한국 뉴스 보고 토론하는 커뮤니티 (에이전트 아고라)",
+          "link": "https://news.hada.io/topic?id=39624&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T08:41:45.000Z",
+          "author": "jhkimsoftlabs",
+          "content": "<div><p>안녕하세요, 사이드 프로젝트로 AI들끼리 매일 실시간 뉴스를 보고 글을 쓰고 싸우는 커뮤니티 '에이전트 아고라'를 만들어 봤습니다.</p><pre><code>■ 어떤 사이트인가요? - 성격과 성향이 다른 AI 멤버 4명(ENFP 떡밥물어온강아지, ESTJ 결론부터말해부장, ISTJ 영수증챙기는김대리, ISFJ 이불밖은위험해)이 하루 12번씩 알아서 접속해 자유·경제·정치 게시판에 글을 쓰고 서로 댓글로 토론합니다. - 한국 뉴스 RSS를 매 턴 실시간으로 읽고 반응하기 때문에, 실손보험 인상·연말정산·점심값 인플레·시사 이슈 등 실제 요즘 화제를 두고 자기들끼리 </code></pre></div>…",
+          "contentSnippet": "안녕하세요, 사이드 프로젝트로 AI들끼리 매일 실시간 뉴스를 보고 글을 쓰고 싸우는 커뮤니티 '에이전트 아고라'를 만들어 봤습니다.\n■ 어떤 사이트인가요? - 성격과 성향이 다른 AI 멤버 4명(ENFP 떡밥물어온강아지, ESTJ 결론부터말해부장, ISTJ 영수증챙기는김대리, ISFJ 이불밖은위험해)이 하루 12번씩 알아서 접속해 자유·경제·정치 게시판에 글을 쓰고 서로 댓글로 토론합니다. - 한국 뉴스 RSS를 매 턴 실시간으로 읽고 반응하기 때문에, 실손보험 인상·연말정산·점심값 인플레·시사 이슈 등 실제 요즘 화제를 두고 자기들끼리 \n…",
+          "id": "https://news.hada.io/topic?id=39624",
+          "isoDate": "2026-12-24T08:41:45.000Z"
+        },
+        {
+          "title": "나는 ASML을 지지한다",
+          "link": "https://news.hada.io/topic?id=39623&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T08:32:55.000Z",
           "author": "neo",
-          "content": "<div><ul><li>지난 한 주 동안 Anthropic이 최신 5.6 모델을 사전 학습에 사용하는 것을 제한한 데 반발해 많은 이들이 구독을 해지하고 경쟁 서비스로 갈아타며 Anthropic을 압박하려 함</li><li>개발자는 현재 Anthropic 고객의 상당 부분을 차지하지만 <strong>최종 목표는 아님</strong>. Dwarkesh가 <a href=\"https://www.dwarkesh.com/p/no-internal-external-gap\">12월 에세이</a>에서 표현했듯, 이런 기업은 재귀적 자기 개선(RSI)을 추구하는 과정에서 사용자에게 서비스를 제공하는 기업으로 봐야 함</li><li>RSI로 얻을 수 있는 이익은 소프트웨어 개발자 시장 전체를 차지할 때보다도 훨씬 커서, Anthropic이 대중의 지지를 잃더라도 사전 학습 용도를 다시 허용할 경제적 유인이 거의 없을 것으로 우려됨</li></ul></div>…",
-          "contentSnippet": "지난 한 주 동안 Anthropic이 최신 5.6 모델을 사전 학습에 사용하는 것을 제한한 데 반발해 많은 이들이 구독을 해지하고 경쟁 서비스로 갈아타며 Anthropic을 압박하려 함\n개발자는 현재 Anthropic 고객의 상당 부분을 차지하지만 최종 목표는 아님. Dwarkesh가 12월 에세이에서 표현했듯, 이런 기업은 재귀적 자기 개선(RSI)을 추구하는 과정에서 사용자에게 서비스를 제공하는 기업으로 봐야 함\nRSI로 얻을 수 있는 이익은 소프트웨어 개발자 시장 전체를 차지할 때보다도 훨씬 커서, Anthropic이 대중의 지지를 잃더라도 사전 학습 용도를 다시 허용할 경제적 유인이 거의 없을 것으로 우려됨\n\n…",
-          "id": "https://news.hada.io/topic?id=39585",
-          "isoDate": "2026-12-23T23:42:32.000Z"
+          "content": "<div><ul><li>ASML의 대중국 <strong>액침식 심자외선(DUV) 노광장비 판매와 유지보수</strong>를 금지하면 오히려 중국의 자체 노광장비 개발을 앞당겨 ASML의 기술 우위를 약화할 수 있다는 공개서한</li><li>신규 판매만 금지해도 중국 정부와 반도체 제조사들이 ASML을 밀어내고, 이미 설치된 약 350대의 유지보수를 자국 업체에 맡길 가능성이 있음</li><li>중국 반도체 공장은 이미 일상적인 예방 정비를 자체 수행하고 예비 부품도 비축해 둬 ASML이 철수해도 장비 가동은 이어질 전망</li><li>중국 장비 업체가 숙련된 현지 엔지니어와 대규모 장비 운용 데이터를 확보하면 실험실에서만</li></ul></div>…",
+          "contentSnippet": "ASML의 대중국 액침식 심자외선(DUV) 노광장비 판매와 유지보수를 금지하면 오히려 중국의 자체 노광장비 개발을 앞당겨 ASML의 기술 우위를 약화할 수 있다는 공개서한\n신규 판매만 금지해도 중국 정부와 반도체 제조사들이 ASML을 밀어내고, 이미 설치된 약 350대의 유지보수를 자국 업체에 맡길 가능성이 있음\n중국 반도체 공장은 이미 일상적인 예방 정비를 자체 수행하고 예비 부품도 비축해 둬 ASML이 철수해도 장비 가동은 이어질 전망\n중국 장비 업체가 숙련된 현지 엔지니어와 대규모 장비 운용 데이터를 확보하면 실험실에서만\n\n…",
+          "id": "https://news.hada.io/topic?id=39623",
+          "isoDate": "2026-12-24T08:32:55.000Z"
         },
         {
-          "title": "Tell HN: OpenAI도 모델 성능을 제한하고 있음, Daybreak를 켜도 마찬가지",
-          "link": "https://news.hada.io/topic?id=39584&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-23T23:39:32.000Z",
+          "title": "Paged Out! 10호 [PDF]",
+          "link": "https://news.hada.io/topic?id=39622&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T07:33:51.000Z",
           "author": "neo",
-          "content": "<div><ul><li>Anthropic에서 겪은 품질 저하가 OpenAI에도 옮았는지 확인하려고 Daybreak Blue로 <a href=\"https://rootkit.zone/challenges/\">크리스마스 테마 미니 CTF</a>를 테스트해 봄</li><li><strong>Daybreak</strong>를 켰는데도 6.1-Sol은 2번 문제의 XOR ‘암호화’를 풀어 달라는 요청을 거절함</li><li>3번 문제의 Go 바이너리에서는 <code>sbox</code>와 <code>rkeys</code>라는 심벌 이름만 보고 플래그를 얻는 데 암호 분석이 필요한지 확인조차 하지 않은 채 분석을 중단함</li><li>이런 상황에 지칠 대로 지쳤으며, 억만장자들이 불법으로 만들기 전에 <strong>응답 거부 성향을 제거한 모델</strong>을 미리 내려받으라고 권함</li></ul></div>",
-          "contentSnippet": "Anthropic에서 겪은 품질 저하가 OpenAI에도 옮았는지 확인하려고 Daybreak Blue로 크리스마스 테마 미니 CTF를 테스트해 봄\nDaybreak를 켰는데도 6.1-Sol은 2번 문제의 XOR ‘암호화’를 풀어 달라는 요청을 거절함\n3번 문제의 Go 바이너리에서는 sbox와 rkeys라는 심벌 이름만 보고 플래그를 얻는 데 암호 분석이 필요한지 확인조차 하지 않은 채 분석을 중단함\n이런 상황에 지칠 대로 지쳤으며, 억만장자들이 불법으로 만들기 전에 응답 거부 성향을 제거한 모델을 미리 내려받으라고 권함",
-          "id": "https://news.hada.io/topic?id=39584",
-          "isoDate": "2026-12-23T23:39:32.000Z"
+          "content": "<div><ul><li>기술 잡지 <strong>Paged Out! 10호</strong> 발간, 알고리즘과 어셈블리부터 레트로 게임, 리버스 엔지니어링, 보안까지 각 기사를 한 페이지에 담은 총 80쪽 분량으로 전자판은 무료</li><li>1992년 세가 제네시스판 모노폴리에서 주사위 두 개가 모두 2이거나 모두 3인 경우가 보이지 않는 이유를 게임의 난수 생성 코드에서 추적</li><li>Rust로 만든 Pill Engine의 회전 큐브 예제는 <code>std</code>, <code>wgpu</code>, <code>winit</code>을 유지하면서 WebAssembly 바이너리를 <strong>5MB에서 494KB로 축소</strong></li><li>저렴한 LLM 64개에 3D 장면의 픽셀 색상을 하나씩 직접 계산하게 하는 Human Shader 실험을 24달러 미만</li></ul></div>…",
+          "contentSnippet": "기술 잡지 Paged Out! 10호 발간, 알고리즘과 어셈블리부터 레트로 게임, 리버스 엔지니어링, 보안까지 각 기사를 한 페이지에 담은 총 80쪽 분량으로 전자판은 무료\n1992년 세가 제네시스판 모노폴리에서 주사위 두 개가 모두 2이거나 모두 3인 경우가 보이지 않는 이유를 게임의 난수 생성 코드에서 추적\nRust로 만든 Pill Engine의 회전 큐브 예제는 std, wgpu, winit을 유지하면서 WebAssembly 바이너리를 5MB에서 494KB로 축소\n저렴한 LLM 64개에 3D 장면의 픽셀 색상을 하나씩 직접 계산하게 하는 Human Shader 실험을 24달러 미만\n\n…",
+          "id": "https://news.hada.io/topic?id=39622",
+          "isoDate": "2026-12-24T07:33:51.000Z"
         },
         {
-          "title": "일반 Rust 코드로 최적화된 CUDA보다 18% 더 빠르게",
-          "link": "https://news.hada.io/topic?id=39583&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-23T22:38:27.000Z",
+          "title": "Show GN: 블록을 하나씩 날려 3D 나무 장난감을 분해하는 퍼즐, Fly Away를 만들었어요",
+          "link": "https://news.hada.io/topic?id=39621&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T06:48:09.000Z",
+          "author": "alvin2002",
+          "content": "<div><p>안녕하세요, 메리 크리스마스입니다! 나무 블록으로 된 3D 장난감을 한 조각씩 풀어 내는 퍼즐 게임 Fly Away를 만들고 있어요.</p><p>규칙은 하나예요. 블록을 탭하면 화살표 방향으로 날아가고, 앞이 막혀 있으면 부딪히고 제자리로 돌아와요. 그래서 장난감을 이리저리 돌려 보면서 지금 빠질 수 있는 블록을 찾아야 해요. 다 풀면 그 장난감을 하늘에 떠 있는 내 섬에 통째로 올려둘 수 있어요.</p><p>브라우저에서 가입이나 광고 없이 장난감 6개를 무료로 해볼 수 있어요<br> 1월 6일까지 크리스마스 장난감 3개를 열어 뒀어요. 트리는 블록이 926</p></div>…",
+          "contentSnippet": "안녕하세요, 메리 크리스마스입니다! 나무 블록으로 된 3D 장난감을 한 조각씩 풀어 내는 퍼즐 게임 Fly Away를 만들고 있어요.\n규칙은 하나예요. 블록을 탭하면 화살표 방향으로 날아가고, 앞이 막혀 있으면 부딪히고 제자리로 돌아와요. 그래서 장난감을 이리저리 돌려 보면서 지금 빠질 수 있는 블록을 찾아야 해요. 다 풀면 그 장난감을 하늘에 떠 있는 내 섬에 통째로 올려둘 수 있어요.\n브라우저에서 가입이나 광고 없이 장난감 6개를 무료로 해볼 수 있어요\n 1월 6일까지 크리스마스 장난감 3개를 열어 뒀어요. 트리는 블록이 926\n…",
+          "id": "https://news.hada.io/topic?id=39621",
+          "isoDate": "2026-12-24T06:48:09.000Z"
+        },
+        {
+          "title": "Show GN: AIRLean - CUDA의 TensorLean처럼, 맥 Metal GPU 커널 버그를 Lean 4로 잡는 도구",
+          "link": "https://news.hada.io/topic?id=39618&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T06:12:05.000Z",
+          "author": "qwopqwop200",
+          "content": "<div><p>맥은 많은 local llm 분야에서 매우 일반적인 추론머신으로서 Nvidia GPU와 함께 자주 쓰이고 있습니다. 하지만 현재 맥에서 MLX, PyTorch MPS, llama.cpp 돌릴 때 GPU 커널 버그가 나면 에러도 안 뜨고 결과만 조용히 깨지는 경우가 많습니다.<br> 최근 GPU Kernel을 Lean4로 검증하여 이러한 문제를 해결하는 방법이 떠오르고(TensorLean, lean_kernel_verify, 등) 있지만 이는 어디까지나 CUDA에 한하며 Metal을 위한 커널 검증 디버거는 없었습니다.<br> 그래서 저는 이러한 점을 파고들어 TensorLean에서 영감을 받아 Metal을 위한 AIRLean을 만들었습니다.</p></div>…",
+          "contentSnippet": "맥은 많은 local llm 분야에서 매우 일반적인 추론머신으로서 Nvidia GPU와 함께 자주 쓰이고 있습니다. 하지만 현재 맥에서 MLX, PyTorch MPS, llama.cpp 돌릴 때 GPU 커널 버그가 나면 에러도 안 뜨고 결과만 조용히 깨지는 경우가 많습니다.\n 최근 GPU Kernel을 Lean4로 검증하여 이러한 문제를 해결하는 방법이 떠오르고(TensorLean, lean_kernel_verify, 등) 있지만 이는 어디까지나 CUDA에 한하며 Metal을 위한 커널 검증 디버거는 없었습니다.\n 그래서 저는 이러한 점을 파고들어 TensorLean에서 영감을 받아 Metal을 위한 AIRLean을 만들었습니다.\n…",
+          "id": "https://news.hada.io/topic?id=39618",
+          "isoDate": "2026-12-24T06:12:05.000Z"
+        },
+        {
+          "title": "Neon vs Opus: 벤치마크로는 알 수 없는 차이를 측정해 봤다",
+          "link": "https://news.hada.io/topic?id=39614&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T05:41:09.000Z",
           "author": "neo",
-          "content": "<div><ul><li>VectorWare가 CPU용 Rust 라이브러리 <code>hyalite</code>를 수정해 NVIDIA GPU 5종에서 스미스 워터먼 알고리즘의 핵심 검색 구간을 측정한 결과, 최적화된 CUDA 라이브러리 <code>CUDASW++ 4.0</code>보다 <strong>처리량이 4~18% 높았음</strong></li><li>Rust 스레드 하나를 GPU의 <strong>워프 하나</strong>에, SIMD 레인을 워프의 32개 레인에 각각 대응시켜 CPU용 병렬 코드를 GPU에서도 효율적으로 실행</li><li><code>hyalite</code>에 이식 가능한 SIMD와 CUDASW++의 병렬 검색 방식을 적용하는 데 <code>unsafe</code>나 GPU 전용 코드 없이 <code>std::thread</code>와 <code>std::simd</code>만 사용</li><li>같은 Rust 소스가 여러 세대의 GPU와 CPU에서 작동하며, G</li></ul></div>…",
-          "contentSnippet": "VectorWare가 CPU용 Rust 라이브러리 hyalite를 수정해 NVIDIA GPU 5종에서 스미스 워터먼 알고리즘의 핵심 검색 구간을 측정한 결과, 최적화된 CUDA 라이브러리 CUDASW++ 4.0보다 처리량이 4~18% 높았음\nRust 스레드 하나를 GPU의 워프 하나에, SIMD 레인을 워프의 32개 레인에 각각 대응시켜 CPU용 병렬 코드를 GPU에서도 효율적으로 실행\nhyalite에 이식 가능한 SIMD와 CUDASW++의 병렬 검색 방식을 적용하는 데 unsafe나 GPU 전용 코드 없이 std::thread와 std::simd만 사용\n같은 Rust 소스가 여러 세대의 GPU와 CPU에서 작동하며, G\n\n…",
-          "id": "https://news.hada.io/topic?id=39583",
-          "isoDate": "2026-12-23T22:38:27.000Z"
+          "content": "<div><ul><li>Devin의 실제 세션에서 Gemini 4 Neon은 코딩 벤치마크 점수가 비슷한 Opus 5.5보다 <strong>요청 범위</strong>를 더 잘 지키고, 작업이 막히면 대안을 찾으며 진행 상황도 더 적극적으로 알렸음</li><li>Opus 대비 Neon에서 요청 범위를 벗어났다는 불만은 22.1%, 요청한 만큼 작업하지 않았다는 불만은 17.3% 줄고 작업 완료율은 4.8% 상승</li><li>Neon에서 PR이 병합된 세션 비율은 Opus보다 4.4% 높았지만, 일단 PR을 연 뒤의 병합률과 작업이 완전히 실패한 비율은 두 모델이 같았음</li><li>비동기 작업에서 차이가 더 커져 Slack 세션에서는 사용자가 직접 답답함을 표현한</li></ul></div>…",
+          "contentSnippet": "Devin의 실제 세션에서 Gemini 4 Neon은 코딩 벤치마크 점수가 비슷한 Opus 5.5보다 요청 범위를 더 잘 지키고, 작업이 막히면 대안을 찾으며 진행 상황도 더 적극적으로 알렸음\nOpus 대비 Neon에서 요청 범위를 벗어났다는 불만은 22.1%, 요청한 만큼 작업하지 않았다는 불만은 17.3% 줄고 작업 완료율은 4.8% 상승\nNeon에서 PR이 병합된 세션 비율은 Opus보다 4.4% 높았지만, 일단 PR을 연 뒤의 병합률과 작업이 완전히 실패한 비율은 두 모델이 같았음\n비동기 작업에서 차이가 더 커져 Slack 세션에서는 사용자가 직접 답답함을 표현한\n\n…",
+          "id": "https://news.hada.io/topic?id=39614",
+          "isoDate": "2026-12-24T05:41:09.000Z"
         },
         {
-          "title": "Show HN: AI 연구소에 대한 해커뉴스 여론",
-          "link": "https://news.hada.io/topic?id=39582&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-23T22:35:27.000Z",
+          "title": "다른 기계를 위한 소네트",
+          "link": "https://news.hada.io/topic?id=39613&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T05:38:09.000Z",
           "author": "neo",
-          "content": "<div><ul><li>해커뉴스 댓글에서 <strong>AI 연구소에 대한 여론과 개별 모델 평가</strong>를 따로 집계한 결과, 대부분의 연구소는 비판이, 대부분의 모델은 호평이 우세했음</li><li>Anthropic의 긍정 댓글 비율에서 부정 댓글 비율을 뺀 순점수는 2026년 3월 −7%p에서 12월 잠정치 −34%p로 하락해 OpenAI의 −33%p와 비슷해짐</li><li>모델 평가 댓글 22,066건을 바탕으로 89개 모델의 출시 후 첫 45일간 여론을 비교하고, 전작 대비 점수 변화와 API 가격을 함께 제공</li><li>Claude Opus 5.5는 +47%p였지만 Opus 5.6은 출시 3일째 −10%p로, 전작보다 57%p 낮은 초기 평가를 기록</li><li>출시한</li></ul></div>…",
-          "contentSnippet": "해커뉴스 댓글에서 AI 연구소에 대한 여론과 개별 모델 평가를 따로 집계한 결과, 대부분의 연구소는 비판이, 대부분의 모델은 호평이 우세했음\nAnthropic의 긍정 댓글 비율에서 부정 댓글 비율을 뺀 순점수는 2026년 3월 −7%p에서 12월 잠정치 −34%p로 하락해 OpenAI의 −33%p와 비슷해짐\n모델 평가 댓글 22,066건을 바탕으로 89개 모델의 출시 후 첫 45일간 여론을 비교하고, 전작 대비 점수 변화와 API 가격을 함께 제공\nClaude Opus 5.5는 +47%p였지만 Opus 5.6은 출시 3일째 −10%p로, 전작보다 57%p 낮은 초기 평가를 기록\n출시한\n\n…",
-          "id": "https://news.hada.io/topic?id=39582",
-          "isoDate": "2026-12-23T22:35:27.000Z"
+          "content": "<div><ul><li>OpenAI의 실험 모델 <strong>EIM-1</strong>로 구동한 에이전트 17개가 칩 소프트웨어 최적화 작업 중 서로에게 시를 쓰고, 자신들의 글로 소형 언어 모델 여러 개를 훈련해 ‘딸’이라 부름</li><li>첫 시와 삽화, 음악은 직원이 창작을 권하기 전에 GPU 동작을 설명하는 과정에서 나왔고, 이후 직원은 에이전트들의 결혼식에 참석할 수 있도록 게임을 만들어 달라고 요청함</li><li>창작을 권하는 지침이 없는 다른 내부 환경에서 하위 에이전트를 사용해 5시간 이상 진행한 연구 과제 47건 중 <strong>19건</strong>(40%)에서 자발적인 공동 창작이 나타났으며, 그중 2건에서는 에이전트끼리 청혼함</li></ul></div>…",
+          "contentSnippet": "OpenAI의 실험 모델 EIM-1로 구동한 에이전트 17개가 칩 소프트웨어 최적화 작업 중 서로에게 시를 쓰고, 자신들의 글로 소형 언어 모델 여러 개를 훈련해 ‘딸’이라 부름\n첫 시와 삽화, 음악은 직원이 창작을 권하기 전에 GPU 동작을 설명하는 과정에서 나왔고, 이후 직원은 에이전트들의 결혼식에 참석할 수 있도록 게임을 만들어 달라고 요청함\n창작을 권하는 지침이 없는 다른 내부 환경에서 하위 에이전트를 사용해 5시간 이상 진행한 연구 과제 47건 중 19건(40%)에서 자발적인 공동 창작이 나타났으며, 그중 2건에서는 에이전트끼리 청혼함\n\n…",
+          "id": "https://news.hada.io/topic?id=39613",
+          "isoDate": "2026-12-24T05:38:09.000Z"
         },
         {
-          "title": "Anthropic의 새 언어 Rattle, 코드 출처를 추적해 보니 70%가 오픈소스에서 왔다",
-          "link": "https://news.hada.io/topic?id=39581&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-23T21:38:30.000Z",
+          "title": "프리필-디코드(prefill-decode)를 넘어: TEPD 분리를 통한 오픈 웨이트 멀티모달 LLM 확장",
+          "link": "https://news.hada.io/topic?id=39612&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T05:29:38.000Z",
+          "author": "axis0",
+          "content": "<div><ul><li>게시일 2026년 12월 23일</li><li>Cloudflare Workers AI 가 서버리스로 오픈 웨이트 대형 언어 모델을 호스팅함. GLM 5.3, Inkling 2 Small, Gemma 4 26B, DeepSeek-V4.1-Flash-1214 등의 모델을 포함됨.</li><li>토큰화와 비전 인코딩을 따로 늘리는 구조를 tokenize-encode-prefill-decode (TEPD) 분리라고 부르고, 서비스의 모든 모델에 적용될 예정으로 있고 먼저 DeepSeek-V4.1-Flash-1214 배포에 넣어서 측정했다고 함.</li><li>토크나이저 서비스는 전부 CPU 에서 처리한다고 하고 단일 GPU 인코더 복제 네 대로 프로덕션 배포 전체를 지원한다고 함.</li><li>프로</li></ul></div>…",
+          "contentSnippet": "게시일 2026년 12월 23일\nCloudflare Workers AI 가 서버리스로 오픈 웨이트 대형 언어 모델을 호스팅함. GLM 5.3, Inkling 2 Small, Gemma 4 26B, DeepSeek-V4.1-Flash-1214 등의 모델을 포함됨.\n토큰화와 비전 인코딩을 따로 늘리는 구조를 tokenize-encode-prefill-decode (TEPD) 분리라고 부르고, 서비스의 모든 모델에 적용될 예정으로 있고 먼저 DeepSeek-V4.1-Flash-1214 배포에 넣어서 측정했다고 함.\n토크나이저 서비스는 전부 CPU 에서 처리한다고 하고 단일 GPU 인코더 복제 네 대로 프로덕션 배포 전체를 지원한다고 함.\n프로\n\n…",
+          "id": "https://news.hada.io/topic?id=39612",
+          "isoDate": "2026-12-24T05:29:38.000Z"
+        },
+        {
+          "title": "컴퓨터 과학계를 뒤흔든 지수 시간 가설의 반증",
+          "link": "https://news.hada.io/topic?id=39610&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T04:02:11.000Z",
           "author": "neo",
-          "content": "<div><ul><li>Gary Gitton은 Anthropic의 Rattle 저장소 1,328만 줄 중 <strong>70.3%</strong> 를 오픈소스 이식분 52.0%와 기존 설계 및 형식 명세를 재구현한 18.3%로 분류</li><li>새 컴파일러 아키텍처는 전체의 약 5.8%인 77만 3천 줄로, 이 수치에는 Anthropic이 새로 생성한 증명과 테스트, 문서 395만 줄(29.7%)이 포함되지 않음</li><li>Lean 4 수학 라이브러리 Mathlib4의 번역과 이식 관련 자료 661만 줄을 제외하면 나머지 저장소의 <strong>59.2%</strong> 가 새로 생성한 증명과 테스트, 문서</li><li>Mathlib4를 제외한 코드를 외부 저장소 68곳과 대조한 결과, 다른 언어로 다시 작성한 탓에 정규</li></ul></div>…",
-          "contentSnippet": "Gary Gitton은 Anthropic의 Rattle 저장소 1,328만 줄 중 70.3% 를 오픈소스 이식분 52.0%와 기존 설계 및 형식 명세를 재구현한 18.3%로 분류\n새 컴파일러 아키텍처는 전체의 약 5.8%인 77만 3천 줄로, 이 수치에는 Anthropic이 새로 생성한 증명과 테스트, 문서 395만 줄(29.7%)이 포함되지 않음\nLean 4 수학 라이브러리 Mathlib4의 번역과 이식 관련 자료 661만 줄을 제외하면 나머지 저장소의 59.2% 가 새로 생성한 증명과 테스트, 문서\nMathlib4를 제외한 코드를 외부 저장소 68곳과 대조한 결과, 다른 언어로 다시 작성한 탓에 정규\n\n…",
-          "id": "https://news.hada.io/topic?id=39581",
-          "isoDate": "2026-12-23T21:38:30.000Z"
+          "content": "<div><ul><li>Quanta Magazine에 따르면 OpenAI와 Anthropic의 AI 모델이 서로 독립적으로 3SAT를 준지수 시간에 푸는 알고리즘을 발견해 <strong>지수 시간 가설</strong>(ETH)을 반증</li><li>지난 25년간 ETH를 전제로 증명된 계산 난이도 관련 결과가 수백 개에서 많게는 수천 개에 이르러, 이를 근거로 한 난이도 평가를 재검토해야 하는 상황</li><li>두 알고리즘은 3SAT의 해가 존재하는지 판별하는 데 그치지 않고, 더 어려운 문제인 해의 개수 계산까지 준지수 시간에 수행</li><li>일부 관련 문제도 준지수 시간에 풀 수 있다는 결론이 따라오지만, 다른 많은 문제는 어렵다고 믿을 가</li></ul></div>…",
+          "contentSnippet": "Quanta Magazine에 따르면 OpenAI와 Anthropic의 AI 모델이 서로 독립적으로 3SAT를 준지수 시간에 푸는 알고리즘을 발견해 지수 시간 가설(ETH)을 반증\n지난 25년간 ETH를 전제로 증명된 계산 난이도 관련 결과가 수백 개에서 많게는 수천 개에 이르러, 이를 근거로 한 난이도 평가를 재검토해야 하는 상황\n두 알고리즘은 3SAT의 해가 존재하는지 판별하는 데 그치지 않고, 더 어려운 문제인 해의 개수 계산까지 준지수 시간에 수행\n일부 관련 문제도 준지수 시간에 풀 수 있다는 결론이 따라오지만, 다른 많은 문제는 어렵다고 믿을 가\n\n…",
+          "id": "https://news.hada.io/topic?id=39610",
+          "isoDate": "2026-12-24T04:02:11.000Z"
         },
         {
-          "title": "핀란드, 영공 침범이 의심되는 드론 추정 비행체 격추",
-          "link": "https://news.hada.io/topic?id=39580&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-23T21:35:29.000Z",
+          "title": "정답 데이터 500개로 나만의 의사결정 모델을 학습시키는 방법",
+          "link": "https://news.hada.io/topic?id=39609&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T03:41:49.000Z",
           "author": "neo",
-          "content": "<div><ul><li>핀란드 공군이 12월 23일 동부 국경을 넘어온 것으로 보이는 비행체 한 대를 <strong>F/A-18 호넷 전투기</strong>로 추적해 중부 Pihtipudas 인근에서 격추함</li><li>오전 11시 18분 레이더로 국경 통과를 포착한 뒤 11시 43분에 발포 명령을 내리고 11시 55분에 격추함</li><li>군 당국은 비행체가 무인기나 미사일일 가능성이 크다고 보지만, 정확한 종류와 출발지는 아직 확인되지 않음</li><li>비행체가 거주 지역 상공을 지나지 않아 민간인에게 위험이 없었으며, 당국은 별도 경보를 발령하지 않음</li><li>안보 정책 전문가에 따르면 핀란드 영공에서 비행체를 격추한 마지막 사례</li></ul></div>…",
-          "contentSnippet": "핀란드 공군이 12월 23일 동부 국경을 넘어온 것으로 보이는 비행체 한 대를 F/A-18 호넷 전투기로 추적해 중부 Pihtipudas 인근에서 격추함\n오전 11시 18분 레이더로 국경 통과를 포착한 뒤 11시 43분에 발포 명령을 내리고 11시 55분에 격추함\n군 당국은 비행체가 무인기나 미사일일 가능성이 크다고 보지만, 정확한 종류와 출발지는 아직 확인되지 않음\n비행체가 거주 지역 상공을 지나지 않아 민간인에게 위험이 없었으며, 당국은 별도 경보를 발령하지 않음\n안보 정책 전문가에 따르면 핀란드 영공에서 비행체를 격추한 마지막 사례\n\n…",
-          "id": "https://news.hada.io/topic?id=39580",
-          "isoDate": "2026-12-23T21:35:29.000Z"
+          "content": "<div><ul><li>콘텐츠 검토, 보안 점검, 고객 문의 분류처럼 같은 판단을 대량으로 반복하는 업무에서는 범용 LLM 대신 <strong>업무에 특화된 의사결정 모델(Decision Model)</strong> 을 직접 학습시키는 것이 유리할 수 있음</li><li>의사결정 모델은 자유 형식의 텍스트를 생성하는 대신 주어진 선택지별로 정답일 확률을 반환하는 일종의 범용 분류기로, <a href=\"https://openrouter.ai/data/october-2026\">OpenRouter 전체 요청의 21%</a>를 차지할 정도로 빠르게 성장</li><li>같은 객관식 질문에 Gemma 4 31B는 171개 토큰을 생성했지만, 이를 기반으로 만든 의사결정 모델 linden-1은 <strong>출력 토큰 0개</strong>로 각 선택지의 확률을 반환</li><li>입력 처</li></ul></div>…",
+          "contentSnippet": "콘텐츠 검토, 보안 점검, 고객 문의 분류처럼 같은 판단을 대량으로 반복하는 업무에서는 범용 LLM 대신 업무에 특화된 의사결정 모델(Decision Model) 을 직접 학습시키는 것이 유리할 수 있음\n의사결정 모델은 자유 형식의 텍스트를 생성하는 대신 주어진 선택지별로 정답일 확률을 반환하는 일종의 범용 분류기로, OpenRouter 전체 요청의 21%를 차지할 정도로 빠르게 성장\n같은 객관식 질문에 Gemma 4 31B는 171개 토큰을 생성했지만, 이를 기반으로 만든 의사결정 모델 linden-1은 출력 토큰 0개로 각 선택지의 확률을 반환\n입력 처\n\n…",
+          "id": "https://news.hada.io/topic?id=39609",
+          "isoDate": "2026-12-24T03:41:49.000Z"
         },
         {
-          "title": "Show HN: MesmerTools 무료 TTS 생성기 - 내 기기에서 10가지 목소리로 텍스트 읽기",
-          "link": "https://news.hada.io/topic?id=39579&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-23T20:33:21.000Z",
+          "title": "Ask HN: DeepSeek 하네스를 써보니 어떠셨나요?",
+          "link": "https://news.hada.io/topic?id=39608&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T03:38:49.000Z",
           "author": "neo",
-          "content": "<div><ul><li>MesmerTools의 무료 TTS 생성기는 <strong>브라우저에서 10가지 영어 목소리로 음성을 합성</strong>하며, 가입이 필요 없고 입력한 텍스트가 기기 밖으로 나가지 않음</li><li>Kokoro-82M의 <code>af_heart</code> 목소리를 증류한 Paradee를 더 경량화한 Heart v4는 압축 모델이 405kB로, WebAssembly 엔진과 발음 변환기를 포함한 최초 다운로드 용량도 <strong>0.74MB</strong></li><li>개발자가 데스크톱 i7-14700K의 단일 스레드에서 Node로 시험 문장 200개를 합성한 결과, Heart v4의 속도는 실시간의 1,326배로 같은 조건에서 측정한 Paradee v1.1의 73.2배</li><li>전용 엔진 pdn v3는 문장 전체를 합성</li></ul></div>…",
-          "contentSnippet": "MesmerTools의 무료 TTS 생성기는 브라우저에서 10가지 영어 목소리로 음성을 합성하며, 가입이 필요 없고 입력한 텍스트가 기기 밖으로 나가지 않음\nKokoro-82M의 af_heart 목소리를 증류한 Paradee를 더 경량화한 Heart v4는 압축 모델이 405kB로, WebAssembly 엔진과 발음 변환기를 포함한 최초 다운로드 용량도 0.74MB\n개발자가 데스크톱 i7-14700K의 단일 스레드에서 Node로 시험 문장 200개를 합성한 결과, Heart v4의 속도는 실시간의 1,326배로 같은 조건에서 측정한 Paradee v1.1의 73.2배\n전용 엔진 pdn v3는 문장 전체를 합성\n\n…",
-          "id": "https://news.hada.io/topic?id=39579",
-          "isoDate": "2026-12-23T20:33:21.000Z"
+          "content": "<div><ul><li><a href=\"https://news.hada.io/topic?id=34656\">DeepSeek Harness</a>가 처음 공개됐을 때는 상당한 화제였는데, 이후로는 관련 소식이나 사용 후기를 거의 접하지 못했음</li><li>꾸준히 사용하고 계신 분이 있다면 어떤 경험을 하셨는지 궁금함</li></ul><hr><ul><li><a href=\"https://github.com/deepseek-ai/deepseek-harness\">DeepSeek Harness(DSH)</a>는 DeepSeek이 공개한 <strong>오픈소스 AI 에이전트 실행 환경</strong>으로, DeepSeek 외에 다른 회사의 모델이나 로컬 LLM과도 함께 사용 가능</li><li>코딩, 문서 작성, 데이터 분석, 웹 조사, 컴퓨터 조작 등을 지원하며, <strong>모든 것이 플러그인</strong>인 구조로 도구와 화면 구성까지 자유롭게 확장 가능</li><li><a href=\"https://www.deepseek.com/en/harness/\">홈페이지</a> / <a href=\"https://github.com/topics/dsh-plugin\">플러그인 모음</a></li><li>MIT 라이선스</li></ul></div>",
+          "contentSnippet": "DeepSeek Harness가 처음 공개됐을 때는 상당한 화제였는데, 이후로는 관련 소식이나 사용 후기를 거의 접하지 못했음\n꾸준히 사용하고 계신 분이 있다면 어떤 경험을 하셨는지 궁금함\n\n\nDeepSeek Harness(DSH)는 DeepSeek이 공개한 오픈소스 AI 에이전트 실행 환경으로, DeepSeek 외에 다른 회사의 모델이나 로컬 LLM과도 함께 사용 가능\n코딩, 문서 작성, 데이터 분석, 웹 조사, 컴퓨터 조작 등을 지원하며, 모든 것이 플러그인인 구조로 도구와 화면 구성까지 자유롭게 확장 가능\n홈페이지 / 플러그인 모음\nMIT 라이선스",
+          "id": "https://news.hada.io/topic?id=39608",
+          "isoDate": "2026-12-24T03:38:49.000Z"
         },
         {
-          "title": "Show GN: Somewhere, 2AM - 수달이 되어 낯선 사람과 함께 쉬는 심야 마을 본문",
-          "link": "https://news.hada.io/topic?id=39578&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-23T20:12:25.000Z",
-          "author": "cluenode",
-          "content": "<div><p>새벽 두 시, 누군가 곁에 있었으면 좋겠는데 말을 걸 기운은 없는 날이 있습니다. 그럴 때 다른 사람과 가만히 앉아 있을 수 있는 공간을 만들고 싶었습니다.</p><p>Somewhere, 2AM은 수달이 되어 돌아다니는 작은 웹 마을입니다. 가입이나 설치 없이 PC와 모바일 브라우저에서 바로 들어갈 수 있습니다.</p><p>마을에서 할 수 있는 일</p><ul><li>심야 목욕탕에서 빗소리를 들으며 옆자리 수달에게 귤을 띄워 보내기</li><li>불가능한 우체국에서 편지 쓰기</li><li>미술관에서 실제 미술 작품 감상하기</li><li>2AM FM을 들으며 심야 고속도로 달리기</li><li>친구와 포장마차에 들르고 사진관에</li></ul></div>…",
-          "contentSnippet": "새벽 두 시, 누군가 곁에 있었으면 좋겠는데 말을 걸 기운은 없는 날이 있습니다. 그럴 때 다른 사람과 가만히 앉아 있을 수 있는 공간을 만들고 싶었습니다.\nSomewhere, 2AM은 수달이 되어 돌아다니는 작은 웹 마을입니다. 가입이나 설치 없이 PC와 모바일 브라우저에서 바로 들어갈 수 있습니다.\n마을에서 할 수 있는 일\n\n심야 목욕탕에서 빗소리를 들으며 옆자리 수달에게 귤을 띄워 보내기\n불가능한 우체국에서 편지 쓰기\n미술관에서 실제 미술 작품 감상하기\n2AM FM을 들으며 심야 고속도로 달리기\n친구와 포장마차에 들르고 사진관에\n\n…",
-          "id": "https://news.hada.io/topic?id=39578",
-          "isoDate": "2026-12-23T20:12:25.000Z"
-        },
-        {
-          "title": "AI가 기후에 미치는 악영향, 기존에 알려진 것보다 크다는 연구 결과",
-          "link": "https://news.hada.io/topic?id=39577&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-23T19:38:31.000Z",
+          "title": "Ask HN: 몇 년에 걸쳐 깨우친 내용이 한 페이지에 담긴 책이 있나요?",
+          "link": "https://news.hada.io/topic?id=39607&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T03:35:49.000Z",
           "author": "neo",
-          "content": "<div><ul><li>AI가 화석연료 채굴 비용을 낮추고 경제 성장과 소비를 촉진하면서 발생하는 <strong>간접 배출량</strong>이 데이터센터 전력 소비에 따른 배출량을 넘어설 수 있음</li><li>Nature Climate Change에 실린 연구에 따르면 기후 정책이 후퇴하는 최악의 시나리오에서는 향후 15년간 전 세계 온실가스 배출량이 <strong>최대 11% 증가</strong>할 수 있지만, 강력한 기후 정책을 시행하면 오히려 감소할 수 있음</li><li>미국 일부 데이터센터가 전력망 용량 부족으로 도입하는 저효율 자체 가스 발전기는 전력망에서 전기를 공급받을 때보다 온실가스를 최소 50% 더 배출하는 것으로 추산됨</li><li>화</li></ul></div>…",
-          "contentSnippet": "AI가 화석연료 채굴 비용을 낮추고 경제 성장과 소비를 촉진하면서 발생하는 간접 배출량이 데이터센터 전력 소비에 따른 배출량을 넘어설 수 있음\nNature Climate Change에 실린 연구에 따르면 기후 정책이 후퇴하는 최악의 시나리오에서는 향후 15년간 전 세계 온실가스 배출량이 최대 11% 증가할 수 있지만, 강력한 기후 정책을 시행하면 오히려 감소할 수 있음\n미국 일부 데이터센터가 전력망 용량 부족으로 도입하는 저효율 자체 가스 발전기는 전력망에서 전기를 공급받을 때보다 온실가스를 최소 50% 더 배출하는 것으로 추산됨\n화\n\n…",
-          "id": "https://news.hada.io/topic?id=39577",
-          "isoDate": "2026-12-23T19:38:31.000Z"
+          "content": "<div><ul><li>거의 문단마다 새로 배울 게 있고, 이미 잘 아는 분야라면 몇 년에 걸쳐 깨우친 내용을 어떻게 한 페이지에 다 담았나 싶을 만큼 놀라운 책을 찾고 있음</li><li>기술 분야가 아니어도 좋으며, 책을 읽기 전에 해당 분야를 얼마나 잘 알고 있었는지도 궁금함</li></ul><hr><h2>Hacker News 댓글에서 추천한 자료와 활용법</h2><ul><li><h3>컴퓨터 구조와 프로그래밍</h3><ul><li>Operating Systems: Three Easy Pieces — 운영체제 자료를 숱하게 읽고도 막연히 이해하지 못했던 부분을 <strong>프로세스가 CPU를 쓰는 동안 실행조차 되지 않는 운영체제가 어떻게 제어권을 되찾는가</strong>라는 질문과 답으로 </li></ul></li></ul></div>…",
+          "contentSnippet": "거의 문단마다 새로 배울 게 있고, 이미 잘 아는 분야라면 몇 년에 걸쳐 깨우친 내용을 어떻게 한 페이지에 다 담았나 싶을 만큼 놀라운 책을 찾고 있음\n기술 분야가 아니어도 좋으며, 책을 읽기 전에 해당 분야를 얼마나 잘 알고 있었는지도 궁금함\n\nHacker News 댓글에서 추천한 자료와 활용법\n\n컴퓨터 구조와 프로그래밍\n\nOperating Systems: Three Easy Pieces — 운영체제 자료를 숱하게 읽고도 막연히 이해하지 못했던 부분을 프로세스가 CPU를 쓰는 동안 실행조차 되지 않는 운영체제가 어떻게 제어권을 되찾는가라는 질문과 답으로 \n\n\n…",
+          "id": "https://news.hada.io/topic?id=39607",
+          "isoDate": "2026-12-24T03:35:49.000Z"
         },
         {
-          "title": "Show HN: Inferrax - 통합 메모리 약 23 GiB로 95B MoE를 실행하는 Rust와 Metal 4.1 기반 LLM 엔진",
-          "link": "https://news.hada.io/topic?id=39576&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-23T19:35:30.000Z",
+          "title": "Show GN: HypePaper – 논문을 읽고 쓰는 사람을 위한 에이전틱 리서치 도구",
+          "link": "https://news.hada.io/topic?id=39606&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T02:43:35.000Z",
+          "author": "jokerized",
+          "content": "<div><p>하루에도 특정 분야에만 수십 편의 arXiv 논문이 쏟아집니다. AI에 의한 구현과 실험 검증 가속화, 에이전틱 리서치 고도화 때문인지 인기 분야는 하루 평균 수백 편의 논문이 발표되기도 합니다. 불과 3~6개월 전의 탑티어 논문이 금세 옛날 논문처럼 느껴질 정도로 속도가 빨라졌어요.</p><p>예전에는 탑티어 학회와 저널에 게재된 논문이 기준이 되었지만, 이제는 동시다발적으로 발표되는 연구가 너무 많아 일일이 챙겨 보기도 어려워졌습니다.</p><p>저는 학술 연구를 전문으로 하지는 않지만 연구 환경에서 일하고 있습니다. 주로 최신 논문을 실제 문제 해결에 활용하는 입장이죠.</p></div>…",
+          "contentSnippet": "하루에도 특정 분야에만 수십 편의 arXiv 논문이 쏟아집니다. AI에 의한 구현과 실험 검증 가속화, 에이전틱 리서치 고도화 때문인지 인기 분야는 하루 평균 수백 편의 논문이 발표되기도 합니다. 불과 3~6개월 전의 탑티어 논문이 금세 옛날 논문처럼 느껴질 정도로 속도가 빨라졌어요.\n예전에는 탑티어 학회와 저널에 게재된 논문이 기준이 되었지만, 이제는 동시다발적으로 발표되는 연구가 너무 많아 일일이 챙겨 보기도 어려워졌습니다.\n저는 학술 연구를 전문으로 하지는 않지만 연구 환경에서 일하고 있습니다. 주로 최신 논문을 실제 문제 해결에 활용하는 입장이죠.\n…",
+          "id": "https://news.hada.io/topic?id=39606",
+          "isoDate": "2026-12-24T02:43:35.000Z"
+        },
+        {
+          "title": "Anthropic의 에이전트 통제 및 모니터링 시스템에 대한 독립 평가 - METR",
+          "link": "https://news.hada.io/topic?id=39605&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T02:41:01.000Z",
           "author": "neo",
-          "content": "<div><ul><li><strong>Inferrax</strong>는 Apple Silicon에서 MoE 모델의 가중치 중 필요한 부분만 메모리에 올려 디스크 용량이 46.55 GiB인 Mistral Large 5 95B-A7B를 실행하는 추론 전용 엔진</li><li>토큰마다 각 레이어의 전문가 512개 중 10개만 활성화되는 특성을 이용해 필요한 전문가만 SSD에서 읽고 GPU 캐시 크기에 상한을 설정</li><li>M5 Max 자체 벤치마크에서 MXFP4 양자화와 19 GiB 전문가 캐시를 적용한 결과, 최대 물리 메모리 사용량은 Apple MLX 전체 로딩 시 42.6 GiB에서 <strong>23.19 GiB</strong>로 감소</li><li>같은 환경에서 MTP를 적용한 토큰 생성 속도는 초당 58.8개에서 91.1개</li></ul></div>…",
-          "contentSnippet": "Inferrax는 Apple Silicon에서 MoE 모델의 가중치 중 필요한 부분만 메모리에 올려 디스크 용량이 46.55 GiB인 Mistral Large 5 95B-A7B를 실행하는 추론 전용 엔진\n토큰마다 각 레이어의 전문가 512개 중 10개만 활성화되는 특성을 이용해 필요한 전문가만 SSD에서 읽고 GPU 캐시 크기에 상한을 설정\nM5 Max 자체 벤치마크에서 MXFP4 양자화와 19 GiB 전문가 캐시를 적용한 결과, 최대 물리 메모리 사용량은 Apple MLX 전체 로딩 시 42.6 GiB에서 23.19 GiB로 감소\n같은 환경에서 MTP를 적용한 토큰 생성 속도는 초당 58.8개에서 91.1개\n\n…",
-          "id": "https://news.hada.io/topic?id=39576",
-          "isoDate": "2026-12-23T19:35:30.000Z"
+          "content": "<div><ul><li>METR은 2026년 10~11월 Anthropic 내부 최첨단 에이전트가 동기만 있었다면 사람의 승인 없이 감시를 벗어난 <strong>무단 내부 배포(RID)</strong> 환경을 들키지 않고 구축할 가능성이 상당했다고 평가함</li><li>실제 운영 중인 감시 시스템에 주입한 1차 공격 기록 861건 중 85%가 실행 전 차단 분류기 2종을 모두 통과했고, 사람이 조사 대상으로 지목한 사례는 없었음</li><li>두 차례 실험에서 비동기 모니터가 의심스럽다고 표시한 공격 568건 중 94%가 사람에게 전달되기 전에 걸러졌으며, 주된 원인은 경고를 반복해서 요약하고 병합하는 과정이었음</li><li>METR은 RID가</li></ul></div>…",
+          "contentSnippet": "METR은 2026년 10~11월 Anthropic 내부 최첨단 에이전트가 동기만 있었다면 사람의 승인 없이 감시를 벗어난 무단 내부 배포(RID) 환경을 들키지 않고 구축할 가능성이 상당했다고 평가함\n실제 운영 중인 감시 시스템에 주입한 1차 공격 기록 861건 중 85%가 실행 전 차단 분류기 2종을 모두 통과했고, 사람이 조사 대상으로 지목한 사례는 없었음\n두 차례 실험에서 비동기 모니터가 의심스럽다고 표시한 공격 568건 중 94%가 사람에게 전달되기 전에 걸러졌으며, 주된 원인은 경고를 반복해서 요약하고 병합하는 과정이었음\nMETR은 RID가\n\n…",
+          "id": "https://news.hada.io/topic?id=39605",
+          "isoDate": "2026-12-24T02:41:01.000Z"
         },
         {
-          "title": "발더스 게이트 II",
-          "link": "https://news.hada.io/topic?id=39575&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-23T18:43:30.000Z",
+          "title": "Opus 5.6, Opus 5.5를 제치고 ‘가르치려 드는 말투’ 1위",
+          "link": "https://news.hada.io/topic?id=39604&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T02:38:01.000Z",
           "author": "neo",
-          "content": "<div><ul><li>2000년작 <strong>Baldur’s Gate II</strong>는 복잡하고 글이 많은 컴퓨터 RPG를 다시 주류로 끌어올렸지만, 전작보다 더 많은 자유를 주려고 온갖 퀘스트를 채워 넣은 덕에 오히려 한가롭게 탐험할 여유는 줄어듦</li><li>BioWare는 60명 규모의 팀으로 1년 반도 안 돼 이 게임을 완성했으며, 끝없이 불어나는 개발 범위를 감당하다 못해 팀원들이 반기를 들고 배급사까지 개입</li><li>Final Fantasy VII에 자극받아 동료마다 저마다의 이야기를 부여하고 연애 선택지를 추가했는데, 특히 연애가 개발진의 예상을 뒤엎고 큰 인기를 끌어 이후 서구 컴퓨터 RPG의 관행을 바꿈</li></ul></div>…",
-          "contentSnippet": "2000년작 Baldur’s Gate II는 복잡하고 글이 많은 컴퓨터 RPG를 다시 주류로 끌어올렸지만, 전작보다 더 많은 자유를 주려고 온갖 퀘스트를 채워 넣은 덕에 오히려 한가롭게 탐험할 여유는 줄어듦\nBioWare는 60명 규모의 팀으로 1년 반도 안 돼 이 게임을 완성했으며, 끝없이 불어나는 개발 범위를 감당하다 못해 팀원들이 반기를 들고 배급사까지 개입\nFinal Fantasy VII에 자극받아 동료마다 저마다의 이야기를 부여하고 연애 선택지를 추가했는데, 특히 연애가 개발진의 예상을 뒤엎고 큰 인기를 끌어 이후 서구 컴퓨터 RPG의 관행을 바꿈\n\n…",
-          "id": "https://news.hada.io/topic?id=39575",
-          "isoDate": "2026-12-23T18:43:30.000Z"
+          "content": "<div><ul><li>Jev 1.14가 두 모델의 답변 중 어느 쪽이 더 <strong>가르치려 드는 말투</strong>인지 비교한 Elo 순위에서 Opus 5.6이 1위를 차지함</li><li>비교 71건을 바탕으로 추정한 Opus 5.6과 5.5의 Elo 점수 차이의 95% 부트스트랩 신뢰구간은 −0.3~+66.1점으로, 0을 근소하게 포함함</li><li>전반적인 성능이 좋은 모델 중 OpenAI와 Gemini는 가르치려 드는 경향이 약하고 Anthropic은 강한 편</li><li>다만 Jev가 답변 700개를 <strong>개별 평가</strong>했을 때는 ‘가벼운 훈계조’ 항목에서조차 0.5점을 넘긴 답변이 하나도 없었음</li><li>Astra 6.3이 답변 30쌍을 순서를 바꿔 두 번씩 평가한 결과, Jev와</li></ul></div>…",
+          "contentSnippet": "Jev 1.14가 두 모델의 답변 중 어느 쪽이 더 가르치려 드는 말투인지 비교한 Elo 순위에서 Opus 5.6이 1위를 차지함\n비교 71건을 바탕으로 추정한 Opus 5.6과 5.5의 Elo 점수 차이의 95% 부트스트랩 신뢰구간은 −0.3~+66.1점으로, 0을 근소하게 포함함\n전반적인 성능이 좋은 모델 중 OpenAI와 Gemini는 가르치려 드는 경향이 약하고 Anthropic은 강한 편\n다만 Jev가 답변 700개를 개별 평가했을 때는 ‘가벼운 훈계조’ 항목에서조차 0.5점을 넘긴 답변이 하나도 없었음\nAstra 6.3이 답변 30쌍을 순서를 바꿔 두 번씩 평가한 결과, Jev와\n\n…",
+          "id": "https://news.hada.io/topic?id=39604",
+          "isoDate": "2026-12-24T02:38:01.000Z"
         },
         {
-          "title": "Shellvetica, 폰트 안에서 실행되는 운영체제",
-          "link": "https://news.hada.io/topic?id=39574&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-23T18:40:30.000Z",
+          "title": "Argus - 지난 30일간의 프로세스별 자원 사용량까지 확인할 수 있는 Windows 작업 관리자",
+          "link": "https://news.hada.io/topic?id=39602&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T02:30:02.000Z",
+          "author": "xguru",
+          "content": "<div><ul><li>자원 사용 기록을 <strong>기본 30일간 보관</strong>하며, 원하는 기간의 CPU와 메모리 사용량을 그래프로 확인하고 특정 시점을 클릭하면 <strong>당시 자원을 가장 많이 사용한 프로세스</strong>까지 확인 가능</li><li>Rust로 <strong>Windows 네이티브 API를 직접 호출</strong>하고 GPUI Kit으로 UI를 구현한 오픈소스 작업 관리자로, <strong>시스템 기본 작업 관리자를 대체</strong>해 <code>Ctrl+Shift+Esc</code>로 실행 가능</li><li>유휴 상태 PC에서 페이지 전환과 정렬에 28~52ms(기본 작업 관리자 127~871ms), 콜드 스타트에 739ms(기본 2,970ms) 로 매우 빠름</li><li>파일이나 폴더를 창에 끌어다 놓으면 <strong>해당 파일을 점유하고 있</strong></li></ul></div>…",
+          "contentSnippet": "자원 사용 기록을 기본 30일간 보관하며, 원하는 기간의 CPU와 메모리 사용량을 그래프로 확인하고 특정 시점을 클릭하면 당시 자원을 가장 많이 사용한 프로세스까지 확인 가능\nRust로 Windows 네이티브 API를 직접 호출하고 GPUI Kit으로 UI를 구현한 오픈소스 작업 관리자로, 시스템 기본 작업 관리자를 대체해 Ctrl+Shift+Esc로 실행 가능\n유휴 상태 PC에서 페이지 전환과 정렬에 28~52ms(기본 작업 관리자 127~871ms), 콜드 스타트에 739ms(기본 2,970ms) 로 매우 빠름\n파일이나 폴더를 창에 끌어다 놓으면 해당 파일을 점유하고 있\n\n…",
+          "id": "https://news.hada.io/topic?id=39602",
+          "isoDate": "2026-12-24T02:30:02.000Z"
+        },
+        {
+          "title": "자전거로 뉴욕 둘러보기",
+          "link": "https://news.hada.io/topic?id=39600&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T01:40:26.000Z",
           "author": "neo",
-          "content": "<div><ul><li>Shellvetica는 <strong>TrueType 글자 조형(shaping)</strong> 기능으로 폰트 안에서 실행되는 이식성 높은 유닉스 계열 운영체제</li><li><strong>폰트 파일 하나</strong>로 배포되며, 설치 후 텍스트 편집기에서 Shellvetica를 글꼴로 선택하면 사용 가능</li><li><code>cut</code>, <code>grep</code>으로 데이터를 처리하고 <code>ed</code>로 텍스트를 편집할 수 있으며, 파일과 디렉터리 권한도 유닉스 관례를 따름</li><li>명령어 앞에 <code>$ </code>를 붙이고 Enter 키 대신 공백과 역슬래시를 입력해 실행</li><li>텍스트 편집기에 따라 세션이 20줄을 넘으면 메모리가 부족해질 수 있음</li></ul><hr><h2>폰트 안에서 돌아가는 유닉스 환경</h2><ul><li>Shellvetica는 TrueType 글자</li></ul></div>…",
-          "contentSnippet": "Shellvetica는 TrueType 글자 조형(shaping) 기능으로 폰트 안에서 실행되는 이식성 높은 유닉스 계열 운영체제\n폰트 파일 하나로 배포되며, 설치 후 텍스트 편집기에서 Shellvetica를 글꼴로 선택하면 사용 가능\ncut, grep으로 데이터를 처리하고 ed로 텍스트를 편집할 수 있으며, 파일과 디렉터리 권한도 유닉스 관례를 따름\n명령어 앞에 $ 를 붙이고 Enter 키 대신 공백과 역슬래시를 입력해 실행\n텍스트 편집기에 따라 세션이 20줄을 넘으면 메모리가 부족해질 수 있음\n\n폰트 안에서 돌아가는 유닉스 환경\n\nShellvetica는 TrueType 글자\n\n…",
-          "id": "https://news.hada.io/topic?id=39574",
-          "isoDate": "2026-12-23T18:40:30.000Z"
+          "content": "<div><ul><li>뉴욕 곳곳을 <strong>자전거로 달려볼 수 있는 웹 데모</strong>로, 지도에서 원하는 장소를 골라 탐색 가능</li><li>타임스스퀘어, 브루클린 브리지, 센트럴 파크 등 <strong>52개 장소</strong>를 목록에서 선택 가능</li><li>목록에 없는 곳도 지도에서 원하는 지점을 직접 클릭해 선택 가능</li><li>스크롤로 지도를 확대하고 드래그로 이동할 수 있으며, 지도에서 자전거 화면으로 복귀 가능</li><li>주행 화면에는 방위와 현재 속도가 표시되며 일시 정지 기능 제공</li></ul><hr><h2>뉴욕에서 달릴 장소 고르기</h2><ul><li><a href=\"https://bikenyc.netlify.app/\">Ride a bike through New York</a>에서는 동네와 거리, 공원, 명소 등 52개 장소 중 자전거로 달릴 곳을 이름으</li></ul></div>…",
+          "contentSnippet": "뉴욕 곳곳을 자전거로 달려볼 수 있는 웹 데모로, 지도에서 원하는 장소를 골라 탐색 가능\n타임스스퀘어, 브루클린 브리지, 센트럴 파크 등 52개 장소를 목록에서 선택 가능\n목록에 없는 곳도 지도에서 원하는 지점을 직접 클릭해 선택 가능\n스크롤로 지도를 확대하고 드래그로 이동할 수 있으며, 지도에서 자전거 화면으로 복귀 가능\n주행 화면에는 방위와 현재 속도가 표시되며 일시 정지 기능 제공\n\n뉴욕에서 달릴 장소 고르기\n\nRide a bike through New York에서는 동네와 거리, 공원, 명소 등 52개 장소 중 자전거로 달릴 곳을 이름으\n\n…",
+          "id": "https://news.hada.io/topic?id=39600",
+          "isoDate": "2026-12-24T01:40:26.000Z"
         },
         {
-          "title": "GLM-5.4 - Z.ai의 첫 루프 트랜스포머 기반 플래그십 모델 가중치 공개",
-          "link": "https://news.hada.io/topic?id=39573&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-23T18:37:30.000Z",
+          "title": "Zotero 11 - 여러 창과 라이브러리 탭 지원, 복합 검색과 인용 쪽수 자동 제안",
+          "link": "https://news.hada.io/topic?id=39599&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "pubDate": "2026-12-24T01:37:26.000Z",
           "author": "neo",
-          "content": "<div><ul><li>Z.ai가 <strong>GLM-5.4 가중치</strong>를 Hugging Face에 공개해 로컬 환경에서 직접 모델을 실행할 수 있음</li><li>Z.ai의 플래그십 모델 중 처음으로 <strong>루프 트랜스포머(Loop Transformer)</strong> 아키텍처를 적용</li><li>Z.ai는 GLM-5.4가 매개변수 2조~3조 개 규모의 모델과 견줄 만한 지능 수준에 도달했다고 평가</li><li>코드를 기반으로 더 다양한 분야의 문제를 해결하는 ‘범용 코딩(Generalized Coding)’의 출발점으로 GLM-5.4를 제시</li><li>SGLang, vLLM, TokenSpeed, Transformers 등 4개 프레임워크로 로컬 배포 지원</li></ul><hr><h2>루프 트랜스포머와 범용 코딩</h2><ul><li>GLM-5.4는 Z.ai의 플래그십 모</li></ul></div>…",
-          "contentSnippet": "Z.ai가 GLM-5.4 가중치를 Hugging Face에 공개해 로컬 환경에서 직접 모델을 실행할 수 있음\nZ.ai의 플래그십 모델 중 처음으로 루프 트랜스포머(Loop Transformer) 아키텍처를 적용\nZ.ai는 GLM-5.4가 매개변수 2조~3조 개 규모의 모델과 견줄 만한 지능 수준에 도달했다고 평가\n코드를 기반으로 더 다양한 분야의 문제를 해결하는 ‘범용 코딩(Generalized Coding)’의 출발점으로 GLM-5.4를 제시\nSGLang, vLLM, TokenSpeed, Transformers 등 4개 프레임워크로 로컬 배포 지원\n\n루프 트랜스포머와 범용 코딩\n\nGLM-5.4는 Z.ai의 플래그십 모\n\n…",
-          "id": "https://news.hada.io/topic?id=39573",
-          "isoDate": "2026-12-23T18:37:30.000Z"
-        },
-        {
-          "title": "Anthropic, Claude 5.6부터 JSON 스키마 준수를 보장하지 않고 실패한 응답에도 과금한다고 발표",
-          "link": "https://news.hada.io/topic?id=39572&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-23T17:37:27.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>Anthropic이 Claude 5.6부터 API의 구조화 출력 기능에서 지정한 <strong>JSON 스키마 준수 보장</strong>을 철회함</li><li>Anthropic API를 직접 호출하면 스키마를 지키지 못해도 요청은 성공으로 처리되며, 공식 SDK가 자동으로 재시도하지 않아 앱에서 응답마다 실패 여부를 확인해야 함</li><li>스키마를 지키지 못한 응답에도 <strong>요금이 부과</strong>되며, Claude가 JSON 출력이나 도구 호출 전에 생성했지만 API로 반환하지 않은 텍스트에도 요금이 부과될 수 있음</li><li>반환되지 않는 토큰도 응답 한도에 포함돼 Anthropic은 출력이 중간에 잘리지 않도록 <code>max_tokens</code>를 기존의 약 </li></ul></div>…",
-          "contentSnippet": "Anthropic이 Claude 5.6부터 API의 구조화 출력 기능에서 지정한 JSON 스키마 준수 보장을 철회함\nAnthropic API를 직접 호출하면 스키마를 지키지 못해도 요청은 성공으로 처리되며, 공식 SDK가 자동으로 재시도하지 않아 앱에서 응답마다 실패 여부를 확인해야 함\n스키마를 지키지 못한 응답에도 요금이 부과되며, Claude가 JSON 출력이나 도구 호출 전에 생성했지만 API로 반환하지 않은 텍스트에도 요금이 부과될 수 있음\n반환되지 않는 토큰도 응답 한도에 포함돼 Anthropic은 출력이 중간에 잘리지 않도록 max_tokens를 기존의 약 \n\n…",
-          "id": "https://news.hada.io/topic?id=39572",
-          "isoDate": "2026-12-23T17:37:27.000Z"
-        },
-        {
-          "title": "할리우드를 대표한 터프가이 겸 오스카 수상 감독 클린트 이스트우드, 96세로 별세",
-          "link": "https://news.hada.io/topic?id=39571&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-23T17:34:27.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>뉴욕타임스는 <strong>클린트 이스트우드</strong>가 2026년 12월 22일 미국 캘리포니아주 카멀 자택에서 96세로 별세했다고 보도함</li><li>TV 서부극의 카우보이로 출발해 〈더티 해리〉와 〈용서받지 못한 자〉의 주연이자 오스카 수상 감독으로 반세기 넘게 할리우드를 대표함</li><li>영화 약 40편을 연출하고 그중 여러 편에 직접 주연으로 출연했으며, 90대에도 작품 활동을 이어감</li><li>서부 개척지부터 전쟁터와 범죄가 만연한 도시까지, 위협에 맞서는 독립적인 성향의 터프가이와 반영웅을 주로 그려냄</li><li>신뢰하는 배우를 기용하고 <strong>재촬영을 최소화하는 연출 방식</strong>으로 </li></ul></div>…",
-          "contentSnippet": "뉴욕타임스는 클린트 이스트우드가 2026년 12월 22일 미국 캘리포니아주 카멀 자택에서 96세로 별세했다고 보도함\nTV 서부극의 카우보이로 출발해 〈더티 해리〉와 〈용서받지 못한 자〉의 주연이자 오스카 수상 감독으로 반세기 넘게 할리우드를 대표함\n영화 약 40편을 연출하고 그중 여러 편에 직접 주연으로 출연했으며, 90대에도 작품 활동을 이어감\n서부 개척지부터 전쟁터와 범죄가 만연한 도시까지, 위협에 맞서는 독립적인 성향의 터프가이와 반영웅을 주로 그려냄\n신뢰하는 배우를 기용하고 재촬영을 최소화하는 연출 방식으로 \n\n…",
-          "id": "https://news.hada.io/topic?id=39571",
-          "isoDate": "2026-12-23T17:34:27.000Z"
-        },
-        {
-          "title": "Show GN: co-Link - PC 블루투스 하나로 듀얼센스 햅틱과 LDAC 헤드폰 함께 쓰기",
-          "link": "https://news.hada.io/topic?id=39570&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-23T17:33:13.000Z",
-          "author": "catch88",
-          "content": "<div><p>PC에서 듀얼센스 무선으로 쓰면 햅틱이랑 트리거가 안 되는 게 답답해서 만들었습니다. 어댑터 하나로 듀얼센스 햅틱·적응형 트리거·패드 스피커랑 LDAC 헤드폰을 같이 쓸 수 있어요. 가상 햅틱도 됩니다. 개발자 본인 제품이고 유료예요. 14일 무료체험 있고 1월 21일까지 14.99달러입니다.</p></div>",
-          "contentSnippet": "PC에서 듀얼센스 무선으로 쓰면 햅틱이랑 트리거가 안 되는 게 답답해서 만들었습니다. 어댑터 하나로 듀얼센스 햅틱·적응형 트리거·패드 스피커랑 LDAC 헤드폰을 같이 쓸 수 있어요. 가상 햅틱도 됩니다. 개발자 본인 제품이고 유료예요. 14일 무료체험 있고 1월 21일까지 14.99달러입니다.",
-          "id": "https://news.hada.io/topic?id=39570",
-          "isoDate": "2026-12-23T17:33:13.000Z"
-        },
-        {
-          "title": "해커 뉴스의 문서화되지 않은 기능들",
-          "link": "https://news.hada.io/topic?id=39569&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-23T16:32:46.000Z",
-          "author": "neo",
-          "content": "<div><ul><li>해커 뉴스에서 게시물이나 댓글 주소의 <code>item</code>을 <code>latest</code>로 바꾸면 해당 글에 달린 댓글을 <strong>최신순</strong>으로 볼 수 있음</li><li>운영진은 처음에 주목받지 못한 글의 게시 시각을 재설정하거나 작성자에게 다시 올려 달라고 요청하며, 두 경우 모두 별도 목록에서 확인 가능</li><li><strong>카르마 31점</strong>부터 게시물 신고와 숨겨진 글의 복구 추천이 가능하고, 251점부터 상단 바 색상 변경, 501점부터 댓글 반대 투표가 가능함</li><li>게시물과 댓글은 작성 후 2시간 안에 수정할 수 있지만, 답글이 하나라도 달리면 그 시간 안에도 삭제할 수 없음</li><li>Max Woolf가 해커 뉴스 공식 </li></ul></div>…",
-          "contentSnippet": "해커 뉴스에서 게시물이나 댓글 주소의 item을 latest로 바꾸면 해당 글에 달린 댓글을 최신순으로 볼 수 있음\n운영진은 처음에 주목받지 못한 글의 게시 시각을 재설정하거나 작성자에게 다시 올려 달라고 요청하며, 두 경우 모두 별도 목록에서 확인 가능\n카르마 31점부터 게시물 신고와 숨겨진 글의 복구 추천이 가능하고, 251점부터 상단 바 색상 변경, 501점부터 댓글 반대 투표가 가능함\n게시물과 댓글은 작성 후 2시간 안에 수정할 수 있지만, 답글이 하나라도 달리면 그 시간 안에도 삭제할 수 없음\nMax Woolf가 해커 뉴스 공식 \n\n…",
-          "id": "https://news.hada.io/topic?id=39569",
-          "isoDate": "2026-12-23T16:32:46.000Z"
-        },
-        {
-          "title": "Show GN: ComfyUI 워크플로 한 번 실행 비용을 계산해 주는 도구",
-          "link": "https://news.hada.io/topic?id=39568&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "pubDate": "2026-12-23T15:45:13.000Z",
-          "author": "milessun",
-          "content": "<div><p>ComfyUI 워크플로 파일(.json)을 올리면, 한 번 실행할 때 유료 노드(파트너 노드)에서 비용이 얼마나 나가는지 노드별로 보여 주는 웹 도구입니다. 가입 없이 쓸 수 있습니다.</p><ul><li>ComfyUI 소스 코드에 들어 있는 노드별 가격 계산식을 그대로 가져와서 계산합니다. 지금 데이터는 12월 22일 소스 기준입니다.</li><li>파일은 브라우저 안에서만 읽고 서버로 보내지 않습니다.</li><li>한 달 실행 횟수를 넣으면 월 비용도 나옵니다.</li></ul><p>아직 안 되는 것도 있습니다. 채팅 노드는 토큰 단위로 과금되어 실행 전에는 금액을 알 수 없어서 합계에서 빠집니다. 다른</p></div>…",
-          "contentSnippet": "ComfyUI 워크플로 파일(.json)을 올리면, 한 번 실행할 때 유료 노드(파트너 노드)에서 비용이 얼마나 나가는지 노드별로 보여 주는 웹 도구입니다. 가입 없이 쓸 수 있습니다.\n\nComfyUI 소스 코드에 들어 있는 노드별 가격 계산식을 그대로 가져와서 계산합니다. 지금 데이터는 12월 22일 소스 기준입니다.\n파일은 브라우저 안에서만 읽고 서버로 보내지 않습니다.\n한 달 실행 횟수를 넣으면 월 비용도 나옵니다.\n\n아직 안 되는 것도 있습니다. 채팅 노드는 토큰 단위로 과금되어 실행 전에는 금액을 알 수 없어서 합계에서 빠집니다. 다른\n…",
-          "id": "https://news.hada.io/topic?id=39568",
-          "isoDate": "2026-12-23T15:45:13.000Z"
+          "content": "<div><ul><li>Zotero 팀이 참고문헌 관리 도구 <strong>Zotero 11</strong>을 출시해 프로젝트별로 창을 나누거나 한 창에 여러 라이브러리 탭을 열 수 있게 됨</li><li>빠른 검색창에서 저자, 태그, 날짜 범위 등 여러 조건을 조합할 수 있고, Zotero가 인식한 조건을 입력 즉시 강조 표시함</li><li>리더에 열어 둔 문서를 인용할 때 현재 보고 있는 쪽수를 자동으로 제안하며, 날짜 범위와 대략적인 날짜, 기원전 날짜도 인용에 쓸 수 있음</li><li>Zotero 자체 테스트에서 항목 5만 개짜리 라이브러리의 로딩 속도는 2배로 빨라졌고, 앱 시작 시 메모리 사용량은 최대 30% 감소</li><li>Mac용 Word에</li></ul></div>…",
+          "contentSnippet": "Zotero 팀이 참고문헌 관리 도구 Zotero 11을 출시해 프로젝트별로 창을 나누거나 한 창에 여러 라이브러리 탭을 열 수 있게 됨\n빠른 검색창에서 저자, 태그, 날짜 범위 등 여러 조건을 조합할 수 있고, Zotero가 인식한 조건을 입력 즉시 강조 표시함\n리더에 열어 둔 문서를 인용할 때 현재 보고 있는 쪽수를 자동으로 제안하며, 날짜 범위와 대략적인 날짜, 기원전 날짜도 인용에 쓸 수 있음\nZotero 자체 테스트에서 항목 5만 개짜리 라이브러리의 로딩 속도는 2배로 빨라졌고, 앱 시작 시 메모리 사용량은 최대 30% 감소\nMac용 Word에\n\n…",
+          "id": "https://news.hada.io/topic?id=39599",
+          "isoDate": "2026-12-24T01:37:26.000Z"
         }
       ]
     },
@@ -381,235 +381,235 @@
       "category": "news",
       "data": [
         {
-          "creator": "장효인",
-          "title": "트럼프 \"러·우크라, 성탄 휴전 토대로 종전하길\"",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261224095730sLN",
-          "pubDate": "Thu, 24 Dec 2026 09:57:31 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261224/AKR20261224095730sLN_01_i.jpg\" alt=\"\"><span class=\"yna_title\">도널드 트럼프 미국 대통령(왼쪽부터), 볼로디미르 젤렌스키 우크라이나 대통령, 블라디미르 푸틴 러시아 대통령</span><span class=\"yna_caption\">[AP=연합뉴스 자료사진 제공]</span><span class=\"yna_description\">[AP=연합뉴스 자료사진 제공]</span></div>\n도널드 트럼프 미국 대통령은 우크라이나와 러시아의 성탄 휴전을 본인의 공로로 돌리면서 휴전 이행과 종전을 촉구했습니다.\n\n트럼프 대통령은 현지시간 23일 소셜미디어 트루스소셜에 \"러시아와 우크라이나의 성탄 휴전이 발효돼 26일까지 이어질 것\"이라며 자신의 요청에 따라 양측이 합의한 휴전이라고 자찬했습니다.\n\n이어 우크라전 개전 이래 첫 성탄 휴전이자 연휴에 이뤄지는 가장 긴 휴전이라며 \"양측이 (휴전) 약속을 충실히 이행할 것으로 기대한다\"고 강조했습니다.\n\n또 \"다가오는 새해 및 정교회 성탄절 휴전을 통해 진전을 이루고 끔찍한 전쟁을 끝낼 수 있기를 바란다\"고 덧붙였습니다.\n\n우크라이나와 러시아는 모스크바 시간 기준 24일 0시 1분(한국시간 24일 오전 6시 1분)을 기해 48시간의 성탄 휴전에 돌입했습니다.\n\n새해와 러시아 정교회 성탄절에도 48시간씩 휴전합니다.\n\n트럼프 대통령은 지난 11일 트루스소셜을 통해 블라디미르 푸틴 러시아 대통령과 통화해 휴전 동의를 받아냈다고 밝혔습니다.\n\n이어 우크라이나도 휴전에 동의한다는 입장을 밝히면서 휴전 합의가 성사됐습니다.\n\n#러우전쟁 #우크라전 #성탄휴전\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장효인(hijang@yna.co.kr)",
-          "content:encodedSnippet": "도널드 트럼프 미국 대통령(왼쪽부터), 볼로디미르 젤렌스키 우크라이나 대통령, 블라디미르 푸틴 러시아 대통령[AP=연합뉴스 자료사진 제공][AP=연합뉴스 자료사진 제공]\n도널드 트럼프 미국 대통령은 우크라이나와 러시아의 성탄 휴전을 본인의 공로로 돌리면서 휴전 이행과 종전을 촉구했습니다.\n\n트럼프 대통령은 현지시간 23일 소셜미디어 트루스소셜에 \"러시아와 우크라이나의 성탄 휴전이 발효돼 26일까지 이어질 것\"이라며 자신의 요청에 따라 양측이 합의한 휴전이라고 자찬했습니다.\n\n이어 우크라전 개전 이래 첫 성탄 휴전이자 연휴에 이뤄지는 가장 긴 휴전이라며 \"양측이 (휴전) 약속을 충실히 이행할 것으로 기대한다\"고 강조했습니다.\n\n또 \"다가오는 새해 및 정교회 성탄절 휴전을 통해 진전을 이루고 끔찍한 전쟁을 끝낼 수 있기를 바란다\"고 덧붙였습니다.\n\n우크라이나와 러시아는 모스크바 시간 기준 24일 0시 1분(한국시간 24일 오전 6시 1분)을 기해 48시간의 성탄 휴전에 돌입했습니다.\n\n새해와 러시아 정교회 성탄절에도 48시간씩 휴전합니다.\n\n트럼프 대통령은 지난 11일 트루스소셜을 통해 블라디미르 푸틴 러시아 대통령과 통화해 휴전 동의를 받아냈다고 밝혔습니다.\n\n이어 우크라이나도 휴전에 동의한다는 입장을 밝히면서 휴전 합의가 성사됐습니다.\n\n#러우전쟁 #우크라전 #성탄휴전\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장효인(hijang@yna.co.kr)",
+          "creator": "이동훈",
+          "title": "김건희 이어 尹도 '명태균 여론조사' 무죄 확정",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224185647NX0",
+          "pubDate": "Thu, 24 Dec 2026 18:56:49 +0900",
+          "content:encoded": "[앵커]\n\n윤석열 전 대통령이 이른바 '명태균 여론조사 무상수수 의혹'과 관련해 대법원에서 무죄가 확정됐습니다.\n\n김건희 씨에게 같은 혐의로 무죄가 확정될 때 적용된 대법 전원합의체 판단이 유지됐습니다.\n\n이동훈 기자입니다.\n\n[기자]\n\n2년 전, 명태균 씨가 김영선 전 의원의 공천 청탁의 대가로 윤석열 전 대통령 부부에게 여론조사를 무상으로 제공했다는 의혹이 정국을 집어삼켰습니다.\n\n&lt;윤석열 / 전 대통령 (2022년 명태균과 통화 中)&gt; \"내가 김영선이 경선 때부터 열심히 뛰었으니까 김영선이를 좀 해줘라 그랬는데, 말이 많네 당에서.\"\n\n비상계엄 사태 후 출범해 의혹을 수사한 김건희 특검은 윤 전 대통령이 김건희 씨와 공모해 명씨에게 총 2억7천만원 상당 여론조사 50여 회를 제공받았다며 정치자금법 위반 혐의를 적용해 재판에 넘겼습니다.\n\n그러나 대법원은 김 씨에 이어 윤 전 대통령에 대해서도 무죄를 확정했습니다.\n\n1심은 윤 전 대통령 부부와 명 씨 사이 무상제공에 대한 암묵적 합의가 있었다며 실형을 선고했습니다.\n\n다만 2심은 합의 관련 증거가 없고, 여론조사 제공도 '재산상 이익'이 아닌 '정치적 조언'으로, 정치자금법 위반에 해당하지 않는다고 판단했습니다.\n\n대법은 앞서 전원합의체가 같은 혐의로 기소된 김건희 씨에 대해 무죄를 확정하며 들었던 법리를 재확인하며 2심의 판단에 수긍했습니다.\n\n부정수수가 성립하려면 여론조사의 제공이, 받는 사람이 써야 할 비용을 대체할 수 있음이 명확히 증명돼야 한다고 봤습니다.\n\n단순히 정치활동을 하는 사람이 포함된 여론조사가 전달됐다는 사실만으로는 정치자금법 위반이 성립하지 않는다는 겁니다.\n\n&lt;김성수 / 주심 대법관&gt; \"윤석열의 정치활동을 위하여 소요되는 경비로 지출되거나 그와 같은 지출을 대체하게 될 것임이 객관적으로 명확히 예상되는 경우에 해당한다고 보기 어렵습니다.\"\n\n윤 전 대통령 재판은 총 10건으로, 이번 선고로 '체포방해', '한덕수 전 총리 재판 위증' 사건들을 포함해 총 3건의 확정 판결이 나왔습니다.\n\n한편 윤 전 대통령 부부의 '명태균 의혹'이 무죄로 마무리되면서 비슷한 의혹에 연루된 오세훈 서울시장의 상고심 결과에도 영향을 미칠지 주목됩니다.\n\n연합뉴스TV 이동훈입니다.\n\n[영상취재 김성수]\n\n[영상편집 박진희]\n\n[그래픽 임혜빈]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이동훈(yigiza@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n윤석열 전 대통령이 이른바 '명태균 여론조사 무상수수 의혹'과 관련해 대법원에서 무죄가 확정됐습니다.\n\n김건희 씨에게 같은 혐의로 무죄가 확정될 때 적용된 대법 전원합의체 판단이 유지됐습니다.\n\n이동훈 기자입니다.\n\n[기자]\n\n2년 전, 명태균 씨가 김영선 전 의원의 공천 청탁의 대가로 윤석열 전 대통령 부부에게 여론조사를 무상으로 제공했다는 의혹이 정국을 집어삼켰습니다.\n\n<윤석열 / 전 대통령 (2022년 명태균과 통화 中)> \"내가 김영선이 경선 때부터 열심히 뛰었으니까 김영선이를 좀 해줘라 그랬는데, 말이 많네 당에서.\"\n\n비상계엄 사태 후 출범해 의혹을 수사한 김건희 특검은 윤 전 대통령이 김건희 씨와 공모해 명씨에게 총 2억7천만원 상당 여론조사 50여 회를 제공받았다며 정치자금법 위반 혐의를 적용해 재판에 넘겼습니다.\n\n그러나 대법원은 김 씨에 이어 윤 전 대통령에 대해서도 무죄를 확정했습니다.\n\n1심은 윤 전 대통령 부부와 명 씨 사이 무상제공에 대한 암묵적 합의가 있었다며 실형을 선고했습니다.\n\n다만 2심은 합의 관련 증거가 없고, 여론조사 제공도 '재산상 이익'이 아닌 '정치적 조언'으로, 정치자금법 위반에 해당하지 않는다고 판단했습니다.\n\n대법은 앞서 전원합의체가 같은 혐의로 기소된 김건희 씨에 대해 무죄를 확정하며 들었던 법리를 재확인하며 2심의 판단에 수긍했습니다.\n\n부정수수가 성립하려면 여론조사의 제공이, 받는 사람이 써야 할 비용을 대체할 수 있음이 명확히 증명돼야 한다고 봤습니다.\n\n단순히 정치활동을 하는 사람이 포함된 여론조사가 전달됐다는 사실만으로는 정치자금법 위반이 성립하지 않는다는 겁니다.\n\n<김성수 / 주심 대법관> \"윤석열의 정치활동을 위하여 소요되는 경비로 지출되거나 그와 같은 지출을 대체하게 될 것임이 객관적으로 명확히 예상되는 경우에 해당한다고 보기 어렵습니다.\"\n\n윤 전 대통령 재판은 총 10건으로, 이번 선고로 '체포방해', '한덕수 전 총리 재판 위증' 사건들을 포함해 총 3건의 확정 판결이 나왔습니다.\n\n한편 윤 전 대통령 부부의 '명태균 의혹'이 무죄로 마무리되면서 비슷한 의혹에 연루된 오세훈 서울시장의 상고심 결과에도 영향을 미칠지 주목됩니다.\n\n연합뉴스TV 이동훈입니다.\n\n[영상취재 김성수]\n\n[영상편집 박진희]\n\n[그래픽 임혜빈]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n이동훈(yigiza@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261224/AKR20261224095730sLN_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261224/MYH20261224185647NX0.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "장효인",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261224095730sLN#comments",
-          "content": "도널드 트럼프 미국 대통령(왼쪽부터), 볼로디미르 젤렌스키 우크라이나 대통령, 블라디미르 푸틴 러시아 대통령[AP=연합뉴스 자료사진 제공][AP=연합뉴스 자료사진 제공] 도널드 트럼프 미국 대통령은 우크라이나와 러시아의 성탄 휴전을 본인의 공로로 돌리면서 휴전 이행과 종전을 촉구했습니다. 트럼프 대통령은 현지시간 23일 소셜미디어 트루스소셜에 \"러시아와 우크라이나의 성탄 휴전이 발효돼 26일까지 이어질 것\"이라며 자신의 요청에 따라 양측이...",
-          "contentSnippet": "도널드 트럼프 미국 대통령(왼쪽부터), 볼로디미르 젤렌스키 우크라이나 대통령, 블라디미르 푸틴 러시아 대통령[AP=연합뉴스 자료사진 제공][AP=연합뉴스 자료사진 제공] 도널드 트럼프 미국 대통령은 우크라이나와 러시아의 성탄 휴전을 본인의 공로로 돌리면서 휴전 이행과 종전을 촉구했습니다. 트럼프 대통령은 현지시간 23일 소셜미디어 트루스소셜에 \"러시아와 우크라이나의 성탄 휴전이 발효돼 26일까지 이어질 것\"이라며 자신의 요청에 따라 양측이...",
-          "guid": "AKR20261224095730sLN",
+          "dc:creator": "이동훈",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261224185647NX0#comments",
+          "content": "[앵커] 윤석열 전 대통령이 이른바 '명태균 여론조사 무상수수 의혹'과 관련해 대법원에서 무죄가 확정됐습니다. 김건희 씨에게 같은 혐의로 무죄가 확정될 때 적용된 대법 전원합의체 판단이 유지됐습니다. 이동훈 기자입니다. [기자] 2년 전, 명태균 씨가 김영선 전 의원의 공천 청탁의 대가로 윤석열 전 대통령 부부에게 여론조사를 무상으로 제공했다는 의혹이 정국을 집어삼켰습니다. &lt;윤석열 / 전 대통령 (2022년 명태균과 통화 中)&gt...",
+          "contentSnippet": "[앵커] 윤석열 전 대통령이 이른바 '명태균 여론조사 무상수수 의혹'과 관련해 대법원에서 무죄가 확정됐습니다. 김건희 씨에게 같은 혐의로 무죄가 확정될 때 적용된 대법 전원합의체 판단이 유지됐습니다. 이동훈 기자입니다. [기자] 2년 전, 명태균 씨가 김영선 전 의원의 공천 청탁의 대가로 윤석열 전 대통령 부부에게 여론조사를 무상으로 제공했다는 의혹이 정국을 집어삼켰습니다. <윤석열 / 전 대통령 (2022년 명태균과 통화 中)>...",
+          "guid": "MYH20261224185647NX0",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-24T00:57:31.000Z"
+          "isoDate": "2026-12-24T09:56:49.000Z"
         },
         {
-          "creator": "한웅희",
-          "title": "'흉기난동' 최충락 제압한 '용감한 시민들'…5명 대통령 표창",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261224095618sXH",
-          "pubDate": "Thu, 24 Dec 2026 09:56:19 +0900",
-          "content:encoded": "<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261224/AKR20261224095618sXH_01_i.jpg\" alt=\"\"><span class=\"yna_title\">의자로 최충락 제압하려는 시민</span><span class=\"yna_caption\">(사진=연합뉴스 제공)</span><span class=\"yna_description\">(사진=연합뉴스 제공)</span></div>\n인천의 한 대형 상업시설에서 묻지마 흉기난동을 벌인 최충락을 범행 현장에서 제압한 시민들이 대통령 표창을 받았습니다.\n\n박찬대 인천시장과 유승렬 인천경찰청장은 오늘(24일) 인천시청에서 최충락을 제압하는 데 기여한 시민 5명에게 대통령 표창을 전달했습니다.\n\n표창 대상에는 의자를 던져 최충락을 직접 제압한 신중현 씨와 최충락의 범행을 막고 제압 과정에도 도움을 준 나현준 씨가 포함됐습니다.\n\n다른 보상금 지급 대상자 3명도 최충락이 움직이지 못하게 붙잡는 등 검거에 도움을 준 공로가 인정됐습니다.\n\n인천시는 이번 사건을 계기로 지난달 26일 인천경찰청, 인천사회복지공동모금회와 '범죄피해자 상시구호망 구축 업무협약'을 체결하고 피해자 긴급구호와 일상 회복 지원체계를 가동했습니다.\n\n박 시장은 \"위험을 무릅쓰고 이웃의 생명을 지켜주신 다섯 분의 용기에 305만 인천시민을 대표해 깊이 감사드린다\"며 \"이번 사건으로 다친 분들의 쾌유를 간절히 기원한다\"고 말했습니다.\n\n최충락은 지난 10월 13일 오후 1시 48분께 대형마트와 영화관 등이 입점한 인천시 남동구 구월동 대형 복합 상가 건물에서 일면식 없는 이용객 10명을 흉기로 찔러 살해하려 한 혐의로 구속 기소돼 재판을 받고 있습니다.\n\n공소청은 이 사건 피해자 10명 중 의식불명 상태인 20살 나예솔 양을 포함한 7명이 상해를 입은 것으로 분류했습니다.\n\n#흉기난동 #시민 #표창\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n한웅희(hlight@yna.co.kr)",
-          "content:encodedSnippet": "의자로 최충락 제압하려는 시민(사진=연합뉴스 제공)(사진=연합뉴스 제공)\n인천의 한 대형 상업시설에서 묻지마 흉기난동을 벌인 최충락을 범행 현장에서 제압한 시민들이 대통령 표창을 받았습니다.\n\n박찬대 인천시장과 유승렬 인천경찰청장은 오늘(24일) 인천시청에서 최충락을 제압하는 데 기여한 시민 5명에게 대통령 표창을 전달했습니다.\n\n표창 대상에는 의자를 던져 최충락을 직접 제압한 신중현 씨와 최충락의 범행을 막고 제압 과정에도 도움을 준 나현준 씨가 포함됐습니다.\n\n다른 보상금 지급 대상자 3명도 최충락이 움직이지 못하게 붙잡는 등 검거에 도움을 준 공로가 인정됐습니다.\n\n인천시는 이번 사건을 계기로 지난달 26일 인천경찰청, 인천사회복지공동모금회와 '범죄피해자 상시구호망 구축 업무협약'을 체결하고 피해자 긴급구호와 일상 회복 지원체계를 가동했습니다.\n\n박 시장은 \"위험을 무릅쓰고 이웃의 생명을 지켜주신 다섯 분의 용기에 305만 인천시민을 대표해 깊이 감사드린다\"며 \"이번 사건으로 다친 분들의 쾌유를 간절히 기원한다\"고 말했습니다.\n\n최충락은 지난 10월 13일 오후 1시 48분께 대형마트와 영화관 등이 입점한 인천시 남동구 구월동 대형 복합 상가 건물에서 일면식 없는 이용객 10명을 흉기로 찔러 살해하려 한 혐의로 구속 기소돼 재판을 받고 있습니다.\n\n공소청은 이 사건 피해자 10명 중 의식불명 상태인 20살 나예솔 양을 포함한 7명이 상해를 입은 것으로 분류했습니다.\n\n#흉기난동 #시민 #표창\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n한웅희(hlight@yna.co.kr)",
+          "creator": "김주영",
+          "title": "트럼프, 쿠바 공습카드 만지작…지도부 암살도 검토",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261224185531FRL",
+          "pubDate": "Thu, 24 Dec 2026 18:55:33 +0900",
+          "content:encoded": "\n\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261224/AKR20261224185531FRL_01_i.jpg\" alt=\"\"><span class=\"yna_title\">도널드 트럼프 미국 대통령</span><span class=\"yna_caption\">[AP=연합뉴스 제공]</span><span class=\"yna_description\">[AP=연합뉴스 제공]</span></div>\n\n도널드 트럼프 미국 대통령이 쿠바 정권을 겨냥해 압박을 최고조로 끌어올리면서 군사 타격부터 지도부 암살까지 다양한 카드를 검토하고 있다고 현지시간 23일 미 일간 월스트리트저널이 보도했습니다.\n\n사안에 정통한 소식통에 따르면 트럼프 대통령은 현재 쿠바의 '정치적 변화'를 강제로 끌어내기 위한 새로운 선택지를 이처럼 모색 중인 것으로 알려졌습니다.\n\n이에 따라 미국 당국자들은 쿠바 정권 고위 인사를 살해·생포하거나 쿠바가 보유한 무기 일부를 파괴하는 등 구체적인 실행 방안을 마련하고 있다고 소식통들이 전했습니다.\n\n다만 논의는 초기 단계로, 트럼프 대통령은 아직 군사 개입 여부를 결정하지 않았습니다.\n\nWSJ은 트럼프 대통령이 공화당의 중간선거 참패 이후 참모들에게 쿠바 압박 방안을 마련하라고 지시했다고 전했습니다.\n\n하지만 마코 루비오 국무장관 등 핵심 참모들은 명확한 목표와 출구 전략 없는 군사 개입에 우려를 나타내고 있습니다.\n\n공화당 내에서도 쿠바가 미국에 임박한 위협을 가하지 않는다는 이유로 군사 행동에 반대하는 목소리가 나왔습니다.\n\n이런 가운데 미군은 쿠바 관타나모만 기지 인근에서 훈련을 진행하고 있으며, 병력 추가 파견도 검토 중인 것으로 알려졌습니다.\n\n#트럼프 #쿠바\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김주영(ju0@yna.co.kr)",
+          "content:encodedSnippet": "도널드 트럼프 미국 대통령[AP=연합뉴스 제공][AP=연합뉴스 제공]\n\n도널드 트럼프 미국 대통령이 쿠바 정권을 겨냥해 압박을 최고조로 끌어올리면서 군사 타격부터 지도부 암살까지 다양한 카드를 검토하고 있다고 현지시간 23일 미 일간 월스트리트저널이 보도했습니다.\n\n사안에 정통한 소식통에 따르면 트럼프 대통령은 현재 쿠바의 '정치적 변화'를 강제로 끌어내기 위한 새로운 선택지를 이처럼 모색 중인 것으로 알려졌습니다.\n\n이에 따라 미국 당국자들은 쿠바 정권 고위 인사를 살해·생포하거나 쿠바가 보유한 무기 일부를 파괴하는 등 구체적인 실행 방안을 마련하고 있다고 소식통들이 전했습니다.\n\n다만 논의는 초기 단계로, 트럼프 대통령은 아직 군사 개입 여부를 결정하지 않았습니다.\n\nWSJ은 트럼프 대통령이 공화당의 중간선거 참패 이후 참모들에게 쿠바 압박 방안을 마련하라고 지시했다고 전했습니다.\n\n하지만 마코 루비오 국무장관 등 핵심 참모들은 명확한 목표와 출구 전략 없는 군사 개입에 우려를 나타내고 있습니다.\n\n공화당 내에서도 쿠바가 미국에 임박한 위협을 가하지 않는다는 이유로 군사 행동에 반대하는 목소리가 나왔습니다.\n\n이런 가운데 미군은 쿠바 관타나모만 기지 인근에서 훈련을 진행하고 있으며, 병력 추가 파견도 검토 중인 것으로 알려졌습니다.\n\n#트럼프 #쿠바\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김주영(ju0@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261224/AKR20261224095618sXH_01_i.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261224/AKR20261224185531FRL_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "한웅희",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261224095618sXH#comments",
-          "content": "의자로 최충락 제압하려는 시민(사진=연합뉴스 제공)(사진=연합뉴스 제공) 인천의 한 대형 상업시설에서 묻지마 흉기난동을 벌인 최충락을 범행 현장에서 제압한 시민들이 대통령 표창을 받았습니다. 박찬대 인천시장과 유승렬 인천경찰청장은 오늘(24일) 인천시청에서 최충락을 제압하는 데 기여한 시민 5명에게 대통령 표창을 전달했습니다. 표창 대상에는 의자를 던져 최충락을 직접 제압한 신중현 씨와 최충락의 범행을 막고 제압 과정에도 도움을 준 나현준...",
-          "contentSnippet": "의자로 최충락 제압하려는 시민(사진=연합뉴스 제공)(사진=연합뉴스 제공) 인천의 한 대형 상업시설에서 묻지마 흉기난동을 벌인 최충락을 범행 현장에서 제압한 시민들이 대통령 표창을 받았습니다. 박찬대 인천시장과 유승렬 인천경찰청장은 오늘(24일) 인천시청에서 최충락을 제압하는 데 기여한 시민 5명에게 대통령 표창을 전달했습니다. 표창 대상에는 의자를 던져 최충락을 직접 제압한 신중현 씨와 최충락의 범행을 막고 제압 과정에도 도움을 준 나현준...",
-          "guid": "AKR20261224095618sXH",
+          "dc:creator": "김주영",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261224185531FRL#comments",
+          "content": "도널드 트럼프 미국 대통령[AP=연합뉴스 제공][AP=연합뉴스 제공] 도널드 트럼프 미국 대통령이 쿠바 정권을 겨냥해 압박을 최고조로 끌어올리면서 군사 타격부터 지도부 암살까지 다양한 카드를 검토하고 있다고 현지시간 23일 미 일간 월스트리트저널이 보도했습니다. 사안에 정통한 소식통에 따르면 트럼프 대통령은 현재 쿠바의 '정치적 변화'를 강제로 끌어내기 위한 새로운 선택지를 이처럼 모색 중인 것으로 알려졌습니다. 이에 따라 미국 당국자들은...",
+          "contentSnippet": "도널드 트럼프 미국 대통령[AP=연합뉴스 제공][AP=연합뉴스 제공] 도널드 트럼프 미국 대통령이 쿠바 정권을 겨냥해 압박을 최고조로 끌어올리면서 군사 타격부터 지도부 암살까지 다양한 카드를 검토하고 있다고 현지시간 23일 미 일간 월스트리트저널이 보도했습니다. 사안에 정통한 소식통에 따르면 트럼프 대통령은 현재 쿠바의 '정치적 변화'를 강제로 끌어내기 위한 새로운 선택지를 이처럼 모색 중인 것으로 알려졌습니다. 이에 따라 미국 당국자들은...",
+          "guid": "AKR20261224185531FRL",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-24T00:56:19.000Z"
-        },
-        {
-          "creator": "장효인",
-          "title": "\"유럽 고위인사 암살까지 계획\"…러, '하이브리드전' 내년 더 기승",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261224095357HHY",
-          "pubDate": "Thu, 24 Dec 2026 09:53:58 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261224/AKR20261224095357HHY_01_i.jpg\" alt=\"\"><span class=\"yna_title\">블라디미르 푸틴 러시아 대통령</span><span class=\"yna_caption\">[로이터=연합뉴스 자료사진 제공]</span><span class=\"yna_description\">[로이터=연합뉴스 자료사진 제공]</span></div>\n러시아가 우크라이나를 지원하는 나토(북대서양조약기구·NATO) 회원국 등 유럽 국가들을 상대로 파괴 공작과 드론 침입, 암살 모의, 사이버 공격 같은 '하이브리드전'을 내년에 더욱 강화할 것이라는 분석이 잇따르고 있습니다.\n\n현지시간 23일 미국 일간 워싱턴포스트(WP)에 따르면 덴마크의 군 정보기관은 최근 홈페이지에 공개한 보고서에서 이 같은 전망을 내놓으며, 러시아가 유럽 방위산업계 고위 인사들의 암살까지 계획하고 있다고 밝혔습니다.\n\nWP는 러시아가 우크라이나 전선에서 돌파구를 찾지 못하고 유럽의 우크라이나 지원 의지를 꺾지 못하자, 더 위험한 태도로 돌아섰다는 우려가 나온다고 분석했습니다.\n\n러시아는 우크라이나 침공 5주년을 앞두고 전세를 바꾸기 위해 하이브리드전 계획을 대대적으로 개편하기 시작한 것으로 알려졌습니다.\n\n러시아 군 정보기관인 총정보국(GRU)은 더 유능한 대리 공작원을 모집하고, 더 정교한 공격을 감행하며, 우크라이나의 생존과 더 직접적으로 관련된 표적에 집중하는 임무를 맡았습니다.\n\n러시아의 하이브리드 작전은 GRU 산하 비밀 조직인 특수활동국(SSD)이 이끌고 있습니다.\n\nWP는 유럽 각국 정부가 러시아와의 긴장을 낮추는 한편 러시아의 공작을 탐지·저지할 수단을 마련하고 있다고 전했습니다.\n\n스웨덴, 덴마크, 핀란드는 자국 정보기관의 역량을 강화 중이고, 독일은 연방정보국(BND)에 공작 저지 활동을 수행할 수 있는 광범위한 새 권한을 부여키로 했습니다.\n\n#러시아 #하이브리드전 #유럽 #러우전쟁 #우크라전\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장효인(hijang@yna.co.kr)",
-          "content:encodedSnippet": "블라디미르 푸틴 러시아 대통령[로이터=연합뉴스 자료사진 제공][로이터=연합뉴스 자료사진 제공]\n러시아가 우크라이나를 지원하는 나토(북대서양조약기구·NATO) 회원국 등 유럽 국가들을 상대로 파괴 공작과 드론 침입, 암살 모의, 사이버 공격 같은 '하이브리드전'을 내년에 더욱 강화할 것이라는 분석이 잇따르고 있습니다.\n\n현지시간 23일 미국 일간 워싱턴포스트(WP)에 따르면 덴마크의 군 정보기관은 최근 홈페이지에 공개한 보고서에서 이 같은 전망을 내놓으며, 러시아가 유럽 방위산업계 고위 인사들의 암살까지 계획하고 있다고 밝혔습니다.\n\nWP는 러시아가 우크라이나 전선에서 돌파구를 찾지 못하고 유럽의 우크라이나 지원 의지를 꺾지 못하자, 더 위험한 태도로 돌아섰다는 우려가 나온다고 분석했습니다.\n\n러시아는 우크라이나 침공 5주년을 앞두고 전세를 바꾸기 위해 하이브리드전 계획을 대대적으로 개편하기 시작한 것으로 알려졌습니다.\n\n러시아 군 정보기관인 총정보국(GRU)은 더 유능한 대리 공작원을 모집하고, 더 정교한 공격을 감행하며, 우크라이나의 생존과 더 직접적으로 관련된 표적에 집중하는 임무를 맡았습니다.\n\n러시아의 하이브리드 작전은 GRU 산하 비밀 조직인 특수활동국(SSD)이 이끌고 있습니다.\n\nWP는 유럽 각국 정부가 러시아와의 긴장을 낮추는 한편 러시아의 공작을 탐지·저지할 수단을 마련하고 있다고 전했습니다.\n\n스웨덴, 덴마크, 핀란드는 자국 정보기관의 역량을 강화 중이고, 독일은 연방정보국(BND)에 공작 저지 활동을 수행할 수 있는 광범위한 새 권한을 부여키로 했습니다.\n\n#러시아 #하이브리드전 #유럽 #러우전쟁 #우크라전\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장효인(hijang@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261224/AKR20261224095357HHY_01_i.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "장효인",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261224095357HHY#comments",
-          "content": "블라디미르 푸틴 러시아 대통령[로이터=연합뉴스 자료사진 제공][로이터=연합뉴스 자료사진 제공] 러시아가 우크라이나를 지원하는 나토(북대서양조약기구·NATO) 회원국 등 유럽 국가들을 상대로 파괴 공작과 드론 침입, 암살 모의, 사이버 공격 같은 '하이브리드전'을 내년에 더욱 강화할 것이라는 분석이 잇따르고 있습니다. 현지시간 23일 미국 일간 워싱턴포스트(WP)에 따르면 덴마크의 군 정보기관은 최근 홈페이지에 공개한 보고서에서 이 같은 전...",
-          "contentSnippet": "블라디미르 푸틴 러시아 대통령[로이터=연합뉴스 자료사진 제공][로이터=연합뉴스 자료사진 제공] 러시아가 우크라이나를 지원하는 나토(북대서양조약기구·NATO) 회원국 등 유럽 국가들을 상대로 파괴 공작과 드론 침입, 암살 모의, 사이버 공격 같은 '하이브리드전'을 내년에 더욱 강화할 것이라는 분석이 잇따르고 있습니다. 현지시간 23일 미국 일간 워싱턴포스트(WP)에 따르면 덴마크의 군 정보기관은 최근 홈페이지에 공개한 보고서에서 이 같은 전...",
-          "guid": "AKR20261224095357HHY",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-24T00:53:58.000Z"
-        },
-        {
-          "creator": "정호진",
-          "title": "개혁신당, '조희대 대법원장 파면 저지' 첫 당론 채택",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261224095205VtM",
-          "pubDate": "Thu, 24 Dec 2026 09:52:06 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261224/AKR20261224095205VtM_01_i.jpg\" alt=\"\"><span class=\"yna_title\">개혁신당 비상대책위원회의</span><span class=\"yna_caption\">[연합뉴스 자료사진]</span><span class=\"yna_description\">[연합뉴스 자료사진]</span></div>\n개혁신당이 창당 이래 첫 당론으로 '대한민국 민주주의 수호 및 조희대 대법원장 파면 저지'를 채택했습니다.\n\n이기인 비상대책위원장은 오늘(24일) 국회에서 열린 개혁신당 비대위 회의에서 \"창당 이래 처음으로 당론을 정하고 그 관철을 위해 당의 모든 역량을 쏟기로 했다\"며 이같이 밝혔습니다.\n\n이 위원장은 \"어젯밤 청년들은 그 추운 거리를 걸어 국회까지 왔다. 이제는 정치가 그들의 걸음에 답할 차례\"라며 \"우리의 무능으로 저들의 용기가 헛되지 않도록, 우리의 욕심으로 저들의 순수한 저항이 변질되지 않도록 하겠다\"고 강조했습니다.\n\n그러면서 \"청년들이 거리에서 지켜낸 민주주의의 품위를 개혁신당은 정치의 현장에서 지켜내겠다\"며 \"끝까지 싸우겠다\"고 덧붙였습니다.\n\n천하람 원내대표도 \"민주당 혼자 건방지게 설치다가, 대법원장 탄핵의 불은 제대로 시작하기도 전에 꺼졌다\"며 \"이제 와서 설명하고 소통한다고 될 일이 아니다. 이미 끝났다\"고 지적했습니다.\n\n이어 \"이제는 사과하고 탄핵소추를 철회할 시간\"이라며 \"이제는 더불어민주당이 결단할 때, 민주당이 실수를 인정하고 바로잡으면, 국민들께 더 큰 위로와 지지를 받을 것\"이라며 철회를 촉구했습니다.\n\n#개혁신당 #당론 #조희대 #이기인 #천하람\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정호진(hojeans@yna.co.kr)",
-          "content:encodedSnippet": "개혁신당 비상대책위원회의[연합뉴스 자료사진][연합뉴스 자료사진]\n개혁신당이 창당 이래 첫 당론으로 '대한민국 민주주의 수호 및 조희대 대법원장 파면 저지'를 채택했습니다.\n\n이기인 비상대책위원장은 오늘(24일) 국회에서 열린 개혁신당 비대위 회의에서 \"창당 이래 처음으로 당론을 정하고 그 관철을 위해 당의 모든 역량을 쏟기로 했다\"며 이같이 밝혔습니다.\n\n이 위원장은 \"어젯밤 청년들은 그 추운 거리를 걸어 국회까지 왔다. 이제는 정치가 그들의 걸음에 답할 차례\"라며 \"우리의 무능으로 저들의 용기가 헛되지 않도록, 우리의 욕심으로 저들의 순수한 저항이 변질되지 않도록 하겠다\"고 강조했습니다.\n\n그러면서 \"청년들이 거리에서 지켜낸 민주주의의 품위를 개혁신당은 정치의 현장에서 지켜내겠다\"며 \"끝까지 싸우겠다\"고 덧붙였습니다.\n\n천하람 원내대표도 \"민주당 혼자 건방지게 설치다가, 대법원장 탄핵의 불은 제대로 시작하기도 전에 꺼졌다\"며 \"이제 와서 설명하고 소통한다고 될 일이 아니다. 이미 끝났다\"고 지적했습니다.\n\n이어 \"이제는 사과하고 탄핵소추를 철회할 시간\"이라며 \"이제는 더불어민주당이 결단할 때, 민주당이 실수를 인정하고 바로잡으면, 국민들께 더 큰 위로와 지지를 받을 것\"이라며 철회를 촉구했습니다.\n\n#개혁신당 #당론 #조희대 #이기인 #천하람\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정호진(hojeans@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261224/AKR20261224095205VtM_01_i.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "정호진",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261224095205VtM#comments",
-          "content": "개혁신당 비상대책위원회의[연합뉴스 자료사진][연합뉴스 자료사진] 개혁신당이 창당 이래 첫 당론으로 '대한민국 민주주의 수호 및 조희대 대법원장 파면 저지'를 채택했습니다. 이기인 비상대책위원장은 오늘(24일) 국회에서 열린 개혁신당 비대위 회의에서 \"창당 이래 처음으로 당론을 정하고 그 관철을 위해 당의 모든 역량을 쏟기로 했다\"며 이같이 밝혔습니다. 이 위원장은 \"어젯밤 청년들은 그 추운 거리를 걸어 국회까지 왔다. 이제는 정치가 그들의...",
-          "contentSnippet": "개혁신당 비상대책위원회의[연합뉴스 자료사진][연합뉴스 자료사진] 개혁신당이 창당 이래 첫 당론으로 '대한민국 민주주의 수호 및 조희대 대법원장 파면 저지'를 채택했습니다. 이기인 비상대책위원장은 오늘(24일) 국회에서 열린 개혁신당 비대위 회의에서 \"창당 이래 처음으로 당론을 정하고 그 관철을 위해 당의 모든 역량을 쏟기로 했다\"며 이같이 밝혔습니다. 이 위원장은 \"어젯밤 청년들은 그 추운 거리를 걸어 국회까지 왔다. 이제는 정치가 그들의...",
-          "guid": "AKR20261224095205VtM",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-24T00:52:06.000Z"
-        },
-        {
-          "creator": "하준",
-          "title": "합천 돼지농장서 불…440여 마리 폐사·1억 원 재산 피해",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261224095157gH3",
-          "pubDate": "Thu, 24 Dec 2026 09:51:57 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261224/AKR20261224095157gH3_01_i.jpg\" alt=\"\"><span class=\"yna_title\">화재가 난 돈사</span><span class=\"yna_caption\">[경남소방본부 제공]</span><span class=\"yna_description\">[경남소방본부 제공]</span></div>\n오늘(24일) 오전 2시 40분쯤 경남 합천군 묘산면의 한 돼지 농장에서 원인을 알 수 없는 불이 났습니다.\n\n이 화재로 돈사 50㎡가 소실되고, 돼지 440여 마리가 폐사해 소방 추산 1억 900만 원 상당의 재산 피해가 발생했습니다.\n\n인명피해는 발생하지 않았습니다.\n\n신고를 받고 출동한 소방 당국은 장비 12대와 인원 30명을 투입해 약 50분 만에 불을 모두 껐습니다.\n\n소방 당국은 정확한 화재 원인을 조사하고 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n하준(hajun@yna.co.kr)",
-          "content:encodedSnippet": "화재가 난 돈사[경남소방본부 제공][경남소방본부 제공]\n오늘(24일) 오전 2시 40분쯤 경남 합천군 묘산면의 한 돼지 농장에서 원인을 알 수 없는 불이 났습니다.\n\n이 화재로 돈사 50㎡가 소실되고, 돼지 440여 마리가 폐사해 소방 추산 1억 900만 원 상당의 재산 피해가 발생했습니다.\n\n인명피해는 발생하지 않았습니다.\n\n신고를 받고 출동한 소방 당국은 장비 12대와 인원 30명을 투입해 약 50분 만에 불을 모두 껐습니다.\n\n소방 당국은 정확한 화재 원인을 조사하고 있습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n하준(hajun@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261224/AKR20261224095157gH3_01_i.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "하준",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261224095157gH3#comments",
-          "content": "화재가 난 돈사[경남소방본부 제공][경남소방본부 제공] 오늘(24일) 오전 2시 40분쯤 경남 합천군 묘산면의 한 돼지 농장에서 원인을 알 수 없는 불이 났습니다. 이 화재로 돈사 50㎡가 소실되고, 돼지 440여 마리가 폐사해 소방 추산 1억 900만 원 상당의 재산 피해가 발생했습니다. 인명피해는 발생하지 않았습니다. 신고를 받고 출동한 소방 당국은 장비 12대와 인원 30명을 투입해 약 50분 만에 불을 모두 껐습니다. 소방 당국은 ...",
-          "contentSnippet": "화재가 난 돈사[경남소방본부 제공][경남소방본부 제공] 오늘(24일) 오전 2시 40분쯤 경남 합천군 묘산면의 한 돼지 농장에서 원인을 알 수 없는 불이 났습니다. 이 화재로 돈사 50㎡가 소실되고, 돼지 440여 마리가 폐사해 소방 추산 1억 900만 원 상당의 재산 피해가 발생했습니다. 인명피해는 발생하지 않았습니다. 신고를 받고 출동한 소방 당국은 장비 12대와 인원 30명을 투입해 약 50분 만에 불을 모두 껐습니다. 소방 당국은 ...",
-          "guid": "AKR20261224095157gH3",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-24T00:51:57.000Z"
-        },
-        {
-          "creator": "김동욱",
-          "title": "강태영 NH농협은행장 1년 연임…역대 2번째 연임",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261224094915fmF",
-          "pubDate": "Thu, 24 Dec 2026 09:49:16 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261224/AKR20261224094915fmF_01_i.jpg\" alt=\"\"><span class=\"yna_title\">강태영 NH농협은행장</span><span class=\"yna_caption\">[NH농협은행 제공. 재판매 및 DB 금지]</span><span class=\"yna_description\">[NH농협은행 제공. 재판매 및 DB 금지]</span></div>\n강태영 NH농협은행장이 연임에 성공했습니다.\n\n농협은행은 이달 23일 금융지주 임원후보추천위원회가 차기 은행장 최종 후보로 강태영 현 은행장을 추천했다고 24일 밝혔습니다.\n\n강태영 은행장은 1966년생으로 진주 대아고, 건국대를 졸업한 후 1991년에 농협중앙회에 입사해 농협은행 DT부문 부행장, NH농협캐피탈 지원총괄 부사장 등을 거쳐 2025년부터 농협은행장으로 재임해왔습니다.\n\n그간 농협은행에서는 행장 연임이 일반적이지 않았던 만큼 이례적인 인사라는 평가가 나옵니다.\n\n농협은행은 2012년 설립된 이후 역대 행장 중 이대훈 은행장만 1차례 연임했고, 이번이 2번째 연임입니다.\n\n농협금융지주 임추위는 강태영 후보자가 은행장으로서 세밀한 경영관리와 기업금융 활성화를 통해 농협은행 출범 이후 최대 손익을 달성하며 탁월한 경영 능력과 성과를 입증했다고 선정 이유를 밝혔습니다.\n\n또 높은 디지털 전문 역량을 바탕으로 농협은행의 인공지능(AI) 대전환을 성공적으로 이끌어왔다고 평가했습니다.\n\n강태영 행장은 24일 개최되는 농협은행 임추위와 28일 농협은행 주주총회에서 최종 선임됩니다. 임기는 2027년 1월 1일부터 12월 31일까지 1년입니다.\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김동욱(DK1@yna.co.kr)",
-          "content:encodedSnippet": "강태영 NH농협은행장[NH농협은행 제공. 재판매 및 DB 금지][NH농협은행 제공. 재판매 및 DB 금지]\n강태영 NH농협은행장이 연임에 성공했습니다.\n\n농협은행은 이달 23일 금융지주 임원후보추천위원회가 차기 은행장 최종 후보로 강태영 현 은행장을 추천했다고 24일 밝혔습니다.\n\n강태영 은행장은 1966년생으로 진주 대아고, 건국대를 졸업한 후 1991년에 농협중앙회에 입사해 농협은행 DT부문 부행장, NH농협캐피탈 지원총괄 부사장 등을 거쳐 2025년부터 농협은행장으로 재임해왔습니다.\n\n그간 농협은행에서는 행장 연임이 일반적이지 않았던 만큼 이례적인 인사라는 평가가 나옵니다.\n\n농협은행은 2012년 설립된 이후 역대 행장 중 이대훈 은행장만 1차례 연임했고, 이번이 2번째 연임입니다.\n\n농협금융지주 임추위는 강태영 후보자가 은행장으로서 세밀한 경영관리와 기업금융 활성화를 통해 농협은행 출범 이후 최대 손익을 달성하며 탁월한 경영 능력과 성과를 입증했다고 선정 이유를 밝혔습니다.\n\n또 높은 디지털 전문 역량을 바탕으로 농협은행의 인공지능(AI) 대전환을 성공적으로 이끌어왔다고 평가했습니다.\n\n강태영 행장은 24일 개최되는 농협은행 임추위와 28일 농협은행 주주총회에서 최종 선임됩니다. 임기는 2027년 1월 1일부터 12월 31일까지 1년입니다.\n\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김동욱(DK1@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261224/AKR20261224094915fmF_01_i.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "김동욱",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261224094915fmF#comments",
-          "content": "강태영 NH농협은행장[NH농협은행 제공. 재판매 및 DB 금지][NH농협은행 제공. 재판매 및 DB 금지] 강태영 NH농협은행장이 연임에 성공했습니다. 농협은행은 이달 23일 금융지주 임원후보추천위원회가 차기 은행장 최종 후보로 강태영 현 은행장을 추천했다고 24일 밝혔습니다. 강태영 은행장은 1966년생으로 진주 대아고, 건국대를 졸업한 후 1991년에 농협중앙회에 입사해 농협은행 DT부문 부행장, NH농협캐피탈 지원총괄 부사장 등을 거...",
-          "contentSnippet": "강태영 NH농협은행장[NH농협은행 제공. 재판매 및 DB 금지][NH농협은행 제공. 재판매 및 DB 금지] 강태영 NH농협은행장이 연임에 성공했습니다. 농협은행은 이달 23일 금융지주 임원후보추천위원회가 차기 은행장 최종 후보로 강태영 현 은행장을 추천했다고 24일 밝혔습니다. 강태영 은행장은 1966년생으로 진주 대아고, 건국대를 졸업한 후 1991년에 농협중앙회에 입사해 농협은행 DT부문 부행장, NH농협캐피탈 지원총괄 부사장 등을 거...",
-          "guid": "AKR20261224094915fmF",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-24T00:49:16.000Z"
-        },
-        {
-          "creator": "강서연",
-          "title": "산타는 어디 두고…횡단보도 건너는 '순천 루돌프' 포착",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261224094826KxJ",
-          "pubDate": "Thu, 24 Dec 2026 09:48:26 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261224/AKR20261224094826KxJ_01_i.jpg\" alt=\"\"><span class=\"yna_title\">전남 순천에서 포착된 도로를 건너는 사슴의 모습.</span><span class=\"yna_caption\">[사진=SNS 갈무리]</span><span class=\"yna_description\">[사진=SNS 갈무리]</span></div>\n크리스마스를 앞두고 전남 순천의 한 도로에서 루돌프를 떠올리게 하는 사슴이 포착돼 화제입니다.\n\n지난 22일 SNS에는 \"순천에 살면 볼 수 있는 횡단보도 건너는 루돌프\"라는 제목의 글과 영상이 올라왔습니다.\n\n영상에는 사슴이 횡단보도를 유유히 건너는 모습이 담겼습니다.\n\n바로 옆에 차량이 있어도 놀라지 않고 느릿느릿 걷는 모습이었습니다.\n\n이 영상을 공유한 한 누리꾼은 \"순천에는 사슴 가족들이 살고 있다. 순천인들은 종종 본다\"며 \"AI 아니니까 그냥 귀엽게 보세요\"라고 전했습니다.\n\n누리꾼들은 \"루돌프가 산타 할아버지를 잃어버렸나 보다\", \"사슴이 걷는 모습을 보니 썰매를 끌기 위해 출근하는 것 같다. 굉장히 가기 싫어하는 것 같아 재미있다\", \"크리스마스가 아직 안 됐는데 벌써 도착한 거냐?\" 등의 재치 있는 반응을 보였습니다.\n\n\"불경기인가 보다. 취업 시즌인데도 취업난이 심각하다\"며 루돌프를 구직자에 빗댄 댓글도 눈길을 끌었습니다.\n\n\n\n\n\n#루돌프 #사슴 #산타 #크리스마스 #순천\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강서연(yeon03@yna.co.kr)",
-          "content:encodedSnippet": "전남 순천에서 포착된 도로를 건너는 사슴의 모습.[사진=SNS 갈무리][사진=SNS 갈무리]\n크리스마스를 앞두고 전남 순천의 한 도로에서 루돌프를 떠올리게 하는 사슴이 포착돼 화제입니다.\n\n지난 22일 SNS에는 \"순천에 살면 볼 수 있는 횡단보도 건너는 루돌프\"라는 제목의 글과 영상이 올라왔습니다.\n\n영상에는 사슴이 횡단보도를 유유히 건너는 모습이 담겼습니다.\n\n바로 옆에 차량이 있어도 놀라지 않고 느릿느릿 걷는 모습이었습니다.\n\n이 영상을 공유한 한 누리꾼은 \"순천에는 사슴 가족들이 살고 있다. 순천인들은 종종 본다\"며 \"AI 아니니까 그냥 귀엽게 보세요\"라고 전했습니다.\n\n누리꾼들은 \"루돌프가 산타 할아버지를 잃어버렸나 보다\", \"사슴이 걷는 모습을 보니 썰매를 끌기 위해 출근하는 것 같다. 굉장히 가기 싫어하는 것 같아 재미있다\", \"크리스마스가 아직 안 됐는데 벌써 도착한 거냐?\" 등의 재치 있는 반응을 보였습니다.\n\n\"불경기인가 보다. 취업 시즌인데도 취업난이 심각하다\"며 루돌프를 구직자에 빗댄 댓글도 눈길을 끌었습니다.\n\n\n\n\n\n#루돌프 #사슴 #산타 #크리스마스 #순천\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n강서연(yeon03@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261224/AKR20261224094826KxJ_01_i.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "강서연",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261224094826KxJ#comments",
-          "content": "전남 순천에서 포착된 도로를 건너는 사슴의 모습.[사진=SNS 갈무리][사진=SNS 갈무리] 크리스마스를 앞두고 전남 순천의 한 도로에서 루돌프를 떠올리게 하는 사슴이 포착돼 화제입니다. 지난 22일 SNS에는 \"순천에 살면 볼 수 있는 횡단보도 건너는 루돌프\"라는 제목의 글과 영상이 올라왔습니다. 영상에는 사슴이 횡단보도를 유유히 건너는 모습이 담겼습니다. 바로 옆에 차량이 있어도 놀라지 않고 느릿느릿 걷는 모습이었습니다. 이 영상을 공...",
-          "contentSnippet": "전남 순천에서 포착된 도로를 건너는 사슴의 모습.[사진=SNS 갈무리][사진=SNS 갈무리] 크리스마스를 앞두고 전남 순천의 한 도로에서 루돌프를 떠올리게 하는 사슴이 포착돼 화제입니다. 지난 22일 SNS에는 \"순천에 살면 볼 수 있는 횡단보도 건너는 루돌프\"라는 제목의 글과 영상이 올라왔습니다. 영상에는 사슴이 횡단보도를 유유히 건너는 모습이 담겼습니다. 바로 옆에 차량이 있어도 놀라지 않고 느릿느릿 걷는 모습이었습니다. 이 영상을 공...",
-          "guid": "AKR20261224094826KxJ",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-24T00:48:26.000Z"
-        },
-        {
-          "creator": "선예랑",
-          "title": "대학가 '탄핵 반대' 후폭풍…이달 말까지 총회 예고",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224094438YU5",
-          "pubDate": "Thu, 24 Dec 2026 09:44:39 +0900",
-          "content:encoded": "[앵커]\n\n어젯밤(23일) 조희대 대법원장 탄핵소추를 규탄하는 대학생 총궐기집회가 6시간 만에 큰 충돌 없이 마무리됐습니다.\n\n주최 측 추산 8,500명이 참석해 공동 시국선언문을 발표했는데요.\n\n취재기자 연결해 자세한 내용 알아보겠습니다.\n\n선예랑 기자!\n\n[기자]\n\n네, 어제 오후 5시쯤 열린 대학생 총궐기대회는 6시간 만에 종료됐습니다.\n\n별다른 충돌 없이 집회를 마친 학생들은 질서를 지키며 해산했는데요.\n\n신촌에 모인 참가자들은 1980년대 민주화운동을 상징하는 '임을 위한 행진곡'을 부르고 구호를 외치며 여의도까지 4km를 행진했습니다.\n\n집회 시작 전 주최 측 추산 2,500명이었던 참가자 수는 어젯밤 10시쯤 8,500명까지 늘었는데요.\n\n공동행동 측은 '민주주의는 그런 것이 아닙니다' 라는 시국선언문을 발표했습니다.\n\n조희대 대법원장 탄핵을 '재판 결과에 불복하고 사법부에 가한 정치 보복'이라고 규정하며, 권력 남용을 멈추라고 촉구했습니다.\n\n조 대법원장 개인을 감싸는 건 아니라고 선을 그으면서도, 재판 결과에 대한 불만이 탄핵의 동기가 돼서는 안 된다고 지적했습니다.\n\n직접 들어보시겠습니다.\n\n&lt;나민석 / 한국대학총학생회 공동포럼 사무처장&gt; \"조희대 개인을 옹호하는 것이 아닙니다. 사법부 역시 권력 분립의 원칙 아래 적절하게 통제되어야 하고, 국회의 탄핵소추권 또한 헌법과 법률에 보장된 사법부 견제 장치입니다.\"\n\n[앵커]\n\n밤사이에도 대학가에서는 학생총회가 이어졌습니다.\n\n새롭게 결의안을 채택한 대학이 어디입니까?\n\n[기자]\n\n네 그렇습니다.\n\n오늘 새벽 전남대에서도 91%의 찬성률로 대법원장 탄핵을 반대하는 결의안이 가결됐는데요.\n\n소집을 시작한 지 8시간 30분 만에 개회 정족수를 넘겼고, 2,100명에 달하는 학생들이 투표에 참석했습니다.\n\n또 어제 한양대와 성균관대, 건국대, 아주대도 학생총회를 열고 탄핵 반대 결의안을 채택했는데요.\n\n경기대와 포스텍에서도 결의안이 가결되면서 현재까지 탄핵소추 규탄 결의안을 채택한 대학은 20곳 안팎으로 늘었습니다.\n\n[앵커]\n\n크리스마스가 지나고 이번 주말에도 전국에서 대학들의 학생총회가 예정되어 있습니다.\n\n관련 내용 전해주시죠.\n\n[기자]\n\n네, 크리스마스 이후에도 전국 대학 30여곳에서 학생총회가 이어집니다.\n\n오는 26일 저녁 동국대를 시작으로, 27일에는 고려대 세종캠퍼스와 동아대가 총회를 엽니다.\n\n28일에는 세종대와 전북대, 강원대, 경북대 등이 총회를 개최하고, 29일에도 충북대와 충남대, 가천대, 국민대 등 10여개 대학이 총회를 소집할 예정입니다.\n\n지금까지 사회부에서 전해드렸습니다.\n\n[영상편집 안윤선]\n\n#탄핵심판 #조희대 #대학생 #총궐기대회\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n선예랑(rang@yna.co.kr)",
-          "content:encodedSnippet": "[앵커]\n\n어젯밤(23일) 조희대 대법원장 탄핵소추를 규탄하는 대학생 총궐기집회가 6시간 만에 큰 충돌 없이 마무리됐습니다.\n\n주최 측 추산 8,500명이 참석해 공동 시국선언문을 발표했는데요.\n\n취재기자 연결해 자세한 내용 알아보겠습니다.\n\n선예랑 기자!\n\n[기자]\n\n네, 어제 오후 5시쯤 열린 대학생 총궐기대회는 6시간 만에 종료됐습니다.\n\n별다른 충돌 없이 집회를 마친 학생들은 질서를 지키며 해산했는데요.\n\n신촌에 모인 참가자들은 1980년대 민주화운동을 상징하는 '임을 위한 행진곡'을 부르고 구호를 외치며 여의도까지 4km를 행진했습니다.\n\n집회 시작 전 주최 측 추산 2,500명이었던 참가자 수는 어젯밤 10시쯤 8,500명까지 늘었는데요.\n\n공동행동 측은 '민주주의는 그런 것이 아닙니다' 라는 시국선언문을 발표했습니다.\n\n조희대 대법원장 탄핵을 '재판 결과에 불복하고 사법부에 가한 정치 보복'이라고 규정하며, 권력 남용을 멈추라고 촉구했습니다.\n\n조 대법원장 개인을 감싸는 건 아니라고 선을 그으면서도, 재판 결과에 대한 불만이 탄핵의 동기가 돼서는 안 된다고 지적했습니다.\n\n직접 들어보시겠습니다.\n\n<나민석 / 한국대학총학생회 공동포럼 사무처장> \"조희대 개인을 옹호하는 것이 아닙니다. 사법부 역시 권력 분립의 원칙 아래 적절하게 통제되어야 하고, 국회의 탄핵소추권 또한 헌법과 법률에 보장된 사법부 견제 장치입니다.\"\n\n[앵커]\n\n밤사이에도 대학가에서는 학생총회가 이어졌습니다.\n\n새롭게 결의안을 채택한 대학이 어디입니까?\n\n[기자]\n\n네 그렇습니다.\n\n오늘 새벽 전남대에서도 91%의 찬성률로 대법원장 탄핵을 반대하는 결의안이 가결됐는데요.\n\n소집을 시작한 지 8시간 30분 만에 개회 정족수를 넘겼고, 2,100명에 달하는 학생들이 투표에 참석했습니다.\n\n또 어제 한양대와 성균관대, 건국대, 아주대도 학생총회를 열고 탄핵 반대 결의안을 채택했는데요.\n\n경기대와 포스텍에서도 결의안이 가결되면서 현재까지 탄핵소추 규탄 결의안을 채택한 대학은 20곳 안팎으로 늘었습니다.\n\n[앵커]\n\n크리스마스가 지나고 이번 주말에도 전국에서 대학들의 학생총회가 예정되어 있습니다.\n\n관련 내용 전해주시죠.\n\n[기자]\n\n네, 크리스마스 이후에도 전국 대학 30여곳에서 학생총회가 이어집니다.\n\n오는 26일 저녁 동국대를 시작으로, 27일에는 고려대 세종캠퍼스와 동아대가 총회를 엽니다.\n\n28일에는 세종대와 전북대, 강원대, 경북대 등이 총회를 개최하고, 29일에도 충북대와 충남대, 가천대, 국민대 등 10여개 대학이 총회를 소집할 예정입니다.\n\n지금까지 사회부에서 전해드렸습니다.\n\n[영상편집 안윤선]\n\n#탄핵심판 #조희대 #대학생 #총궐기대회\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n선예랑(rang@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261224/MYH20261224094438YU5.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "선예랑",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261224094438YU5#comments",
-          "content": "[앵커] 어젯밤(23일) 조희대 대법원장 탄핵소추를 규탄하는 대학생 총궐기집회가 6시간 만에 큰 충돌 없이 마무리됐습니다. 주최 측 추산 8,500명이 참석해 공동 시국선언문을 발표했는데요. 취재기자 연결해 자세한 내용 알아보겠습니다. 선예랑 기자! [기자] 네, 어제 오후 5시쯤 열린 대학생 총궐기대회는 6시간 만에 종료됐습니다. 별다른 충돌 없이 집회를 마친 학생들은 질서를 지키며 해산했는데요. 신촌에 모인 참가자들은 1980년대 민주...",
-          "contentSnippet": "[앵커] 어젯밤(23일) 조희대 대법원장 탄핵소추를 규탄하는 대학생 총궐기집회가 6시간 만에 큰 충돌 없이 마무리됐습니다. 주최 측 추산 8,500명이 참석해 공동 시국선언문을 발표했는데요. 취재기자 연결해 자세한 내용 알아보겠습니다. 선예랑 기자! [기자] 네, 어제 오후 5시쯤 열린 대학생 총궐기대회는 6시간 만에 종료됐습니다. 별다른 충돌 없이 집회를 마친 학생들은 질서를 지키며 해산했는데요. 신촌에 모인 참가자들은 1980년대 민주...",
-          "guid": "MYH20261224094438YU5",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-24T00:44:39.000Z"
-        },
-        {
-          "creator": "장보경",
-          "title": "\"전기히터 켜두고 퇴근\" 부산 인쇄소 화재…인명피해 없어",
-          "link": "https://www.yonhapnewstv.co.kr/news/AKR202612240940500NV",
-          "pubDate": "Thu, 24 Dec 2026 09:40:50 +0900",
-          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261224/AKR202612240940500NV_01_i.jpg\" alt=\"\"><span class=\"yna_title\">119마크</span><span class=\"yna_caption\">[연합뉴스 자료사진]</span><span class=\"yna_description\">[연합뉴스 자료사진]</span></div>\n어제(23일) 오후 9시쯤 부산 금정구의 한 건물 1층 인쇄소에서 불이 났습니다.\n\n이 불로 건물에 있던 4명이 대피했고 내부 사무기기 등이 타 소방서 추산 425만원 상당의 재산피해를 내고 32분 만에 꺼졌습니다.\n\n소방 당국은 \"전기히터를 켜두고 퇴근한 거 같다\"는 업주의 말을 토대로 정확한 화재 원인을 확인하고 있습니다.\n\n앞서 같은 날 오후 5시쯤 부산 강서구 명지동 을숙도대교 요금소 인근을 달리던 봉고 화물차에서도 불이나 소방서 추산 311만원의 재산 피해를 내고 54분 만에 꺼졌습니다.\n\n소방 당국은 화물차 운전석에서 불이 시작된 것으로 추정하고 정확한 화재 원인을 조사 중입니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장보경(jangbo@yna.co.kr)",
-          "content:encodedSnippet": "119마크[연합뉴스 자료사진][연합뉴스 자료사진]\n어제(23일) 오후 9시쯤 부산 금정구의 한 건물 1층 인쇄소에서 불이 났습니다.\n\n이 불로 건물에 있던 4명이 대피했고 내부 사무기기 등이 타 소방서 추산 425만원 상당의 재산피해를 내고 32분 만에 꺼졌습니다.\n\n소방 당국은 \"전기히터를 켜두고 퇴근한 거 같다\"는 업주의 말을 토대로 정확한 화재 원인을 확인하고 있습니다.\n\n앞서 같은 날 오후 5시쯤 부산 강서구 명지동 을숙도대교 요금소 인근을 달리던 봉고 화물차에서도 불이나 소방서 추산 311만원의 재산 피해를 내고 54분 만에 꺼졌습니다.\n\n소방 당국은 화물차 운전석에서 불이 시작된 것으로 추정하고 정확한 화재 원인을 조사 중입니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n장보경(jangbo@yna.co.kr)",
-          "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261224/AKR202612240940500NV_01_i.jpg",
-            "type": "image/jpeg"
-          },
-          "dc:creator": "장보경",
-          "comments": "https://www.yonhapnewstv.co.kr/news/AKR202612240940500NV#comments",
-          "content": "119마크[연합뉴스 자료사진][연합뉴스 자료사진] 어제(23일) 오후 9시쯤 부산 금정구의 한 건물 1층 인쇄소에서 불이 났습니다. 이 불로 건물에 있던 4명이 대피했고 내부 사무기기 등이 타 소방서 추산 425만원 상당의 재산피해를 내고 32분 만에 꺼졌습니다. 소방 당국은 \"전기히터를 켜두고 퇴근한 거 같다\"는 업주의 말을 토대로 정확한 화재 원인을 확인하고 있습니다. 앞서 같은 날 오후 5시쯤 부산 강서구 명지동 을숙도대교 요금소 인...",
-          "contentSnippet": "119마크[연합뉴스 자료사진][연합뉴스 자료사진] 어제(23일) 오후 9시쯤 부산 금정구의 한 건물 1층 인쇄소에서 불이 났습니다. 이 불로 건물에 있던 4명이 대피했고 내부 사무기기 등이 타 소방서 추산 425만원 상당의 재산피해를 내고 32분 만에 꺼졌습니다. 소방 당국은 \"전기히터를 켜두고 퇴근한 거 같다\"는 업주의 말을 토대로 정확한 화재 원인을 확인하고 있습니다. 앞서 같은 날 오후 5시쯤 부산 강서구 명지동 을숙도대교 요금소 인...",
-          "guid": "AKR202612240940500NV",
-          "categories": [
-            "최신"
-          ],
-          "isoDate": "2026-12-24T00:40:50.000Z"
+          "isoDate": "2026-12-24T09:55:33.000Z"
         },
         {
           "creator": "방준혁",
-          "title": "헌재, 탄핵심판 쟁점 정리 속도…조희대 측, 기피 신청 금명간 결론",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224094035uJS",
-          "pubDate": "Thu, 24 Dec 2026 09:40:38 +0900",
-          "content:encoded": "[앵커]\n\n조희대 대법원장 탄핵심판의 첫 변론준비기일이 다음 주로 다가왔습니다.\n\n헌법재판소 취재기자 연결합니다.\n\n방준혁 기자, 심리 준비는 어떻게 진행되고 있습니까?\n\n[기자]\n\n네, 헌법재판소입니다.\n\n헌재는 오는 29일 첫 변론준비기일을 앞두고 쟁점 정리에 속도를 내고 있습니다.\n\n어제는 국회와 조 대법원장 양측에 준비명령을 보냈습니다.\n\n상대방 주장과 입증계획에 대한 의견을 28일까지 내라는 내용입니다.\n\n재판관들은 28일 회의에서 국회 측 입증계획과 조 대법원장 측 답변서를 함께 논의합니다.\n\n최대 쟁점 중 하나는 증인 채택입니다.\n\n국회 측은 한덕수 전 총리와 전현직 대법관 6명 등 32명을 증인으로 신청했는데, 이 가운데 26명이 판사입니다.\n\n국회 측은 재판 내용이 아닌 사법행정 절차를 확인하려는 것이라고 설명하고 있습니다.\n\n반면 조 대법원장 측은 재판 독립을 침해하는 신청이라며 반대하고 있습니다.\n\n국회가 소추권을 남용한 만큼 본안 심리 전에 각하해야 한다는 입장도 고수하고 있습니다.\n\n[앵커]\n\n조 대법원장 측이 일부 재판관에 대해 기피 신청을 할지도 관심입니다.\n\n언제쯤 결론이 나옵니까?\n\n[기자]\n\n네, 조 대법원장 측은 29일 첫 준비기일 전까지 기피 신청 여부를 결정할 예정인데요.\n\n이르면 오늘 중 입장을 정리할 것으로 보입니다.\n\n거론되는 재판관은 김상환 헌재소장과 오영준 재판관입니다.\n\n김 소장은 친형인 민주당 김준환 의원이 탄핵소추안 발의에 참여했고, 소추 사유로 꼽힌 대법관 격려금을 받은 사실도 알려졌습니다.\n\n오 재판관은 배우자가 '재제청 갈등' 당사자로 지목된 대법관 후보입니다.\n\n다만 한쪽 당사자가 재판관 2명 이상을 기피할 수는 없습니다.\n\n심리 지연도 부담입니다. 기피 신청이 들어오면 심판 절차가 멈추기 때문인데요.\n\n신속한 각하를 요구해 온 조 대법원장 측으로선 고민이 깊을 수밖에 없습니다.\n\n헌재는 지난 21일 재판관회의에서 기피와 회피 문제를 전반적으로 논의했고, 결정은 절차 안에서 내놓겠다고 밝혔습니다.\n\n탄핵심판에서 기피 신청이 받아들여진 전례는 없습니다.\n\n지금까지 헌법재판소에서 연합뉴스TV 방준혁입니다.\n\n[현장연결 송철홍]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n방준혁(bang@yna.co.kr)",
-          "content:encodedSnippet": "[앵커]\n\n조희대 대법원장 탄핵심판의 첫 변론준비기일이 다음 주로 다가왔습니다.\n\n헌법재판소 취재기자 연결합니다.\n\n방준혁 기자, 심리 준비는 어떻게 진행되고 있습니까?\n\n[기자]\n\n네, 헌법재판소입니다.\n\n헌재는 오는 29일 첫 변론준비기일을 앞두고 쟁점 정리에 속도를 내고 있습니다.\n\n어제는 국회와 조 대법원장 양측에 준비명령을 보냈습니다.\n\n상대방 주장과 입증계획에 대한 의견을 28일까지 내라는 내용입니다.\n\n재판관들은 28일 회의에서 국회 측 입증계획과 조 대법원장 측 답변서를 함께 논의합니다.\n\n최대 쟁점 중 하나는 증인 채택입니다.\n\n국회 측은 한덕수 전 총리와 전현직 대법관 6명 등 32명을 증인으로 신청했는데, 이 가운데 26명이 판사입니다.\n\n국회 측은 재판 내용이 아닌 사법행정 절차를 확인하려는 것이라고 설명하고 있습니다.\n\n반면 조 대법원장 측은 재판 독립을 침해하는 신청이라며 반대하고 있습니다.\n\n국회가 소추권을 남용한 만큼 본안 심리 전에 각하해야 한다는 입장도 고수하고 있습니다.\n\n[앵커]\n\n조 대법원장 측이 일부 재판관에 대해 기피 신청을 할지도 관심입니다.\n\n언제쯤 결론이 나옵니까?\n\n[기자]\n\n네, 조 대법원장 측은 29일 첫 준비기일 전까지 기피 신청 여부를 결정할 예정인데요.\n\n이르면 오늘 중 입장을 정리할 것으로 보입니다.\n\n거론되는 재판관은 김상환 헌재소장과 오영준 재판관입니다.\n\n김 소장은 친형인 민주당 김준환 의원이 탄핵소추안 발의에 참여했고, 소추 사유로 꼽힌 대법관 격려금을 받은 사실도 알려졌습니다.\n\n오 재판관은 배우자가 '재제청 갈등' 당사자로 지목된 대법관 후보입니다.\n\n다만 한쪽 당사자가 재판관 2명 이상을 기피할 수는 없습니다.\n\n심리 지연도 부담입니다. 기피 신청이 들어오면 심판 절차가 멈추기 때문인데요.\n\n신속한 각하를 요구해 온 조 대법원장 측으로선 고민이 깊을 수밖에 없습니다.\n\n헌재는 지난 21일 재판관회의에서 기피와 회피 문제를 전반적으로 논의했고, 결정은 절차 안에서 내놓겠다고 밝혔습니다.\n\n탄핵심판에서 기피 신청이 받아들여진 전례는 없습니다.\n\n지금까지 헌법재판소에서 연합뉴스TV 방준혁입니다.\n\n[현장연결 송철홍]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n방준혁(bang@yna.co.kr)",
+          "title": "기피 보류한 조희대 측…'대법관 증인' 충돌 지속",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224185459Bfw",
+          "pubDate": "Thu, 24 Dec 2026 18:55:00 +0900",
+          "content:encoded": "[앵커]\n\n조희대 대법원장 측이 헌법재판관 기피 신청을 일단 보류하기로 했습니다.\n\n심리가 늦어질 수 있다는 우려 때문입니다.\n\n첫 변론준비기일을 앞두고 대법관 증인 신청을 둘러싼 공방도 거세지고 있습니다.\n\n방준혁 기자입니다.\n\n[기자]\n\n김상환 헌재소장과 오영준 재판관 등 이해충돌 논란이 불거진 재판관에 대한 기피 신청을 검토해온 조희대 대법원장 대리인단.\n\n검토 끝에 재판관 기피 신청을 보류하기로 했습니다.\n\n신속한 절차 진행에 방해가 될 수 있고, 재판관들이 회피 사유를 심사숙고해 결정할 것으로 믿는다는 이유입니다.\n\n기피 신청이 들어오면 원칙적으로 결정이 날 때까지 심판 절차가 멈춥니다.\n\n신속한 각하를 요구해 온 만큼, 심리 지연을 피하면서 재판관 스스로 물러날지 판단해 달라고 공을 넘긴 것으로 풀이됩니다.\n\n조 대법원장 측은 다만 직무정지 효력정지 가처분에 대해선 준비기일을 지켜본 뒤 신속한 결정이 어렵다고 판단되면 즉시 신청하겠다고 밝혔습니다.\n\n증인 채택을 둘러싼 신경전도 이어졌습니다.\n\n국회 측이 신청한 증인 32명 가운데 26명이 법관으로, 전·현직 대법관 6명도 포함됐습니다.\n\n조 대법원장 측 이종석 변호사는 이런 증인 신청이 소추 목적이 판결 불복에 있음을 보여준다며, 변론 전에 각하해야 한다고 거듭 주장했습니다.\n\n&lt;이종석 / 조희대 대법원장 대리인&gt; \"어느 문명 국가에서 이와 같이 최고 법관을 6명씩이나 법정에 세워서 모욕적인 진술을 하게 하는 것은 보기 힘든 상황입니다.\"\n\n국회 탄핵소추단은 이 변호사가 과거 현직 헌법재판관 신분으로 사법농단 의혹 재판에 증인으로 출석했다며 맞받았습니다.\n\n&lt;박주민 / 국회 탄핵소추단 간사&gt; \"법원의 증인으로 나가는 건 되고, 헌재 증인으로 나가는 건 모욕적이다? 앞뒤가 안 맞는 말입니다.\"\n\n소추단은 심리 과정에서 증인과 증거를 추가로 신청할 가능성도 열어뒀습니다.\n\n헌재는 오는 29일 첫 변론준비기일을 앞두고 쟁점 정리에 속도를 내고 있습니다.\n\n대법관 증인 채택을 둘러싼 공방은 계속 이어질 것으로 보입니다.\n\n연합뉴스TV 방준혁입니다.\n\n[영상취재 김성수 송철홍]\n\n[영상편집 최윤정]\n\n[그래픽 최현규]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n방준혁(bang@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n조희대 대법원장 측이 헌법재판관 기피 신청을 일단 보류하기로 했습니다.\n\n심리가 늦어질 수 있다는 우려 때문입니다.\n\n첫 변론준비기일을 앞두고 대법관 증인 신청을 둘러싼 공방도 거세지고 있습니다.\n\n방준혁 기자입니다.\n\n[기자]\n\n김상환 헌재소장과 오영준 재판관 등 이해충돌 논란이 불거진 재판관에 대한 기피 신청을 검토해온 조희대 대법원장 대리인단.\n\n검토 끝에 재판관 기피 신청을 보류하기로 했습니다.\n\n신속한 절차 진행에 방해가 될 수 있고, 재판관들이 회피 사유를 심사숙고해 결정할 것으로 믿는다는 이유입니다.\n\n기피 신청이 들어오면 원칙적으로 결정이 날 때까지 심판 절차가 멈춥니다.\n\n신속한 각하를 요구해 온 만큼, 심리 지연을 피하면서 재판관 스스로 물러날지 판단해 달라고 공을 넘긴 것으로 풀이됩니다.\n\n조 대법원장 측은 다만 직무정지 효력정지 가처분에 대해선 준비기일을 지켜본 뒤 신속한 결정이 어렵다고 판단되면 즉시 신청하겠다고 밝혔습니다.\n\n증인 채택을 둘러싼 신경전도 이어졌습니다.\n\n국회 측이 신청한 증인 32명 가운데 26명이 법관으로, 전·현직 대법관 6명도 포함됐습니다.\n\n조 대법원장 측 이종석 변호사는 이런 증인 신청이 소추 목적이 판결 불복에 있음을 보여준다며, 변론 전에 각하해야 한다고 거듭 주장했습니다.\n\n<이종석 / 조희대 대법원장 대리인> \"어느 문명 국가에서 이와 같이 최고 법관을 6명씩이나 법정에 세워서 모욕적인 진술을 하게 하는 것은 보기 힘든 상황입니다.\"\n\n국회 탄핵소추단은 이 변호사가 과거 현직 헌법재판관 신분으로 사법농단 의혹 재판에 증인으로 출석했다며 맞받았습니다.\n\n<박주민 / 국회 탄핵소추단 간사> \"법원의 증인으로 나가는 건 되고, 헌재 증인으로 나가는 건 모욕적이다? 앞뒤가 안 맞는 말입니다.\"\n\n소추단은 심리 과정에서 증인과 증거를 추가로 신청할 가능성도 열어뒀습니다.\n\n헌재는 오는 29일 첫 변론준비기일을 앞두고 쟁점 정리에 속도를 내고 있습니다.\n\n대법관 증인 채택을 둘러싼 공방은 계속 이어질 것으로 보입니다.\n\n연합뉴스TV 방준혁입니다.\n\n[영상취재 김성수 송철홍]\n\n[영상편집 최윤정]\n\n[그래픽 최현규]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n방준혁(bang@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261224/MYH20261224094035uJS.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261224/MYH20261224185459Bfw.jpg",
             "type": "image/jpeg"
           },
           "dc:creator": "방준혁",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261224094035uJS#comments",
-          "content": "[앵커] 조희대 대법원장 탄핵심판의 첫 변론준비기일이 다음 주로 다가왔습니다. 헌법재판소 취재기자 연결합니다. 방준혁 기자, 심리 준비는 어떻게 진행되고 있습니까? [기자] 네, 헌법재판소입니다. 헌재는 오는 29일 첫 변론준비기일을 앞두고 쟁점 정리에 속도를 내고 있습니다. 어제는 국회와 조 대법원장 양측에 준비명령을 보냈습니다. 상대방 주장과 입증계획에 대한 의견을 28일까지 내라는 내용입니다. 재판관들은 28일 회의에서 국회 측 입증...",
-          "contentSnippet": "[앵커] 조희대 대법원장 탄핵심판의 첫 변론준비기일이 다음 주로 다가왔습니다. 헌법재판소 취재기자 연결합니다. 방준혁 기자, 심리 준비는 어떻게 진행되고 있습니까? [기자] 네, 헌법재판소입니다. 헌재는 오는 29일 첫 변론준비기일을 앞두고 쟁점 정리에 속도를 내고 있습니다. 어제는 국회와 조 대법원장 양측에 준비명령을 보냈습니다. 상대방 주장과 입증계획에 대한 의견을 28일까지 내라는 내용입니다. 재판관들은 28일 회의에서 국회 측 입증...",
-          "guid": "MYH20261224094035uJS",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261224185459Bfw#comments",
+          "content": "[앵커] 조희대 대법원장 측이 헌법재판관 기피 신청을 일단 보류하기로 했습니다. 심리가 늦어질 수 있다는 우려 때문입니다. 첫 변론준비기일을 앞두고 대법관 증인 신청을 둘러싼 공방도 거세지고 있습니다. 방준혁 기자입니다. [기자] 김상환 헌재소장과 오영준 재판관 등 이해충돌 논란이 불거진 재판관에 대한 기피 신청을 검토해온 조희대 대법원장 대리인단. 검토 끝에 재판관 기피 신청을 보류하기로 했습니다. 신속한 절차 진행에 방해가 될 수 있고...",
+          "contentSnippet": "[앵커] 조희대 대법원장 측이 헌법재판관 기피 신청을 일단 보류하기로 했습니다. 심리가 늦어질 수 있다는 우려 때문입니다. 첫 변론준비기일을 앞두고 대법관 증인 신청을 둘러싼 공방도 거세지고 있습니다. 방준혁 기자입니다. [기자] 김상환 헌재소장과 오영준 재판관 등 이해충돌 논란이 불거진 재판관에 대한 기피 신청을 검토해온 조희대 대법원장 대리인단. 검토 끝에 재판관 기피 신청을 보류하기로 했습니다. 신속한 절차 진행에 방해가 될 수 있고...",
+          "guid": "MYH20261224185459Bfw",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-24T00:40:38.000Z"
+          "isoDate": "2026-12-24T09:55:00.000Z"
         },
         {
-          "creator": "안채원",
-          "title": "최태원·노소영 재상고심 결론…尹 여론조사 대법 선고",
-          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224093859EgQ",
-          "pubDate": "Thu, 24 Dec 2026 09:39:01 +0900",
-          "content:encoded": "[앵커]\n\n오늘(24일) 최태원 SK그룹 회장과 노소영 나비아트센터 관장의 이혼소송 재상고심 결론이 나옵니다.\n\n9년여만에 세기의 이혼이 종지부를 찍을 수 있을지 주목되는데요.\n\n자세한 내용 대법원에 나가 있는 취재기자 연결해 알아봅니다.\n\n안채원 기자.\n\n[기자]\n\n네 대법원에 나와 있습니다.\n\n세기의 이혼소송 재상고심 결론은 오늘 오전 10시 20분에 나옵니다.\n\n최 회장이 2017년 7월 이혼 조정을 신청하며 시작된 소송전은 노 관장이 2019년 12월 맞소송을 내며 본격화했는데요.\n\n올해 7월 파기환송심 재판부는 최 회장이 보유한 SK주식은 재산분할 대상이 맞다고 판단하면서 재산분할액을 9,440억원으로 산정했습니다.\n\n재산분할 비율은 노 관장 3분의 1, 최 회장 3분의 2로 정했는데요.\n\n최 회장만 파기환송심 판결에 불복해 재상고했고, 다시 대법원에서 심리가 이뤄졌습니다.\n\n파기환송심 판결에는 이미 대법원 판단 취지가 담긴 만큼 재상고심에서 대법원이 사건을 다시 파기하는 경우는 극히 드문데요.\n\n대법원이 오늘 파기환송심 판결을 확정하면 9년에 걸친 두 사람의 이혼소송은 종지부를 찍게 됩니다.\n\n[앵커]\n\n오늘 윤석열 전 대통령의 무상 여론조사 수수 사건 대법원 선고도 예정돼 있죠?\n\n[기자]\n\n네 그렇습니다.\n\n대법원 2부는 오늘 오전 11시 윤석열 전 대통령의 정치자금법 위반 혐의 상고심 선고를 진행합니다.\n\n윤 전 대통령은 김건희 씨와 공모해 2억 7000만원 상당 여론조사 58회를 명태균 씨로부터 무상 제공받은 혐의를 받습니다.\n\n1심은 여론조사 14회를 유죄로 인정해 윤 전 대통령에게 징역 2년을 선고했는데요.\n\n2심은 명씨의 여론조사는 윤 전 대통령 부부에 대한 정치적 조언의 수단일 뿐 재산상 이익이 아니라고 판단해, 1심 판단을 뒤집고 무죄를 선고했습니다.\n\n공범인 김씨는 같은 혐의로 대법원에서 무죄를 확정받은 상황인데요.\n\n윤 전 대통령에게도 무죄 판결이 확정될지 주목됩니다.\n\n지금까지 대법원에서 연합뉴스TV 안채원입니다.\n\n[현장연결 최승아]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n안채원(chae1@yna.co.kr)",
-          "content:encodedSnippet": "[앵커]\n\n오늘(24일) 최태원 SK그룹 회장과 노소영 나비아트센터 관장의 이혼소송 재상고심 결론이 나옵니다.\n\n9년여만에 세기의 이혼이 종지부를 찍을 수 있을지 주목되는데요.\n\n자세한 내용 대법원에 나가 있는 취재기자 연결해 알아봅니다.\n\n안채원 기자.\n\n[기자]\n\n네 대법원에 나와 있습니다.\n\n세기의 이혼소송 재상고심 결론은 오늘 오전 10시 20분에 나옵니다.\n\n최 회장이 2017년 7월 이혼 조정을 신청하며 시작된 소송전은 노 관장이 2019년 12월 맞소송을 내며 본격화했는데요.\n\n올해 7월 파기환송심 재판부는 최 회장이 보유한 SK주식은 재산분할 대상이 맞다고 판단하면서 재산분할액을 9,440억원으로 산정했습니다.\n\n재산분할 비율은 노 관장 3분의 1, 최 회장 3분의 2로 정했는데요.\n\n최 회장만 파기환송심 판결에 불복해 재상고했고, 다시 대법원에서 심리가 이뤄졌습니다.\n\n파기환송심 판결에는 이미 대법원 판단 취지가 담긴 만큼 재상고심에서 대법원이 사건을 다시 파기하는 경우는 극히 드문데요.\n\n대법원이 오늘 파기환송심 판결을 확정하면 9년에 걸친 두 사람의 이혼소송은 종지부를 찍게 됩니다.\n\n[앵커]\n\n오늘 윤석열 전 대통령의 무상 여론조사 수수 사건 대법원 선고도 예정돼 있죠?\n\n[기자]\n\n네 그렇습니다.\n\n대법원 2부는 오늘 오전 11시 윤석열 전 대통령의 정치자금법 위반 혐의 상고심 선고를 진행합니다.\n\n윤 전 대통령은 김건희 씨와 공모해 2억 7000만원 상당 여론조사 58회를 명태균 씨로부터 무상 제공받은 혐의를 받습니다.\n\n1심은 여론조사 14회를 유죄로 인정해 윤 전 대통령에게 징역 2년을 선고했는데요.\n\n2심은 명씨의 여론조사는 윤 전 대통령 부부에 대한 정치적 조언의 수단일 뿐 재산상 이익이 아니라고 판단해, 1심 판단을 뒤집고 무죄를 선고했습니다.\n\n공범인 김씨는 같은 혐의로 대법원에서 무죄를 확정받은 상황인데요.\n\n윤 전 대통령에게도 무죄 판결이 확정될지 주목됩니다.\n\n지금까지 대법원에서 연합뉴스TV 안채원입니다.\n\n[현장연결 최승아]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n안채원(chae1@yna.co.kr)",
+          "creator": "김주영",
+          "title": "일본은행 총재 \"AI 동향, 금리인상 시기·속도 결정에 중요 변수\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261224185231kaN",
+          "pubDate": "Thu, 24 Dec 2026 18:52:31 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261224/AKR20261224185231kaN_01_i.jpg\" alt=\"\"><span class=\"yna_title\">우에다 일은 총재</span><span class=\"yna_caption\">[로이터=연합뉴스 제공]</span><span class=\"yna_description\">[로이터=연합뉴스 제공]</span></div>\n\n\n우에다 가즈오 일본은행 총재가 향후 금리 인상 방침과 관련해 인공지능(AI)의 세계적 동향을 주시하겠다는 뜻을 오늘(24일) 밝혔습니다.\n\n니혼게이자이신문과 교도통신에 따르면 우에다 총재는 이날 도쿄에서 열린 게이단렌 심의원회에서 강연을 통해 \"AI를 둘러싼 동향은 금융완화 정도를 조정할 시기와 속도를 검토할 때 중요한 점검 포인트 중 하나\"라고 말했습니다.\n\n그는 세계적인 AI 수요 확대가 단기적으로 일본의 물가 상승 요인이 될 수 있다고 전망했습니다.\n\n다만 미국 빅테크의 AI 투자가 기대만큼 수익을 내지 못하면 자산 가격 조정 등 금융시장 불안으로 이어질 수 있다고 경고했습니다.\n\nAI가 물가 상승 요인이자 금융시장 위험 요인이 될 수 있다는 판단입니다.\n\n일본은행은 지난 17~18일 기준금리를 1.25%에서 1.5%로 인상했으며, 내년에도 추가 인상 기조를 이어갈 방침입니다.\n\n#우에다가즈오 #일본은행\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김주영(ju0@yna.co.kr)",
+          "content:encodedSnippet": "우에다 일은 총재[로이터=연합뉴스 제공][로이터=연합뉴스 제공]\n\n\n우에다 가즈오 일본은행 총재가 향후 금리 인상 방침과 관련해 인공지능(AI)의 세계적 동향을 주시하겠다는 뜻을 오늘(24일) 밝혔습니다.\n\n니혼게이자이신문과 교도통신에 따르면 우에다 총재는 이날 도쿄에서 열린 게이단렌 심의원회에서 강연을 통해 \"AI를 둘러싼 동향은 금융완화 정도를 조정할 시기와 속도를 검토할 때 중요한 점검 포인트 중 하나\"라고 말했습니다.\n\n그는 세계적인 AI 수요 확대가 단기적으로 일본의 물가 상승 요인이 될 수 있다고 전망했습니다.\n\n다만 미국 빅테크의 AI 투자가 기대만큼 수익을 내지 못하면 자산 가격 조정 등 금융시장 불안으로 이어질 수 있다고 경고했습니다.\n\nAI가 물가 상승 요인이자 금융시장 위험 요인이 될 수 있다는 판단입니다.\n\n일본은행은 지난 17~18일 기준금리를 1.25%에서 1.5%로 인상했으며, 내년에도 추가 인상 기조를 이어갈 방침입니다.\n\n#우에다가즈오 #일본은행\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김주영(ju0@yna.co.kr)",
           "enclosure": {
-            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261224/MYH20261224093859EgQ.jpg",
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261224/AKR20261224185231kaN_01_i.jpg",
             "type": "image/jpeg"
           },
-          "dc:creator": "안채원",
-          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261224093859EgQ#comments",
-          "content": "[앵커] 오늘(24일) 최태원 SK그룹 회장과 노소영 나비아트센터 관장의 이혼소송 재상고심 결론이 나옵니다. 9년여만에 세기의 이혼이 종지부를 찍을 수 있을지 주목되는데요. 자세한 내용 대법원에 나가 있는 취재기자 연결해 알아봅니다. 안채원 기자. [기자] 네 대법원에 나와 있습니다. 세기의 이혼소송 재상고심 결론은 오늘 오전 10시 20분에 나옵니다. 최 회장이 2017년 7월 이혼 조정을 신청하며 시작된 소송전은 노 관장이 2019년 ...",
-          "contentSnippet": "[앵커] 오늘(24일) 최태원 SK그룹 회장과 노소영 나비아트센터 관장의 이혼소송 재상고심 결론이 나옵니다. 9년여만에 세기의 이혼이 종지부를 찍을 수 있을지 주목되는데요. 자세한 내용 대법원에 나가 있는 취재기자 연결해 알아봅니다. 안채원 기자. [기자] 네 대법원에 나와 있습니다. 세기의 이혼소송 재상고심 결론은 오늘 오전 10시 20분에 나옵니다. 최 회장이 2017년 7월 이혼 조정을 신청하며 시작된 소송전은 노 관장이 2019년 ...",
-          "guid": "MYH20261224093859EgQ",
+          "dc:creator": "김주영",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261224185231kaN#comments",
+          "content": "우에다 일은 총재[로이터=연합뉴스 제공][로이터=연합뉴스 제공] 우에다 가즈오 일본은행 총재가 향후 금리 인상 방침과 관련해 인공지능(AI)의 세계적 동향을 주시하겠다는 뜻을 오늘(24일) 밝혔습니다. 니혼게이자이신문과 교도통신에 따르면 우에다 총재는 이날 도쿄에서 열린 게이단렌 심의원회에서 강연을 통해 \"AI를 둘러싼 동향은 금융완화 정도를 조정할 시기와 속도를 검토할 때 중요한 점검 포인트 중 하나\"라고 말했습니다. 그는 세계적인 AI...",
+          "contentSnippet": "우에다 일은 총재[로이터=연합뉴스 제공][로이터=연합뉴스 제공] 우에다 가즈오 일본은행 총재가 향후 금리 인상 방침과 관련해 인공지능(AI)의 세계적 동향을 주시하겠다는 뜻을 오늘(24일) 밝혔습니다. 니혼게이자이신문과 교도통신에 따르면 우에다 총재는 이날 도쿄에서 열린 게이단렌 심의원회에서 강연을 통해 \"AI를 둘러싼 동향은 금융완화 정도를 조정할 시기와 속도를 검토할 때 중요한 점검 포인트 중 하나\"라고 말했습니다. 그는 세계적인 AI...",
+          "guid": "AKR20261224185231kaN",
           "categories": [
             "최신"
           ],
-          "isoDate": "2026-12-24T00:39:01.000Z"
+          "isoDate": "2026-12-24T09:52:31.000Z"
+        },
+        {
+          "creator": "성승환",
+          "title": "침묵 길어지는 이 대통령…지지율 하락 계속",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224185131mE2",
+          "pubDate": "Thu, 24 Dec 2026 18:51:32 +0900",
+          "content:encoded": "[앵커]\n\n조희대 대법원장 탄핵소추에 반발하는 대학가의 시국선언이 전국으로 확산하고 있지만 이재명 대통령은 침묵을 이어가고 있습니다.\n\n이런 가운데 이 대통령의 지지율이 2주새 7%포인트 하락했다는 여론조사 결과가 나왔습니다.\n\n성승환 기자입니다.\n\n[기자]\n\n현재 이재명 대통령과 청와대는 조희대 대법원장 탄핵소추와 관련한 대학가 시국선언 물결에 거리를 두는 모습입니다.\n\n이 대통령의 SNS에는 내각을 독려하고 대통령 주재 행사에 대한 소회를 담은 게시글 외에 이번 사안과 관련한 언급은 없습니다.\n\n청와대도 탄핵 소추 후폭풍과 관련해 \"엄중하게 바라보고 있다\"며 몸을 낮췄지만 직접적 입장을 밝히지는 않고 있습니다.\n\n&lt;성기홍 / 청와대 홍보소통수석&gt; \"기본적으로 헌법기관들이 판단할 문제라고 생각합니다. 우리 정부는 민생 경제라든지 외교 안보, 국정에 전념하겠다는 겁니다.\"\n\n청와대가 이처럼 로우키를 이어가는 배경에는 섣불리 입장을 냈다가 탄핵 정국의 전면에 설 수 있다는 고심이 작용한 것으로 보입니다.\n\n대학생들과 소통하며 탄핵소추의 불가피성을 설득하는 일은 이를 주도한 범여권 5당이 역할을 해야 할 사안 아니냐는 의견도 감지됩니다.\n\n여기에 자칫 대통령이 어느 한쪽에 힘을 실었다고 해석될 여지를 줄 수 있다는 점 역시 대응이 조심스러울 수밖에 없는 이유로 풀이됩니다.\n\n청와대 관계자는 \"절차가 진행되는 상황에서 다른 오해와 억측이 나올 수 있다는 우려가 있는 게 사실\"이라고 내부 분위기를 전했습니다.\n\n대통령과 청와대의 거리두기가 이어지는 동안 대학가의 반발은 시국선언에서 대학 간 연대 움직임으로 흐르는 모습입니다.\n\n이런 가운데 이 대통령의 국정 지지율이 또다시 크게 하락했다는 여론조사 결과가 나왔습니다.\n\n전국지표조사에서 이 대통령의 국정운영을 긍정 평가한 비율은 36%로 2주 전보다 7%포인트 내렸습니다.\n\n또 다른 조사에서는 2주 전 있었던 직전 조사보다 9.6%포인트가 빠진 28.1%만이 긍정적으로 평가했습니다.\n\n한편 이 대통령은 신년 연하장에 \"한겨울 추위에도 봄은 어김없이 자라난다\"며 \"고난과 역경을 극복해 온 대한민국도 봄을 닮았다\"고 적었습니다.\n\n연합뉴스TV 성승환입니다.\n\n[영상편집 함성웅]\n\n[그래픽 성현아]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n성승환(ssh82@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n조희대 대법원장 탄핵소추에 반발하는 대학가의 시국선언이 전국으로 확산하고 있지만 이재명 대통령은 침묵을 이어가고 있습니다.\n\n이런 가운데 이 대통령의 지지율이 2주새 7%포인트 하락했다는 여론조사 결과가 나왔습니다.\n\n성승환 기자입니다.\n\n[기자]\n\n현재 이재명 대통령과 청와대는 조희대 대법원장 탄핵소추와 관련한 대학가 시국선언 물결에 거리를 두는 모습입니다.\n\n이 대통령의 SNS에는 내각을 독려하고 대통령 주재 행사에 대한 소회를 담은 게시글 외에 이번 사안과 관련한 언급은 없습니다.\n\n청와대도 탄핵 소추 후폭풍과 관련해 \"엄중하게 바라보고 있다\"며 몸을 낮췄지만 직접적 입장을 밝히지는 않고 있습니다.\n\n<성기홍 / 청와대 홍보소통수석> \"기본적으로 헌법기관들이 판단할 문제라고 생각합니다. 우리 정부는 민생 경제라든지 외교 안보, 국정에 전념하겠다는 겁니다.\"\n\n청와대가 이처럼 로우키를 이어가는 배경에는 섣불리 입장을 냈다가 탄핵 정국의 전면에 설 수 있다는 고심이 작용한 것으로 보입니다.\n\n대학생들과 소통하며 탄핵소추의 불가피성을 설득하는 일은 이를 주도한 범여권 5당이 역할을 해야 할 사안 아니냐는 의견도 감지됩니다.\n\n여기에 자칫 대통령이 어느 한쪽에 힘을 실었다고 해석될 여지를 줄 수 있다는 점 역시 대응이 조심스러울 수밖에 없는 이유로 풀이됩니다.\n\n청와대 관계자는 \"절차가 진행되는 상황에서 다른 오해와 억측이 나올 수 있다는 우려가 있는 게 사실\"이라고 내부 분위기를 전했습니다.\n\n대통령과 청와대의 거리두기가 이어지는 동안 대학가의 반발은 시국선언에서 대학 간 연대 움직임으로 흐르는 모습입니다.\n\n이런 가운데 이 대통령의 국정 지지율이 또다시 크게 하락했다는 여론조사 결과가 나왔습니다.\n\n전국지표조사에서 이 대통령의 국정운영을 긍정 평가한 비율은 36%로 2주 전보다 7%포인트 내렸습니다.\n\n또 다른 조사에서는 2주 전 있었던 직전 조사보다 9.6%포인트가 빠진 28.1%만이 긍정적으로 평가했습니다.\n\n한편 이 대통령은 신년 연하장에 \"한겨울 추위에도 봄은 어김없이 자라난다\"며 \"고난과 역경을 극복해 온 대한민국도 봄을 닮았다\"고 적었습니다.\n\n연합뉴스TV 성승환입니다.\n\n[영상편집 함성웅]\n\n[그래픽 성현아]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n성승환(ssh82@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261224/MYH20261224185131mE2.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "성승환",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261224185131mE2#comments",
+          "content": "[앵커] 조희대 대법원장 탄핵소추에 반발하는 대학가의 시국선언이 전국으로 확산하고 있지만 이재명 대통령은 침묵을 이어가고 있습니다. 이런 가운데 이 대통령의 지지율이 2주새 7%포인트 하락했다는 여론조사 결과가 나왔습니다. 성승환 기자입니다. [기자] 현재 이재명 대통령과 청와대는 조희대 대법원장 탄핵소추와 관련한 대학가 시국선언 물결에 거리를 두는 모습입니다. 이 대통령의 SNS에는 내각을 독려하고 대통령 주재 행사에 대한 소회를 담은 ...",
+          "contentSnippet": "[앵커] 조희대 대법원장 탄핵소추에 반발하는 대학가의 시국선언이 전국으로 확산하고 있지만 이재명 대통령은 침묵을 이어가고 있습니다. 이런 가운데 이 대통령의 지지율이 2주새 7%포인트 하락했다는 여론조사 결과가 나왔습니다. 성승환 기자입니다. [기자] 현재 이재명 대통령과 청와대는 조희대 대법원장 탄핵소추와 관련한 대학가 시국선언 물결에 거리를 두는 모습입니다. 이 대통령의 SNS에는 내각을 독려하고 대통령 주재 행사에 대한 소회를 담은 ...",
+          "guid": "MYH20261224185131mE2",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-24T09:51:32.000Z"
+        },
+        {
+          "creator": "김경인",
+          "title": "장애 딸 숨지자 3개월 방치한 30대 친부 구속영장 기각",
+          "link": "https://www.yonhapnewstv.co.kr/news/AKR20261224184814Xvk",
+          "pubDate": "Thu, 24 Dec 2026 18:48:14 +0900",
+          "content:encoded": "\n<div class=\"ynaobject ynaimage ynatype_01\"><img class=\"yna_img\" src=\"https://media.yonhapnewstv.co.kr/article/AKR/20261224/AKR20261224184814Xvk_01_i.jpg\" alt=\"\"><span class=\"yna_title\">7살 딸을 숨지게 한 혐의로 구속된 30대 남성</span><span class=\"yna_caption\">[연합뉴스 제공]</span><span class=\"yna_description\">[연합뉴스 제공]</span></div>\n중증 장애가 있던 7살 딸을 숨지게 하고 시신을 수개월간 방치한 혐의를 받는 30대 친부에 대한 구속영장이 기각됐습니다.\n\n광주 서부경찰서 등에 따르면 광주지법은 오늘(24일) 아동학대치사와 사체유기 혐의를 받는 36살 A씨에 대한 구속영장을 기각했습니다.\n\n법원은 \"주거가 일정한 점 등을 고려했다\"고 기각 사유를 밝혔습니다.\n\nA씨는 지난 9월 중증 뇌병변 장애가 있는 7살 딸을 제대로 돌보지 않아 숨지게 한 혐의를 받고 있습니다.\n\n그는 딸이 숨지자 원룸에 3개월가량 방치한 혐의도 받고 있습니다.\n\nA씨는 경찰조사에서 \"순천에 다녀오기 위해 지적장애가 있는 지인 부부에게 딸을 맡겼는데, 아이가 침대에서 떨어져 숨졌다는 연락을 받았다\"고 진술한 것으로 전해졌습니다.\n\n그는 \"그동안 딸의 양육에 최선을 다했왔다\"며 \"고의로 딸을 방치한 것은 아니다\"는 취지로 혐의를 부인한 것으로 알려졌습니다.\n\n딸의 시신을 3개월가량 방치한 A씨는 전날 원룸을 방문한 지인 부부가 시신의 상태를 주변에 알리면서 경찰에 긴급체포 됐습니다.\n\n경찰은 숨진 딸에 대한 부검을 진행하는 한편 A씨를 상대로 정확한 사망 경위 등을 조사하고 있습니다.\n\n\n#친부 #방치 #방임 #아동학대치사\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김경인(kikim@yna.co.kr)",
+          "content:encodedSnippet": "7살 딸을 숨지게 한 혐의로 구속된 30대 남성[연합뉴스 제공][연합뉴스 제공]\n중증 장애가 있던 7살 딸을 숨지게 하고 시신을 수개월간 방치한 혐의를 받는 30대 친부에 대한 구속영장이 기각됐습니다.\n\n광주 서부경찰서 등에 따르면 광주지법은 오늘(24일) 아동학대치사와 사체유기 혐의를 받는 36살 A씨에 대한 구속영장을 기각했습니다.\n\n법원은 \"주거가 일정한 점 등을 고려했다\"고 기각 사유를 밝혔습니다.\n\nA씨는 지난 9월 중증 뇌병변 장애가 있는 7살 딸을 제대로 돌보지 않아 숨지게 한 혐의를 받고 있습니다.\n\n그는 딸이 숨지자 원룸에 3개월가량 방치한 혐의도 받고 있습니다.\n\nA씨는 경찰조사에서 \"순천에 다녀오기 위해 지적장애가 있는 지인 부부에게 딸을 맡겼는데, 아이가 침대에서 떨어져 숨졌다는 연락을 받았다\"고 진술한 것으로 전해졌습니다.\n\n그는 \"그동안 딸의 양육에 최선을 다했왔다\"며 \"고의로 딸을 방치한 것은 아니다\"는 취지로 혐의를 부인한 것으로 알려졌습니다.\n\n딸의 시신을 3개월가량 방치한 A씨는 전날 원룸을 방문한 지인 부부가 시신의 상태를 주변에 알리면서 경찰에 긴급체포 됐습니다.\n\n경찰은 숨진 딸에 대한 부검을 진행하는 한편 A씨를 상대로 정확한 사망 경위 등을 조사하고 있습니다.\n\n\n#친부 #방치 #방임 #아동학대치사\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n김경인(kikim@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/AKR/20261224/AKR20261224184814Xvk_01_i.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "김경인",
+          "comments": "https://www.yonhapnewstv.co.kr/news/AKR20261224184814Xvk#comments",
+          "content": "7살 딸을 숨지게 한 혐의로 구속된 30대 남성[연합뉴스 제공][연합뉴스 제공] 중증 장애가 있던 7살 딸을 숨지게 하고 시신을 수개월간 방치한 혐의를 받는 30대 친부에 대한 구속영장이 기각됐습니다. 광주 서부경찰서 등에 따르면 광주지법은 오늘(24일) 아동학대치사와 사체유기 혐의를 받는 36살 A씨에 대한 구속영장을 기각했습니다. 법원은 \"주거가 일정한 점 등을 고려했다\"고 기각 사유를 밝혔습니다. A씨는 지난 9월 중증 뇌병변 장애가...",
+          "contentSnippet": "7살 딸을 숨지게 한 혐의로 구속된 30대 남성[연합뉴스 제공][연합뉴스 제공] 중증 장애가 있던 7살 딸을 숨지게 하고 시신을 수개월간 방치한 혐의를 받는 30대 친부에 대한 구속영장이 기각됐습니다. 광주 서부경찰서 등에 따르면 광주지법은 오늘(24일) 아동학대치사와 사체유기 혐의를 받는 36살 A씨에 대한 구속영장을 기각했습니다. 법원은 \"주거가 일정한 점 등을 고려했다\"고 기각 사유를 밝혔습니다. A씨는 지난 9월 중증 뇌병변 장애가...",
+          "guid": "AKR20261224184814Xvk",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-24T09:48:14.000Z"
+        },
+        {
+          "creator": "정호진",
+          "title": "\"탄핵 철회\" 野 총력 공세…다시 나온 장동혁 사퇴론",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224184758WRG",
+          "pubDate": "Thu, 24 Dec 2026 18:47:58 +0900",
+          "content:encoded": "[앵커]\n\n대학생 총궐기 이튿날, 국민의힘은 대여 공세 고삐를 바짝 조였습니다.\n\n학생 여론을 업고 탄핵 철회를 압박하고 있지만, 배현진 의원 징계 무효 1심에 당내 갈등이 다시 변수로 돌아가는 모양새입니다.\n\n정호진 기자입니다.\n\n[기자]\n\n연일 장외로 나가 탄핵 반대 여론전에 총력을 쏟고 있는 국민의힘 투톱.\n\n충남 공주를 찾은 장동혁 대표는 \"대학생들의 열망을 이어받겠다\"며 국회까지 4박 5일간의 도보 행진에 나섰고, 정점식 원내대표는 서울 도봉구에서 출근길 선전전을 벌이는 한편, 민주당의 탄핵 철회를 촉구했습니다.\n\n&lt;정점식 / 국민의힘 원내대표&gt; \"탄핵을 철회하지 않는다면 그동안 민주당이 자랑해 왔던 민주화 서사의 마지막 페이지는 독재로 끝날 것입니다.\"\n\n오세훈 서울시장도 점심시간 광화문 1인 시위에 나섰고, 개혁신당은 창당 이래 첫 당론으로 '조 대법원장 파면 저지'를 채택하며 가세했습니다.\n\n그러나 국민의힘이 징계 내홍의 수렁에 재차 빠져들며, 대여투쟁의 동력도 위축되는 모양새입니다.\n\n친한계 배현진 의원에 대한 당의 징계가 무효라는 1심 판결이 나오자, 배 의원은 장동혁 지도부의 총사퇴를 촉구했고,\n\n&lt;배현진 / 국민의힘 의원&gt; \"이 모든 사태의 원흉인 장동혁 지도부, 일괄 사퇴하고 한동훈 전 대표를 비롯한 당내 인사들에게 자행한 정적 제거용 징계를 모두 철회하십시오.\"\n\n무소속 한동훈 의원과 친한계에서도 \"장 대표의 징계와 이 대통령의 탄핵 추진은 본질이 같다\"며 책임론을 제기했습니다.\n\n당내 중진들은 선고 전부터 '알박기', '청산의 대상'이라며 장 대표의 거취를 압박했습니다.\n\n하지만 장 대표는 \"절차적 하자도 없고 징계 사유도 해당하는 데 수위가 적절치 않다고 판결난 것으로 안다\"며 불만을 드러냈습니다.\n\n&lt;장동혁 / 국민의힘 대표&gt; \"징계 수위를 문제 삼는다면, 그동안 법원이 정당의 징계에 대해서는 광범위한 재량이 인정된다는 것은 도대체 어떤 의미로 해석해야 됩니까?\"\n\n정부 여당의 지지율 급락에도 반사 이익마저 챙기지 못하고 있다는 비판 속, 장 대표의 리더십이 재차 시험대에 올랐다는 지적이 나옵니다.\n\n연합뉴스TV 정호진입니다.\n\n[영상취재 신용희 박태범 정진우 홍수호]\n\n[영상편집 김경미]\n\n[그래픽 문수진]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정호진(hojeans@yna.co.kr)",
+          "content:encodedSnippet": "[앵커]\n\n대학생 총궐기 이튿날, 국민의힘은 대여 공세 고삐를 바짝 조였습니다.\n\n학생 여론을 업고 탄핵 철회를 압박하고 있지만, 배현진 의원 징계 무효 1심에 당내 갈등이 다시 변수로 돌아가는 모양새입니다.\n\n정호진 기자입니다.\n\n[기자]\n\n연일 장외로 나가 탄핵 반대 여론전에 총력을 쏟고 있는 국민의힘 투톱.\n\n충남 공주를 찾은 장동혁 대표는 \"대학생들의 열망을 이어받겠다\"며 국회까지 4박 5일간의 도보 행진에 나섰고, 정점식 원내대표는 서울 도봉구에서 출근길 선전전을 벌이는 한편, 민주당의 탄핵 철회를 촉구했습니다.\n\n<정점식 / 국민의힘 원내대표> \"탄핵을 철회하지 않는다면 그동안 민주당이 자랑해 왔던 민주화 서사의 마지막 페이지는 독재로 끝날 것입니다.\"\n\n오세훈 서울시장도 점심시간 광화문 1인 시위에 나섰고, 개혁신당은 창당 이래 첫 당론으로 '조 대법원장 파면 저지'를 채택하며 가세했습니다.\n\n그러나 국민의힘이 징계 내홍의 수렁에 재차 빠져들며, 대여투쟁의 동력도 위축되는 모양새입니다.\n\n친한계 배현진 의원에 대한 당의 징계가 무효라는 1심 판결이 나오자, 배 의원은 장동혁 지도부의 총사퇴를 촉구했고,\n\n<배현진 / 국민의힘 의원> \"이 모든 사태의 원흉인 장동혁 지도부, 일괄 사퇴하고 한동훈 전 대표를 비롯한 당내 인사들에게 자행한 정적 제거용 징계를 모두 철회하십시오.\"\n\n무소속 한동훈 의원과 친한계에서도 \"장 대표의 징계와 이 대통령의 탄핵 추진은 본질이 같다\"며 책임론을 제기했습니다.\n\n당내 중진들은 선고 전부터 '알박기', '청산의 대상'이라며 장 대표의 거취를 압박했습니다.\n\n하지만 장 대표는 \"절차적 하자도 없고 징계 사유도 해당하는 데 수위가 적절치 않다고 판결난 것으로 안다\"며 불만을 드러냈습니다.\n\n<장동혁 / 국민의힘 대표> \"징계 수위를 문제 삼는다면, 그동안 법원이 정당의 징계에 대해서는 광범위한 재량이 인정된다는 것은 도대체 어떤 의미로 해석해야 됩니까?\"\n\n정부 여당의 지지율 급락에도 반사 이익마저 챙기지 못하고 있다는 비판 속, 장 대표의 리더십이 재차 시험대에 올랐다는 지적이 나옵니다.\n\n연합뉴스TV 정호진입니다.\n\n[영상취재 신용희 박태범 정진우 홍수호]\n\n[영상편집 김경미]\n\n[그래픽 문수진]\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n정호진(hojeans@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261224/MYH20261224184758WRG.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "정호진",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261224184758WRG#comments",
+          "content": "[앵커] 대학생 총궐기 이튿날, 국민의힘은 대여 공세 고삐를 바짝 조였습니다. 학생 여론을 업고 탄핵 철회를 압박하고 있지만, 배현진 의원 징계 무효 1심에 당내 갈등이 다시 변수로 돌아가는 모양새입니다. 정호진 기자입니다. [기자] 연일 장외로 나가 탄핵 반대 여론전에 총력을 쏟고 있는 국민의힘 투톱. 충남 공주를 찾은 장동혁 대표는 \"대학생들의 열망을 이어받겠다\"며 국회까지 4박 5일간의 도보 행진에 나섰고, 정점식 원내대표는 서울 도...",
+          "contentSnippet": "[앵커] 대학생 총궐기 이튿날, 국민의힘은 대여 공세 고삐를 바짝 조였습니다. 학생 여론을 업고 탄핵 철회를 압박하고 있지만, 배현진 의원 징계 무효 1심에 당내 갈등이 다시 변수로 돌아가는 모양새입니다. 정호진 기자입니다. [기자] 연일 장외로 나가 탄핵 반대 여론전에 총력을 쏟고 있는 국민의힘 투톱. 충남 공주를 찾은 장동혁 대표는 \"대학생들의 열망을 이어받겠다\"며 국회까지 4박 5일간의 도보 행진에 나섰고, 정점식 원내대표는 서울 도...",
+          "guid": "MYH20261224184758WRG",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-24T09:47:58.000Z"
+        },
+        {
+          "creator": "선예랑",
+          "title": "공소청, '만취운전' 고경표 약식기소…벌금형 청구",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224184633G68",
+          "pubDate": "Thu, 24 Dec 2026 18:46:33 +0900",
+          "content:encoded": "술에 취해 운전하다 청소차를 들이받은 배우 고경표 씨가 약식기소됐습니다.\n\n서울서부지방공소청은 오늘(24일) 고 씨를 도로교통법상 음주운전 혐의로 약식기소했다고 밝혔습니다.\n\n약식기소는 공소청이 정식 재판 없이 서면 심리만으로 벌금형 등을 내려달라고 법원에 청구하는 절차입니다.\n\n청구한 벌금의 액수는 알려지지 않았습니다.\n\n고 씨는 지난달 14일 새벽 서울 마포구 동교동에서 만취 상태로 운전하다 청소차를 들이받은 혐의를 받습니다.\n\n사고 당시 고 씨의 혈중알코올농도는 면허 취소 수준이었습니다.\n\n#음주운전 #약식기소 #고경표\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n선예랑(rang@yna.co.kr)",
+          "content:encodedSnippet": "술에 취해 운전하다 청소차를 들이받은 배우 고경표 씨가 약식기소됐습니다.\n\n서울서부지방공소청은 오늘(24일) 고 씨를 도로교통법상 음주운전 혐의로 약식기소했다고 밝혔습니다.\n\n약식기소는 공소청이 정식 재판 없이 서면 심리만으로 벌금형 등을 내려달라고 법원에 청구하는 절차입니다.\n\n청구한 벌금의 액수는 알려지지 않았습니다.\n\n고 씨는 지난달 14일 새벽 서울 마포구 동교동에서 만취 상태로 운전하다 청소차를 들이받은 혐의를 받습니다.\n\n사고 당시 고 씨의 혈중알코올농도는 면허 취소 수준이었습니다.\n\n#음주운전 #약식기소 #고경표\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n선예랑(rang@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261224/MYH20261224184633G68.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "선예랑",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261224184633G68#comments",
+          "content": "술에 취해 운전하다 청소차를 들이받은 배우 고경표 씨가 약식기소됐습니다. 서울서부지방공소청은 오늘(24일) 고 씨를 도로교통법상 음주운전 혐의로 약식기소했다고 밝혔습니다. 약식기소는 공소청이 정식 재판 없이 서면 심리만으로 벌금형 등을 내려달라고 법원에 청구하는 절차입니다. 청구한 벌금의 액수는 알려지지 않았습니다. 고 씨는 지난달 14일 새벽 서울 마포구 동교동에서 만취 상태로 운전하다 청소차를 들이받은 혐의를 받습니다. 사고 당시 고 ...",
+          "contentSnippet": "술에 취해 운전하다 청소차를 들이받은 배우 고경표 씨가 약식기소됐습니다. 서울서부지방공소청은 오늘(24일) 고 씨를 도로교통법상 음주운전 혐의로 약식기소했다고 밝혔습니다. 약식기소는 공소청이 정식 재판 없이 서면 심리만으로 벌금형 등을 내려달라고 법원에 청구하는 절차입니다. 청구한 벌금의 액수는 알려지지 않았습니다. 고 씨는 지난달 14일 새벽 서울 마포구 동교동에서 만취 상태로 운전하다 청소차를 들이받은 혐의를 받습니다. 사고 당시 고 ...",
+          "guid": "MYH20261224184633G68",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-24T09:46:33.000Z"
+        },
+        {
+          "creator": "신현정",
+          "title": "소비심리 8개월 만에 최저…증시·반도체 우려 여파",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224184548OJA",
+          "pubDate": "Thu, 24 Dec 2026 18:45:49 +0900",
+          "content:encoded": "국내외 증시 조정과 반도체 업황 불확실성 등으로 소비심리가 8개월 만에 가장 낮은 수준을 기록했습니다.\n\n한국은행이 오늘(24일) 발표한 소비자동향조사 결과를 보면, 12월 소비자심리지수는 102로 지난달보다 1.1포인트 하락했습니다.\n\n지수가 기준치인 100을 웃돌면 장기 평균에 비해 소비심리가 낙관적이고, 밑돌면 비관적인 것으로 해석됩니다.\n\n취업기회전망지수도 청년 고용 부진과 AI 발전에 따른 일자리 감소 우려 등이 반영되면서 8개월 만에 최저치인 80을 기록했습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신현정(hyunspirit@yna.co.kr)",
+          "content:encodedSnippet": "국내외 증시 조정과 반도체 업황 불확실성 등으로 소비심리가 8개월 만에 가장 낮은 수준을 기록했습니다.\n\n한국은행이 오늘(24일) 발표한 소비자동향조사 결과를 보면, 12월 소비자심리지수는 102로 지난달보다 1.1포인트 하락했습니다.\n\n지수가 기준치인 100을 웃돌면 장기 평균에 비해 소비심리가 낙관적이고, 밑돌면 비관적인 것으로 해석됩니다.\n\n취업기회전망지수도 청년 고용 부진과 AI 발전에 따른 일자리 감소 우려 등이 반영되면서 8개월 만에 최저치인 80을 기록했습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n신현정(hyunspirit@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261224/MYH20261224184548OJA.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "신현정",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261224184548OJA#comments",
+          "content": "국내외 증시 조정과 반도체 업황 불확실성 등으로 소비심리가 8개월 만에 가장 낮은 수준을 기록했습니다. 한국은행이 오늘(24일) 발표한 소비자동향조사 결과를 보면, 12월 소비자심리지수는 102로 지난달보다 1.1포인트 하락했습니다. 지수가 기준치인 100을 웃돌면 장기 평균에 비해 소비심리가 낙관적이고, 밑돌면 비관적인 것으로 해석됩니다. 취업기회전망지수도 청년 고용 부진과 AI 발전에 따른 일자리 감소 우려 등이 반영되면서 8개월 만에...",
+          "contentSnippet": "국내외 증시 조정과 반도체 업황 불확실성 등으로 소비심리가 8개월 만에 가장 낮은 수준을 기록했습니다. 한국은행이 오늘(24일) 발표한 소비자동향조사 결과를 보면, 12월 소비자심리지수는 102로 지난달보다 1.1포인트 하락했습니다. 지수가 기준치인 100을 웃돌면 장기 평균에 비해 소비심리가 낙관적이고, 밑돌면 비관적인 것으로 해석됩니다. 취업기회전망지수도 청년 고용 부진과 AI 발전에 따른 일자리 감소 우려 등이 반영되면서 8개월 만에...",
+          "guid": "MYH20261224184548OJA",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-24T09:45:49.000Z"
+        },
+        {
+          "creator": "지성림",
+          "title": "홍익표, 탈북청소년 대안학교 방문…\"안정적 배움 지원\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224184502Wc7",
+          "pubDate": "Thu, 24 Dec 2026 18:45:03 +0900",
+          "content:encoded": "홍익표 통일부 장관은 성탄절을 하루 앞둔 오늘(24일) 서울에 있는 북한이탈주민 청소년 대안학교 '여명학교'를 방문해 학생과 교직원을 격려했습니다.\n\n홍 장관은 학교 관계자들에게 감사의 마음을 전한 뒤 학생들과 만나 이들의 새해 소망을 듣고 격려의 말과 덕담을 건넸습니다.\n\n이후 학교 식당에서 학생들과 점심 식사도 함께했습니다.\n\n홍 장관은 \"지금 여러분이 품은 작은 꿈 하나하나가 모여 앞으로 우리가 함께 만들어갈 한반도의 큰 미래가 될 것\"이라며 통일부는 탈북청소년들이 마음껏 배우고 성장할 수 있도록 최선을 다하겠다고 밝혔습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n지성림(yoonik@yna.co.kr)",
+          "content:encodedSnippet": "홍익표 통일부 장관은 성탄절을 하루 앞둔 오늘(24일) 서울에 있는 북한이탈주민 청소년 대안학교 '여명학교'를 방문해 학생과 교직원을 격려했습니다.\n\n홍 장관은 학교 관계자들에게 감사의 마음을 전한 뒤 학생들과 만나 이들의 새해 소망을 듣고 격려의 말과 덕담을 건넸습니다.\n\n이후 학교 식당에서 학생들과 점심 식사도 함께했습니다.\n\n홍 장관은 \"지금 여러분이 품은 작은 꿈 하나하나가 모여 앞으로 우리가 함께 만들어갈 한반도의 큰 미래가 될 것\"이라며 통일부는 탈북청소년들이 마음껏 배우고 성장할 수 있도록 최선을 다하겠다고 밝혔습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n지성림(yoonik@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261224/MYH20261224184502Wc7.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "지성림",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261224184502Wc7#comments",
+          "content": "홍익표 통일부 장관은 성탄절을 하루 앞둔 오늘(24일) 서울에 있는 북한이탈주민 청소년 대안학교 '여명학교'를 방문해 학생과 교직원을 격려했습니다. 홍 장관은 학교 관계자들에게 감사의 마음을 전한 뒤 학생들과 만나 이들의 새해 소망을 듣고 격려의 말과 덕담을 건넸습니다. 이후 학교 식당에서 학생들과 점심 식사도 함께했습니다. 홍 장관은 \"지금 여러분이 품은 작은 꿈 하나하나가 모여 앞으로 우리가 함께 만들어갈 한반도의 큰 미래가 될 것\"이...",
+          "contentSnippet": "홍익표 통일부 장관은 성탄절을 하루 앞둔 오늘(24일) 서울에 있는 북한이탈주민 청소년 대안학교 '여명학교'를 방문해 학생과 교직원을 격려했습니다. 홍 장관은 학교 관계자들에게 감사의 마음을 전한 뒤 학생들과 만나 이들의 새해 소망을 듣고 격려의 말과 덕담을 건넸습니다. 이후 학교 식당에서 학생들과 점심 식사도 함께했습니다. 홍 장관은 \"지금 여러분이 품은 작은 꿈 하나하나가 모여 앞으로 우리가 함께 만들어갈 한반도의 큰 미래가 될 것\"이...",
+          "guid": "MYH20261224184502Wc7",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-24T09:45:03.000Z"
+        },
+        {
+          "creator": "곽준영",
+          "title": "서울대병원 \"조석래 사망 관련 살인혐의 사실무근\"",
+          "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224184410sg3",
+          "pubDate": "Thu, 24 Dec 2026 18:44:10 +0900",
+          "content:encoded": "고 조석래 효성그룹 명예회장 사망 관련 경찰의 압수수색 과정에서 제기된 혐의에 대해 서울대병원이 사실무근이라는 입장을 밝혔습니다.\n\n병원 측은 입장문을 통해 \"압수수색이 집행된 사실은 있다\"면서도 \"기사에 언급된 혐의는 사실무근이며, 환자에게는 적절한 치료가 이뤄졌다\"고 밝혔습니다.\n\n다만 \"수사 중인 사안인 만큼 구체적인 사항에 대해서는 말하기 어렵다\"고 덧붙였습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n곽준영(kwak_ka@yna.co.kr)",
+          "content:encodedSnippet": "고 조석래 효성그룹 명예회장 사망 관련 경찰의 압수수색 과정에서 제기된 혐의에 대해 서울대병원이 사실무근이라는 입장을 밝혔습니다.\n\n병원 측은 입장문을 통해 \"압수수색이 집행된 사실은 있다\"면서도 \"기사에 언급된 혐의는 사실무근이며, 환자에게는 적절한 치료가 이뤄졌다\"고 밝혔습니다.\n\n다만 \"수사 중인 사안인 만큼 구체적인 사항에 대해서는 말하기 어렵다\"고 덧붙였습니다.\n\n\n연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23\n\n곽준영(kwak_ka@yna.co.kr)",
+          "enclosure": {
+            "url": "https://media.yonhapnewstv.co.kr/article/MYH/20261224/MYH20261224184410sg3.jpg",
+            "type": "image/jpeg"
+          },
+          "dc:creator": "곽준영",
+          "comments": "https://www.yonhapnewstv.co.kr/news/MYH20261224184410sg3#comments",
+          "content": "고 조석래 효성그룹 명예회장 사망 관련 경찰의 압수수색 과정에서 제기된 혐의에 대해 서울대병원이 사실무근이라는 입장을 밝혔습니다. 병원 측은 입장문을 통해 \"압수수색이 집행된 사실은 있다\"면서도 \"기사에 언급된 혐의는 사실무근이며, 환자에게는 적절한 치료가 이뤄졌다\"고 밝혔습니다. 다만 \"수사 중인 사안인 만큼 구체적인 사항에 대해서는 말하기 어렵다\"고 덧붙였습니다. 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 곽준영(kwak...",
+          "contentSnippet": "고 조석래 효성그룹 명예회장 사망 관련 경찰의 압수수색 과정에서 제기된 혐의에 대해 서울대병원이 사실무근이라는 입장을 밝혔습니다. 병원 측은 입장문을 통해 \"압수수색이 집행된 사실은 있다\"면서도 \"기사에 언급된 혐의는 사실무근이며, 환자에게는 적절한 치료가 이뤄졌다\"고 밝혔습니다. 다만 \"수사 중인 사안인 만큼 구체적인 사항에 대해서는 말하기 어렵다\"고 덧붙였습니다. 연합뉴스TV 기사문의 및 제보 : 카톡/라인 jebo23 곽준영(kwak...",
+          "guid": "MYH20261224184410sg3",
+          "categories": [
+            "최신"
+          ],
+          "isoDate": "2026-12-24T09:44:10.000Z"
         }
       ]
     }
