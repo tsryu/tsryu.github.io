@@ -25,6 +25,10 @@
 html {
   scrollbar-gutter: stable;
 }
+/* 웹폰트가 준비될 때까지 종이만 보여준다: themes/fontGate.ts */
+html[data-fonts='loading'] #root {
+  visibility: hidden;
+}
 body {
   --swiper-navigation-size: 22px;
   --swiper-theme-color: var(--accent);

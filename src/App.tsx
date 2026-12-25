@@ -13,6 +13,7 @@ import 'swiper/css/effect-creative';
 import { useEffect, useMemo, useRef, ReactElement } from 'react';
 import usePullToRefresh from './hook/usePullToRefresh';
 import { Theme } from './themes';
+import { revealWhenFontsReady } from './themes/fontGate';
 import { PagePeel } from './themes/pagePeel';
 import { ThemeSwitcher } from './ThemeSwitcher';
 // import { Adsense } from '@ctrl/react-adsense';
@@ -97,9 +98,9 @@ function App({ theme }: AppProps): ReactElement {
     refSwiper.current?.swiper.updateAutoHeight();
   };
 
-  // 웹폰트가 늦게 적용되면 줄 높이가 바뀌므로 다시 잰다
+  // 웹폰트가 적용되면 줄 높이가 바뀌므로 다시 잰 뒤에 화면을 보여준다
   useEffect(() => {
-    document.fonts?.ready.then(updateHeight);
+    revealWhenFontsReady(updateHeight);
   }, []);
 
   return (
