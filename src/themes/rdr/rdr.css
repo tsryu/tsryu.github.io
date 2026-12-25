@@ -1,0 +1,123 @@
+/* 어두운 나무 책상 위에 놓인 1890년대 통신판매 카탈로그 */
+[data-theme='rdr'] {
+  --font-display: 'League Gothic', 'Do Hyeon', var(--font-body);
+  --bg: #17100b;
+  --paper: #c5b894;
+  --ink: #2a241b;
+  --ink-muted: #a89a7c;
+  --ink-visited: #6b5f49;
+  --accent: #2a241b;
+  --rule: #8d8061;
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .15 0 0 0 0 .08 0 0 0 .55 -.12'/%3E%3C/filter%3E%3Crect width='320' height='320' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");
+  --wood: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='600'%3E%3Cfilter id='w' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004 .16' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .27 0 0 0 0 .16 0 0 0 .9 -.28'/%3E%3C/filter%3E%3Crect width='1200' height='600' filter='url(%23w)' opacity='.6'/%3E%3C/svg%3E");
+  --page-bg: var(--wood) var(--bg);
+}
+
+/* 책상 위 글자: 게임 HUD 처럼 밝은 활자 */
+[data-theme='rdr'] .page > .head,
+[data-theme='rdr'] .footer {
+  color: #e6dcc0;
+}
+[data-theme='rdr'] .head .title {
+  font-weight: 400;
+  padding: 20px 0 8px;
+  line-height: 1;
+}
+[data-theme='rdr'] .subhead {
+  border: 0;
+  padding: 0 0 20px;
+  color: var(--ink-muted);
+}
+[data-theme='rdr'] .footer {
+  border: 0;
+  color: var(--ink-muted);
+}
+
+/* 종이 */
+[data-theme='rdr'] .swiper {
+  margin: 0 clamp(8px, 4vw, 64px);
+}
+[data-theme='rdr'] .swiper-slide {
+  box-sizing: border-box;
+  padding: 18px clamp(12px, 2vw, 32px) 28px;
+}
+[data-theme='rdr'] .swiper-slide::before {
+  /* 왼쪽은 책등으로 말려 들어가는 그늘, 나머지는 바랜 가장자리 */
+  background:
+    linear-gradient(
+      to right,
+      rgba(30, 20, 8, 0.6),
+      rgba(30, 20, 8, 0.16) 22px,
+      transparent 70px
+    ),
+    radial-gradient(ellipse at center, transparent 55%, rgba(70, 48, 18, 0.3)),
+    var(--grain), var(--paper);
+}
+
+/* 카테고리 제목: 양옆 겹줄 + 큰 활자 */
+[data-theme='rdr'] .category-kicker {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 0 56px;
+  font-family: var(--font-display);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+[data-theme='rdr'] .category-kicker::before,
+[data-theme='rdr'] .category-kicker::after {
+  content: '';
+  flex: 1;
+  height: 2px;
+  border: solid var(--rule);
+  border-width: 1px 0;
+}
+[data-theme='rdr'] .category-title {
+  font-weight: 400;
+  line-height: 1;
+  padding: 8px 0 14px;
+  border-bottom: 1px solid var(--rule);
+}
+[data-theme='rdr'] .column {
+  border-right: 1px solid var(--rule);
+  border-bottom: 2px dotted var(--rule);
+  padding: 22px 14px;
+}
+[data-theme='rdr'] .column .headline {
+  padding-bottom: 10px;
+}
+[data-theme='rdr'] .column .headline .text {
+  font-weight: 400;
+}
+[data-theme='rdr'] .article-thumbnail img {
+  filter: sepia(0.8) contrast(1.1);
+  mix-blend-mode: multiply;
+}
+[data-theme='rdr'] .article:hover .article-title,
+[data-theme='rdr'] .toggle-button:hover {
+  color: #8a1c12;
+}
+[data-theme='rdr'] .toggle-button {
+  border-width: 3px;
+  border-style: double;
+}
+[data-theme='rdr'] .toggle-button:hover {
+  border-color: currentColor;
+}
+[data-theme='rdr'] .swiper-button-prev,
+[data-theme='rdr'] .swiper-button-next {
+  top: 52px;
+}
+[data-theme='rdr'] .swiper-button-prev {
+  left: 28px;
+}
+[data-theme='rdr'] .swiper-button-next {
+  right: 28px;
+}
+
+@media (max-width: 600px) {
+  [data-theme='rdr'] .column {
+    border-right: 0;
+    padding-inline: 4px;
+  }
+}

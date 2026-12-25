@@ -1,0 +1,135 @@
+/* 1980년대 신문 1면: 아이보리 신문지, 블랙레터 제호, 이탤릭 헤드라인, 가는 괘선 */
+@font-face {
+  font-family: 'Chomsky';
+  src: url('../fonts/Chomsky.woff2') format('woff2');
+  font-display: swap;
+}
+
+[data-theme='nyt'] {
+  --font-display: 'Newsreader', 'Nanum Myeongjo', Georgia, serif;
+  --font-masthead: 'Chomsky', var(--font-display);
+  --bg: #eae5d2;
+  --ink: #1c1b18;
+  --ink-muted: #4f4c43;
+  --ink-visited: #625e53;
+  --rule: #7d796d;
+  --rule-soft: #d2cdb9;
+  --sheen: 0.6;
+  /*
+   * 종이 질감. 반복이 눈에 띄지 않도록
+   * - 알갱이는 큰 무늬 없이 고른 잡음만 쓰고
+   * - 얼룩은 주기가 다른 큰 타일 두 장을 겹친다
+   */
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='512' height='512'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='1' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .27 0 0 0 0 .18 0 0 0 .3 -.12'/%3E%3C/filter%3E%3Crect width='512' height='512' filter='url(%23f)'/%3E%3C/svg%3E");
+  --mottle-a: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1733' height='1733'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.003' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .47 0 0 0 0 .28 0 0 0 .17 -.06'/%3E%3C/filter%3E%3Crect width='1733' height='1733' filter='url(%23f)'/%3E%3C/svg%3E");
+  --mottle-b: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1291' height='1291'%3E%3Cfilter id='f' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.0055' numOctaves='2' seed='29' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .44 0 0 0 0 .3 0 0 0 .14 -.05'/%3E%3C/filter%3E%3Crect width='1291' height='1291' filter='url(%23f)'/%3E%3C/svg%3E");
+  --page-bg: var(--grain), var(--mottle-a), var(--mottle-b), var(--bg);
+}
+
+/* 한글 서체에는 이탤릭이 없으므로 억지로 기울이지 않는다 */
+[data-theme='nyt'] body {
+  font-synthesis: none;
+}
+[data-theme='nyt'] .page {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 clamp(12px, 3vw, 32px);
+}
+
+/* 제호 */
+[data-theme='nyt'] .masthead {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+[data-theme='nyt'] .head .title {
+  flex: 1;
+  font-weight: 400;
+  line-height: 1.1;
+  text-transform: none;
+}
+[data-theme='nyt'] .subhead {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid var(--ink);
+  border-bottom: 3px double var(--ink);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 600;
+}
+[data-theme='nyt'] .dateline-date::after {
+  content: none;
+}
+
+/* 섹션 */
+[data-theme='nyt'] .category-title {
+  font-weight: 700;
+  font-style: italic;
+  line-height: 1.2;
+  padding: 16px 0 14px;
+  border-bottom: 1px solid var(--ink);
+}
+[data-theme='nyt'] .grid-container {
+  margin-bottom: -3px;
+}
+[data-theme='nyt'] .column {
+  padding: 18px 16px 22px;
+  border-bottom: 3px double var(--rule);
+}
+[data-theme='nyt'] .column .headline {
+  padding-bottom: 8px;
+  text-align: center;
+  text-transform: capitalize;
+}
+[data-theme='nyt'] .column .headline .text {
+  font-weight: 600;
+}
+/* 옛 1면처럼 정체와 이탤릭 제목을 섞는다 */
+[data-theme='nyt'] .column:nth-child(even) .headline .text {
+  font-style: italic;
+}
+/* 제목 아래 짧은 괘선 */
+[data-theme='nyt'] .column .headline::after {
+  content: '';
+  display: block;
+  width: 72px;
+  margin: 8px auto 0;
+  border-top: 1px solid var(--rule);
+}
+[data-theme='nyt'] .article + .article {
+  border-top: 1px solid var(--rule-soft);
+}
+[data-theme='nyt'] .article-thumbnail img {
+  filter: grayscale(1) contrast(1.1);
+  mix-blend-mode: multiply;
+}
+[data-theme='nyt'] .toggle-button {
+  border-width: 1px 0;
+  border-color: var(--ink);
+}
+[data-theme='nyt'] .toggle-button:hover {
+  background: var(--ink);
+  color: var(--bg);
+}
+[data-theme='nyt'] .footer {
+  border-top: 3px double var(--ink);
+}
+
+@media (min-width: 901px) {
+  [data-theme='nyt'] .masthead-ear {
+    display: block;
+    width: 130px;
+    font: 700 12px/1.35 var(--font-display);
+  }
+  [data-theme='nyt'] .masthead-ear:first-child {
+    padding: 6px;
+    border: 1px solid var(--ink);
+    box-sizing: border-box;
+  }
+}
+@media (max-width: 600px) {
+  [data-theme='nyt'] .column {
+    padding-inline: 0;
+  }
+}

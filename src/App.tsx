@@ -6,23 +6,32 @@ import buildTime from './data/buildTime.json';
 import { mergeWith, reduce, compose, concat } from 'ramda';
 import { SectionType, RSSNews } from './type/app';
 import { Section } from './Section';
-import { Navigation } from 'swiper/modules';
+import { EffectCreative, Navigation } from 'swiper/modules';
 import 'swiper/css';
 import 'swiper/css/navigation';
-import { useMemo, useRef, ReactElement } from 'react';
+import 'swiper/css/effect-creative';
+import { useEffect, useMemo, useRef, ReactElement } from 'react';
 import usePullToRefresh from './hook/usePullToRefresh';
+import { Theme } from './themes';
+import { PagePeel } from './themes/pagePeel';
+import { ThemeSwitcher } from './ThemeSwitcher';
 // import { Adsense } from '@ctrl/react-adsense';
 // import { AD_CLIENT_ID, AD_SLOT_TOP_BANNER_ID } from './constants/setting';
 
 type NewsEntry = [string, SectionType[]];
 
 const CATEGORY_ORDER = ['news', 'social', 'culture', 'sports', 'game', 'hobby'];
+const prefersReducedMotion = window.matchMedia(
+  '(prefers-reduced-motion: reduce)',
+).matches;
 const currentYear = new Date().getFullYear();
 
 function getFormattedDate(): string {
   const koreanLocale = 'ko-KR';
   const today = new Date();
-  const formattedDate = today.toLocaleDateString(koreanLocale);
+  const formattedDate = today.toLocaleDateString(koreanLocale, {
+    dateStyle: 'full',
+  });
   return formattedDate;
 }
 
@@ -64,7 +73,12 @@ const mergeMultipleObjectsWithArrayConcat = (objects: RSSNews[]) => {
   return reduce(mergeObjectsWithArrayConcat, {}, objects);
 };
 
-function App(): ReactElement {
+interface AppProps {
+  theme: Theme;
+}
+
+function App({ theme }: AppProps): ReactElement {
+  const { title, ears, showDate, kicker } = theme.copy;
   usePullToRefresh();
   const refSwiper = useRef<SwiperRef>(null);
 
@@ -83,15 +97,27 @@ function App(): ReactElement {
     refSwiper.current?.swiper.updateAutoHeight();
   };
 
+  // 웹폰트가 늦게 적용되면 줄 높이가 바뀌므로 다시 잰다
+  useEffect(() => {
+    document.fonts?.ready.then(updateHeight);
+  }, []);
+
   return (
-    <div>
+    <div className="page">
       <div className="head">
-        <header>
+        <header className="masthead">
+          {ears && <div className="masthead-ear">{ears[0]}</div>}
           <h1 className="title">
-            <a href="/">TOMINEWS</a>
+            <a href={`/${window.location.search}`}>{title}</a>
           </h1>
+          {ears && <div className="masthead-ear">{ears[1]}</div>}
         </header>
-        <div className="subhead">{updateTime || getFormattedDate()}</div>
+        <div className="subhead">
+          {showDate && (
+            <span className="dateline-date">{getFormattedDate()}</span>
+          )}
+          <span>{updateTime}</span>
+        </div>
       </div>
       {/* <Adsense client={AD_CLIENT_ID} slot={AD_SLOT_TOP_BANNER_ID} /> */}
       {newsEntries && newsEntries.length > 0 ? (
@@ -99,11 +125,16 @@ function App(): ReactElement {
           ref={refSwiper}
           autoHeight={true}
           navigation={true}
-          modules={[Navigation]}
+          modules={[Navigation, EffectCreative, PagePeel]}
           loop={true}
+          {...theme.transition}
+          {...(prefersReducedMotion && { speed: 0 })}
         >
-          {newsEntries?.map(([category, source]) => (
+          {newsEntries?.map(([category, source], i) => (
             <SwiperSlide key={category}>
+              {kicker && (
+                <div className="category-kicker">{kicker(category, i + 1)}</div>
+              )}
               <h2 className={`category-title ${category}`}>{category}</h2>
               <div className="grid-container">
                 {Object.values(source)?.map(section => (
@@ -127,6 +158,9 @@ function App(): ReactElement {
           <a href="mailto:plainbear.adm@gmail.com">plainbear.adm@gmail.com</a>로
           부탁드립니다.
         </div>
+        {process.env.NODE_ENV === 'development' && (
+          <ThemeSwitcher current={theme.id} />
+        )}
       </footer>
     </div>
   );
