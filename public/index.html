@@ -16,7 +16,19 @@
     html:not([data-theme]) body {
       background: #eae5d2;
     }
+    html[data-mode='dark']:not([data-theme]),
+    html[data-mode='dark']:not([data-theme]) body {
+      background: #1b1a17;
+    }
   </style>
+  <!-- 저장된 다크 모드를 첫 화면부터 적용한다. 저장은 src/ColorModeToggle.tsx -->
+  <script>
+    try {
+      if (localStorage.getItem('color-mode') === 'dark') {
+        document.documentElement.dataset.mode = 'dark';
+      }
+    } catch (e) {}
+  </script>
   <!-- iOS 홈 화면 앱의 시작 이미지 -->
   <meta name="apple-mobile-web-app-capable" content="yes">
   <link rel="apple-touch-startup-image" href="%PUBLIC_URL%/splash/1320x2868.png"

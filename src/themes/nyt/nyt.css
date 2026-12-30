@@ -26,6 +26,22 @@
   --page-bg: var(--grain), var(--mottle-a), var(--mottle-b), var(--bg);
 }
 
+/* 야간판: 먹색 종이에 아이보리 활자 */
+[data-theme='nyt'][data-mode='dark'] {
+  color-scheme: dark;
+  --bg: #1b1a17;
+  --ink: #e4decb;
+  --ink-muted: #b3ad9c;
+  --ink-visited: #989282;
+  --rule: #6f6b60;
+  --rule-soft: #37342d;
+  --sheen: 0.12;
+}
+[data-theme='nyt'][data-mode='dark'] .article-thumbnail img {
+  filter: grayscale(1) brightness(0.85);
+  mix-blend-mode: normal;
+}
+
 /* 한글 서체에는 이탤릭이 없으므로 억지로 기울이지 않는다 */
 [data-theme='nyt'] body {
   font-synthesis: none;
@@ -47,6 +63,25 @@
   font-weight: 400;
   line-height: 1.1;
   text-transform: none;
+}
+[data-theme='nyt'] .mode-toggle {
+  position: absolute;
+  top: 8px;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 0;
+  border: solid var(--ink);
+  border-width: 1px 0;
+  background: transparent;
+  color: var(--ink);
+  font: italic 600 12px/1.2 var(--font-display);
+  cursor: pointer;
+}
+[data-theme='nyt'] .mode-toggle:hover {
+  background: var(--ink);
+  color: var(--bg);
 }
 [data-theme='nyt'] .subhead {
   display: flex;
@@ -117,6 +152,11 @@
 }
 
 @media (min-width: 901px) {
+  /* 아래 문구와 가운데를 맞춘다 */
+  [data-theme='nyt'] .mode-toggle {
+    justify-content: center;
+    width: 130px;
+  }
   [data-theme='nyt'] .masthead-ear {
     display: block;
     width: 130px;
@@ -129,6 +169,9 @@
   }
 }
 @media (max-width: 600px) {
+  [data-theme='nyt'] .mode-toggle-suffix {
+    display: none;
+  }
   [data-theme='nyt'] .column {
     padding-inline: 0;
   }

@@ -16,6 +16,7 @@ import { Theme } from './themes';
 import { revealWhenFontsReady } from './themes/fontGate';
 import { PagePeel } from './themes/pagePeel';
 import { ThemeSwitcher } from './ThemeSwitcher';
+import { ColorModeToggle } from './ColorModeToggle';
 // import { Adsense } from '@ctrl/react-adsense';
 // import { AD_CLIENT_ID, AD_SLOT_TOP_BANNER_ID } from './constants/setting';
 
@@ -112,6 +113,7 @@ function App({ theme }: AppProps): ReactElement {
             <a href={`/${window.location.search}`}>{title}</a>
           </h1>
           {ears && <div className="masthead-ear">{ears[1]}</div>}
+          {theme.darkThemeColor && <ColorModeToggle theme={theme} />}
         </header>
         <div className="subhead">
           {showDate && (

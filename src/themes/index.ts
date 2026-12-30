@@ -24,10 +24,15 @@ export function resolveTheme(): Theme {
 }
 
 export function applyTheme(theme: Theme): void {
-  document.documentElement.dataset.theme = theme.id;
+  const { dataset } = document.documentElement;
+  dataset.theme = theme.id;
+  const isDark = dataset.mode === 'dark';
   document
     .querySelector('meta[name="theme-color"]')
-    ?.setAttribute('content', theme.themeColor);
+    ?.setAttribute(
+      'content',
+      (isDark && theme.darkThemeColor) || theme.themeColor,
+    );
 }
 
 export function themeUrl(id: string): string {

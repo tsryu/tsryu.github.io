@@ -11,6 +11,7 @@ export const nyt: Theme = {
   id: 'nyt',
   label: 'New York Times',
   themeColor: '#eae5d2',
+  darkThemeColor: '#1b1a17',
   transition: pagePeel,
   copy: {
     title: 'Tominews',
