@@ -83,6 +83,9 @@
   background: var(--ink);
   color: var(--bg);
 }
+[data-theme='nyt'] .fetimes-link {
+  font-style: italic;
+}
 [data-theme='nyt'] .subhead {
   display: flex;
   justify-content: space-between;
@@ -156,6 +159,10 @@
   [data-theme='nyt'] .mode-toggle {
     justify-content: center;
     width: 130px;
+  }
+  [data-theme='nyt'] .fetimes-link {
+    width: 130px;
+    text-align: center;
   }
   [data-theme='nyt'] .masthead-ear {
     display: block;
