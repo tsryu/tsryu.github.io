@@ -35,7 +35,7 @@ export function Section({ section, updateHeight }: SectionProps) {
           <span className="text">{name}</span>
         </div>
       </div>
-      {displayedArticles.map(({ title, link, imageUrl, isStrikeThrough }, i) =>
+      {displayedArticles.map(({ title, link, imageUrl, isStrikeThrough, score }, i) =>
         link ? (
           <a
             href={link}
@@ -53,6 +53,7 @@ export function Section({ section, updateHeight }: SectionProps) {
               title={title}
               imageUrl={imageUrl}
               isStrikeThrough={isStrikeThrough}
+              score={score}
             />
           </a>
         ) : (
@@ -64,6 +65,7 @@ export function Section({ section, updateHeight }: SectionProps) {
               title={title}
               imageUrl={imageUrl}
               isStrikeThrough={isStrikeThrough}
+              score={score}
             />
           </span>
         ),
