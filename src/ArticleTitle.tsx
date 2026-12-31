@@ -8,6 +8,7 @@ interface ArticleTitleProps {
   showThumbnail?: boolean;
   imageUrl?: string;
   isStrikeThrough?: boolean;
+  score?: string;
 }
 export function ArticleTitle({
   order,
@@ -17,6 +18,7 @@ export function ArticleTitle({
   showThumbnail,
   imageUrl,
   isStrikeThrough,
+  score,
 }: ArticleTitleProps) {
   return (
     <>
@@ -33,6 +35,7 @@ export function ArticleTitle({
         {isRanking && `${order}. `}
         {decode(title)}
       </h3>
+      {score && <span className="article-score">{score}</span>}
     </>
   );
 }
