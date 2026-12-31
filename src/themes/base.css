@@ -171,6 +171,14 @@ p {
   color: var(--ink-visited);
 }
 
+.article .article-score {
+  flex: none;
+  margin-left: 12px;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-muted);
+}
+
 .article .article-thumbnail {
   margin-right: 8px;
 }
