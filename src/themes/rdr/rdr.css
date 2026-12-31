@@ -121,3 +121,14 @@
     padding-inline: 4px;
   }
 }
+
+/* 나무 배경 위에 놓이므로 제호와 같은 밝은 색을 쓴다 */
+[data-theme='rdr'] .fetimes-link {
+  left: 12px;
+  border-color: currentColor;
+  color: var(--ink-muted);
+}
+[data-theme='rdr'] .fetimes-link:hover {
+  background: transparent;
+  text-decoration: underline;
+}
