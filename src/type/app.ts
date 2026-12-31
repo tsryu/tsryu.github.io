@@ -2,6 +2,8 @@ interface Article {
   title: string;
   link?: string;
   imageUrl?: string;
+  /** 제목 오른쪽에 붙는 점수. 예: '93.1%' */
+  score?: string;
   isStrikeThrough?: boolean;
 }
 
