@@ -113,6 +113,9 @@ function App({ theme }: AppProps): ReactElement {
             <a href={`/${window.location.search}`}>{title}</a>
           </h1>
           {ears && <div className="masthead-ear">{ears[1]}</div>}
+          <a className="fetimes-link" href="/fetimes/">
+            FETimes
+          </a>
           {theme.darkThemeColor && <ColorModeToggle theme={theme} />}
         </header>
         <div className="subhead">
